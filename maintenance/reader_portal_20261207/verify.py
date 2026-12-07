@@ -22,7 +22,7 @@ def main():
  docs=[ROOT/'README.md',ROOT/'HANDOFF_FOR_GPT.md',ROOT/'experiments/README.md',*sorted((ROOT/'docs/research').glob('*.md')),HERE/'README.md',FIG/'README.md']
  links=0;fragments=0;math_blocks=0;tables=0
  for p in docs:
-  text=p.read_text(encoding='utf-8');assert '\ufffd' not in text,(p,'replacement character');assert not any(ord(c)<32 and c not in '\n\t\r' for c in text),(p,'control character');assert text.count('$$')%2==0,p;math_blocks+=text.count('$$')//2
+  text=p.read_text(encoding='utf-8');assert '\ufffd' not in text,(p,'replacement character');assert not any(ord(c)<32 and c not in '\n\t\r' for c in text),(p,'control character');assert text.count('$$')%2==0,p;math_blocks+=text.count('$$')//2+len(re.findall(r'^```math\s*$',text,re.M))
   previous=None;inside=False
   for number,line in enumerate(text.splitlines(),1):
    if line.startswith(('```','~~~')):inside=not inside

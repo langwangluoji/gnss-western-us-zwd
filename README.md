@@ -45,11 +45,10 @@ GNSS是全球导航卫星系统。卫星信号经过含水汽的大气会产生�
 
 Joint的“联合”是让**条件站的空间关系、过去哪个时刻、预测未来多久**共同影响读取权重；“有向”允许两个相反方向的关系不同。它使用过去信息构造起点条件，未来观测只用于监督或评分。其预报输出可概括为：
 
-$$
+```math
 \mu_{\mathrm{Joint}}(q,t,h)=\mu_{\mathrm{I1}}(q,t,0)+\delta_H(q,t,h)+\delta_{\mathrm{dir}}(q,t,h).
-$$
-
-$q$为位置，$t$为起点，$h$为提前小时数；$\delta_H$与$\delta_{\mathrm{dir}}$分别表示历史状态校正与有向时滞新增校正。[模型原理](docs/research/03_MODELS.md)与[实现/权重注册表](docs/research/09_REPRODUCIBILITY.md)提供完整结构与来源。
+```
+$`q`$为位置，$`t`$为起点，$`h`$为提前小时数；$`\delta_H`$与$`\delta_{\mathrm{dir}}`$分别表示历史状态校正与有向时滞新增校正。[模型原理](docs/research/03_MODELS.md)与[实现/权重注册表](docs/research/09_REPRODUCIBILITY.md)提供完整结构与来源。
 
 ## 4. 实验效果与优化对照
 
@@ -94,11 +93,10 @@ Joint较持久性降低1.166 mm（7.19%），代表整体预报能力；较H_del
 
 两个独立完整场做差分：
 
-$$
+```math
 Z_{\mathrm{pair}}=\mu_{\mathrm{Joint}}+\frac{Z-Z'}{\sqrt2},
 \qquad \mathbb{E}[Z_{\mathrm{pair}}\mid c]=\mu_{\mathrm{Joint}}.
-$$
-
+```
 它保持总体均值与原场协方差，并对称化分布；32个原始成员配成16个新成员。有限集合均值仍有采样误差。K16 Local的F6 fair CRPS为7.695685/8.794499 mm，相对同版本Affine的区间在两组日期均跨零。它与raw K32分表比较，详见[概率实验](docs/research/05_EXPERIMENTS.md#e4-概率场强高斯基线仿射和非线性传输)。
 
 </details>

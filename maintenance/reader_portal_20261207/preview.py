@@ -11,7 +11,9 @@ def render(rel):
  p=ROOT/rel;text=p.read_text(encoding='utf-8');math=[]
  def take(tex,display):
   key=f'GNSSMATHTOKEN{len(math):04d}END';math.append((key,tex.strip(),display));return '\n\n'+key+'\n\n' if display else key
+ text=re.sub(r'^```math\s*\n([\s\S]*?)^```\s*$',lambda m:take(m.group(1),True),text,flags=re.M)
  text=re.sub(r'\$\$([\s\S]*?)\$\$',lambda m:take(m.group(1),True),text)
+ text=re.sub(r'\$`([^\n]+?)`\$',lambda m:take(m.group(1),False),text)
  text=re.sub(r'(?<![\\$])\$(?!\$)([^\n$]+?)(?<!\\)\$',lambda m:take(m.group(1),False),text)
  md=MarkdownIt('commonmark',{'html':True}).enable('table');body=md.render(text)
  for key,tex,display in math:
@@ -58,8 +60,18 @@ def main():
    page=context.new_page();page.goto('https://github.com/langwangluoji/gnss-western-us-zwd',wait_until='domcontentloaded',timeout=45000)
    article=page.locator('article.markdown-body').first;article.wait_for(timeout=20000)
    assert '先把表格里的名字读清楚' in article.inner_text(),'GitHub has not served the updated README yet'
-   article.evaluate('(e)=>e.scrollIntoView({block:"start"})');page.wait_for_timeout(1000);page.screenshot(path=str(OUT/'github_live.png'))
+   article.evaluate('(e)=>e.scrollIntoView({block:"start"})');page.evaluate('window.scrollBy(0,-85)');page.wait_for_timeout(1000);page.screenshot(path=str(OUT/'github_live.png'))
    report['live_github']={'url':page.url,'updated_readme_observed':True,'screenshot':'preview/github_live.png'};page.close()
+   page=context.new_page();page.goto('https://github.com/langwangluoji/gnss-western-us-zwd/blob/main/docs/research/04_EVALUATION.md',wait_until='domcontentloaded',timeout=45000)
+   article=page.locator('article.markdown-body').first;article.wait_for(timeout=20000)
+   page.wait_for_function('document.querySelectorAll("article math").length >= 65',timeout=25000)
+   errors=article.locator('merror').count();assert errors==0
+   raw=article.locator('p,td').evaluate_all('(es)=>es.map(e=>e.textContent).filter(t=>t.includes("$"))');assert not raw,raw
+   # Check escapes survived: a set brace, a negative spacing command and a norm.
+   tex=article.locator('math').evaluate_all('(es)=>es.map(e=>e.getAttribute("data-latex")||"")')
+   for token in [r'\{',r'\!',r'\|']:assert any(token in t for t in tex),('lost TeX escape',token)
+   heading=article.locator('h3').filter(has_text='3.1 CRPS').first;heading.scroll_into_view_if_needed();page.wait_for_timeout(500);page.screenshot(path=str(OUT/'github_metrics_live.png'))
+   report['live_github']['metrics']={'url':page.url,'math_expressions_rendered':len(tex),'math_errors':errors,'unrendered_dollar_expressions':len(raw),'tex_escapes_preserved':True,'screenshot':'preview/github_metrics_live.png'};page.close()
   context.close();browser.close()
  (HERE/'preview.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n',encoding='utf-8');print(json.dumps(report,ensure_ascii=False,indent=2))
 if __name__=='__main__':main()

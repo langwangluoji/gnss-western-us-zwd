@@ -73,14 +73,12 @@
 
 ### 5.1 均值场
 
-$$
+```math
 y = \mu + b + s\,\varepsilon
-$$
-
-$$
+```
+```math
 \mu = \mu_{\mathrm{bg}} + \delta_{I1} + \delta_H + \delta_{\mathrm{dir}} + \delta_{\mathrm{VMF}}
-$$
-
+```
 - M1 背景场：113 维查询特征经 128 宽 MLP；30 通道固定支撑图经 U-Net16；GRU72 通过 8×8 内部历史支撑接入；输出任意坐标。
 - M2 I1：可见站背景误差在 0/1/3 h 滞后、50/150/300 km 软核上聚合，3 km 高差输送，9 维岭回归，限幅 ±5 mm。
 - M3 Joint v2：逐站 32 维输入，2 层 4 头因果 Transformer；查询 111→64；50/100/200/400 km 四尺度注意力；0/1/3/6/12/24 h 历史 key；8 维地理关系 + lag + lead 进 10→32→4 边 MLP；I1 后创新、ΔGNSS、ΔT、ΔP 显式传递；新校正载体 117,757 参数。
@@ -88,18 +86,16 @@ $$
 
 ### 5.2 概率场
 
-$$
+```math
 Z = \mu + b + s\,[m(c) + \sigma(c)\,T(\eta)]
-$$
-
+```
 - M4 G265：c265 = c175 + 90 维历史天气摘要；学习半正定、单位对角的空间–时间相关 R；7×7 块白化；条件 Gaussian 位置与尺度。
 - M5 Affine：对 7 个时效轨迹做仿射速度传输。
 - M6 Local：非线性轨迹传输；K32 原始成员，Heun0 20 步；mean-preserving 版本用两个独立同分布场配对成 K16：
 
-$$
+```math
 Z_{\mathrm{pair}} = \mu + \frac{Z - Z'}{\sqrt{2}}
-$$
-
+```
 - 概率分支不替换均值；点场 RMSE 与概率评分分开报告。
 
 ## 6. 指标
@@ -228,7 +224,7 @@ Local 相对 G265 改善 0.2304%/0.2429%；相对 Affine 0.2010%/0.0607%；补�
 | affine | 7.672983 | 8.755594 | 7.700225 | 8.798185 |
 | local | 7.657557 | 8.750280 | 7.695685 | 8.794499 |
 
-F6 fair CRPS/mm、双种子平均。raw版本保留独立点输出μ，概率分布的总体中心可由b、m(c)和传输改变。K16差分版本才解析保持$\mathbb{E}[Z_{\mathrm{pair}}\mid c]=\mu$；有限K16样本均值仍有采样方差。当前概率表冻结的是Joint点场；当前场推荐I1是另一项任务选择。K16 Local相对同版本Affine的区间两日历均跨零；当前Joint-K16来源是best_base_diffusion_fusion，较早independent_pair_centering属于历史底座诊断。
+F6 fair CRPS/mm、双种子平均。raw版本保留独立点输出μ，概率分布的总体中心可由b、m(c)和传输改变。K16差分版本才解析保持$`\mathbb{E}[Z_{\mathrm{pair}}\mid c]=\mu`$；有限K16样本均值仍有采样方差。当前概率表冻结的是Joint点场；当前场推荐I1是另一项任务选择。K16 Local相对同版本Affine的区间两日历均跨零；当前Joint-K16来源是best_base_diffusion_fusion，较早independent_pair_centering属于历史底座诊断。
 
 ![两类概率输出](docs/figures/handoff_20261207/output_contracts.png)
 
