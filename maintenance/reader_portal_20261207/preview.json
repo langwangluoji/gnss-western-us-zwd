@@ -68,5 +68,19 @@
       "broken_images": [],
       "tables": 9
     }
-  ]
+  ],
+  "live_github": {
+    "url": "https://github.com/langwangluoji/gnss-western-us-zwd",
+    "updated_readme_observed": true,
+    "screenshot": "preview/github_live.png",
+    "metrics": {
+      "url": "https://github.com/langwangluoji/gnss-western-us-zwd/blob/main/docs/research/04_EVALUATION.md",
+      "math_expressions_rendered": 65,
+      "math_errors": 0,
+      "unrendered_dollar_expressions": 0,
+      "tex_escapes_preserved": true,
+      "screenshot": "preview/github_metrics_live.png"
+    },
+    "content_commit": "5b7d8b8cd330d1fc377a4e6756c9dd1e7452b22b"
+  }
 }

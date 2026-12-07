@@ -80,6 +80,8 @@ def main():
  for p in [HERE/'build_evidence.py',HERE/'preview.py',Path(__file__),FIG/'build_figures.py']:ast.parse(p.read_text(encoding='utf-8'))
  preview=read(HERE/'preview.json');assert len(preview['views'])>=6
  for row in preview['views']:assert row['math_errors']==0 and not row['page_horizontal_overflow'] and not row['broken_images']
+ if 'live_github' in preview:
+  live=preview['live_github']['metrics'];assert live['math_expressions_rendered']==65 and live['math_errors']==0 and live['unrendered_dollar_expressions']==0 and live['tex_escapes_preserved']
  result={'date':'2026-12-07','status':'passed','protected_scientific_files_unchanged':len(base['files']),'local_links_checked':links,'local_heading_fragments_checked':fragments,'markdown_tables_checked':tables,'display_math_blocks_checked':math_blocks,'source_numeric_values_checked':checks,'registered_experiment_entries':147,'new_figures_verified':3,'preview_views_checked':len(preview['views']),'math_rendered_in_unique_documents':sum(v['rendered_math'] for v in preview['views'] if not (v['document']=='README.md' and v['width']==390)),'live_github_preview_verified':preview.get('live_github',{}).get('updated_readme_observed',False),'training_started':False,'new_confirmation_labels_read':False,'original_model_code_changed':False,'model_test_suite_rerun':False}
  if args.write:(HERE/'validation.json').write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
  print(json.dumps(result,ensure_ascii=False,indent=2))
