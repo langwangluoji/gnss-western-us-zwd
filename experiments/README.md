@@ -1,159 +1,65 @@
-# 现有实验与证据索引
+# 实验导航
 
-共 147 个原目录。原始协议、报告及数值保留在原位置；本索引记录来源及待核查项。
+本目录保存逐实验的轻量证据：协议、报告、指标 JSON、状态与配对汇总。原始观测、权重、大数组和缓存不进入 Git；它们的本地位置见[产物说明](../artifacts/README.md)。
 
-本地存储状态按[2026-11-27数据精简清单](../maintenance/compact_20261127/README.md)查询。核心运行保留完整依赖；退役权重与拟合参数存于Release，非核心大型逐样本数组需重新生成。历史实验的完成状态与当前文件保留状态分别记录。
+完整旧目录机器索引在[LEGACY_INDEX.md](LEGACY_INDEX.md)。研究结论与指标口径以[docs/research](../docs/research/README.md)为准；本页只负责“去哪个目录找证据”。
 
-用途类别由明确元数据或原文声明支持；证据不足记 uncertain。状态不由目录名、指标存在或文件时间推断。各子运行状态可以不同，历史计划和最终报告的声明分别保留。
+## 先看哪里
 
-本次仅索引最多5层、每份不超过512 KiB的选定 Markdown/JSON 元数据，未读取站点标签、NPY/NPZ、权重或原始观测。未纳入的外部锁、超限元数据和更深层文件需按原项目追溯。
+| 你想找 | 入口 |
+|---|---|
+| 当前结论与推荐模型 | [docs/research/06_RESULTS.md](../docs/research/06_RESULTS.md) |
+| E1–E6 实验注册表 | [docs/research/05_EXPERIMENTS.md](../docs/research/05_EXPERIMENTS.md) |
+| 指标定义与不可比规则 | [docs/research/04_EVALUATION.md](../docs/research/04_EVALUATION.md) |
+| 证据边界与负结果 | [docs/research/07_EVIDENCE_AND_LIMITS.md](../docs/research/07_EVIDENCE_AND_LIMITS.md) |
+| 147 个旧目录的机器索引 | [LEGACY_INDEX.md](LEGACY_INDEX.md) |
 
-| 原目录 | 来源 | 用途类别 | 状态证据 |
-|---|---|---|---|
-| [20261119_frozen_m0_audit](legacy/20261119_frozen_m0_audit/README.md) | us | uncertain | no_evidence |
-| [20261119_local_basis_diagnosis](legacy/20261119_local_basis_diagnosis/README.md) | us | diagnostic | reported_states |
-| [20261119_local_condition_probe_v01](legacy/20261119_local_condition_probe_v01/README.md) | us | uncertain | reported_states |
-| [20261119_local_conditional_probability_v01](legacy/20261119_local_conditional_probability_v01/README.md) | us | uncertain | no_evidence |
-| [20261119_local_edm_subspace_v01](legacy/20261119_local_edm_subspace_v01/README.md) | us | uncertain | reported_states |
-| [20261119_local_fused_probability_v01](legacy/20261119_local_fused_probability_v01/README.md) | us | uncertain | no_evidence |
-| [20261119_local_fused_probability_v02](legacy/20261119_local_fused_probability_v02/README.md) | us | uncertain | no_evidence |
-| [20261119_local_joint_probability_v01](legacy/20261119_local_joint_probability_v01/README.md) | us | uncertain | no_evidence |
-| [20261119_local_method_research_v01](legacy/20261119_local_method_research_v01/README.md) | us | uncertain | no_evidence |
-| [20261119_local_method_research_v02](legacy/20261119_local_method_research_v02/README.md) | us | uncertain | reported_states |
-| [20261119_local_student_probability_v01](legacy/20261119_local_student_probability_v01/README.md) | us | uncertain | no_evidence |
-| [20261120_architecture_research_v01](legacy/20261120_architecture_research_v01/README.md) | us | uncertain | no_evidence |
-| [20261120_edm_coverage_cf01](legacy/20261120_edm_coverage_cf01/README.md) | us | uncertain | reported_prose |
-| [20261120_local_context_three_arm_v01](legacy/20261120_local_context_three_arm_v01/README.md) | us | uncertain | reported_states |
-| [20261120_mean_convergence_v01](legacy/20261120_mean_convergence_v01/README.md) | us | uncertain | reported_states |
-| [20261120_postcoverage_analysis_v01](legacy/20261120_postcoverage_analysis_v01/README.md) | us | uncertain | reported_states |
-| [20261120_postrun_optimization_diagnosis_v01](legacy/20261120_postrun_optimization_diagnosis_v01/README.md) | us | uncertain | no_evidence |
-| [20261121_grid_generation_v01](legacy/20261121_grid_generation_v01/README.md) | us | uncertain | reported_prose |
-| [20261121_grid_generation_v02](legacy/20261121_grid_generation_v02/README.md) | us | uncertain | reported_states |
-| [20261121_grid_processor_pair_v01](legacy/20261121_grid_processor_pair_v01/README.md) | us | uncertain | reported_states |
-| [20261121_project_reassessment_v01](legacy/20261121_project_reassessment_v01/README.md) | us | uncertain | no_evidence |
-| [20261121_unet_architecture_literature_v01](legacy/20261121_unet_architecture_literature_v01/README.md) | us | uncertain | reported_states |
-| [20261122_baseline_best_comparison_v01](legacy/20261122_baseline_best_comparison_v01/README.md) | us | uncertain | no_evidence |
-| [20261122_df_gan_architecture_review_v01](legacy/20261122_df_gan_architecture_review_v01/README.md) | us | uncertain | no_evidence |
-| [20261122_full_generative_design_v01](legacy/20261122_full_generative_design_v01/README.md) | us | uncertain | reported_prose |
-| [20261122_generation_postrun_research_v01](legacy/20261122_generation_postrun_research_v01/README.md) | us | uncertain | reported_states |
-| [20261122_geometry_base_retrain_v01](legacy/20261122_geometry_base_retrain_v01/README.md) | us | uncertain | reported_states |
-| [20261122_local_coverage_expansion_v01](legacy/20261122_local_coverage_expansion_v01/README.md) | us | uncertain | reported_states |
-| [20261122_local_generative_architecture_v01](legacy/20261122_local_generative_architecture_v01/README.md) | us | uncertain | reported_states |
-| [20261122_local_innovation_gaussian_v01](legacy/20261122_local_innovation_gaussian_v01/README.md) | us | uncertain | reported_states |
-| [20261122_local_innovation_gaussian_v02](legacy/20261122_local_innovation_gaussian_v02/README.md) | us | diagnostic | reported_states |
-| [20261122_local_operator_exploration_v01](legacy/20261122_local_operator_exploration_v01/README.md) | us | uncertain | reported_states |
-| [20261122_model_architecture_pro_v01](legacy/20261122_model_architecture_pro_v01/README.md) | us | uncertain | reported_prose |
-| [20261122_nonlinear_head_research_v01](legacy/20261122_nonlinear_head_research_v01/README.md) | us | diagnostic | reported_prose |
-| [20261123_architecture_rethink_v01](legacy/20261123_architecture_rethink_v01/README.md) | us | uncertain | no_evidence |
-| [20261123_diffusion_data_v08](legacy/20261123_diffusion_data_v08/README.md) | us | uncertain | no_evidence |
-| [20261123_diffusion_observation_v09](legacy/20261123_diffusion_observation_v09/README.md) | us | uncertain | no_evidence |
-| [20261123_diffusion_v07](legacy/20261123_diffusion_v07/README.md) | us | diagnostic | no_evidence |
-| [20261123_enhanced_encoder_generative_v01](legacy/20261123_enhanced_encoder_generative_v01/README.md) | us | uncertain | reported_states |
-| [20261123_enhanced_encoder_generative_v02](legacy/20261123_enhanced_encoder_generative_v02/README.md) | us | uncertain | reported_states |
-| [20261123_enhanced_encoder_generative_v03](legacy/20261123_enhanced_encoder_generative_v03/README.md) | us | diagnostic | reported_states |
-| [20261123_generator_mechanism_validation_v01](legacy/20261123_generator_mechanism_validation_v01/README.md) | us | diagnostic | reported_states |
-| [20261123_graph_fusion_v05](legacy/20261123_graph_fusion_v05/README.md) | us | uncertain | reported_prose |
-| [20261123_history_guided_refinement_v01](legacy/20261123_history_guided_refinement_v01/README.md) | us | uncertain | reported_states |
-| [20261123_masked_graph_v06](legacy/20261123_masked_graph_v06/README.md) | us | uncertain | reported_prose |
-| [20261123_observation_transport_v11](legacy/20261123_observation_transport_v11/README.md) | us | uncertain | reported_prose |
-| [20261123_postrun_design_v01](legacy/20261123_postrun_design_v01/README.md) | us | uncertain | no_evidence |
-| [20261123_sequence_innovation_v04](legacy/20261123_sequence_innovation_v04/README.md) | us | uncertain | no_evidence |
-| [20261123_sequence_mechanisms_v03](legacy/20261123_sequence_mechanisms_v03/README.md) | us | uncertain | reported_prose |
-| [20261123_sequence_spike_v01](legacy/20261123_sequence_spike_v01/README.md) | us | uncertain | reported_prose |
-| [20261123_sequence_spike_v02_grid](legacy/20261123_sequence_spike_v02_grid/README.md) | us | uncertain | reported_prose |
-| [20261123_simple_weather_unet_v01](legacy/20261123_simple_weather_unet_v01/README.md) | us | diagnostic | reported_states |
-| [20261123_simple_weather_unet_v02](legacy/20261123_simple_weather_unet_v02/README.md) | us | diagnostic | reported_states |
-| [20261123_terrain_diffusion_v10](legacy/20261123_terrain_diffusion_v10/README.md) | us | engineering | reported_states |
-| [20261123_terrain_diffusion_v10_data](legacy/20261123_terrain_diffusion_v10_data/README.md) | us | uncertain | no_evidence |
-| [20261123_terrain_diffusion_v10_diagnosis](legacy/20261123_terrain_diffusion_v10_diagnosis/README.md) | us | uncertain | reported_states |
-| [20261124_fixed_support_encoder_p14](legacy/20261124_fixed_support_encoder_p14/README.md) | us | uncertain | no_evidence |
-| [20261124_fixed_support_encoder_p14_formal](legacy/20261124_fixed_support_encoder_p14_formal/README.md) | us | uncertain | reported_states |
-| [20261124_full_data_unet24_long](legacy/20261124_full_data_unet24_long/README.md) | us | uncertain | no_evidence |
-| [20261124_optimization_campaign_p15](legacy/20261124_optimization_campaign_p15/README.md) | us | uncertain | no_evidence |
-| [20261124_optimization_campaign_p15_formal_hole100](legacy/20261124_optimization_campaign_p15_formal_hole100/README.md) | us | uncertain | no_evidence |
-| [20261124_optimization_campaign_p15_formal_random](legacy/20261124_optimization_campaign_p15_formal_random/README.md) | us | uncertain | no_evidence |
-| [20261124_residual_field_v12](legacy/20261124_residual_field_v12/README.md) | us | uncertain | reported_states |
-| [20261124_residual_field_v12_smoke2](legacy/20261124_residual_field_v12_smoke2/README.md) | us | uncertain | reported_states |
-| [20261124_unet_foundation_v13](legacy/20261124_unet_foundation_v13/README.md) | us | uncertain | reported_states |
-| [20261124_unet_foundation_v13_smoke](legacy/20261124_unet_foundation_v13_smoke/README.md) | us | uncertain | reported_states |
-| [20261125_condition_innovation_probe](legacy/20261125_condition_innovation_probe/README.md) | us | uncertain | no_evidence |
-| [20261125_innovation_calendar15](legacy/20261125_innovation_calendar15/README.md) | us | uncertain | reported_states |
-| [20261125_innovation_smoke](legacy/20261125_innovation_smoke/README.md) | us | uncertain | reported_states |
-| [20261125_joint_spectral_pilot_v2](legacy/20261125_joint_spectral_pilot_v2/README.md) | us | uncertain | reported_states |
-| [20261125_native_capacity_probe](legacy/20261125_native_capacity_probe/README.md) | us | uncertain | no_evidence |
-| [20261125_native_station_precision](legacy/20261125_native_station_precision/README.md) | us | uncertain | no_evidence |
-| [20261125_observed_innovation_precision](legacy/20261125_observed_innovation_precision/README.md) | us | uncertain | reported_states |
-| [20261125_p14_continuous_fusion](legacy/20261125_p14_continuous_fusion/README.md) | us | uncertain | reported_states |
-| [20261125_query_precision](legacy/20261125_query_precision/README.md) | us | uncertain | reported_states |
-| [20261125_query_precision_s17_retry](legacy/20261125_query_precision_s17_retry/README.md) | us | uncertain | reported_states |
-| [20261125_station_anomaly_audit](legacy/20261125_station_anomaly_audit/README.md) | us | uncertain | no_evidence |
-| [20261125_station_anomaly_precision](legacy/20261125_station_anomaly_precision/README.md) | us | uncertain | reported_states |
-| [20261125_station_distance_precision](legacy/20261125_station_distance_precision/README.md) | us | uncertain | reported_states |
-| [20261125_station_query_precision](legacy/20261125_station_query_precision/README.md) | us | uncertain | reported_states |
-| [20261125_support_distribution_audit](legacy/20261125_support_distribution_audit/README.md) | us | uncertain | no_evidence |
-| [20261125_temporal_continuous_data](legacy/20261125_temporal_continuous_data/README.md) | us | uncertain | no_evidence |
-| [20261125_temporal_forecast_screen](legacy/20261125_temporal_forecast_screen/README.md) | us | uncertain | reported_states |
-| [20261125_warm_joint_precision](legacy/20261125_warm_joint_precision/README.md) | us | uncertain | reported_states |
-| [20261126_best_base_diffusion_fusion](legacy/20261126_best_base_diffusion_fusion/README.md) | us | uncertain | reported_states |
-| [20261126_centered_shape](legacy/20261126_centered_shape/README.md) | us | uncertain | reported_states |
-| [20261126_centered_shape_gap](legacy/20261126_centered_shape_gap/README.md) | us | uncertain | reported_states |
-| [20261126_condition_distance_audit](legacy/20261126_condition_distance_audit/README.md) | us | uncertain | no_evidence |
-| [20261126_diffusion_mean_sampling_audit](legacy/20261126_diffusion_mean_sampling_audit/README.md) | us | uncertain | no_evidence |
-| [20261126_directed_lag](legacy/20261126_directed_lag/README.md) | us | uncertain | reported_states |
-| [20261126_directed_lag_smoke](legacy/20261126_directed_lag_smoke/README.md) | us | uncertain | reported_states |
-| [20261126_directed_lag_v2](legacy/20261126_directed_lag_v2/README.md) | us | uncertain | reported_states |
-| [20261126_directed_lag_v2_smoke](legacy/20261126_directed_lag_v2_smoke/README.md) | us | uncertain | reported_states |
-| [20261126_final_research_summary](legacy/20261126_final_research_summary/README.md) | us | uncertain | no_evidence |
-| [20261126_frozen_event_audit](legacy/20261126_frozen_event_audit/README.md) | us | diagnostic | no_evidence |
-| [20261126_frozen_event_audit_v2](legacy/20261126_frozen_event_audit_v2/README.md) | us | diagnostic | no_evidence |
-| [20261126_full_field_tail_probe](legacy/20261126_full_field_tail_probe/README.md) | us | diagnostic | no_evidence |
-| [20261126_gp_process](legacy/20261126_gp_process/README.md) | us | uncertain | reported_states |
-| [20261126_gp_process_calendar15](legacy/20261126_gp_process_calendar15/README.md) | us | uncertain | no_evidence |
-| [20261126_increment_smoke](legacy/20261126_increment_smoke/README.md) | us | uncertain | reported_states |
-| [20261126_independent_pair_centering](legacy/20261126_independent_pair_centering/README.md) | us | diagnostic | no_evidence |
-| [20261126_inducing_latent_flow](legacy/20261126_inducing_latent_flow/README.md) | us | diagnostic | reported_states |
-| [20261126_inducing_latent_flow_spike](legacy/20261126_inducing_latent_flow_spike/README.md) | us | uncertain | no_evidence |
-| [20261126_lead_mean_audit_v2](legacy/20261126_lead_mean_audit_v2/README.md) | us | uncertain | no_evidence |
-| [20261126_leaveout_innovation_audit](legacy/20261126_leaveout_innovation_audit/README.md) | us | uncertain | no_evidence |
-| [20261126_leaveout_innovation_panel](legacy/20261126_leaveout_innovation_panel/README.md) | us | uncertain | reported_states |
-| [20261126_mean_fusion_v2](legacy/20261126_mean_fusion_v2/README.md) | us | uncertain | reported_states |
-| [20261126_mean_fusion_v2_smoke](legacy/20261126_mean_fusion_v2_smoke/README.md) | us | uncertain | reported_states |
-| [20261126_mean_hs](legacy/20261126_mean_hs/README.md) | us | uncertain | reported_states |
-| [20261126_mean_hs_gap_v2](legacy/20261126_mean_hs_gap_v2/README.md) | us | uncertain | reported_states |
-| [20261126_native_gap_smoke](legacy/20261126_native_gap_smoke/README.md) | us | uncertain | reported_states |
-| [20261126_native_mean_analysis](legacy/20261126_native_mean_analysis/README.md) | us | uncertain | reported_prose |
-| [20261126_native_spectral_audit](legacy/20261126_native_spectral_audit/README.md) | us | uncertain | no_evidence |
-| [20261126_native_spectral_full_audit](legacy/20261126_native_spectral_full_audit/README.md) | us | uncertain | no_evidence |
-| [20261126_native_station_forecast_audit](legacy/20261126_native_station_forecast_audit/README.md) | us | uncertain | no_evidence |
-| [20261126_native_weather_cache](legacy/20261126_native_weather_cache/README.md) | us | uncertain | reported_states |
-| [20261126_native_weather_cache_v2](legacy/20261126_native_weather_cache_v2/README.md) | us | uncertain | reported_states |
-| [20261126_native_weather_embeddings](legacy/20261126_native_weather_embeddings/README.md) | us | uncertain | no_evidence |
-| [20261126_native_weather_means](legacy/20261126_native_weather_means/README.md) | us | uncertain | reported_states |
-| [20261126_native_weather_model_smoke](legacy/20261126_native_weather_model_smoke/README.md) | us | uncertain | reported_states |
-| [20261126_native_weather_probability](legacy/20261126_native_weather_probability/README.md) | us | uncertain | reported_states |
-| [20261126_native_weather_smoke](legacy/20261126_native_weather_smoke/README.md) | us | uncertain | reported_states |
-| [20261126_probability_context](legacy/20261126_probability_context/README.md) | us | uncertain | reported_states |
-| [20261126_process_gap_smoke](legacy/20261126_process_gap_smoke/README.md) | us | uncertain | reported_states |
-| [20261126_projective_latent_flow_spike](legacy/20261126_projective_latent_flow_spike/README.md) | us | uncertain | no_evidence |
-| [20261126_weather_gp_calendar15_cpu](legacy/20261126_weather_gp_calendar15_cpu/README.md) | us | uncertain | no_evidence |
-| [20261126_weather_gp_gap_masked](legacy/20261126_weather_gp_gap_masked/README.md) | us | uncertain | reported_states |
-| [20261126_weather_gp_gap_metric](legacy/20261126_weather_gp_gap_metric/README.md) | us | uncertain | reported_states |
-| [20261126_weather_gp_gap_smoke](legacy/20261126_weather_gp_gap_smoke/README.md) | us | uncertain | reported_states |
-| [20261126_weather_projective_gp](legacy/20261126_weather_projective_gp/README.md) | us | uncertain | reported_states |
-| [20261126_weather_scale_tail](legacy/20261126_weather_scale_tail/README.md) | us | uncertain | reported_states |
-| [20261126_weather_transport](legacy/20261126_weather_transport/README.md) | us | uncertain | reported_states |
-| [20261126_weather_transport_gap_metric](legacy/20261126_weather_transport_gap_metric/README.md) | us | uncertain | reported_states |
-| [20261126_weather_transport_gap_sealed](legacy/20261126_weather_transport_gap_sealed/README.md) | us | uncertain | reported_states |
-| [20261126_within_forecast_increment](legacy/20261126_within_forecast_increment/README.md) | us | uncertain | reported_states |
-| [local_baselines_2019_20261118](legacy/local_baselines_2019_20261118/README.md) | us | uncertain | no_evidence |
-| [local_baselines_full2019](legacy/local_baselines_full2019/README.md) | us | uncertain | no_evidence |
-| [europe_transfer_20261126](legacy/europe_transfer_20261126/README.md) | research_campaign | uncertain | reported_states |
-| [europe_vmf3_20261126](legacy/europe_vmf3_20261126/README.md) | research_campaign | uncertain | reported_states |
-| [joint_fusion_20261126](legacy/joint_fusion_20261126/README.md) | research_campaign | uncertain | reported_prose |
-| [p14_fusion_20261125](legacy/p14_fusion_20261125/README.md) | research_campaign | uncertain | no_evidence |
-| [p14_next_stage_20261125](legacy/p14_next_stage_20261125/README.md) | research_campaign | uncertain | reported_states |
-| [spectral_diffusion_20261125](legacy/spectral_diffusion_20261125/README.md) | research_campaign | uncertain | reported_states |
-| [temporal_history_20261125](legacy/temporal_history_20261125/README.md) | research_campaign | uncertain | no_evidence |
-| [terrain_path_audit_20261126](legacy/terrain_path_audit_20261126/README.md) | research_campaign | uncertain | no_evidence |
-| [transformer_architecture_20261125](legacy/transformer_architecture_20261125/README.md) | research_campaign | uncertain | reported_states |
-| [weather_native_20261126](legacy/weather_native_20261126/README.md) | research_campaign | uncertain | reported_states |
+## 按实验族找
+
+| 实验 | 问题 | 代表证据 |
+|---|---|---|
+| E1 | 数据与评价合同 | [数据与任务](../docs/research/02_DATA_AND_TASKS.md)、[评价协议](../docs/research/04_EVALUATION.md) |
+| E2.1 | 固定支撑背景场是否可用 | [p14 正式实验](us/20261124_fixed_support_encoder_p14_formal/REPORT.md) |
+| E2.2 | 历史创新校正是否优于背景 | [I1 主评价](us/20261125_warm_joint_precision/combined_precision/REPORT.md)、[补充日历](us/20261125_innovation_calendar15/REPORT.md) |
+| E2.3 | Joint 当前场是否优于 I1 | [主日历](us/20261126_directed_lag_v2/paired_calendar8/REPORT.md)、[补日历](us/20261126_directed_lag_v2/paired_calendar15/REPORT.md) |
+| E3.1 | 时序骨干是否优于持久性 | [时序预报筛选](us/20261125_temporal_forecast_screen/REPORT.md) |
+| E3.2 | Joint v2 是否优于同预算对照 | [主日历](us/20261126_directed_lag_v2/paired_calendar8/REPORT.md)、[补日历](us/20261126_directed_lag_v2/paired_calendar15/REPORT.md) |
+| E3.3 | H_delta / factorized 消融 | [有向传递配对报告](us/20261126_directed_lag_v2/paired_calendar8/REPORT.md) |
+| E4.1 | 天气相关高斯基线 | [GP 过程 seed17](us/20261126_gp_process/s17/summary/REPORT.md)、[seed42](us/20261126_gp_process/s42/summary/REPORT.md) |
+| E4.2 | Affine 传输 | [新基础场配对](us/20261126_best_base_diffusion_fusion/paired/REPORT.md)、[天气 G265 之上](us/20261126_weather_transport/paired/REPORT.md) |
+| E4.3 | Local 扩散 | [新基础场配对](us/20261126_best_base_diffusion_fusion/paired/REPORT.md) |
+| E4.4 | K16 均值保持 | [独立配对中心化](us/20261126_independent_pair_centering/paired/REPORT.md) |
+| E4.5 | 天气尺度与重尾 | [天气尺度尾部](us/20261126_weather_scale_tail/paired/REPORT.md) |
+| E4.6 | 频域分支 | [联合谱试点](us/20261125_joint_spectral_pilot_v2/REPORT.md)、[native 概率谱](us/20261126_native_weather_probability/paired_spectral/REPORT.md) |
+| E5.1–E5.3 | 欧洲 VMF3 与概率 | [欧洲 VMF3 报告](../research/europe_vmf3_20261126/REPORT.md)、[欧洲迁移报告](../research/europe_transfer_20261126/REPORT.md) |
+| E6.1 | 负结果与未成立的主张 | [证据与边界](../docs/research/07_EVIDENCE_AND_LIMITS.md) |
+| E6.2 | 新协议提案，尚未执行 | [地形–时序扩散 v2 规范](../docs/superpowers/specs/2026-11-23-terrain-temporal-diffusion-v2.md) |
+
+## 目录结构
+
+- us/：美国实验。一个实验目录下通常有多个子运行：s17、s42、calendar8、calendar15、paired、summary。
+- europe/：欧洲实验的轻量入口。
+- legacy/：147 个旧实验的 README 存根；正文指回 us/ 或欧洲的实际来源目录。
+- [index.json](index.json)：旧索引生成器的机器清单，保留原分类与来源，不代表当前结论。
+
+## 一个实验目录里看什么
+
+| 文件 | 用途 |
+|---|---|
+| REPORT.md | 人读的结论、表、边界；优先看这个 |
+| summary.json | 配对差值、区间、聚合后的机器可读结果 |
+| metrics.json | 单个子运行的指标 |
+| status.json | 运行状态；不等于科学结论 |
+| protocol.json | 数据、预算、条件、评价合同 |
+| manifest.json | 权重/产物来源与哈希 |
+
+## 阅读顺序
+
+1. 先在[实验注册表](../docs/research/05_EXPERIMENTS.md)找到 E 编号与对照。
+2. 打开本页对应目录的 REPORT.md，确认任务、数据角色、指标与聚合单位。
+3. 需要区间或复算时看 summary.json；需要协议时看 protocol.json。
+4. 旧目录只用于追溯；不要用旧编号或旧协议覆盖新文档。
+
+## 维护
+
+新增实验时：建立 us/日期_短名/ 或 europe/日期_短名/ 目录，写 REPORT.md 与 summary.json，在[实验注册表](../docs/research/05_EXPERIMENTS.md)加一行，再更新[结果总表](../docs/research/06_RESULTS.md)。旧目录不重命名，避免破坏证据路径与外部引用。
