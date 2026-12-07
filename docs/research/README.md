@@ -1,61 +1,35 @@
-# 研究文档
+# 研究文档：按问题阅读
 
-这里是从 2026-12-07 起生效的 canonical 研究文档层。旧页面保留原路径与原文，只作为历史记录；编号、指标口径或结论冲突时，以本目录为准。
+[项目首页](../../README.md) · [最新进展与问题](12_STATUS.md) · [全部实验](13_EXPERIMENT_CATALOG.md)
 
-## 文档
+## 第一次看项目
 
-| 文档 | 回答什么 | 适合谁 |
-|---|---|---|
-| [00_CHARTER.md](00_CHARTER.md) | 研究问题、核心分解、贡献、范围与“不做什么” | 第一次了解项目的人 |
-| [01_ROADMAP.md](01_ROADMAP.md) | 阶段、门槛、当前决策与下一步 | 项目负责人、合作者 |
-| [02_DATA_AND_TASKS.md](02_DATA_AND_TASKS.md) | 美国/欧洲数据、站角色、任务定义、输入禁用项 | 复现实验的人 |
-| [03_MODELS.md](03_MODELS.md) | M1–M7 的输入、结构、输出与旧代码名映射 | 读代码/改模型的人 |
-| [04_EVALUATION.md](04_EVALUATION.md) | 指标公式、聚合顺序、配对区间、不可比规则 | 审稿人、写论文的人 |
-| [05_EXPERIMENTS.md](05_EXPERIMENTS.md) | E1–E6 实验注册表、对应精度对比、旧 E0–E12 映射 | 查实验/找证据的人 |
-| [06_RESULTS.md](06_RESULTS.md) | 主结果全表、区间、负结果与结论 | 写摘要/答辩/审稿回复的人 |
-| [07_EVIDENCE_AND_LIMITS.md](07_EVIDENCE_AND_LIMITS.md) | 证据等级、边界、不能主张的内容、什么会改变结论 | 审稿人、对外沟通 |
-| [08_REPOSITORY_MAP.md](08_REPOSITORY_MAP.md) | 代码、实验、文档、产物、兼容入口在哪里 | 新协作者、维护者 |
-| [09_REPRODUCIBILITY.md](09_REPRODUCIBILITY.md) | 模型到实现、合同、权重、推理与恢复 | 接手复现 |
-| [10_EXECUTION_AND_P0.md](10_EXECUTION_AND_P0.md) | 已有证据、补实验与新方案准入 | 继续研究 |
+1. [研究导读](11_RESEARCH_GUIDE.md)：ZWD是什么，主日历/补日历是什么，Joint如何工作。
+2. [指标详解](04_EVALUATION.md)：RMSE、CRPS、覆盖率、联合与事件评分，公式与例子。
+3. [实验对照](05_EXPERIMENTS.md)：每组改动、基线、优化幅度和结论。
+4. [最新进展与问题](12_STATUS.md)：完成位置、现有证据、下一项工作。
 
-## 推荐阅读顺序
+## 论文式阅读顺序
 
-**第一次了解项目**：00 → 06 → 03 → 07。先看问题和结论，再看模型，最后看边界。
+| 论文中对应的位置 | 本仓库内容 |
+|---|---|
+| 问题与研究范围 | [00研究章程](00_CHARTER.md)、[11研究导读](11_RESEARCH_GUIDE.md) |
+| 数据与实验设定 | [02数据与任务](02_DATA_AND_TASKS.md)、[04评价指标](04_EVALUATION.md) |
+| 方法与模型 | [03模型原理](03_MODELS.md)、[09实现与权重](09_REPRODUCIBILITY.md) |
+| 实验结果与消融 | [05实验对照](05_EXPERIMENTS.md)、[06精确结果表](06_RESULTS.md) |
+| 讨论与后续工作 | [07证据边界](07_EVIDENCE_AND_LIMITS.md)、[12当前问题](12_STATUS.md)、[01路线](01_ROADMAP.md) |
+| 复现与全部证据 | [08仓库地图](08_REPOSITORY_MAP.md)、[13完整实验目录](13_EXPERIMENT_CATALOG.md)、[10新方案P0](10_EXECUTION_AND_P0.md) |
 
-**审稿人**：00 → 04 → 05 → 06 → 07。重点检查任务定义、聚合顺序、配对区间和证据等级。
+## 找资料
 
-**要改代码**：08 → 02 → 03 → 04 → 05。先确认数据合同和评价口径，再看模型。
+- 某个实验的完整报告：从[147条登记目录](13_EXPERIMENT_CATALOG.md)进入。
+- 模型参数、数据及执行入口：从[复现注册表](09_REPRODUCIBILITY.md)进入。
+- 代码安装与本地布局：[快速上手](../GETTING_STARTED.md)。
+- 可重绘图件：[日历/Joint/实验对比](../figures/reader_portal_20261207/README.md)、[合同/输出/区间图](../figures/handoff_20261207/README.md)。
+- 转交其他协作者：[HANDOFF_FOR_GPT](../../HANDOFF_FOR_GPT.md)。
 
-**要写论文**：00 → 06 → 04 → 07 → [HANDOFF_FOR_GPT.md](../../HANDOFF_FOR_GPT.md)。不要从旧报告里直接摘数字。
+## 命名与维护
 
-**要跑实验**：[GETTING_STARTED.md](../GETTING_STARTED.md) → [EXPERIMENT_RUNBOOK.md](../EXPERIMENT_RUNBOOK.md) → 02 → 05。
+M1–M7是模型导航，E1–E6是实验族导航；第一次介绍先写中文功能，再附旧代码名，数字指标附任务、日期、单位和权重。旧代码名保留在实验路径与科学锁中。新结果先更新原始报告/JSON与实验对照，再更新进展和首页；旧锁和历史结果不改写。
 
-## 编号约定
-
-- 模型：M1 固定支撑背景场、M2 历史创新校正、M3 有向时序预报、M4 天气相关高斯、M5 仿射传输、M6 局部扩散、M7 VMF3 融合。
-- 实验族：E1 数据与评价合同、E2 确定性当前场、E3 六小时预报、E4 概率场、E5 欧洲外部验证、E6 探索与负结果。
-- 旧代码名（p14、I1、joint v2、G265、Affine、Local、VMF3）继续出现在实验路径与报告里，仅作可追溯标识；新文档不新造代号。
-- 旧 E0–E12 只用于追溯，不再作为新编号。映射见[实验注册表](05_EXPERIMENTS.md)。
-
-## 旧页面
-
-以下页面保留原文，但不再是主入口；编号和口径以本目录为准：
-
-- [CURRENT_RESEARCH.md](../CURRENT_RESEARCH.md)
-- [EXPERIMENT_INDEX.md](../EXPERIMENT_INDEX.md)
-- [REVIEWER_GUIDE.md](../REVIEWER_GUIDE.md)
-- [EVALUATION.md](../EVALUATION.md)
-- [THEORY.md](../THEORY.md)
-- [EXPERIMENTS.md](../EXPERIMENTS.md)
-- [RESEARCH_PROGRESS.md](../RESEARCH_PROGRESS.md)
-- [MODEL_NAMING.md](../MODEL_NAMING.md)
-- [paper/README.md](../../paper/README.md)
-- [paper/ARCHITECTURE.md](../../paper/ARCHITECTURE.md)
-- [paper/MODULE_CONTRIBUTIONS.md](../../paper/MODULE_CONTRIBUTIONS.md)
-
-## 维护规则
-
-1. 新结果先写进对应的 E 实验页或 06 表，再改 00/README 的摘要；不要只改首页数字。
-2. 新增模型给 M 编号，新增实验给 E 编号；旧路径不重命名。
-3. 任何“更好”的声明必须同时给候选、对照、指标、聚合单位和区间；没有区间的单点差只写成描述。
-4. 旧实验锁、负结果、退役模型不改写；新协议另立文件。
+本目录是当前说明入口；旧docs根目录和paper页保留历史细节，若有说法差异，回查对应合同、运行代码和JSON。编号更新不改变原始事实。旧入口包括[CURRENT_RESEARCH](../CURRENT_RESEARCH.md)、[EXPERIMENT_INDEX](../EXPERIMENT_INDEX.md)、[paper技术附录](../../paper/README.md)。

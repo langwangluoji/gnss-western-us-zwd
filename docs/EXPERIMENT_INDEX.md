@@ -1,5 +1,7 @@
 # 实验索引
 
+> 当前阅读入口：[当前核心实验对照](research/05_EXPERIMENTS.md) · [147条完整结果目录](research/13_EXPERIMENT_CATALOG.md)。
+
 > **旧版页面（2026-12-07 前）**：编号、指标口径与结论以[新研究文档](research/README.md)为准；本页保留原文，仅用于追溯。
 
 当前实验矩阵以[实验矩阵](EXPERIMENTS.md)为准：每个实验的假设、配对对照、结果、判定与证据缺口都在同一页。研究阶段、负结果与下一步门见[研究进展](RESEARCH_PROGRESS.md)。

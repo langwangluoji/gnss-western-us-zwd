@@ -51,7 +51,7 @@ python research/joint_fusion_20261126/campaign.py --phase evaluate --seed 17
 无需模型推理的文档检查与重绘：
 
 ```powershell
-python -B maintenance/handoff_20261207/verify.py
+python -B maintenance/reader_portal_20261207/verify.py
 python -B docs/figures/handoff_20261207/build_figures.py
 ```
 
@@ -68,3 +68,5 @@ python -B docs/figures/handoff_20261207/build_figures.py
 | D盘旧ref frozen数据 | 继续本地保留 | 气象原料尚未证明齐全，保留原包 |
 
 本次检查注册示例权重存在及哈希，不重复宣称已重验全部435权重或全部年度推理。旧611项测试属于11月27日回执。
+
+当前阅读门户的核验回执位于[reader_portal维护目录](../../maintenance/reader_portal_20261207/README.md)。此前handoff核验脚本保留其当时的文档快照要求，阅读入口变更后的检查以当前门户脚本为准。

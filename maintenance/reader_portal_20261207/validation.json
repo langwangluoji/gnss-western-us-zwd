@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-07",
+  "status": "passed",
+  "protected_scientific_files_unchanged": 5756,
+  "local_links_checked": 691,
+  "local_heading_fragments_checked": 7,
+  "markdown_tables_checked": 86,
+  "display_math_blocks_checked": 35,
+  "source_numeric_values_checked": 54,
+  "registered_experiment_entries": 147,
+  "new_figures_verified": 3,
+  "preview_views_checked": 6,
+  "math_rendered_in_unique_documents": 97,
+  "live_github_preview_verified": false,
+  "training_started": false,
+  "new_confirmation_labels_read": false,
+  "original_model_code_changed": false,
+  "model_test_suite_rerun": false
+}

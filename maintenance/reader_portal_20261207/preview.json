@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-07",
+  "preview_type": "local MarkdownIt + MathJax SVG; not a screenshot of GitHub unless live section is present",
+  "mathjax_version": "3.2.2",
+  "views": [
+    {
+      "document": "README.md",
+      "width": 1360,
+      "math_expressions": 7,
+      "rendered_math": 7,
+      "math_errors": 0,
+      "page_horizontal_overflow": false,
+      "broken_images": [],
+      "tables": 7,
+      "screenshot": "preview/home_desktop.png",
+      "viewport_screenshot": "preview/home_desktop_top.png"
+    },
+    {
+      "document": "README.md",
+      "width": 390,
+      "math_expressions": 7,
+      "rendered_math": 7,
+      "math_errors": 0,
+      "page_horizontal_overflow": false,
+      "broken_images": [],
+      "tables": 7,
+      "screenshot": "preview/home_mobile.png",
+      "viewport_screenshot": "preview/home_mobile_top.png"
+    },
+    {
+      "document": "docs/research/04_EVALUATION.md",
+      "width": 1360,
+      "math_expressions": 65,
+      "rendered_math": 65,
+      "math_errors": 0,
+      "page_horizontal_overflow": false,
+      "broken_images": [],
+      "tables": 2,
+      "screenshot": "preview/metrics_crps.png"
+    },
+    {
+      "document": "docs/research/11_RESEARCH_GUIDE.md",
+      "width": 1360,
+      "math_expressions": 25,
+      "rendered_math": 25,
+      "math_errors": 0,
+      "page_horizontal_overflow": false,
+      "broken_images": [],
+      "tables": 6
+    },
+    {
+      "document": "docs/research/05_EXPERIMENTS.md",
+      "width": 1360,
+      "math_expressions": 0,
+      "rendered_math": 0,
+      "math_errors": 0,
+      "page_horizontal_overflow": false,
+      "broken_images": [],
+      "tables": 12
+    },
+    {
+      "document": "docs/research/13_EXPERIMENT_CATALOG.md",
+      "width": 1360,
+      "math_expressions": 0,
+      "rendered_math": 0,
+      "math_errors": 0,
+      "page_horizontal_overflow": false,
+      "broken_images": [],
+      "tables": 9
+    }
+  ]
+}

@@ -85,7 +85,7 @@
 
 ### experiments/legacy
 
-147 个历史目录，保留早期 GAN、扩散、局部生成与筛查结果。它们不是当前主线，但负结果与历史证据仍可追溯。完整清单见[实验目录索引](../../experiments/LEGACY_INDEX.md)。
+147 个历史导航目录是原登记条目的兼容副本，不再额外计为147个独立实验；早期GAN、扩散、局部生成与筛查证据按各条目的原报告追溯。完整清单见[全部登记目录](13_EXPERIMENT_CATALOG.md)与[历史路径索引](../../experiments/LEGACY_INDEX.md)。
 
 ### experiments/index.json
 
@@ -106,6 +106,11 @@
 | [06_RESULTS.md](06_RESULTS.md) | 结果总表 |
 | [07_EVIDENCE_AND_LIMITS.md](07_EVIDENCE_AND_LIMITS.md) | 证据等级与边界 |
 | [08_REPOSITORY_MAP.md](08_REPOSITORY_MAP.md) | 本页 |
+| [09_REPRODUCIBILITY.md](09_REPRODUCIBILITY.md) | 实现、合同、权重与推理入口 |
+| [10_EXECUTION_AND_P0.md](10_EXECUTION_AND_P0.md) | 执行顺序与完整新方案P0验收 |
+| [11_RESEARCH_GUIDE.md](11_RESEARCH_GUIDE.md) | 论文式导读、日历与术语 |
+| [12_STATUS.md](12_STATUS.md) | 最新进展、问题与下一步 |
+| [13_EXPERIMENT_CATALOG.md](13_EXPERIMENT_CATALOG.md) | 全部147个登记条目及原报告 |
 
 ### 旧文档
 
@@ -153,6 +158,8 @@ paper 目前不是正式论文稿，也不含 BibTeX/引用条目；主叙事以
 6. **新文档**：canonical 放 docs/research；操作指南放 docs 根目录；旧页只加提示，不重写证据。
 
 ## 8. 阅读顺序
+
+首次阅读从[11研究导读](11_RESEARCH_GUIDE.md)开始；[12最新进展与问题](12_STATUS.md)为固定状态入口，[13完整目录](13_EXPERIMENT_CATALOG.md)覆盖全部147条原始登记。
 
 - 新读者：[README.md](../../README.md) → [00_CHARTER.md](00_CHARTER.md) → [06_RESULTS.md](06_RESULTS.md)。
 - 审稿人：[00_CHARTER.md](00_CHARTER.md) → [04_EVALUATION.md](04_EVALUATION.md) → [07_EVIDENCE_AND_LIMITS.md](07_EVIDENCE_AND_LIMITS.md)。

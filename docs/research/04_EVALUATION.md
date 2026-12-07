@@ -1,186 +1,255 @@
-# 评价协议
+# 评价指标详解：定义、公式与读表方法
 
-> 2026-12-07。本文定义项目使用的点场、概率场、事件与增量指标，说明聚合顺序、配对方式、区间估计和不可比规则。所有数字都应带区域、任务、评价人口、日历/年份与聚合口径；缺少任一维度时，不能与其他数字排序。
+[返回首页](../../README.md) · [先读研究导读](11_RESEARCH_GUIDE.md) · [实验对照](05_EXPERIMENTS.md) · [精确结果](06_RESULTS.md)
 
-## 1. 记号和约定
+评价指标分别描述点值、概率分布、空间—时间关系与事件。本文按“评什么—怎么算—怎么读—在本项目中怎么实现”逐项说明。除专门标为教学的例子，实验数值以结果JSON为准。
 
-- y：观测 ZWD，单位 mm。
-- μ：冻结的确定性点场，单位mm；raw概率分布的总体均值可以另有残差位置校准。
-- e = μ − y：评分使用的点误差，单位mm；Bias>0表示预测偏高。残差建模另用r=y−μ，两者符号相反。
-- Z_k：第 k 个概率成员，k=1…K，单位 mm。
-- N：参与评价的有效样本数；站点、时刻、布局、种子按具体实验定义。
-- 所有误差指标默认“越小越好”；覆盖率默认“越接近名义水平越好”，同时必须看区间宽度。
-- 美国点场主指标是站宏 RMSE；欧洲点场主指标是 micro RMSE。两者不可直接比较。
+## 1. 先确定评价对象和符号
 
-## 2. 点场指标
+| 符号 | 含义 |
+|---|---|
+| $y_n$、$\mu_n$ | 第$n$个有效评价键的观测标签、确定性点预测，均用mm。 |
+| $e_n=\mu_n-y_n$ | 评分误差；正值表示预测偏高。训练残差另用$r_n=y_n-\mu_n$。 |
+| $Z_{nk}$、$K$ | 第$n$个键、第$k$个概率成员；$K$为成员数。 |
+| $q,t,h$ | 查询位置、预测起点、提前时长；美国$h=0\ldots6$小时。 |
+| $N$、$N_s$ | 有效键总数、站点$s$的有效键数；实际人口按共同有效掩码锁定。 |
+| $D$ | 联合评分中同一起点实际有标签的站点—时效坐标数。 |
 
-### 2.1 RMSE
+一个评价键至少确定站点、起点、时效和条件布局。美国两组日期为2020每月8–10日与15–17日；详细定义见[评价日历](11_RESEARCH_GUIDE.md#3-主日历和补日历两组固定评价日期)。
 
-均方根误差：
+| 评价层 | 指标 | 单位与方向 |
+|---|---|---|
+| 点值准确度 | RMSE、MAE、绝对误差P90/P95 | mm，越小越好 |
+| 系统偏差 | Bias | mm，越接近零越好 |
+| 单点分布 | CRPS、fair CRPS | mm，越小越好 |
+| 联合场 | 本项目归一化fair Energy Score | mm，越小越好 |
+| 区间校准与集中度 | 覆盖率、区间宽度 | 比例与mm；需联合判断 |
+| 参数分布密度 | NLL/d | 每维负对数密度；随变量/归一化而变，越小越好 |
+| 事件概率 | Brier、fair Brier | 无量纲，越小越好 |
+| 时间/空间结构 | 增量误差、站对差值CRPS | mm，越小越好 |
 
-$$
-\mathrm{RMSE} = \sqrt{\frac{1}{N}\sum_{i=1}^{N} e_i^2}
-$$
+## 2. 点值误差
 
-RMSE 对大误差敏感；报告时必须同时给样本数与评价人口。
+### 2.1 RMSE：均方根误差
 
-### 2.2 站宏 RMSE（美国主指标）
-
-先对每个站、每个布局、每个种子计算 RMSE：
-
-$$
-\mathrm{RMSE}_{s,l,k} = \sqrt{\frac{1}{N_{s,l,k}}\sum_{t} e_{s,l,k,t}^2}
-$$
-
-再对站、布局、种子等权平均：
-
-$$
-\mathrm{RMSE}_{\mathrm{station}} = \frac{1}{S L K}\sum_{s=1}^{S}\sum_{l=1}^{L}\sum_{k=1}^{K}\mathrm{RMSE}_{s,l,k}
-$$
-
-合并两个日历（8–10日与15–17日）时，在每个固定种子、布局、站点内部合并两日历的平方误差与有效计数，开方后再平均有效站、布局与两个固定种子。布局始终分开开方；不平均已算好的两日历RMSE，也不提前混合布局。站内有效记录按计数加权，因此有效记录多的日历可在该站内占更高权重。
-
-实现：[native_weather_evaluation.point_metrics](../../research/engine/tools/terrain_diffusion/native_weather_evaluation.py)与[final_point_metrics.level](../../research/weather_native_20261126/final_point_metrics.py)。无标签站不进入均值；SLK公式是所有组合均有效时的简写。
-
-### 2.3 micro RMSE（欧洲主指标）
-
-在共同有效键上合并所有平方误差与计数，再开方：
+均方根误差（root mean square error）把误差平方后平均，再开平方：
 
 $$
-\mathrm{RMSE}_{\mathrm{micro}} = \sqrt{\frac{\sum_{i=1}^{N} e_i^2}{\sum_{i=1}^{N} 1}}
+\mathrm{RMSE}=\sqrt{\frac{1}{N}\sum_{n=1}^N(\mu_n-y_n)^2}.
 $$
 
-每条记录等权。站点记录多的站会贡献更多；这与站宏的“每站等权”是不同的问题，不能混用。
+平方使大误差占更高权重，适合观察模型的整体精度及大误差代价。它与ZWD同用mm。RMSE为10 mm表示该人口上的均方根误差为10 mm，并不表示每条预测都在±10 mm内。
 
-### 2.4 MAE、Bias、P95
+### 2.2 站宏RMSE与micro RMSE：同一公式，不同权重
 
-- MAE = 平均绝对误差，对离群值不如 RMSE 敏感。
-- Bias = 平均误差（带符号）；用于判断系统性偏高/偏低，不衡量离散度。
-- P95 = 绝对误差的 95% 分位数；用于看尾部，不替代 RMSE。
-
-三者都应与 RMSE 一起报告；只报 RMSE 会掩盖偏差，只报 Bias 会掩盖离散。
-
-### 2.5 小时增量 RMSE
-
-用于检验模型是否真的预测了“变化”，而不是只拟合了缓慢变化的背景。两种口径：
-
-1. **跨起点合并**：把所有起点、所有小时的增量误差放在一起算 RMSE；样本多，但不同起点的难度会被平均。
-2. **同起点内部**：先对每个起点算增量 RMSE，再平均起点；每个起点等权，避免长事件支配。
-
-报告时必须写明是哪一种；两种口径不能直接比较。
-
-## 3. 概率场指标
-
-### 3.1 fair CRPS
-
-连续分级概率评分（Continuous Ranked Probability Score, CRPS）衡量整个预测分布与观测的距离；单位 mm，越小越好。有限集合使用 fair 修正：
+**站宏**先对每站求RMSE，再平均站点；本项目美国还对条件布局和固定训练种子等权平均。有效组合完整时可写成：
 
 $$
-\mathrm{fair\ CRPS} = \frac{1}{K}\sum_{k=1}^{K}|Z_k-y| - \frac{1}{2K(K-1)}\sum_{k=1}^{K}\sum_{j=1}^{K}|Z_k-Z_j|
+\mathrm{RMSE}_{\mathrm{macro}}
+=\frac{1}{SLJ}\sum_{s=1}^S\sum_{\ell=1}^L\sum_{j=1}^J
+\sqrt{\frac{\sum_t e_{s\ell jt}^{\,2}}{N_{s\ell j}}}.
 $$
 
-第二项是集合离散度的有限样本修正；不修正会让成员数多的模型占便宜。CRPS 是 proper score：诚实地报告分布时最优，鼓励校准而不是只压窄区间。
+$S$为有效站数，$L$为布局数，$J$为训练种子数。无标签组合按实现排除，每站的地位不会仅因记录更多而提高。
 
-### 3.2 Energy Score
-
-当前美国融合主表使用fair Energy Score：对同一起点的全部查询站×七时效组成向量，只保留共同有效观测坐标D，欧氏距离除以\(\sqrt D\)。成员在给定条件下独立同分布。
+**micro**先把共同有效记录的平方误差合在一起，再开方：
 
 $$
-\mathrm{fair\ ES}=\frac{1}{\sqrt D}\left[\frac1K\sum_k\|Z_k-y\|_2-\frac{1}{2K(K-1)}\sum_{k\ne j}\|Z_k-Z_j\|_2\right].
+\mathrm{RMSE}_{\mathrm{micro}}=\sqrt{\frac{\sum_s\sum_t e_{st}^2}{\sum_sN_s}}.
 $$
 
-先逐起点评分，再对有效起点与固定种子汇总；月份区间依原summary聚合。实现见[fair_energy](../../research/weather_native_20261126/probability_joint_audit.py)。欧洲使用两个不重叠半集合的独立成员差估计第二项，亦保留有效维数归一化，见[prob_evaluate](../../research/europe_vmf3_20261126/prob_evaluate.py)。
+每条记录等权，因此记录多的站贡献更大。欧洲点场主表先平均两种子预测，再在共同键上求micro RMSE；美国先每种子评分再平均，两者也有区别。
 
-核心包[src/gnss_field/evaluation/metrics.py](../../src/gnss_field/evaluation/metrics.py)另有K²分母的有限集合V-statistic接口；它不是当前美国融合表的评分入口。报告须标明估计量、有效向量、归一化和K，不能仅凭相同函数用途混用。ES与边际CRPS分别评价联合与边际分布。
+**教学算例，非本项目成绩：** 两站RMSE分别为4与12 mm，站宏为8 mm。若两站分别有900与100条有效记录，micro为$\sqrt{(900\times4^2+100\times12^2)/1000}=5.367$ mm（四舍五入到三位）。指标差异来自权重，而非计算矛盾。
 
-### 3.3 联合 NLL/d
+### 2.3 主日历、补日历和合并RMSE
 
-对参数化概率模型，计算负对数似然除以维度 d；越小越好。它要求模型给出可计算的密度，因此只适用于 Gaussian/参数化分支，不适用于纯样本集合；与 CRPS/ES 不可直接比较。
-
-### 3.4 80% 区间覆盖率
-
-名义 80% 中心区间的经验覆盖率：
+在每个固定种子、布局和站点内部，先把两组日期的误差平方和、有效计数相加：
 
 $$
-\mathrm{Coverage}_{80} = \frac{1}{N}\sum_{i=1}^{N} \mathbf{1}\{L_i \le y_i \le U_i\}
+\mathrm{RMSE}_{s\ell j,\,\mathrm{both}}
+=\sqrt{\frac{\mathrm{SSE}_{s\ell j,8:10}+\mathrm{SSE}_{s\ell j,15:17}}
+{N_{s\ell j,8:10}+N_{s\ell j,15:17}}}.
 $$
 
-目标接近 0.80。覆盖率高不一定好：把区间拉宽可以轻易提高覆盖率，但会牺牲 sharpness。必须同时报告区间宽度与 CRPS。覆盖率低说明区间过窄或分布偏移；覆盖率高且区间很宽说明模型没有信息量。
+SSE表示误差平方和。随后对有效站、布局和种子平均。布局分别开方，两个已算出的RMSE不直接平均。站内记录较多的日期组占更高权重，但外层仍保持站点等权。
 
-### 3.5 事件 Brier
+实现见[native_weather_evaluation.point_metrics](../../research/engine/tools/terrain_diffusion/native_weather_evaluation.py)、[final_point_metrics.level](../../research/weather_native_20261126/final_point_metrics.py)。
 
-对二值事件 E（例如 6 h 内增湿超过 20 mm）：
+### 2.4 MAE：平均绝对误差
+
+平均绝对误差（mean absolute error）为：
 
 $$
-\mathrm{Brier} = \frac{1}{N}\sum_{i=1}^{N}(p_i - \mathbf{1}\{E_i\})^2
+\mathrm{MAE}=\frac1N\sum_n|\mu_n-y_n|.
 $$
 
-越小越好；同时报告事件基率。Brier 同时惩罚概率高低与校准错误，不能只用 CRPS 代替。增湿与减湿应分开报告，避免互相抵消。
+它直接表示平均绝对偏离，单位mm；与RMSE一起看，可以判断改善是否主要来自少数大误差。报告时仍需说明站宏或记录权重。
 
-## 4. 聚合、配对与区间
+### 2.5 Bias：平均带符号误差
 
-### 4.1 配对设计
+$$
+\mathrm{Bias}=\frac1N\sum_n(\mu_n-y_n).
+$$
 
-- 同数据、同起点、同评价键、同种子、同预算比较候选与对照；不能拿不同评价人口的数字相减。
-- MAE、CRPS等逐键可加评分：在同一有效人口上形成逐键分数并按登记权重聚合差值。RMSE等非线性统计量：对候选和对照使用同一批月份、同一有效人口和同一聚合顺序，分别重算站宏RMSE，再相减；不把逐键误差差的RMSE当作RMSE改善。实现见[paired_interval](../../research/weather_native_20261126/paired_mean_summary.py)。
-- 配对差定义为“候选 − 对照”：负值表示候选误差更低；概率评分同样负值表示候选更好。
+正值为系统偏高，负值为系统偏低。正负误差会相抵，所以Bias接近零并不意味着预测准确。**教学算例：** 误差为−2、+1、+1 mm时，Bias为0，但MAE为1.333 mm，RMSE为1.414 mm。仅将符号反过来定义训练残差，不应反转已报告Bias的解释。
 
-### 4.2 区间估计
+### 2.6 P90与P95：绝对误差的高分位数
 
-- 以月份为重采样单元，做配对 bootstrap；同一月份内的站点/时刻相关性由整块重采样保留。
-- 报告 95% 区间；区间跨零时，不宣称稳定改善。
-- 美国主/补日历分别报告，合并值只作汇总；不能只报合并值。
-- 区间条件于固定种子、共同月份和已暴露日期；多轮开发探索未经多重比较校正，不能把 95% 区间当成盲测显著性。
+$$
+P_{95}=Q_{0.95}\!\left(\{|e_n|\}_{n=1}^N\right).
+$$
 
-### 4.3 何时可以宣称“更好”
+P95为95%绝对误差所不超过的分位数，用于描述尾部；它不是95%置信区间。当前逐站审计的P90/P95先按每种子汇总布局，再按种子平均。有限样本的分位数插值规则也应保持一致，通用核心接口采用linear规则。
 
-同时满足：
+## 3. 单点概率分布
 
-1. 同任务、同评价人口、同指标；
-2. 配对差方向一致；
-3. 95% 区间不跨零；
-4. 主/补日历或独立区域/年份不出现反向；
-5. 没有以牺牲另一个任务为代价（例如概率更好但点场变差，必须分开陈述）。
+### 3.1 CRPS：连续分级概率评分
 
-只满足其中一部分时，写成“在该设置下有改善信号”，不写成“全面更优”。
+连续分级概率评分（continuous ranked probability score）比较完整预测分布与实际观测。设预测累积分布函数为$F(z)$：
 
-## 5. 分任务指标矩阵
+$$
+\mathrm{CRPS}(F,y)=\int_{-\infty}^{+\infty}
+\left[F(z)-\mathbf{1}\{y\le z\}\right]^2\,\mathrm dz.
+$$
 
-| 任务 | 主指标 | 必报辅助指标 | 不适用 |
-|---|---|---|---|
-| 当前场 R | 站宏 RMSE（美国）/ micro RMSE（欧洲） | MAE、Bias、P95、站点尾部 | CRPS 不能替代 RMSE |
-| 0–6 h 预报 F | F1–F6 RMSE 轨迹；F6 为主 | 小时增量 RMSE、Bias、P95 | 只报 F6 会掩盖时效衰减 |
-| 概率场 P | fair CRPS | Energy Score、80% 覆盖+宽度、NLL/d（参数模型）、事件 Brier | 不能用 CRPS 判断点值 |
-| 外部验证 X | 同 R/F，但独立区域/年份 | 迁移前后对照、站点角色 | 不能与美国抽样日历直接比 |
+$F(z)$表示预测ZWD不超过$z$的概率，$\mathbf{1}$在条件成立时为1，否则为0。分布若整体远离观测会被罚，过于宽散也会付出代价；因此CRPS同时反映位置、离散程度和分布形状。它是适当评分规则，单位mm，越小越好。当预测退化为一个固定值时，CRPS等于该值的绝对误差，对应MAE而非RMSE。
 
-## 6. 不可比规则
+### 3.2 集合CRPS与fair修正
 
-- **站宏 vs micro**：美国站宏与欧洲 micro 不是同一权重；不能因为 10.319804 < 11.406422 就说美国模型更好。
-- **点场 vs 概率场**：RMSE 与 CRPS 单位同为 mm，但评价对象不同；CRPS 对确定性预测退化为 MAE，不是 RMSE。不能把 10.3 mm 与 7.66 mm 直接比较。
-- **边际 vs 联合**：CRPS 是边际评分，Energy Score 是联合评分；一个模型可以边际好、联合差。
-- **不同区域/年份**：美国 2020 抽样日历与欧洲 2024 完整年度不可直接排序。
-- **旧协议 vs 新协议**：旧气象模型含 PWV，新协议禁止 PWV；两者不是同信息条件。
-- **开发暴露 vs 盲测**：美国两日历已开发暴露，strict_oof=false；不能把区间当成盲测置信区间。
-- **不同成员数**：K32 与 K16 的 CRPS 必须用 fair 修正；未修正的集合评分不可比。
+由$K$个成员构成的经验分布，其CRPS为：
 
-## 7. 报告模板
+$$
+\mathrm{CRPS}_{\mathrm{emp}}
+=\frac1K\sum_k|Z_k-y|-\frac1{2K^2}\sum_{k,j}|Z_k-Z_j|.
+$$
 
-一个可复核的结果至少包含：
+如果成员是在相同条件下独立同分布抽取，用fair版本估计背后预测分布的CRPS：
 
-- 区域、年份/日历、站点角色、有效站数/键数；
-- 任务（R/F/P/X）与时效；
-- 模型与对照的完整名称（新 M 编号 + 旧代码名）；
-- 指标、聚合顺序、成员数、种子数；
-- 主/补日历或独立年份的分列值；
-- 配对差、95% 区间、区间是否跨零；
-- 点场与概率场分开；边际与联合分开；
-- 已知边界与未做的事。
+$$
+\mathrm{fair\ CRPS}
+=\frac1K\sum_k|Z_k-y|-\frac1{2K(K-1)}\sum_{k\ne j}|Z_k-Z_j|,\qquad K\ge2.
+$$
 
-## 8. 相关页面
+修正的是有限成员估计偏差，而不是把预测数据变好。比较K32与K16时需保留实际$K$并使用对应修正；若K16还经过差分变换，分布中心和高阶结构也改变，不能将全部分差归为成员数。
 
-- [研究章程](00_CHARTER.md)
-- [数据与任务](02_DATA_AND_TASKS.md)
-- [模型目录](03_MODELS.md)
-- [实验注册表](05_EXPERIMENTS.md)
-- [结果总表](06_RESULTS.md)
-- [证据与边界](07_EVIDENCE_AND_LIMITS.md)
+当前Joint融合采用[research侧fair_crps](../../research/engine/tools/terrain_diffusion/native_weather_evaluation.py)；核心包另有经验集合CRPS接口。两者分母不同，报告时标明实际入口。
+
+### 3.3 80%覆盖率与区间宽度
+
+中心80%预测区间常以预测分布的10%和90%分位数$L_n,U_n$定义：
+
+$$
+\mathrm{Coverage}_{80}=\frac1N\sum_n\mathbf{1}\{L_n\le y_n\le U_n\},
+\qquad \mathrm{Width}_{80}=\frac1N\sum_n(U_n-L_n).
+$$
+
+覆盖率接近目标表示区间频率较匹配；宽度表示预测还保留多少不确定性。把区间无限放宽可以提高覆盖率，却不能带来有用预测，因此二者与CRPS联合报告。
+
+有限成员的秩区间需使用其实际校准参考：K32第3至第30顺序统计量对连续IID预测的参考覆盖为$27/33\approx81.818\%$；K16第2至第15参考为$13/17\approx76.471\%$。它们与解析10%–90%分位区间、插值分位区间、随机化80%覆盖的口径分别登记。实现与说明见[原融合诊断](../../experiments/us/20261126_best_base_diffusion_fusion/paired/DIAGNOSTICS.md)、[历史配对秩说明](../../experiments/us/20261126_independent_pair_centering/paired/REPORT.md)。
+
+## 4. 联合空间—时间结构
+
+### 4.1 Energy Score：联合随机场评分
+
+Energy Score（能量评分，ES）把同一起点的多站、多时效值看作一个向量。当前美国融合表在共同有效的$D$个坐标上计算fair ES，并用$\sqrt D$归一：
+
+$$
+\mathrm{fair\ ES}=\frac1{\sqrt D}\left[
+\frac1K\sum_k\|\mathbf Z_k-\mathbf y\|_2-
+\frac1{2K(K-1)}\sum_{k\ne j}\|\mathbf Z_k-\mathbf Z_j\|_2\right].
+$$
+
+$\|\cdot\|_2$为欧氏距离。它评价整个预测向量的分布，单位mm；先逐起点评分再按原summary汇总。高维下单个ES也不充分展示所有依赖差异，因此还看站对差值、时间增量和事件。
+
+美国实现为[fair_energy](../../research/weather_native_20261126/probability_joint_audit.py)。欧洲用两个不重叠半集合的独立成员差估计第二项，目标相同、估计方式与方差不同，见[prob_evaluate](../../research/europe_vmf3_20261126/prob_evaluate.py)。通用核心包的K²分母V-statistic接口不是当前美国主表的实现。
+
+### 4.2 站对差值CRPS：两个位置是否一起变化
+
+对站点$i,j$构造每个成员的空间差值$Z_{i,k}-Z_{j,k}$，再对观测差$y_i-y_j$计算fair CRPS。这直接检查站间差异的概率分布，按站对间距0–50、50–150、150–300、300 km以上分层。它与“查询位置到最近有效条件站的距离分层”是不同概念。
+
+### 4.3 小时增量RMSE与CRPS
+
+同一预测起点的内部增量为：
+
+$$
+\Delta_h Z(t,h)=Z(t,h+1)-Z(t,h).
+$$
+
+对确定性增量误差算RMSE，对集合增量分布算fair CRPS，检验模型是否预测出逐小时变化。跨起点的当前场增量则为$\mu(t+1,0)-\mu(t,0)$，比较的是不同预测起点的当前输出。
+
+原概率成员在各起点独立采样，因此相邻起点的第$k$个成员不能直接当成同一条连续生成天气轨迹。同起点内部的七时效成员才具有该轮定义的轨迹身份。所有跨起点增量在每个72小时连续片段内算，不跨日历空档。
+
+## 5. 事件概率与分布密度
+
+### 5.1 Brier与fair Brier：增湿/减湿概率
+
+本项目主事件为同一起点六小时端点差$y(t+6)-y(t)\ge20$ mm，或$\le-20$ mm；它与“六小时中任一时刻超过阈值”不同。另有10、30 mm阈值作辅助。
+
+设事件是否发生为$o_n\in\{0,1\}$，预测概率为$p_n$：
+
+$$
+\mathrm{Brier}=\frac1N\sum_n(p_n-o_n)^2.
+$$
+
+概率由$K$个独立成员的事件比例$\widehat p_n$估计时，当前研究代码使用：
+
+$$
+\mathrm{fair\ Brier}=\frac1N\sum_n\left[(\widehat p_n-o_n)^2-
+\frac{\widehat p_n(1-\widehat p_n)}{K-1}\right].
+$$
+
+越小越好，单位为无量纲。fair估计在有限样本中可为负，不擅自截断。必须同时给事件基率$\overline o$，因为罕见事件上持续报低概率也可能取得较低的原始Brier。代码与冻结事件定义见[event_audit.py](../../research/weather_native_20261126/event_audit.py)及[event lock](../../research/weather_native_20261126/event_audit_lock.json)。
+
+尾部加权CRPS将六小时差值在增湿阈值处取$\max(x,20)$，或在减湿阈值处取$\min(x,-20)$后评分，用于强调相应尾部，仍以mm表示。它与Brier评价对象不同。
+
+### 5.2 NLL/d：每维负对数似然
+
+负对数似然（negative log-likelihood）在模型提供密度$p$时定义为：
+
+$$
+\mathrm{NLL}/d=-\frac1d\log p(\mathbf y\mid c).
+$$
+
+$d$为被评分向量维数。它衡量模型给观测分配了多大的联合密度，越小越好。与只给出集合成员的模型相比，参数化Gaussian/Student-t可以按其密度计算；纯样本Local不能凭成员数直接得到可比的NLL。数值还依赖物理单位或残差标准化，比较须保持相同变量、维数和归一化；不是mm误差。
+
+## 6. 优化幅度和不确定性
+
+### 6.1 差值、相对改善与消融
+
+对误差型指标，定义候选减对照：
+
+$$
+\Delta S=S_{\mathrm{candidate}}-S_{\mathrm{reference}},\qquad
+\mathrm{Gain}(\%)=100\frac{S_{\mathrm{reference}}-S_{\mathrm{candidate}}}{S_{\mathrm{reference}}}.
+$$
+
+负差值、正改善率均表示候选误差更低。Joint的F6相对持久性为−1.166017 mm、改善7.19%；相对同预算factorized为−0.028948 mm。更换对照会改变这个数字回答的科学问题，不能把它们当作同一个“模块贡献”。
+
+**消融实验**是在可比较条件下移除或替换某个模块，观察改变。例如H_delta与Joint、factorized与Joint。新增VMF3则同时新增物理信息；对原I1的28.39%包含信息条件扩充，不只是网络结构变化。
+
+### 6.2 配对bootstrap与95%区间
+
+Bootstrap是重复重采样估计统计量波动的方法。当前美国主比较使用2000次共同月份重采样：每次对候选/对照、全部站点、布局和两个固定种子使用同一批月份。RMSE先在每次重采样中分别重算两个模型的站宏统计量，再相减；CRPS等可加分数按原登记权重聚合。
+
+区间下、上界来自差值重采样分布的2.5%与97.5%分位数。区间横跨零表示这些条件下尚不能稳定确定改善方向，不代表已经证明两模型相同。区间条件于固定种子、采样流与开发暴露日期，未经多重开发比较校正；它不承担盲测总体显著性的解释。实现见[paired_interval](../../research/weather_native_20261126/paired_mean_summary.py)。
+
+### 6.3 有效人口、分层与strict_oof
+
+指标至少附区域、年份/日期、站点角色、时效、共同键、聚合权重、种子和成员数。按月份、地形、高程、沿海距离、最近条件站距离和困难站分层，可以查看总体平均所覆盖的不同场景。
+
+strict_oof=false记录残差并非由完整严格折外基础预测构造；两组2020日期已开发暴露是另一条证据边界。严格折外残差、空间确认和时间盲测需要分别设计，不能通过修改同一个状态字段相互替代。
+
+## 7. 读表检查表
+
+1. 先确认当前场、未来点值还是概率分布，再选RMSE或CRPS等指标。
+2. 确认站宏/micro、先集成/先评分、日期与有效人口一致。
+3. 确认对照的信息条件与预算，区分整体方案收益和模块增量。
+4. 看主/补日期与区间，再看合并平均；概率结果同时读增量、联合、事件和覆盖。
+5. 需要精确复算时进入对应的JSON及代码入口，不从截图中反推全部合同。
+
+## 8. 定义依据
+
+- Gneiting & Raftery (2007), *Strictly Proper Scoring Rules, Prediction, and Estimation*. [DOI](https://doi.org/10.1198/016214506000001437)。用于适当评分规则、CRPS及相关概率评分概念。
+- Ferro, *Fair scores for ensemble forecasts*. [DOI](https://doi.org/10.1002/qj.2270)。用于独立集合的fair评分思想；本项目具体估计量以上述代码为准。
+- [当前融合summary](../../experiments/us/20261126_best_base_diffusion_fusion/paired/summary.json)、[点场合并JSON](../../experiments/us/20261126_final_research_summary/point_metrics.json)、[欧洲报告](../../research/europe_vmf3_20261126/REPORT.md)提供实际计算与聚合合同。

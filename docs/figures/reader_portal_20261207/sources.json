@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-07",
+  "purpose": "reader explanations and existing numerical comparisons",
+  "effect_source": "maintenance/reader_portal_20261207/effects.json",
+  "effect_sha256": "84becc3189003ef1fbb322cae3d526f6d7d94c3292d80e357980c7e532c4b9e5",
+  "script_sha256": "d7617ddc09dbc6b9c48f0e8864a5d4fc491d6eae01268593cb949c1cda422ce5",
+  "figures": {
+    "calendar": {
+      "title": "主日历、补日历与预测时效",
+      "text_within_canvas": true,
+      "size_inches": [
+        15.0,
+        8.6
+      ]
+    },
+    "joint": {
+      "title": "Joint联合空间历史与时效的模型机制",
+      "text_within_canvas": true,
+      "size_inches": [
+        16.0,
+        9.0
+      ]
+    },
+    "experiments": {
+      "title": "当前场预报概率与欧洲实验优化对比",
+      "text_within_canvas": true,
+      "size_inches": [
+        18.0,
+        13.5
+      ]
+    }
+  },
+  "artifacts": {
+    "calendar.png": "7ebcaab16d345d230ad486dd129365787d0415d0bc2be929cc857a6661647d42",
+    "calendar.svg": "b6cdc5b70ed8812d94671c7a621d396c176121d496899ead184c39528b9952f0",
+    "experiments.png": "66668a5b745b0d79f8664308399935d4ebb60c7b4a9f5df4997d314e1059da58",
+    "experiments.svg": "700eaf7472be35680b292e43cbc2521070a4f341e921c5ac964d71d9a4739590",
+    "joint.png": "431e9419f14d3c725921e085e0e46855357edac82b45ae0baab04cd44c66a93c",
+    "joint.svg": "b80d1df251ba97e34861be7e69b15fc82409fed86392230a3eb7f54e35e7b3ec"
+  }
+}
