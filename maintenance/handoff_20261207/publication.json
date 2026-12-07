@@ -1,0 +1,10 @@
+{
+  "date": "2026-12-07",
+  "status": "content_commit_verified_on_remote",
+  "verified_content_commit": "d0f03c631bda938f2808f9d5489dfd6244fc3503",
+  "remote_refs": {
+    "refs/heads/codex/data-compaction-20261127": "d0f03c631bda938f2808f9d5489dfd6244fc3503",
+    "refs/heads/main": "d0f03c631bda938f2808f9d5489dfd6244fc3503"
+  },
+  "note": "This receipt records the verified content commit; the following receipt commit is verified after push without rewriting this file."
+}
