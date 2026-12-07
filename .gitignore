@@ -60,6 +60,7 @@
 /maintenance/*
 !/maintenance/paper_restructure_20261126/
 !/maintenance/compact_20261127/
+!/maintenance/handoff_20261207/
 /maintenance/compact_20261127/staging/
 /research/engine/results/
 /research/engine/src/

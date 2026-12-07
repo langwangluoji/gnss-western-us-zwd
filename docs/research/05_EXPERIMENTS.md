@@ -38,21 +38,22 @@ E2 的结论是“当前场保留 I1”。Joint 当前场在主日历低 0.01089
 
 ### E4.1–E4.3 主对照
 
-美国 F6 fair CRPS，单位 mm，越小越好；两日历均为开发暴露。
+美国F6 fair CRPS，单位mm，越小越好；以下主对照为raw K32、两个固定训练种子平均，两日历均为开发暴露。
 
 | 子项 | 模型 | 主日历 | 补日历 | 相对 G265 | 相对 Affine | 结论 | 报告 |
 |---|---|---|---|---|---|---|---|
 | E4.1 | M4 G265 | 7.675242 | 8.771587 | — | — | 强 Gaussian 基线 | [GP s17](../../experiments/us/20261126_gp_process/s17/summary/REPORT.md) / [s42](../../experiments/us/20261126_gp_process/s42/summary/REPORT.md) |
 | E4.2 | M5 Affine | 7.672983 | 8.755594 | -0.002259 / -0.015993 | — | 强传输对照；小时增量优于 Local | [probability paired](../../experiments/us/20261126_best_base_diffusion_fusion/paired/REPORT.md) |
-| E4.3 | M6 Local | 7.657557 | 8.750280 | -0.017685 / -0.021307 | -0.015426 / -0.005314 | 边际最低；相对 G265 约 0.23%/0.24%，相对 Affine 只在主日历成立 | [probability paired](../../experiments/us/20261126_best_base_diffusion_fusion/paired/REPORT.md) |
+| E4.3 | M6 Local | 7.657557 | 8.750280 | -0.017685 / -0.021307 | -0.015427 / -0.005314 | 边际最低；相对 G265 约 0.23%/0.24%，相对 Affine 只在主日历成立 | [probability paired](../../experiments/us/20261126_best_base_diffusion_fusion/paired/REPORT.md) |
 
-Local 相对 Affine 的主日历区间 [-0.026484,-0.005474]，补日历 [-0.011221,+0.000898] 跨零；相对 G265 的改善很小但方向一致。Local 的内部增量 CRPS 比 Affine 差 0.664%/0.722%，说明“整体 CRPS 最低”不等于“每个评分都最好”。
+Local 相对 Affine 的主日历区间 [-0.026485,-0.005474]，补日历 [-0.011222,+0.000898] 跨零；相对 G265 的改善很小但方向一致。Local 的内部增量 CRPS 比 Affine 差 0.664%/0.722%，说明“整体 CRPS 最低”不等于“每个评分都最好”。
 
 ### E4.4 均值保持
 
 | 子项 | 目的 | 结果 | 报告 |
 |---|---|---|---|
-| E4.4 | K16 独立成员对，保持总体均值与协方差 | 概率分支不替换点场；偏度被对称化；同规则对照 Gaussian/Affine/Local | [pair centering](../../experiments/us/20261126_independent_pair_centering/paired/REPORT.md) |
+| E4.4 | 当前Joint残差的K16独立成员差分 | Local F6 7.695685/8.794499；相对同版本Affine两日历区间均跨零；总体均值保持Joint | [当前融合K16](../../experiments/us/20261126_best_base_diffusion_fusion/paired/REPORT.md) |
+| E4.4 历史方法诊断 | 较早TF3000概率链的K16差分 | 用于追溯差分机制及高阶分布变化；不替代当前Joint的K16成绩 | [历史pair centering](../../experiments/us/20261126_independent_pair_centering/paired/REPORT.md) |
 
 ### E4.5 重尾
 
@@ -86,7 +87,7 @@ Local 相对 Affine 的主日历区间 [-0.026484,-0.005474]，补日历 [-0.011
 |---|---|---|---|---|---|
 | E5.1 | 原 p14+GRU+I1 | 15.927922 | — | 旧欧洲基线 | [Europe VMF3](../../research/europe_vmf3_20261126/REPORT.md) |
 | E5.1 | 同结构、VMF3 输入置零 | 15.825800 | -0.102122（-0.64%） | 只加校正头、不给 VMF3 | 同上 |
-| E5.1 | VMF3 native 直接背景 | 16.093200 | +0.165278（+1.04%，更差） | 未对齐的物理背景不够 | 同上 |
+| E5.1 | VMF3 native 直接背景 | 16.093232 | +0.165310（+1.04%，更差） | 未对齐的物理背景不够 | 同上 |
 | E5.1 | VMF3 aligned 直接背景 | 12.666135 | -3.261787（-20.48%） | 对齐后物理背景有效 | 同上 |
 | E5.2 | M7 VMF3 融合基础场 | 11.406422 | -4.521500（-28.39%） | 欧洲当前场推荐；站宏 10.7419 | 同上 |
 

@@ -5,8 +5,8 @@
 ## 1. 记号和约定
 
 - y：观测 ZWD，单位 mm。
-- μ：模型条件均值，单位 mm。
-- e = y − μ：点误差，单位 mm。
+- μ：冻结的确定性点场，单位mm；raw概率分布的总体均值可以另有残差位置校准。
+- e = μ − y：评分使用的点误差，单位mm；Bias>0表示预测偏高。残差建模另用r=y−μ，两者符号相反。
 - Z_k：第 k 个概率成员，k=1…K，单位 mm。
 - N：参与评价的有效样本数；站点、时刻、布局、种子按具体实验定义。
 - 所有误差指标默认“越小越好”；覆盖率默认“越接近名义水平越好”，同时必须看区间宽度。
@@ -38,7 +38,9 @@ $$
 \mathrm{RMSE}_{\mathrm{station}} = \frac{1}{S L K}\sum_{s=1}^{S}\sum_{l=1}^{L}\sum_{k=1}^{K}\mathrm{RMSE}_{s,l,k}
 $$
 
-合并两个日历（8–10 日与 15–17 日）时，不平均两个已算好的 RMSE；先对每个站合并各日历/布局的平方误差与计数，再开方，最后平均站。这样每站等权，且不会让样本多的日历支配合并值。
+合并两个日历（8–10日与15–17日）时，在每个固定种子、布局、站点内部合并两日历的平方误差与有效计数，开方后再平均有效站、布局与两个固定种子。布局始终分开开方；不平均已算好的两日历RMSE，也不提前混合布局。站内有效记录按计数加权，因此有效记录多的日历可在该站内占更高权重。
+
+实现：[native_weather_evaluation.point_metrics](../../research/engine/tools/terrain_diffusion/native_weather_evaluation.py)与[final_point_metrics.level](../../research/weather_native_20261126/final_point_metrics.py)。无标签站不进入均值；SLK公式是所有组合均有效时的简写。
 
 ### 2.3 micro RMSE（欧洲主指标）
 
@@ -81,13 +83,15 @@ $$
 
 ### 3.2 Energy Score
 
-联合场评分，衡量整个空间/时间场向量与观测向量的距离，越小越好。对集合 Z_k 与观测 y：
+当前美国融合主表使用fair Energy Score：对同一起点的全部查询站×七时效组成向量，只保留共同有效观测坐标D，欧氏距离除以\(\sqrt D\)。成员在给定条件下独立同分布。
 
 $$
-\mathrm{ES} = \frac{1}{K}\sum_{k=1}^{K}\|Z_k-y\| - \frac{1}{2K^2}\sum_{k=1}^{K}\sum_{j=1}^{K}\|Z_k-Z_j\|
+\mathrm{fair\ ES}=\frac{1}{\sqrt D}\left[\frac1K\sum_k\|Z_k-y\|_2-\frac{1}{2K(K-1)}\sum_{k\ne j}\|Z_k-Z_j\|_2\right].
 $$
 
-具体实现使用项目定义的范数与标准化；报告时必须写明范数、标准化方式和成员数。ES 对联合结构敏感，不能与边际 CRPS 互相替代。
+先逐起点评分，再对有效起点与固定种子汇总；月份区间依原summary聚合。实现见[fair_energy](../../research/weather_native_20261126/probability_joint_audit.py)。欧洲使用两个不重叠半集合的独立成员差估计第二项，亦保留有效维数归一化，见[prob_evaluate](../../research/europe_vmf3_20261126/prob_evaluate.py)。
+
+核心包[src/gnss_field/evaluation/metrics.py](../../src/gnss_field/evaluation/metrics.py)另有K²分母的有限集合V-statistic接口；它不是当前美国融合表的评分入口。报告须标明估计量、有效向量、归一化和K，不能仅凭相同函数用途混用。ES与边际CRPS分别评价联合与边际分布。
 
 ### 3.3 联合 NLL/d
 
@@ -118,7 +122,7 @@ $$
 ### 4.1 配对设计
 
 - 同数据、同起点、同评价键、同种子、同预算比较候选与对照；不能拿不同评价人口的数字相减。
-- 先逐键算差，再聚合；不能先各自聚合再相减（除非明确说明并证明等价）。
+- MAE、CRPS等逐键可加评分：在同一有效人口上形成逐键分数并按登记权重聚合差值。RMSE等非线性统计量：对候选和对照使用同一批月份、同一有效人口和同一聚合顺序，分别重算站宏RMSE，再相减；不把逐键误差差的RMSE当作RMSE改善。实现见[paired_interval](../../research/weather_native_20261126/paired_mean_summary.py)。
 - 配对差定义为“候选 − 对照”：负值表示候选误差更低；概率评分同样负值表示候选更好。
 
 ### 4.2 区间估计

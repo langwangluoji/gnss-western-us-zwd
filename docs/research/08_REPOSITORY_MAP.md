@@ -20,7 +20,13 @@
 | [maintenance](../../maintenance) | 维护记录 | 数据精简、论文重构、归档回执 |
 | [archive](../../archive) | 历史归档 | 旧版入口与本地运行记录 |
 
-## 2. 核心代码
+## 2. 当前模型的实际实现
+
+`src/gnss_field`是可复用核心包；当前p14/GRU、I1、Joint v2及天气GP/轨迹传输的具体实现主要在`research/engine/tools/terrain_diffusion`，欧洲适配在`research/europe_*`。核心包同名评分接口与研究评分入口可能采用不同估计量，复现须定位实际运行源。
+
+逐模型代码、合同、权重、推理入口及恢复范围见[09_REPRODUCIBILITY](09_REPRODUCIBILITY.md)；当前行动与完整新方案P0见[10_EXECUTION_AND_P0](10_EXECUTION_AND_P0.md)。
+
+### 可复用核心代码
 
 ### src/gnss_field
 

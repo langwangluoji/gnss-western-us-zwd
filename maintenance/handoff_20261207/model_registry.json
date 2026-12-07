@@ -1,0 +1,79 @@
+[
+  {
+    "id": "M1",
+    "implementation": "research/engine/tools/terrain_diffusion/p14_fusion.py",
+    "symbol": "P14Fusion",
+    "protocol": "experiments/us/20261125_p14_continuous_fusion/gru_s42/fit.json",
+    "artifact": "artifacts/legacy_layout/research_pipeline/studies/us_dense_zwd_20261105_v1/03_code/gnss_field_server/results/20261125_p14_continuous_fusion/gru_s42/last.pt",
+    "example_seed": 42,
+    "paired_seed": 17,
+    "artifact_sha256": "d87223f76df74354dde4ad1f1ab18097880b4a0396b2d5b565bda10000385f3a",
+    "protocol_sha256": "1b12d4851057e3b22a59bb0d3e77695da7544ddca22ae09a4ab5352ad4164604"
+  },
+  {
+    "id": "M2",
+    "implementation": "research/engine/tools/terrain_diffusion/innovation_refinement.py",
+    "symbol": "innovation_fields / causal_features",
+    "protocol": "experiments/us/20261125_observed_innovation_precision/I1_history_s42/fit.json",
+    "artifact": "artifacts/legacy_layout/research_pipeline/studies/us_dense_zwd_20261105_v1/03_code/gnss_field_server/results/20261125_observed_innovation_precision/I1_history_s42/coefficients.pt",
+    "example_seed": 42,
+    "paired_seed": 17,
+    "artifact_sha256": "91afccab384f5909db2f2b53fc5046783f85c2c05313aa1b8229c084d28682fe",
+    "protocol_sha256": "4f33a98418ea5f35e2db50a051c99caab2964bd2934e8aea4ac6c6bbac690416"
+  },
+  {
+    "id": "M3",
+    "implementation": "research/engine/tools/terrain_diffusion/native_directed_lag_v2.py",
+    "symbol": "NativeDirectedLagV2",
+    "protocol": "experiments/us/20261126_directed_lag_v2/joint_s42/protocol.json",
+    "artifact": "artifacts/legacy_layout/research_pipeline/studies/us_dense_zwd_20261105_v1/03_code/gnss_field_server/results/20261126_directed_lag_v2/joint_s42/last.pt",
+    "example_seed": 42,
+    "paired_seed": 17,
+    "artifact_sha256": "e1da8767797ee2fbfc470ff42b1905cc5b72552f46d5469d6bb521cb8838d318",
+    "protocol_sha256": "184b1d84ff7ed8598261652a2028556afc69b4243af3d1734f509fc222695b3a"
+  },
+  {
+    "id": "M4",
+    "implementation": "research/engine/tools/terrain_diffusion/native_weather_gp.py",
+    "symbol": "WeatherProjectiveGP",
+    "protocol": "experiments/us/20261126_best_base_diffusion_fusion/s42/G265/protocol.json",
+    "artifact": "artifacts/legacy_layout/research_pipeline/studies/us_dense_zwd_20261105_v1/03_code/gnss_field_server/results/20261126_best_base_diffusion_fusion/s42/G265/last.pt",
+    "example_seed": 42,
+    "paired_seed": 17,
+    "artifact_sha256": "2ee8c85ccfb0844c7f6a010da00677dfefede17985cc4bd4525dbb0aaae4aef8",
+    "protocol_sha256": "555a56b148da71a9fc7c925ada668b7f5454913c72b7b7c2bd5c4a8d95c22273"
+  },
+  {
+    "id": "M5",
+    "implementation": "research/engine/tools/terrain_diffusion/native_process_models.py",
+    "symbol": "AffineTrajectoryVelocity",
+    "protocol": "experiments/us/20261126_best_base_diffusion_fusion/s42/affine/protocol.json",
+    "artifact": "artifacts/legacy_layout/research_pipeline/studies/us_dense_zwd_20261105_v1/03_code/gnss_field_server/results/20261126_best_base_diffusion_fusion/s42/affine/last.pt",
+    "example_seed": 42,
+    "paired_seed": 17,
+    "artifact_sha256": "d9eb8fa9b2c730c6765eb314e2c265eceefd827de82295907466852261cffb60",
+    "protocol_sha256": "c987a561abbafeaa7f52858921abdf0b91233ec585b7bc46d0c42008bb243aef"
+  },
+  {
+    "id": "M6",
+    "implementation": "research/engine/tools/terrain_diffusion/native_process_models.py",
+    "symbol": "LocalTrajectoryVelocity",
+    "protocol": "experiments/us/20261126_best_base_diffusion_fusion/s42/local/protocol.json",
+    "artifact": "artifacts/legacy_layout/research_pipeline/studies/us_dense_zwd_20261105_v1/03_code/gnss_field_server/results/20261126_best_base_diffusion_fusion/s42/local/last.pt",
+    "example_seed": 42,
+    "paired_seed": 17,
+    "artifact_sha256": "39cf8cbd910efd8086d35a93775ba0644b198c74d1172702ffb72478a3253043",
+    "protocol_sha256": "4b1e67ca2372e40395316b67f5446676ae5c8e5c6646b82c571d11f656e4370d"
+  },
+  {
+    "id": "M7",
+    "implementation": "research/europe_vmf3_20261126/model.py",
+    "symbol": "BackgroundCorrection",
+    "protocol": "research/europe_vmf3_20261126/selection_2023.json",
+    "artifact": "artifacts/campaigns/europe_vmf3_20261126/runs/vmf3_s42/best.pt",
+    "example_seed": 42,
+    "paired_seed": 17,
+    "artifact_sha256": "01351700e7ee9bca4b1fc3ad5a45450d0655f93a6d638e93bf2466542e851567",
+    "protocol_sha256": "7b3efe43c0cf23f1442f3d0713f03a83babc9c1cc007e53184a42916fad7a4da"
+  }
+]

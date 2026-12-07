@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-07",
+  "status": "passed",
+  "protected_scientific_files_unchanged": 5751,
+  "local_links_checked": 320,
+  "missing_links": [],
+  "probability_table_values_verified": 12,
+  "europe_point_values_verified": 5,
+  "model_example_weights_and_protocol_hashes_verified": 7,
+  "figures_verified": 4,
+  "historical_fusion_code_content_hashes_verified": 34,
+  "training_started": false,
+  "new_confirmation_labels_read": false,
+  "model_tests_rerun": false,
+  "visual_review": "four rendered PNGs inspected for readable labels and layout",
+  "checks": "links, protected hashes, source-matched numeric tables, model example hashes, XML/PNG, Python syntax; no model evaluation"
+}

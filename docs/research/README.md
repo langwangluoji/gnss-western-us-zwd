@@ -15,6 +15,8 @@
 | [06_RESULTS.md](06_RESULTS.md) | 主结果全表、区间、负结果与结论 | 写摘要/答辩/审稿回复的人 |
 | [07_EVIDENCE_AND_LIMITS.md](07_EVIDENCE_AND_LIMITS.md) | 证据等级、边界、不能主张的内容、什么会改变结论 | 审稿人、对外沟通 |
 | [08_REPOSITORY_MAP.md](08_REPOSITORY_MAP.md) | 代码、实验、文档、产物、兼容入口在哪里 | 新协作者、维护者 |
+| [09_REPRODUCIBILITY.md](09_REPRODUCIBILITY.md) | 模型到实现、合同、权重、推理与恢复 | 接手复现 |
+| [10_EXECUTION_AND_P0.md](10_EXECUTION_AND_P0.md) | 已有证据、补实验与新方案准入 | 继续研究 |
 
 ## 推荐阅读顺序
 

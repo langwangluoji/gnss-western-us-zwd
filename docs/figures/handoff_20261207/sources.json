@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-07",
+  "purpose": "redraw existing evidence; no fitting or model evaluation",
+  "source_sha256": {
+    "experiments/us/20261126_best_base_diffusion_fusion/paired/summary.json": "ef645e20e658a778984982da1f21349d0778d594a4258eed517e351a1a5310c9",
+    "experiments/us/20261126_final_research_summary/point_metrics.json": "79f38a53aac20cede4196dd7b1b48e5531e1cf30dd5fbdff8e4d40a3647b8774",
+    "experiments/us/20261125_temporal_continuous_data/contract.json": "81dbee318116756212d5759966b0e0aabcdd4687540f583d050814659c7a202a",
+    "research/europe_vmf3_20261126/point_results.json": "873e2832fbd960dd3e9485b28c138c801aa7016bfc836846e833725955ed60db",
+    "research/joint_fusion_20261126/lock.json": "138d8fadd91dcbaf8a4a3681b5b18c8164cd8b7da6349cdec1d37a9ab92075bf",
+    "docs/superpowers/specs/2026-11-23-terrain-temporal-diffusion-v2.md": "4b7c3ffa6b805f27ff5d3db319cae4314043f7ed6cba94213e5b8f0e5872e5c1",
+    "docs/superpowers/specs/assets/20261123_diffusion_v2/station_assignment_proposal.csv": "668b505c55e65aba909ac644673c3271c40afaaf0769a9f04f30717722e2a6d7"
+  },
+  "figures": {
+    "contracts": {
+      "text_within_canvas": true,
+      "figure_inches": [
+        15.0,
+        8.4
+      ]
+    },
+    "output_contracts": {
+      "text_within_canvas": true,
+      "figure_inches": [
+        15.0,
+        8.4
+      ]
+    },
+    "probability_intervals": {
+      "text_within_canvas": true,
+      "figure_inches": [
+        15.0,
+        8.4
+      ]
+    },
+    "task_results": {
+      "text_within_canvas": true,
+      "figure_inches": [
+        16.0,
+        8.8
+      ]
+    }
+  },
+  "artifacts": {
+    "contracts.png": "444c79f190cbdac66d0eed3a9f035a5780b4a98743a9fb42e7642b0e9c0c6a96",
+    "contracts.svg": "07e37dfce001b468dc2fa4181db0ff26637d5af582601b804cca82af4db1d9c3",
+    "output_contracts.png": "50ca5bf282a1a37938ae623fe290a0d2aa4d75914f08c88dc3bd4dbadae30806",
+    "output_contracts.svg": "a9d77cd5e37e809d73cf4eba63dc0e0f0ddb4d91e9c2f9e9e094dfebdce07a27",
+    "probability_intervals.png": "fdd38a05e8b6da1981879af6c06241b9f35ee126325edb13bd20fba763810e6f",
+    "probability_intervals.svg": "de3369fb8bd29ffe5a9768b1171b2438efb31523e1f29e5c166948acb48aaa01",
+    "task_results.png": "ce79abbee342d5418235373353b06f5588bb5be1493973f95a8df7c3c7d5dfd7",
+    "task_results.svg": "d344c1af83c8485118bdc96c2fea0e1d910f1db0a1212e1ab742c0cb8f601142"
+  },
+  "script_sha256": "bf2ca51abe353d0dbeef4bc81f0a6e643ffe98710cf6d98c3d975120ad7c880e",
+  "figure_data": {
+    "probability_f6": {
+      "8": {
+        "G265": 7.67524161255694,
+        "affine": 7.672983250558271,
+        "local": 7.657556547987859,
+        "paired_G265": 7.698868135832772,
+        "paired_affine": 7.70022488392477,
+        "paired_local": 7.695684803329998
+      },
+      "15": {
+        "G265": 8.771587280371078,
+        "affine": 8.755594112939939,
+        "local": 8.75027987372512,
+        "paired_G265": 8.798254157039018,
+        "paired_affine": 8.798185173306454,
+        "paired_local": 8.794499392857094
+      }
+    }
+  }
+}
