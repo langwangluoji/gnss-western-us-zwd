@@ -1,16 +1,31 @@
-# 当前研究与成果入口
+# 当前研究入口
 
-现有项目已完成目录迁移、结果整理与主要数据精简，当前入口如下。
+截至 2026-12-07。最近一次模型训练与评价停留在 2026-11-26；11-27 完成数据精简；12-07 完成审稿人界面重构。当前没有新训练在跑。
 
-- [最佳结果与证据范围](../paper/README.md)
-- [各模块贡献](../paper/MODULE_CONTRIBUTIONS.md)
-- [架构与流程图](../paper/ARCHITECTURE.md)
-- [全部实验说明](../experiments/README.md)
-- [2026-11-27数据精简、核心保留与模型恢复](../maintenance/compact_20261127/README.md)
+## 先读
+
+- [审稿人指南](REVIEWER_GUIDE.md)：主张-证据映射、证据强度、常见问题、什么会推翻主张。
+- [研究进展](RESEARCH_PROGRESS.md)：阶段状态、负结果、下一步门。
+- [理论框架](THEORY.md)：问题定义、假设、误差分解、可识别性、已证明与未证明。
+- [评价协议](EVALUATION.md)：指标定义、聚合顺序、统计区间、可比性规则。
+- [实验矩阵](EXPERIMENTS.md)：每个实验的假设、对照、结果、判定、缺口。
+- [模型命名](MODEL_NAMING.md)：公共名与代码别名对照。
+
+## 当前结论
+
+美国西部：当前场推荐历史创新当前场（I1），合并站宏 RMSE 10.320 mm；六小时预报推荐有向时滞 Transformer（joint v2），合并站宏 RMSE 15.054 mm；概率分支 Local 的 F6 边际 CRPS 最低（7.658/8.750 mm），但相对 Affine 的额外优势未在两日历同时成立。欧洲：VMF3 融合场（EU-VMF3）把 2024 确认站当前场从 15.928 降到 11.406 mm（-28.39%），增益来自物理背景与均值融合，不是扩散。
+
+## 结果与材料
+
+- [结果入口](../paper/README.md)：美国当前场/F6、概率场、欧洲点场的完整数字与口径。
+- [架构详解](../paper/ARCHITECTURE.md)：从条件站到任意坐标查询，再到物理单位点值与随机场。
+- [模块贡献](../paper/MODULE_CONTRIBUTIONS.md)：每个模块的功能、直接证据与待补消融。
 - [美国最佳基础场＋残差生成融合](research_notes/2026-11-26-best-base-diffusion-fusion.md)
-- [欧洲VMF3融合全年结果](../research/europe_vmf3_20261126/REPORT.md)
+- [欧洲 VMF3 融合全年结果](../research/europe_vmf3_20261126/REPORT.md)
+
+## 历史与恢复
+
+- [2026-11-27 数据精简、核心保留与模型恢复](../maintenance/compact_20261127/README.md)
 - [迁移前进展记录](../archive/legacy/navigation_before/CURRENT_RESEARCH.md)
 
-美国正式重建参照是I1，两日历合并站宏RMSE10.319804mm；joint v2用于未来预报，六小时合并15.053927mm。最新joint概率分支已重新训练；早期总结中的“未融合”按当时状态阅读。欧洲VMF3基础场当前micro RMSE11.406422mm，概率收益独立报告。
-
-新论文合同和补实验计划保存在[批准的实施计划](superpowers/plans/2026-11-26-paper-ready-restructure.md)。本次整理没有启动新训练或读取确认站标签；后续正式实验按独立协议执行。
+新论文合同和补实验计划保存在[批准的实施计划](superpowers/plans/2026-11-26-paper-ready-restructure.md)。2026-11-26 之后没有启动新训练或读取确认站标签；后续正式实验按独立协议执行。

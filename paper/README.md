@@ -1,4 +1,6 @@
-# 现有最佳结果与论文材料入口
+# 结果与论文材料入口
+
+> 审稿人入口：[主张与证据](../docs/REVIEWER_GUIDE.md) · [模型命名](../docs/MODEL_NAMING.md) · [理论框架](../docs/THEORY.md) · [评价协议](../docs/EVALUATION.md) · [实验矩阵](../docs/EXPERIMENTS.md) · [研究进展](../docs/RESEARCH_PROGRESS.md)
 
 截至2026-11-26，现有证据支持按任务选择模型：美国当前场用I1，美国六小时预报用有向时滞joint v2；概率场以匹配基础场的Gaussian、Affine和Local作配对比较。欧洲引入VMF3-FC后获得新的当前场精度。美国与欧洲的数据、信息条件和汇总方法分别说明，数值不合成统一排行榜。当前工作为结果整理，未启动新实验。
 
