@@ -1,0 +1,252 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660" role="img" aria-label="Ground Field v2 架构总览图">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#f1f5f9"/>
+    </linearGradient>
+    <linearGradient id="blueGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#eff6ff"/>
+      <stop offset="100%" stop-color="#dbeafe"/>
+    </linearGradient>
+    <linearGradient id="tealGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ecfeff"/>
+      <stop offset="100%" stop-color="#cffafe"/>
+    </linearGradient>
+    <linearGradient id="amberGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fffbeb"/>
+      <stop offset="100%" stop-color="#fef3c7"/>
+    </linearGradient>
+    <linearGradient id="slateGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f8fafc"/>
+    </linearGradient>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="112%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0f172a" flood-opacity="0.06"/>
+    </filter>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arrowTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0891b2"/>
+    </marker>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#d97706"/>
+    </marker>
+    <marker id="arrowSlate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#64748b"/>
+    </marker>
+    <style>
+      .font { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif; }
+      .title { font-size: 21px; font-weight: 700; fill: #0f172a; }
+      .subtitle { font-size: 13px; fill: #475569; }
+      .sec-tag { font-size: 11px; font-weight: 700; letter-spacing: 0.6px; }
+      .card-title { font-size: 15px; font-weight: 700; fill: #0f172a; }
+      .card-sub { font-size: 12px; fill: #334155; }
+      .mono { font-family: Consolas, 'SFMono-Regular', Menlo, monospace; font-size: 11.5px; fill: #1e293b; }
+      .metric { font-size: 12.5px; font-weight: 700; }
+      .badge-text { font-size: 10.5px; font-weight: 700; }
+    </style>
+  </defs>
+
+  <!-- Outer Card -->
+  <rect x="6" y="6" width="1188" height="648" rx="18" fill="url(#bgGrad)" stroke="#cbd5e1" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="32" y="42" class="font title">Ground Field v2 统一连续时空架构：稀疏 GNSS 观测 → 双路径空间算子 → 均值与解耦协方差场</text>
+  <text x="32" y="65" class="font subtitle">美国西部 1,473 站全新 100 km 空间块划分（908 均值拟合 / 120 内部校准 / 223 开发 / 222 锁定测试） · 纯 ZWD 输入 · 严格因果无未来泄漏</text>
+
+  <!-- Legend -->
+  <g transform="translate(760, 26)">
+    <rect x="0" y="0" width="408" height="44" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+    <rect x="14" y="14" width="16" height="16" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.6"/>
+    <text x="36" y="26" class="font badge-text" fill="#1e3a8a">实线：v2.1 已验证</text>
+    <rect x="146" y="14" width="16" height="16" rx="4" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+    <text x="168" y="26" class="font badge-text" fill="#92400e">橙色：解耦协方差 Σ</text>
+    <rect x="292" y="14" width="16" height="16" rx="4" fill="#f8fafc" stroke="#7c3aed" stroke-width="1.6" stroke-dasharray="4 3"/>
+    <text x="314" y="26" class="font badge-text" fill="#5b21b6">虚线：v2.2 运行中</text>
+  </g>
+
+  <!-- ==================== STAGE 1: CAUSAL INPUT & TEMPORAL ENCODER ==================== -->
+  <g filter="url(#shadow)">
+    <rect x="28" y="92" width="236" height="440" rx="14" fill="url(#slateGrad)" stroke="#94a3b8" stroke-width="1.5"/>
+  </g>
+  <rect x="28" y="92" width="236" height="32" rx="14" fill="#1e293b"/>
+  <rect x="28" y="110" width="236" height="14" fill="#1e293b"/>
+  <text x="44" y="113" class="font sec-tag" fill="#f8fafc">STAGE 1 · 因果时空编码</text>
+
+  <!-- Mini station map illustration -->
+  <rect x="44" y="138" width="204" height="92" rx="10" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="54" y="156" class="font badge-text" fill="#334155">稀疏可见站观测（10% / 20% / 40%）</text>
+  <!-- Coastline curve -->
+  <path d="M 68 164 Q 60 190 74 222" fill="none" stroke="#38bdf8" stroke-width="2.2" stroke-dasharray="3 2"/>
+  <!-- Mountain contour -->
+  <path d="M 105 215 L 122 182 L 138 205 L 156 176 L 176 215" fill="none" stroke="#94a3b8" stroke-width="1.5"/>
+  <!-- Visible stations -->
+  <circle cx="88" cy="180" r="4.5" fill="#2563eb"/>
+  <circle cx="116" cy="202" r="4.5" fill="#2563eb"/>
+  <circle cx="144" cy="188" r="4.5" fill="#2563eb"/>
+  <circle cx="172" cy="198" r="4.5" fill="#2563eb"/>
+  <circle cx="204" cy="182" r="4.5" fill="#2563eb"/>
+  <circle cx="222" cy="208" r="4.5" fill="#2563eb"/>
+  <!-- Hidden query star -->
+  <circle cx="152" cy="212" r="5" fill="#ef4444" stroke="#ffffff" stroke-width="1.5"/>
+  <text x="161" y="216" class="font" font-size="10" font-weight="700" fill="#dc2626">未知查询点 q</text>
+
+  <!-- Multi-res history box -->
+  <rect x="44" y="244" width="204" height="86" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.2"/>
+  <text x="54" y="264" class="font card-title" font-size="13.5">168h 多分辨率因果历史</text>
+  <text x="54" y="283" class="font card-sub">• 早期 144h：每 3h 聚合 = 48 Token</text>
+  <text x="54" y="301" class="font card-sub">• 最近 24h：逐小时 = 24 Token</text>
+  <text x="54" y="319" class="font mono">共 72 Token (ZWD, 覆盖率, 缺测龄, 时钟)</text>
+
+  <!-- Arrow down -->
+  <line x1="146" y1="330" x2="146" y2="352" stroke="#2563eb" stroke-width="2" marker-end="url(#arrowBlue)"/>
+
+  <!-- Causal Transformer box -->
+  <rect x="44" y="356" width="204" height="90" rx="10" fill="url(#blueGrad)" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="54" y="378" class="font card-title" font-size="13.5">2 层因果 Transformer</text>
+  <text x="54" y="397" class="font card-sub">d = 128 · 4 头因果掩码注意力</text>
+  <text x="54" y="415" class="font card-sub">+ 8 维几何（坐标/高程/距海岸）</text>
+  <text x="54" y="433" class="font mono">输出：站点时序状态 h_s(t) ∈ R^128</text>
+
+  <!-- v2.2 dashed box inside Stage 1 -->
+  <rect x="44" y="460" width="204" height="58" rx="9" fill="#faf5ff" stroke="#7c3aed" stroke-width="1.4" stroke-dasharray="5 3"/>
+  <text x="54" y="479" class="font badge-text" fill="#6d28d9">[v2.2 运行中] 100 km 空间挖洞</text>
+  <text x="54" y="496" class="font" font-size="11" fill="#4c1d95">训练 P50/P90 显著近于开发集，</text>
+  <text x="54" y="510" class="font" font-size="11" fill="#4c1d95">按 30% 概率挖洞对齐稀疏外推</text>
+
+  <!-- ==================== STAGE 2: DUAL SPATIAL OPERATORS ==================== -->
+  <g filter="url(#shadow)">
+    <rect x="294" y="92" width="346" height="440" rx="14" fill="url(#slateGrad)" stroke="#94a3b8" stroke-width="1.5"/>
+  </g>
+  <rect x="294" y="92" width="346" height="32" rx="14" fill="#1e3a8a"/>
+  <rect x="294" y="110" width="346" height="14" fill="#1e3a8a"/>
+  <text x="310" y="113" class="font sec-tag" fill="#f8fafc">STAGE 2 · 多尺度空间算子（核心对比）</text>
+
+  <!-- Branch A: Point Local -->
+  <rect x="310" y="138" width="314" height="122" rx="12" fill="url(#tealGrad)" stroke="#0891b2" stroke-width="1.6"/>
+  <rect x="520" y="146" width="94" height="20" rx="10" fill="#0891b2"/>
+  <text x="567" y="160" text-anchor="middle" class="font badge-text" fill="#ffffff">h0 当前场最佳</text>
+  <text x="324" y="160" class="font card-title" fill="#0e7490">路径 A：直接点查询 (point_local)</text>
+  <text x="324" y="182" class="font card-sub">• 无网格压缩，查询点直接跨站读取近邻精确观测</text>
+  <text x="324" y="201" class="font card-sub">• 四头显式高斯距离先验：50 / 100 / 200 / 400 km</text>
+  <text x="324" y="220" class="font card-sub">• 高差惩罚项 −α|Δh| + 全缺测回退节点 (fallback)</text>
+  <text x="324" y="244" class="font metric" fill="#0e7490">20% 密度 h0 = 10.757 mm · 40% 密度 h0 = 9.81 mm</text>
+
+  <!-- Branch B: Latent Local -->
+  <rect x="310" y="274" width="314" height="154" rx="12" fill="url(#blueGrad)" stroke="#2563eb" stroke-width="1.8"/>
+  <rect x="520" y="282" width="94" height="20" rx="10" fill="#2563eb"/>
+  <text x="567" y="296" text-anchor="middle" class="font badge-text" fill="#ffffff">F6 预报最佳</text>
+  <text x="324" y="296" class="font card-title" fill="#1d4ed8">路径 B：双尺度潜空间 (latent_local)</text>
+
+  <!-- Mini anchor grid graphic -->
+  <g transform="translate(324, 308)">
+    <rect x="0" y="0" width="74" height="62" rx="7" fill="#ffffff" stroke="#93c5fd" stroke-width="1"/>
+    <!-- 4x4 grid dots representing fine/coarse anchors -->
+    <circle cx="14" cy="14" r="2.2" fill="#60a5fa"/><circle cx="30" cy="14" r="2.2" fill="#60a5fa"/><circle cx="46" cy="14" r="2.2" fill="#60a5fa"/><circle cx="62" cy="14" r="2.2" fill="#60a5fa"/>
+    <circle cx="14" cy="28" r="2.2" fill="#60a5fa"/><circle cx="30" cy="28" r="3.6" fill="#1d4ed8"/><circle cx="46" cy="28" r="3.6" fill="#1d4ed8"/><circle cx="62" cy="28" r="2.2" fill="#60a5fa"/>
+    <circle cx="14" cy="42" r="2.2" fill="#60a5fa"/><circle cx="30" cy="42" r="3.6" fill="#1d4ed8"/><circle cx="46" cy="42" r="3.6" fill="#1d4ed8"/><circle cx="62" cy="42" r="2.2" fill="#60a5fa"/>
+    <circle cx="14" cy="54" r="2.2" fill="#60a5fa"/><circle cx="30" cy="54" r="2.2" fill="#60a5fa"/><circle cx="46" cy="54" r="2.2" fill="#60a5fa"/><circle cx="62" cy="54" r="2.2" fill="#60a5fa"/>
+    <text x="37" y="75" text-anchor="middle" class="font" font-size="10" fill="#1e40af">64 细 + 16 粗</text>
+  </g>
+
+  <text x="410" y="324" class="font card-sub">① aggregate：站点 → 80 固定锚点</text>
+  <text x="410" y="344" class="font card-sub">② up / down：细(8×8) ↔ 粗(4×4)</text>
+  <text x="410" y="364" class="font card-sub">③ 滤除单站噪声，捕获中尺度平流</text>
+  <text x="410" y="384" class="font card-sub">④ 10% 极稀疏下连 h0 也反超点查询</text>
+  <text x="324" y="414" class="font metric" fill="#1d4ed8">20% 密度 F6 = 14.662 mm（胜点查询 0.496 mm）</text>
+
+  <!-- v2.2 Temporal & Directional upgrades -->
+  <rect x="310" y="440" width="314" height="78" rx="10" fill="#faf5ff" stroke="#7c3aed" stroke-width="1.5" stroke-dasharray="5 3"/>
+  <text x="324" y="460" class="font badge-text" fill="#6d28d9">[v2.2 运行中] 方向边特征 + 时序潜场推进</text>
+  <text x="324" y="479" class="font" font-size="11.5" fill="#4c1d95">• 方向性边 MLP（Δx, Δy, Δh 有符号，末层零初始化）</text>
+  <text x="324" y="496" class="font" font-size="11.5" fill="#4c1d95">• 6 帧历史潜场 (t−12..t) + 残差 GRU 逐时推进 A_t → A_{t+6}</text>
+  <text x="324" y="512" class="font" font-size="11.5" fill="#4c1d95">• 增量输出 + 差分损失（权重 0.2）· 零训练点/潜凸组合</text>
+
+  <!-- Arrows Stage 1 -> Stage 2 -->
+  <path d="M 264 380 C 280 380, 278 200, 306 200" fill="none" stroke="#0891b2" stroke-width="2.2" marker-end="url(#arrowTeal)"/>
+  <path d="M 264 395 C 280 395, 280 350, 306 350" fill="none" stroke="#2563eb" stroke-width="2.2" marker-end="url(#arrowBlue)"/>
+
+  <!-- ==================== STAGE 3: CONTINUOUS QUERY DECODER (MEAN) ==================== -->
+  <g filter="url(#shadow)">
+    <rect x="670" y="92" width="224" height="440" rx="14" fill="url(#slateGrad)" stroke="#94a3b8" stroke-width="1.5"/>
+  </g>
+  <rect x="670" y="92" width="224" height="32" rx="14" fill="#0369a1"/>
+  <rect x="670" y="110" width="224" height="14" fill="#0369a1"/>
+  <text x="686" y="113" class="font sec-tag" fill="#f8fafc">STAGE 3 · 任意点解码 (μ)</text>
+
+  <!-- Query input box -->
+  <rect x="686" y="140" width="192" height="106" rx="10" fill="#f0f9ff" stroke="#38bdf8" stroke-width="1.3"/>
+  <text x="698" y="160" class="font card-title" font-size="13.5">位置/时效独立查询</text>
+  <text x="698" y="180" class="font card-sub">• 任意经纬度 + 高程 + 海岸距</text>
+  <text x="698" y="198" class="font card-sub">• 预测时效 lead ∈ {0,1..6 h}</text>
+  <text x="698" y="216" class="font card-sub">• 不使用站点 ID（零样本泛化）</text>
+  <text x="698" y="236" class="font badge-text" fill="#6d28d9">[v2.2] + 目标时刻日/年时钟</text>
+
+  <line x1="782" y1="246" x2="782" y2="270" stroke="#2563eb" stroke-width="2" marker-end="url(#arrowBlue)"/>
+
+  <!-- Cross Attention Decode -->
+  <rect x="686" y="274" width="192" height="102" rx="10" fill="url(#blueGrad)" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="698" y="295" class="font card-title" font-size="13.5">几何交叉注意力解码</text>
+  <text x="698" y="315" class="font card-sub">多头局部偏置读取记忆状态</text>
+  <text x="698" y="334" class="font card-sub">→ LayerNorm + FFN (256 维)</text>
+  <text x="698" y="356" class="font mono">输出隐藏特征 h_q(t+h)</text>
+
+  <line x1="782" y1="376" x2="782" y2="400" stroke="#2563eb" stroke-width="2" marker-end="url(#arrowBlue)"/>
+
+  <!-- Mean Output Box -->
+  <rect x="686" y="404" width="192" height="114" rx="10" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.8"/>
+  <text x="698" y="426" class="font card-title" fill="#1e3a8a">确定性均值场 μ(q, t+h)</text>
+  <text x="698" y="448" class="font card-sub">• 同步输出当前场 h0 与 F1–F6</text>
+  <text x="698" y="468" class="font card-sub">• 纯 MSE 充分收敛 + 早停</text>
+  <text x="698" y="492" class="font metric" fill="#1e40af">较高度 IDW 降 19% 误差</text>
+  <text x="698" y="509" class="font" font-size="11" fill="#334155">训练后整体冻结主干与 μ</text>
+
+  <!-- Arrows Stage 2 -> Stage 3 -->
+  <path d="M 624 200 C 652 200, 648 310, 682 310" fill="none" stroke="#0891b2" stroke-width="2.2" marker-end="url(#arrowTeal)"/>
+  <path d="M 624 350 C 650 350, 650 330, 682 330" fill="none" stroke="#2563eb" stroke-width="2.2" marker-end="url(#arrowBlue)"/>
+
+  <!-- ==================== STAGE 4: DECOUPLED COVARIANCE CALIBRATION ==================== -->
+  <g filter="url(#shadow)">
+    <rect x="924" y="92" width="248" height="440" rx="14" fill="url(#slateGrad)" stroke="#f59e0b" stroke-width="1.8"/>
+  </g>
+  <rect x="924" y="92" width="248" height="32" rx="14" fill="#b45309"/>
+  <rect x="924" y="110" width="248" height="14" fill="#b45309"/>
+  <text x="940" y="113" class="font sec-tag" fill="#fffbeb">STAGE 4 · 解耦概率校准 (Σ)</text>
+
+  <!-- Freeze badge -->
+  <rect x="940" y="138" width="216" height="38" rx="8" fill="#fef3c7" stroke="#f59e0b" stroke-width="1.2"/>
+  <text x="1048" y="161" text-anchor="middle" class="font badge-text" fill="#92400e">🔒 冻结均值主干 · 120 独立保留站校准</text>
+
+  <!-- Step 1: Marginal scale -->
+  <rect x="940" y="190" width="216" height="74" rx="10" fill="url(#amberGrad)" stroke="#d97706" stroke-width="1.4"/>
+  <text x="952" y="210" class="font card-title" font-size="13.5" fill="#92400e">① 边际尺度头 s_i</text>
+  <text x="952" y="230" class="font card-sub">独立拟合各位置/时效标准差</text>
+  <text x="952" y="249" class="font metric" fill="#b45309">F6 90% 覆盖：91.84%（已校准）</text>
+
+  <line x1="1048" y1="264" x2="1048" y2="286" stroke="#d97706" stroke-width="2" marker-end="url(#arrowAmber)"/>
+
+  <!-- Step 2: Correlation factor -->
+  <rect x="940" y="290" width="216" height="122" rx="10" fill="url(#amberGrad)" stroke="#d97706" stroke-width="1.6"/>
+  <text x="952" y="311" class="font card-title" font-size="13.5" fill="#92400e">② 冻结 s_i，学相关因子 B_i</text>
+  <text x="952" y="333" class="font mono" fill="#78350f">F_i = s_i · B_i / √(1 + ‖B_i‖²)</text>
+  <text x="952" y="352" class="font mono" fill="#78350f">d_i = s_i / √(1 + ‖B_i‖²)</text>
+  <text x="952" y="371" class="font mono" fill="#78350f">Σ = F Fᵀ + diag(d²)  (Rank 32/64)</text>
+  <text x="952" y="396" class="font card-sub">严格保持边际方差恒等于 s_i²</text>
+
+  <!-- Probability Outcome Box -->
+  <rect x="940" y="426" width="216" height="92" rx="10" fill="#fff7ed" stroke="#ea580c" stroke-width="1.6"/>
+  <text x="952" y="447" class="font card-title" font-size="13.5" fill="#9a3412">联合高斯分布 N(μ, Σ)</text>
+  <text x="952" y="468" class="font card-sub">相对同均值/同边际对角模型：</text>
+  <text x="952" y="489" class="font metric" fill="#c2410c">F6 站对差 CRPS：−0.570 mm</text>
+  <text x="952" y="508" class="font" font-size="11" fill="#7c2d12">95% CI [−0.631, −0.512] · 高度显著</text>
+
+  <!-- Arrow Stage 3 -> Stage 4 -->
+  <path d="M 878 330 C 904 330, 904 225, 936 225" fill="none" stroke="#d97706" stroke-width="2.2" marker-end="url(#arrowAmber)"/>
+
+  <!-- ==================== BOTTOM SUMMARY BAR ==================== -->
+  <rect x="28" y="550" width="1144" height="86" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="48" y="576" class="font card-title" font-size="13.5" fill="#0f172a">科学隔离与评估边界（Anti-Leakage Governance）</text>
+  <text x="48" y="598" class="font card-sub">• 训练与校准：2016–2018（26,304 h），908 站用于均值拟合，120 站独立保留用于概率校准与融合选权，全程零重叠。</text>
+  <text x="48" y="618" class="font card-sub">• 开发验证：2019 年 180 起点 × 9 套固定布局（10%/20%/40% × 3），同步 7 日历日 Bootstrap 95% CI；<tspan font-weight="700" fill="#b91c1c">2020 全年滚动终评与 222 测试站严格锁定未开启</tspan>。</text>
+</svg>
