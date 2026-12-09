@@ -1,0 +1,14 @@
+{
+  "pid": 42932,
+  "status": "COMPLETE",
+  "completed": [
+    "mean",
+    "baselines",
+    "calibration",
+    "evaluation"
+  ],
+  "deadline_unix": 1796825692.6156223,
+  "stage": "evaluation",
+  "child_pid": 31880,
+  "finished_unix": 1796823006.0147166
+}

@@ -1,0 +1,196 @@
+{
+  "status": "MAX_UPDATES",
+  "updates": 12000,
+  "best_step": 10000,
+  "best_score": 13.865888503198923,
+  "seconds_this_session": 759.609000000055,
+  "best_checkpoint_sha256": "ad1912310655ba207038e17b354c4fece0da50eb06714d0a72f1d5499fd18d4f",
+  "evaluation": {
+    "score_h0_F6_macro_mm": 13.486113374437862,
+    "by_layout": {
+      "20261210_0.1": {
+        "0": {
+          "station_macro_rmse_mm": 12.379961856623991,
+          "micro_rmse_mm": 12.981203079223633,
+          "mae_mm": 9.311793327331543,
+          "bias_mm": 0.2630246877670288,
+          "p95_absolute_mm": 26.824037551879883,
+          "valid_keys": 33214,
+          "stations": 211
+        },
+        "6": {
+          "station_macro_rmse_mm": 15.751685370509426,
+          "micro_rmse_mm": 16.2463321685791,
+          "mae_mm": 11.743865966796875,
+          "bias_mm": 0.22460448741912842,
+          "p95_absolute_mm": 32.378318786621094,
+          "valid_keys": 33176,
+          "stations": 211
+        }
+      },
+      "20261210_0.2": {
+        "0": {
+          "station_macro_rmse_mm": 11.301145287250822,
+          "micro_rmse_mm": 11.743168830871582,
+          "mae_mm": 8.458497047424316,
+          "bias_mm": -0.5138949751853943,
+          "p95_absolute_mm": 23.947782516479492,
+          "valid_keys": 33214,
+          "stations": 211
+        },
+        "6": {
+          "station_macro_rmse_mm": 14.980056097660682,
+          "micro_rmse_mm": 15.396913528442383,
+          "mae_mm": 11.173377990722656,
+          "bias_mm": -0.4403982162475586,
+          "p95_absolute_mm": 30.649581909179688,
+          "valid_keys": 33176,
+          "stations": 211
+        }
+      },
+      "20261210_0.4": {
+        "0": {
+          "station_macro_rmse_mm": 10.831582466323422,
+          "micro_rmse_mm": 11.287667274475098,
+          "mae_mm": 8.121511459350586,
+          "bias_mm": -0.5451110005378723,
+          "p95_absolute_mm": 22.971336364746094,
+          "valid_keys": 33214,
+          "stations": 211
+        },
+        "6": {
+          "station_macro_rmse_mm": 14.816095781326888,
+          "micro_rmse_mm": 15.248281478881836,
+          "mae_mm": 11.036945343017578,
+          "bias_mm": -0.46838369965553284,
+          "p95_absolute_mm": 30.323463439941406,
+          "valid_keys": 33176,
+          "stations": 211
+        }
+      },
+      "20261211_0.1": {
+        "0": {
+          "station_macro_rmse_mm": 12.277362622038028,
+          "micro_rmse_mm": 12.894397735595703,
+          "mae_mm": 9.182938575744629,
+          "bias_mm": -0.3129807114601135,
+          "p95_absolute_mm": 26.066871643066406,
+          "valid_keys": 33214,
+          "stations": 211
+        },
+        "6": {
+          "station_macro_rmse_mm": 15.987522558939366,
+          "micro_rmse_mm": 16.61391830444336,
+          "mae_mm": 11.919167518615723,
+          "bias_mm": -0.30483266711235046,
+          "p95_absolute_mm": 33.23466110229492,
+          "valid_keys": 33176,
+          "stations": 211
+        }
+      },
+      "20261211_0.2": {
+        "0": {
+          "station_macro_rmse_mm": 11.470455511382088,
+          "micro_rmse_mm": 11.977570533752441,
+          "mae_mm": 8.52130126953125,
+          "bias_mm": -0.4382508099079132,
+          "p95_absolute_mm": 24.246185302734375,
+          "valid_keys": 33214,
+          "stations": 211
+        },
+        "6": {
+          "station_macro_rmse_mm": 15.253441835573671,
+          "micro_rmse_mm": 15.695231437683105,
+          "mae_mm": 11.351325035095215,
+          "bias_mm": -0.4422418773174286,
+          "p95_absolute_mm": 31.30402374267578,
+          "valid_keys": 33176,
+          "stations": 211
+        }
+      },
+      "20261211_0.4": {
+        "0": {
+          "station_macro_rmse_mm": 10.796777234488644,
+          "micro_rmse_mm": 11.27879810333252,
+          "mae_mm": 8.04682731628418,
+          "bias_mm": -0.6546083092689514,
+          "p95_absolute_mm": 22.77091407775879,
+          "valid_keys": 33214,
+          "stations": 211
+        },
+        "6": {
+          "station_macro_rmse_mm": 14.777072462742119,
+          "micro_rmse_mm": 15.215668678283691,
+          "mae_mm": 11.011667251586914,
+          "bias_mm": -0.4431624710559845,
+          "p95_absolute_mm": 30.143054962158203,
+          "valid_keys": 33176,
+          "stations": 211
+        }
+      },
+      "20261212_0.1": {
+        "0": {
+          "station_macro_rmse_mm": 12.265403770453538,
+          "micro_rmse_mm": 12.855804443359375,
+          "mae_mm": 9.099961280822754,
+          "bias_mm": -0.6362141370773315,
+          "p95_absolute_mm": 26.017730712890625,
+          "valid_keys": 33214,
+          "stations": 211
+        },
+        "6": {
+          "station_macro_rmse_mm": 16.481189704348537,
+          "micro_rmse_mm": 17.012771606445312,
+          "mae_mm": 12.062217712402344,
+          "bias_mm": -0.9481214880943298,
+          "p95_absolute_mm": 33.937095642089844,
+          "valid_keys": 33176,
+          "stations": 211
+        }
+      },
+      "20261212_0.2": {
+        "0": {
+          "station_macro_rmse_mm": 11.757418984523492,
+          "micro_rmse_mm": 12.346144676208496,
+          "mae_mm": 8.787625312805176,
+          "bias_mm": -0.43671324849128723,
+          "p95_absolute_mm": 25.161884307861328,
+          "valid_keys": 33214,
+          "stations": 211
+        },
+        "6": {
+          "station_macro_rmse_mm": 15.681742357901626,
+          "micro_rmse_mm": 16.18748664855957,
+          "mae_mm": 11.573771476745605,
+          "bias_mm": -0.17567770183086395,
+          "p95_absolute_mm": 32.3154296875,
+          "valid_keys": 33176,
+          "stations": 211
+        }
+      },
+      "20261212_0.4": {
+        "0": {
+          "station_macro_rmse_mm": 11.062879936199081,
+          "micro_rmse_mm": 11.530251502990723,
+          "mae_mm": 8.210297584533691,
+          "bias_mm": -0.12095512449741364,
+          "p95_absolute_mm": 23.3011474609375,
+          "valid_keys": 33214,
+          "stations": 211
+        },
+        "6": {
+          "station_macro_rmse_mm": 14.87824690159606,
+          "micro_rmse_mm": 15.309892654418945,
+          "mae_mm": 11.04701042175293,
+          "bias_mm": 0.06728551536798477,
+          "p95_absolute_mm": 30.285274505615234,
+          "valid_keys": 33176,
+          "stations": 211
+        }
+      }
+    },
+    "origins": 180,
+    "layouts": 9,
+    "scope": "2019 development; no2020"
+  }
+}

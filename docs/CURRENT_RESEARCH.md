@@ -1,4 +1,4 @@
-> 新研究轨道：[Ground Field v2.1 修复与训练](../experiments/us/20261209_ground_field_v2_refinement/README.md)：四组短程消融完成，双种子较长训练已启动；2020 终评待设计冻结后执行。下文既有结果保留历史协议含义。
+> 新研究轨道：[Ground Field v2.1 完整结果](../experiments/us/20261209_ground_field_v2_refinement/README.md)：六组均值训练、概率校准与开发评价完成；下一轮按独立协议推进，2020 终评未启动。
 
 # 当前研究入口
 

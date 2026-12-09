@@ -1,0 +1,329 @@
+{
+  "same_mean_and_marginal_variance_verified": true,
+  "by_layout": {
+    "20261210_0.1": {
+      "diagonal": {
+        "joint_nll_per_coordinate": 3.9560719928015615,
+        "0": {
+          "valid_keys": 33214,
+          "crps_mm": 6.516725327660421,
+          "coverage90": 0.9199735051484313,
+          "width90_mm": 40.73475952111685
+        },
+        "6": {
+          "valid_keys": 33176,
+          "crps_mm": 8.174276830487404,
+          "coverage90": 0.9283819628647215,
+          "width90_mm": 52.990837426481114
+        },
+        "pair_F6_crps_mm": 9.624099835269197,
+        "hourly_increment_crps_mm": 5.315433309782589
+      },
+      "correlated": {
+        "joint_nll_per_coordinate": 3.8111664647918984,
+        "0": {
+          "valid_keys": 33214,
+          "crps_mm": 6.516725325825131,
+          "coverage90": 0.9199735051484313,
+          "width90_mm": 40.73475955051898
+        },
+        "6": {
+          "valid_keys": 33176,
+          "crps_mm": 8.174276829583617,
+          "coverage90": 0.9283819628647215,
+          "width90_mm": 52.990837279302056
+        },
+        "pair_F6_crps_mm": 9.051916296391976,
+        "hourly_increment_crps_mm": 3.744259924385002
+      }
+    },
+    "20261210_0.2": {
+      "diagonal": {
+        "joint_nll_per_coordinate": 3.893038499542571,
+        "0": {
+          "valid_keys": 33214,
+          "crps_mm": 5.98990686725171,
+          "coverage90": 0.9399349671825133,
+          "width90_mm": 40.83744015489515
+        },
+        "6": {
+          "valid_keys": 33176,
+          "crps_mm": 7.786696526306087,
+          "coverage90": 0.9386906197251025,
+          "width90_mm": 53.04778091655112
+        },
+        "pair_F6_crps_mm": 9.386030773037588,
+        "hourly_increment_crps_mm": 5.315520222387377
+      },
+      "correlated": {
+        "joint_nll_per_coordinate": 3.7294119425790786,
+        "0": {
+          "valid_keys": 33214,
+          "crps_mm": 5.989906868061549,
+          "coverage90": 0.9399349671825133,
+          "width90_mm": 40.83744036071009
+        },
+        "6": {
+          "valid_keys": 33176,
+          "crps_mm": 7.786696526459189,
+          "coverage90": 0.9386906197251025,
+          "width90_mm": 53.0477808576795
+        },
+        "pair_F6_crps_mm": 8.775136864808536,
+        "hourly_increment_crps_mm": 3.7364251166270526
+      }
+    },
+    "20261210_0.4": {
+      "diagonal": {
+        "joint_nll_per_coordinate": 3.8681555242174404,
+        "0": {
+          "valid_keys": 33214,
+          "crps_mm": 5.769665694137517,
+          "coverage90": 0.9464984645029204,
+          "width90_mm": 40.85624578961432
+        },
+        "6": {
+          "valid_keys": 33176,
+          "crps_mm": 7.661915030431823,
+          "coverage90": 0.9421569809500844,
+          "width90_mm": 53.200379301043114
+        },
+        "pair_F6_crps_mm": 9.29845833173991,
+        "hourly_increment_crps_mm": 5.3189256365417155
+      },
+      "correlated": {
+        "joint_nll_per_coordinate": 3.67535114566985,
+        "0": {
+          "valid_keys": 33214,
+          "crps_mm": 5.76966569657292,
+          "coverage90": 0.9464984645029204,
+          "width90_mm": 40.85624605423353
+        },
+        "6": {
+          "valid_keys": 33176,
+          "crps_mm": 7.661915031950638,
+          "coverage90": 0.9421569809500844,
+          "width90_mm": 53.2003792863252
+        },
+        "pair_F6_crps_mm": 8.669332209022551,
+        "hourly_increment_crps_mm": 3.7367262346238648
+      }
+    },
+    "20261211_0.1": {
+      "diagonal": {
+        "joint_nll_per_coordinate": 3.960399144591409,
+        "0": {
+          "valid_keys": 33214,
+          "crps_mm": 6.396828927565525,
+          "coverage90": 0.9249713976034203,
+          "width90_mm": 41.09280442734991
+        },
+        "6": {
+          "valid_keys": 33176,
+          "crps_mm": 8.32164154807382,
+          "coverage90": 0.9263624306727755,
+          "width90_mm": 53.614686898332
+        },
+        "pair_F6_crps_mm": 9.669689673908595,
+        "hourly_increment_crps_mm": 5.357185076800404
+      },
+      "correlated": {
+        "joint_nll_per_coordinate": 3.7997625285381416,
+        "0": {
+          "valid_keys": 33214,
+          "crps_mm": 6.396828927602877,
+          "coverage90": 0.9249713976034203,
+          "width90_mm": 41.092804471453114
+        },
+        "6": {
+          "valid_keys": 33176,
+          "crps_mm": 8.321641544828822,
+          "coverage90": 0.9263624306727755,
+          "width90_mm": 53.614687148536404
+        },
+        "pair_F6_crps_mm": 9.07003064245289,
+        "hourly_increment_crps_mm": 3.761687044473455
+      }
+    },
+    "20261211_0.2": {
+      "diagonal": {
+        "joint_nll_per_coordinate": 3.906055088153375,
+        "0": {
+          "valid_keys": 33214,
+          "crps_mm": 6.0278780222726,
+          "coverage90": 0.9383091467453484,
+          "width90_mm": 41.04448354797675
+        },
+        "6": {
+          "valid_keys": 33176,
+          "crps_mm": 7.940278910730498,
+          "coverage90": 0.9350735471425127,
+          "width90_mm": 53.43980747330525
+        },
+        "pair_F6_crps_mm": 9.449640597518144,
+        "hourly_increment_crps_mm": 5.3427211950018645
+      },
+      "correlated": {
+        "joint_nll_per_coordinate": 3.7395740189987507,
+        "0": {
+          "valid_keys": 33214,
+          "crps_mm": 6.027878024257532,
+          "coverage90": 0.9383091467453484,
+          "width90_mm": 41.044483459770355
+        },
+        "6": {
+          "valid_keys": 33176,
+          "crps_mm": 7.940278907448939,
+          "coverage90": 0.9350735471425127,
+          "width90_mm": 53.43980738499781
+        },
+        "pair_F6_crps_mm": 8.821225765544984,
+        "hourly_increment_crps_mm": 3.746418712620462
+      }
+    },
+    "20261211_0.4": {
+      "diagonal": {
+        "joint_nll_per_coordinate": 3.8713189733237514,
+        "0": {
+          "valid_keys": 33214,
+          "crps_mm": 5.764778643042799,
+          "coverage90": 0.9475221292226169,
+          "width90_mm": 40.96181430105716
+        },
+        "6": {
+          "valid_keys": 33176,
+          "crps_mm": 7.707338405183553,
+          "coverage90": 0.9414938509766096,
+          "width90_mm": 53.38297221871609
+        },
+        "pair_F6_crps_mm": 9.305107844383956,
+        "hourly_increment_crps_mm": 5.3298662617733115
+      },
+      "correlated": {
+        "joint_nll_per_coordinate": 3.678429244482948,
+        "0": {
+          "valid_keys": 33214,
+          "crps_mm": 5.764778642782053,
+          "coverage90": 0.9475221292226169,
+          "width90_mm": 40.96181424225289
+        },
+        "6": {
+          "valid_keys": 33176,
+          "crps_mm": 7.7073384080390515,
+          "coverage90": 0.9414938509766096,
+          "width90_mm": 53.38297217456237
+        },
+        "pair_F6_crps_mm": 8.662187430550988,
+        "hourly_increment_crps_mm": 3.742378424095912
+      }
+    },
+    "20261212_0.1": {
+      "diagonal": {
+        "joint_nll_per_coordinate": 3.9799754428871488,
+        "0": {
+          "valid_keys": 33214,
+          "crps_mm": 6.483690591665721,
+          "coverage90": 0.9209068465105076,
+          "width90_mm": 40.90437120359638
+        },
+        "6": {
+          "valid_keys": 33176,
+          "crps_mm": 8.46248364130477,
+          "coverage90": 0.9211176754280203,
+          "width90_mm": 53.185344018101375
+        },
+        "pair_F6_crps_mm": 9.743780945127064,
+        "hourly_increment_crps_mm": 5.331663995774039
+      },
+      "correlated": {
+        "joint_nll_per_coordinate": 3.8098619728410785,
+        "0": {
+          "valid_keys": 33214,
+          "crps_mm": 6.483690591263807,
+          "coverage90": 0.9209068465105076,
+          "width90_mm": 40.90437135060705
+        },
+        "6": {
+          "valid_keys": 33176,
+          "crps_mm": 8.46248364029205,
+          "coverage90": 0.9211176754280203,
+          "width90_mm": 53.185344047537185
+        },
+        "pair_F6_crps_mm": 9.16228422049112,
+        "hourly_increment_crps_mm": 3.7567570352382975
+      }
+    },
+    "20261212_0.2": {
+      "diagonal": {
+        "joint_nll_per_coordinate": 3.9182324739360817,
+        "0": {
+          "valid_keys": 33214,
+          "crps_mm": 6.148848313798793,
+          "coverage90": 0.9333112542903594,
+          "width90_mm": 40.98488293657701
+        },
+        "6": {
+          "valid_keys": 33176,
+          "crps_mm": 8.026865156052509,
+          "coverage90": 0.9329937304075235,
+          "width90_mm": 53.35837967216983
+        },
+        "pair_F6_crps_mm": 9.485473716756449,
+        "hourly_increment_crps_mm": 5.33640734460739
+      },
+      "correlated": {
+        "joint_nll_per_coordinate": 3.7310801497722212,
+        "0": {
+          "valid_keys": 33214,
+          "crps_mm": 6.148848312144332,
+          "coverage90": 0.9333112542903594,
+          "width90_mm": 40.98488303948448
+        },
+        "6": {
+          "valid_keys": 33176,
+          "crps_mm": 8.026865156130514,
+          "coverage90": 0.9329937304075235,
+          "width90_mm": 53.3583798487847
+        },
+        "pair_F6_crps_mm": 8.8661767455159,
+        "hourly_increment_crps_mm": 3.7537839759362583
+      }
+    },
+    "20261212_0.4": {
+      "diagonal": {
+        "joint_nll_per_coordinate": 3.887716354985625,
+        "0": {
+          "valid_keys": 33214,
+          "crps_mm": 5.896269624004032,
+          "coverage90": 0.943578009273198,
+          "width90_mm": 41.10197921645428
+        },
+        "6": {
+          "valid_keys": 33176,
+          "crps_mm": 7.782753779897276,
+          "coverage90": 0.9407101519170484,
+          "width90_mm": 53.57941596640832
+        },
+        "pair_F6_crps_mm": 9.36469833469781,
+        "hourly_increment_crps_mm": 5.346189749409178
+      },
+      "correlated": {
+        "joint_nll_per_coordinate": 3.6932427234310827,
+        "0": {
+          "valid_keys": 33214,
+          "crps_mm": 5.89626962696568,
+          "coverage90": 0.943578009273198,
+          "width90_mm": 41.101979289959615
+        },
+        "6": {
+          "valid_keys": 33176,
+          "crps_mm": 7.782753781857383,
+          "coverage90": 0.9407101519170484,
+          "width90_mm": 53.579415804511356
+        },
+        "pair_F6_crps_mm": 8.724725068801492,
+        "hourly_increment_crps_mm": 3.7554173512559546
+      }
+    }
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "scope": "2019 development; selection-exposed; sparse 180 origins, not full-year hourly evaluation",
+  "bootstrap": "2000 synchronized circular seven-calendar-day blocks; 95% percentile interval",
+  "primary_density": 0.2,
+  "mean": {
+    "idw": {
+      "0": 19.66491648780692,
+      "6": 23.20200735738059
+    },
+    "height_idw": {
+      "0": 13.333155639801841,
+      "6": 18.10608504868903
+    },
+    "climatology": {
+      "0": 32.2450139348726,
+      "6": 32.152319749411845
+    },
+    "point_local": {
+      "seed_metrics": {
+        "17": {
+          "0": 10.793792744843612,
+          "6": 15.24556343838914
+        },
+        "42": {
+          "0": 10.720764018821447,
+          "6": 15.069997004094661
+        }
+      },
+      "0": {
+        "station_macro_rmse_mm": 10.75727838183253,
+        "delta_vs_height_idw_mm": -2.575877257969312,
+        "delta_ci95": {
+          "low": -3.0570519512316587,
+          "high": -2.1072904824544136
+        }
+      },
+      "6": {
+        "station_macro_rmse_mm": 15.1577802212419,
+        "delta_vs_height_idw_mm": -2.9483048274471315,
+        "delta_ci95": {
+          "low": -3.432633802804928,
+          "high": -2.4296077962867826
+        }
+      }
+    },
+    "latent_local": {
+      "seed_metrics": {
+        "17": {
+          "0": 10.967335254426754,
+          "6": 14.717548455045819
+        },
+        "42": {
+          "0": 11.053826145817181,
+          "6": 14.606143246416416
+        }
+      },
+      "0": {
+        "station_macro_rmse_mm": 11.010580700121967,
+        "delta_vs_height_idw_mm": -2.3225749396798747,
+        "delta_ci95": {
+          "low": -2.8391275506145326,
+          "high": -1.8095724159281477
+        }
+      },
+      "6": {
+        "station_macro_rmse_mm": 14.661845850731117,
+        "delta_vs_height_idw_mm": -3.4442391979579146,
+        "delta_ci95": {
+          "low": -4.042056182926074,
+          "high": -2.824329004808739
+        }
+      }
+    },
+    "point_physical": {
+      "seed_metrics": {
+        "17": {
+          "0": 11.509673260269539,
+          "6": 15.3050800946322
+        },
+        "42": {
+          "0": 11.473878528714609,
+          "6": 15.353585628726341
+        }
+      },
+      "0": {
+        "station_macro_rmse_mm": 11.491775894492074,
+        "delta_vs_height_idw_mm": -1.8413797453097676,
+        "delta_ci95": {
+          "low": -2.26039091094343,
+          "high": -1.4441525052277602
+        }
+      },
+      "6": {
+        "station_macro_rmse_mm": 15.32933286167927,
+        "delta_vs_height_idw_mm": -2.7767521870097625,
+        "delta_ci95": {
+          "low": -3.247998412179973,
+          "high": -2.2728051286043525
+        }
+      }
+    }
+  },
+  "probability": {
+    "point_local": {
+      "seeds": 2,
+      "correlated_minus_diagonal_pair_F6_crps_mm": -0.4618860430083034,
+      "ci95": {
+        "low": -0.5135134425862309,
+        "high": -0.40806102430905394
+      }
+    },
+    "latent_local": {
+      "seeds": 2,
+      "correlated_minus_diagonal_pair_F6_crps_mm": -0.5702748469832803,
+      "ci95": {
+        "low": -0.6308110922117852,
+        "high": -0.5118760939858586
+      }
+    },
+    "point_physical": {
+      "seeds": 2,
+      "correlated_minus_diagonal_pair_F6_crps_mm": -0.5511223184805454,
+      "ci95": {
+        "low": -0.6014521476133108,
+        "high": -0.5051904043159627
+      }
+    }
+  },
+  "paired_architecture": {
+    "latent_local_minus_point_local": {
+      "paired_seeds": [
+        17,
+        42
+      ],
+      "0": {
+        "delta_mm": 0.25330231828943806,
+        "ci95": {
+          "low": 0.09241214027284682,
+          "high": 0.40977110269968603
+        }
+      },
+      "6": {
+        "delta_mm": -0.49593437051078393,
+        "ci95": {
+          "low": -0.705131105494717,
+          "high": -0.2801289814642035
+        }
+      }
+    },
+    "point_physical_minus_point_local": {
+      "paired_seeds": [
+        17,
+        42
+      ],
+      "0": {
+        "delta_mm": 0.7344975126595443,
+        "ci95": {
+          "low": 0.5881417589620086,
+          "high": 0.8753842411591195
+        }
+      },
+      "6": {
+        "delta_mm": 0.17155264043736906,
+        "ci95": {
+          "low": -0.0068897673634291225,
+          "high": 0.35930253115123906
+        }
+      }
+    }
+  }
+}

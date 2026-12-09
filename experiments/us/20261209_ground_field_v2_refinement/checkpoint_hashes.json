@@ -1,0 +1,14 @@
+{
+  "artifacts\\ground_field_v2\\refinement_v1\\mean\\latent_local_17\\best.pt": "c089a3f283f9b78ab31baf11afd9b6458becdaf32aed789048dc66da2eebe7b3",
+  "artifacts\\ground_field_v2\\refinement_v1\\calibration\\latent_local_17\\best.pt": "b35138e0516fa054776688bd065fc66f5c48b7986eae69d55b3b34f83953b619",
+  "artifacts\\ground_field_v2\\refinement_v1\\mean\\latent_local_42\\best.pt": "611086f0cb4a1ec7014a942bab0a6a354071ea4d376d5605cadebd087402f1c5",
+  "artifacts\\ground_field_v2\\refinement_v1\\calibration\\latent_local_42\\best.pt": "95badcdf662944fb0817f614ffc4bdc067ecc1dac288bdca606e7aff5e7a71ea",
+  "artifacts\\ground_field_v2\\refinement_v1\\mean\\point_local_17\\best.pt": "69fc22727ba724da9d23212470ca7bd52368c238041b91ced9934ffff90b6927",
+  "artifacts\\ground_field_v2\\refinement_v1\\calibration\\point_local_17\\best.pt": "e6285a6c2aeae9b6bbd54b409fa111d0fdba9bde338ad752c821ec0ff0871ff0",
+  "artifacts\\ground_field_v2\\refinement_v1\\mean\\point_local_42\\best.pt": "c7e9688f9842f9b837a23a53c7b1967b2f9ffb57eeffa7f2526c47bfc47d7655",
+  "artifacts\\ground_field_v2\\refinement_v1\\calibration\\point_local_42\\best.pt": "75f5ec492999a2e793b4c5a788c955029d9a96b776b3d4a6794f6680388177b6",
+  "artifacts\\ground_field_v2\\refinement_v1\\mean\\point_physical_17\\best.pt": "ad1912310655ba207038e17b354c4fece0da50eb06714d0a72f1d5499fd18d4f",
+  "artifacts\\ground_field_v2\\refinement_v1\\calibration\\point_physical_17\\best.pt": "3d38633bfdc868e0d818eb451848fc2e6869bc4d22227ebf1fc4cf75c255dff3",
+  "artifacts\\ground_field_v2\\refinement_v1\\mean\\point_physical_42\\best.pt": "40ba13266307e125b3326fb3925fb9f8ccb129592e774fabb3641be6a49b90e1",
+  "artifacts\\ground_field_v2\\refinement_v1\\calibration\\point_physical_42\\best.pt": "0157f3c866f79049b20830cfa671acb1ff546f893d4f2fa38e5c8b23efe7a6d2"
+}

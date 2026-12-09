@@ -1,0 +1,16 @@
+{
+  "stages": {
+    "scale": {
+      "best_step": 1750,
+      "best_score": -0.6136396824537466,
+      "updates": 2000
+    },
+    "correlation": {
+      "best_step": 1500,
+      "best_score": 0.23738038379415863,
+      "updates": 2000
+    }
+  },
+  "mean_parameters_unchanged": true,
+  "checkpoint_sha256": "3d38633bfdc868e0d818eb451848fc2e6869bc4d22227ebf1fc4cf75c255dff3"
+}

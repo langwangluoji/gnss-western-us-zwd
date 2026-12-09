@@ -6,7 +6,7 @@
   },
   "probability_end_to_end_smoke": "passed",
   "legacy_point_and_latent_checkpoint_compatibility": "strict state loading; mean and covariance matched 1e-6 before strict-mask change; legacy default unchanged",
-  "training_state": "RUNNING",
+  "training_state": "COMPLETE",
   "terminal_2020_started": false,
   "test_station_labels_read": false,
   "review": "fresh independent code review; important findings addressed; no second review",
@@ -17,5 +17,6 @@
     "status": "succeeded",
     "complete": true,
     "use": "progress wording; final evidence checked by Codex; automatic2020 suggestion rejected"
-  }
+  },
+  "all_six_probability_evaluations_complete": true
 }
