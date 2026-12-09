@@ -1,0 +1,10 @@
+{
+  "note": "Activation hashes retained; this manifest records actual long-run sources, including shared wall-budget handling.",
+  "hashes": {
+    "src/gnss_field/ground_field/model.py": "96617645a7e6a69a663815f2d5278a3c522436158d25505dc08193ad9d6120a6",
+    "src/gnss_field/ground_field/statistics.py": "ff041266bbba68daccb2d7191fcb8d32934819923612823c736c8c0c5389bb61",
+    "research/ground_field_v2/refine.py": "939433c1897db7c946664438ba70fb6099c8990ebe8d83480cb68433a79f933b",
+    "src/gnss_field/ground_field/refinement.py": "0e6c6c2b5be6db7e1f4988f6b0c5931a5ab877d0dc17f8e6be6917d45a461c31"
+  },
+  "stage": "long_mean_start"
+}

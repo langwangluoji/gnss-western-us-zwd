@@ -1,0 +1,10 @@
+{
+  "src\\gnss_field\\ground_field\\data.py": "0ed20721d0698238b0aedf74e8638c030fc2055a3ca0ee84df510d2f97ef1105",
+  "src\\gnss_field\\ground_field\\model.py": "7f3b0e80d4c7e7ad702b714e28ad346e86c23100fcd39a726b281da51f3e59eb",
+  "src\\gnss_field\\ground_field\\refinement.py": "fd782ec50b5400fa50b63320edc596039fc24081ab1adb6c0aae708301525e23",
+  "src\\gnss_field\\ground_field\\statistics.py": "ff041266bbba68daccb2d7191fcb8d32934819923612823c736c8c0c5389bb61",
+  "src\\gnss_field\\ground_field\\training.py": "3bab8bb4eaacb8f02b61d50e41dee546e95fc17ab1c8057b30047b133796674d",
+  "research\\ground_field_v2\\refine.py": "468b36b7b123c1131b309f810dc144ae20600c27c576f306ddb08bcfe70fa275",
+  "research\\ground_field_v2\\refine_campaign.py": "0248faf28c3ade2ce01b0c11ad949df16678d9d1839d6171d37868b8c92831e2",
+  "research\\ground_field_v2\\refine_evaluate.py": "095e03346e5d0fc3fcb055b6699607c7c68b403766f74b9ced508d12d1d28156"
+}

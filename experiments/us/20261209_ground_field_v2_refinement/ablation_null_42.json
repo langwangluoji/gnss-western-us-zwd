@@ -1,0 +1,76 @@
+{
+  "status": "MAX_UPDATES",
+  "updates": 2000,
+  "best_step": 2000,
+  "best_score": 17.957238408191625,
+  "seconds_this_session": 67.68799999996554,
+  "best_checkpoint_sha256": "6e75fdf87a05db23f2b747da5f8ead87c7eed1b197c0857b6ee564cf61a96482",
+  "evaluation": {
+    "score_h0_F6_macro_mm": 17.957238408191625,
+    "by_layout": {
+      "20261210_0.2": {
+        "0": {
+          "station_macro_rmse_mm": 16.643706858205277,
+          "micro_rmse_mm": 16.943622589111328,
+          "mae_mm": 12.566936492919922,
+          "bias_mm": -3.425053358078003,
+          "p95_absolute_mm": 34.34946823120117,
+          "valid_keys": 8816,
+          "stations": 211
+        },
+        "6": {
+          "station_macro_rmse_mm": 19.14816181890364,
+          "micro_rmse_mm": 19.599592208862305,
+          "mae_mm": 14.059849739074707,
+          "bias_mm": -2.7984631061553955,
+          "p95_absolute_mm": 39.205848693847656,
+          "valid_keys": 8814,
+          "stations": 211
+        }
+      },
+      "20261211_0.2": {
+        "0": {
+          "station_macro_rmse_mm": 16.0880222778752,
+          "micro_rmse_mm": 16.343021392822266,
+          "mae_mm": 11.827390670776367,
+          "bias_mm": -1.795974850654602,
+          "p95_absolute_mm": 32.67886734008789,
+          "valid_keys": 8816,
+          "stations": 211
+        },
+        "6": {
+          "station_macro_rmse_mm": 19.493141892455746,
+          "micro_rmse_mm": 19.826114654541016,
+          "mae_mm": 14.024869918823242,
+          "bias_mm": -1.2494391202926636,
+          "p95_absolute_mm": 40.11311340332031,
+          "valid_keys": 8814,
+          "stations": 211
+        }
+      },
+      "20261212_0.2": {
+        "0": {
+          "station_macro_rmse_mm": 16.257499609352454,
+          "micro_rmse_mm": 16.569698333740234,
+          "mae_mm": 12.03378963470459,
+          "bias_mm": -2.268868923187256,
+          "p95_absolute_mm": 33.4012451171875,
+          "valid_keys": 8816,
+          "stations": 211
+        },
+        "6": {
+          "station_macro_rmse_mm": 20.112897992357432,
+          "micro_rmse_mm": 20.51735496520996,
+          "mae_mm": 14.574398040771484,
+          "bias_mm": -1.783939003944397,
+          "p95_absolute_mm": 42.215858459472656,
+          "valid_keys": 8814,
+          "stations": 211
+        }
+      }
+    },
+    "origins": 48,
+    "layouts": 3,
+    "scope": "2019 development; no2020"
+  }
+}

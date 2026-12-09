@@ -1,0 +1,8 @@
+{
+  "pid": 42932,
+  "status": "RUNNING",
+  "completed": [],
+  "deadline_unix": 1796825692.6156223,
+  "stage": "mean",
+  "child_pid": 37724
+}
