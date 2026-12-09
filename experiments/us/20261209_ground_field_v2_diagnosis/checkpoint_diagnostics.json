@@ -1,0 +1,50 @@
+{
+  "point_17": {
+    "distance_coefficient_Mm_minus2": 1.4812333583831787,
+    "geometric_bias_at_100km": -0.014812333583831787,
+    "equivalent_gaussian_radius_km": 580.9961574847038,
+    "null_attention_mean": 0.001972254663996864,
+    "null_attention_max_origin_mean": 0.002933242591097951,
+    "diagonal_rms_std_mm": 7.871929214980075,
+    "factor_rms_std_mm": 51.86774611703924,
+    "factor_share_total_variance": 0.97748470820695,
+    "mean_marginal_std_mm": 47.7374214729197,
+    "scale_head_bias": -0.05787261947989464
+  },
+  "point_42": {
+    "distance_coefficient_Mm_minus2": 1.490959882736206,
+    "geometric_bias_at_100km": -0.01490959882736206,
+    "equivalent_gaussian_radius_km": 579.0979441408639,
+    "null_attention_mean": 0.0012657059026726831,
+    "null_attention_max_origin_mean": 0.001802455517463386,
+    "diagonal_rms_std_mm": 7.78622407686304,
+    "factor_rms_std_mm": 51.0775953729034,
+    "factor_share_total_variance": 0.9772900393577441,
+    "mean_marginal_std_mm": 47.27797928115181,
+    "scale_head_bias": -0.06338831037282944
+  },
+  "latent_17": {
+    "distance_coefficient_Mm_minus2": 1.4771041870117188,
+    "geometric_bias_at_100km": -0.014771041870117187,
+    "equivalent_gaussian_radius_km": 581.8076636961963,
+    "null_attention_mean": 0.0024434679726255126,
+    "null_attention_max_origin_mean": 0.005492111202329397,
+    "diagonal_rms_std_mm": 8.442260088771084,
+    "factor_rms_std_mm": 44.90339451261553,
+    "factor_share_total_variance": 0.9658592579556847,
+    "mean_marginal_std_mm": 43.16973831205329,
+    "scale_head_bias": -0.05855843797326088
+  },
+  "latent_42": {
+    "distance_coefficient_Mm_minus2": 1.4630197286605835,
+    "geometric_bias_at_100km": -0.014630197286605836,
+    "equivalent_gaussian_radius_km": 584.6014805103787,
+    "null_attention_mean": 0.0024288368391959616,
+    "null_attention_max_origin_mean": 0.003302800701931119,
+    "diagonal_rms_std_mm": 7.528823661784282,
+    "factor_rms_std_mm": 35.56386984990057,
+    "factor_share_total_variance": 0.9571060267018112,
+    "mean_marginal_std_mm": 35.19533079589949,
+    "scale_head_bias": -0.06375650316476822
+  }
+}

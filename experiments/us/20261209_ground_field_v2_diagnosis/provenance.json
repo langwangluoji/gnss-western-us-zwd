@@ -1,0 +1,32 @@
+{
+  "status": "READ_ONLY_DIAGNOSIS_COMPLETE",
+  "base_commit": "a66ee54194003c986c3eca8c6c421046ece82098",
+  "source_document": "GROUND_FIELD_V2_DIAGNOSIS_AND_FIX_GUIDE_FOR_GPT.md",
+  "source_sha256": "8541e5209bef7f60fe5993e166570ff57025a2ad161652f365a90e5c9c5b105d",
+  "population": "same 48 development origins in 2019; layout20261210 density20%; all four checkpoints",
+  "attention_layer": {
+    "point": "decode station-read attention",
+    "latent": "aggregate station-to-anchor attention"
+  },
+  "factor_share_definition": "sum masked low-rank marginal variance / sum masked total marginal variance",
+  "std_definition": "diagonal/factor values are root mean squared scales across observed query-lead keys",
+  "null_mean_definition": "mean across heads and all queries/anchors, then mean across48 origins; not a worst-query bound",
+  "instrumentation_check": "2*1.6448536*mean marginal std matches original interval width within0.001mm",
+  "optimizer_updates": 0,
+  "test_source_reads": 0,
+  "terminal2020_evaluation": false,
+  "repeat_measurement_matches": true,
+  "diagnostic_script_sha256": "4f4193c0436d2d97d983577fbf23732dbbe6cd77cb41058cc9c54c8c3b676cfb",
+  "checkpoint_sha256": {
+    "point_17": "48a57dd9510ff513e411a87f3adcde77db8fba6a652661939aa39f7941fdc873",
+    "point_42": "e45afa8cd9bddb2fac0e406ba42c4d1bf71dee71eaadb2878b0c8bd1d8bec74c",
+    "latent_17": "949f9a83b7aa480f73dcc7d8f946e347eaf71f2b20a102a95703a9306b39227b",
+    "latent_42": "ea91e3f5e43e36c52c1564637663bfb3ce2036810afe5aadfbbb129c797f3552"
+  },
+  "writing_review": {
+    "backend": "deepseek-flash",
+    "job_id": "job-98009c07-cdba-4d4b-9f18-50dee596d6d0",
+    "status": "succeeded",
+    "scope": "audit summary wording; measurements independently verified"
+  }
+}
