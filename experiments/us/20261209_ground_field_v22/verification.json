@@ -1,0 +1,14 @@
+{
+  "full_suite": {
+    "passed": 656,
+    "seconds": 286.57,
+    "command": "python -m pytest -q"
+  },
+  "real_two_update_train_save_evaluate_recovery": "passed",
+  "legacy_point_latent_strict_load_and_numerical_match": "passed atol=rtol=1e-6",
+  "probability_three_mode_end_to_end": "passed",
+  "fresh_code_review": "completed; important findings fixed with regression tests",
+  "2020_started": false,
+  "test_labels_read": false,
+  "total_wall_cap": null
+}

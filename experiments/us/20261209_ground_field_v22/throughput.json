@@ -1,0 +1,32 @@
+{
+  "point": {
+    "seconds_per_microbatch": 0.03440000000409782,
+    "peak_MB": 401.7958984375,
+    "parameters": 840118,
+    "finite_loss": true
+  },
+  "latent": {
+    "seconds_per_microbatch": 0.04059999999590218,
+    "peak_MB": 402.83984375,
+    "parameters": 840118,
+    "finite_loss": true
+  },
+  "history": {
+    "seconds_per_microbatch": 0.11260000001639128,
+    "peak_MB": 407.42626953125,
+    "parameters": 972598,
+    "finite_loss": true
+  },
+  "rollout": {
+    "seconds_per_microbatch": 0.16240000000689178,
+    "peak_MB": 408.19384765625,
+    "parameters": 1073206,
+    "finite_loss": true
+  },
+  "increment": {
+    "seconds_per_microbatch": 0.04059999999590218,
+    "peak_MB": 402.83984375,
+    "parameters": 840118,
+    "finite_loss": true
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "sha256": "9890a2e741bb057eade8837ef8b33228caa0544d58766b609620c4d0a654e3ec",
+  "microbatches": 32000,
+  "train_only": true
+}

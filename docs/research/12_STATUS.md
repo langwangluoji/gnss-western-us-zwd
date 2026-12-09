@@ -1,4 +1,4 @@
-> 新研究轨道：[Ground Field v2.1 完整结果](../../experiments/us/20261209_ground_field_v2_refinement/README.md)：六组均值训练、概率校准与开发评价完成；下一轮按独立协议推进，2020 终评未启动。
+> 新研究轨道：[v1完整成果](../../experiments/us/20261209_ground_field_v2_refinement/README.md)已发布；[v2精简双种子队列](../../experiments/us/20261209_ground_field_v22/README.md)已启动，无总时长截断，保留单组早停与16000步上限；2020终评未启动。
 
 # 最新进展与当前问题
 

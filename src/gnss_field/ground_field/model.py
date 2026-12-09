@@ -18,6 +18,7 @@ class ForecastRequest:
     geometry: torch.Tensor  # B, Q, 8
     leads: torch.Tensor  # H
     keys: tuple[str,...]
+    target_hours: torch.Tensor | None = None  # B,H absolute UTC hours; optional for v2.0
 
 
 @dataclass
