@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="907.2pt" height="513.36pt" viewBox="0 0 907.2 513.36" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-09T18:16:44.242225</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.6, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 513.36
+L 907.2 513.36
+L 907.2 -0
+L 0 -0
+z
+" style="fill: #f8fafc"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 44.586 261.1152
+L 279.504 261.1152
+Q 287.874 261.1152 287.874 252.7992
+L 287.874 144.1368
+Q 287.874 135.8208 279.504 135.8208
+L 44.586 135.8208
+Q 36.216 135.8208 36.216 144.1368
+L 36.216 252.7992
+Q 36.216 261.1152 44.586 261.1152
+z
+" clip-path="url(#p472c981f19)" style="fill: #ffffff; stroke: #1d4ed8; stroke-width: 1.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 334.746 261.1152
+L 569.664 261.1152
+Q 578.034 261.1152 578.034 252.7992
+L 578.034 144.1368
+Q 578.034 135.8208 569.664 135.8208
+L 334.746 135.8208
+Q 326.376 135.8208 326.376 144.1368
+L 326.376 252.7992
+Q 326.376 261.1152 334.746 261.1152
+z
+" clip-path="url(#p472c981f19)" style="fill: #ffffff; stroke: #1d4ed8; stroke-width: 1.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 624.906 261.1152
+L 859.824 261.1152
+Q 868.194 261.1152 868.194 252.7992
+L 868.194 144.1368
+Q 868.194 135.8208 859.824 135.8208
+L 624.906 135.8208
+Q 616.536 135.8208 616.536 144.1368
+L 616.536 252.7992
+Q 616.536 261.1152 624.906 261.1152
+z
+" clip-path="url(#p472c981f19)" style="fill: #ffffff; stroke: #1d4ed8; stroke-width: 1.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 44.586 427.4352
+L 279.504 427.4352
+Q 287.874 427.4352 287.874 419.1192
+L 287.874 310.4568
+Q 287.874 302.1408 279.504 302.1408
+L 44.586 302.1408
+Q 36.216 302.1408 36.216 310.4568
+L 36.216 419.1192
+Q 36.216 427.4352 44.586 427.4352
+z
+" clip-path="url(#p472c981f19)" style="fill: #ffffff; stroke: #d97706; stroke-width: 1.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 334.746 427.4352
+L 569.664 427.4352
+Q 578.034 427.4352 578.034 419.1192
+L 578.034 310.4568
+Q 578.034 302.1408 569.664 302.1408
+L 334.746 302.1408
+Q 326.376 302.1408 326.376 310.4568
+L 326.376 419.1192
+Q 326.376 427.4352 334.746 427.4352
+z
+" clip-path="url(#p472c981f19)" style="fill: #ffffff; stroke: #1d4ed8; stroke-width: 1.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 624.906 427.4352
+L 859.824 427.4352
+Q 868.194 427.4352 868.194 419.1192
+L 868.194 310.4568
+Q 868.194 302.1408 859.824 302.1408
+L 624.906 302.1408
+Q 616.536 302.1408 616.536 310.4568
+L 616.536 419.1192
+Q 616.536 427.4352 624.906 427.4352
+z
+" clip-path="url(#p472c981f19)" style="fill: #ffffff; stroke: #1d4ed8; stroke-width: 1.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 288.19782 201.24
+Q 305.726801 201.24 321.466929 201.24
+" clip-path="url(#p472c981f19)" style="fill: none; stroke: #475569; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 314.266929 197.64
+L 321.466929 201.24
+L 314.266929 204.84
+z
+" clip-path="url(#p472c981f19)" style="fill: #475569; stroke: #475569; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 578.35782 201.24
+Q 595.886801 201.24 611.626929 201.24
+" clip-path="url(#p472c981f19)" style="fill: none; stroke: #475569; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 604.426929 197.64
+L 611.626929 201.24
+L 604.426929 204.84
+z
+" clip-path="url(#p472c981f19)" style="fill: #475569; stroke: #475569; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 288.19782 367.56
+Q 305.726801 367.56 321.466929 367.56
+" clip-path="url(#p472c981f19)" style="fill: none; stroke: #475569; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 314.266929 363.96
+L 321.466929 367.56
+L 314.266929 371.16
+z
+" clip-path="url(#p472c981f19)" style="fill: #475569; stroke: #475569; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 578.35782 367.56
+Q 595.886801 367.56 611.626929 367.56
+" clip-path="url(#p472c981f19)" style="fill: none; stroke: #475569; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 604.426929 363.96
+L 611.626929 367.56
+L 604.426929 371.16
+z
+" clip-path="url(#p472c981f19)" style="fill: #475569; stroke: #475569; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 25px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #0f172a" x="40.68" y="43.236" transform="rotate(-0 40.68 43.236)">实验推进：先验证，再选择，最后全年终评</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 12px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #475569" x="40.68" y="73.728" transform="rotate(-0 40.68 73.728)">设计登记完成 ≠ 实验完成   /   预算待定 · 尚未启动训练</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #1d4ed8" x="50.724" y="163.5408" transform="rotate(-0 50.724 163.5408)">E0  数据与运行</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei'; fill: #475569" transform="translate(50.724 196.173125)">来源 / 新分组 / 因果测试</text>
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei'; fill: #475569" transform="translate(50.724 214.735281)">无更新小批前后向与吞吐</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #1d4ed8" x="340.884" y="163.5408" transform="rotate(-0 340.884 163.5408)">E1  骨干比较</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei'; fill: #475569" transform="translate(340.884 196.173125)">持久 / 气候 / 插值</text>
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei'; fill: #475569" transform="translate(340.884 214.735281)">点查询 / 局地图 / 潜空间</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #1d4ed8" x="631.044" y="163.5408" transform="rotate(-0 631.044 163.5408)">E2  机制归因</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei'; fill: #475569" transform="translate(631.044 196.173125)">值搬运 / 高度 / 传播</text>
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei'; fill: #475569" transform="translate(631.044 214.735281)">紧接E1，逐项配对</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #d97706" x="50.724" y="329.8608" transform="rotate(-0 50.724 329.8608)">E3  随机模型</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei'; fill: #475569" transform="translate(50.724 362.493125)">固定相同均值与边际尺度</text>
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei'; fill: #475569" transform="translate(50.724 381.055281)">对角 / 距离 / 天气相关</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #1d4ed8" x="340.884" y="329.8608" transform="rotate(-0 340.884 329.8608)">E4  泛化与时效</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei'; fill: #475569" transform="translate(340.884 362.493125)">10 / 20 / 40%嵌套布局</text>
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei'; fill: #475569" transform="translate(340.884 381.055281)">空洞压力 / 12–48h诊断</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #1d4ed8" x="631.044" y="329.8608" transform="rotate(-0 631.044 329.8608)">E5  最终评价</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei'; fill: #475569" transform="translate(631.044 362.493125)">冻结后重拟合至2019末</text>
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei'; fill: #475569" transform="translate(631.044 381.055281)">2020全年统一运行与报告</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 13px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #d97706" x="40.68" y="284.4" transform="rotate(-0 40.68 284.4)">E0测量 → 确定预算 → E1–E4在2019开发集筛选 → 冻结全部终评臂</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 12px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #475569" x="40.68" y="475.668" transform="rotate(-0 40.68 475.668)">每阶段保留负结果；配对收益、校准和计算成本共同决定晋级。E5后不依据2020成绩调参。</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p472c981f19">
+   <rect x="7.2" y="7.2" width="892.8" height="498.96"/>
+  </clipPath>
+ </defs>
+</svg>

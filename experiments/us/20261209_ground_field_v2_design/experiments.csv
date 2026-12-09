@@ -1,0 +1,12 @@
+id,experiment,dependencies,comparators,endpoint,status,selection_year,terminal_year
+E0,source_interface_checks,,source/QC/split/causality/numerics,engineering_pass,PLANNED,2019,2020
+E1,backbone,E0,persistence;climatology;IDW;kriging;point;local_graph;latent,h0_F6_macro_RMSE,PLANNED,2019,2020
+E2a,value_transport,E1,chosen_backbone,h0_F6_macro_RMSE,PLANNED,2019,2020
+E2b,height_transfer,E1,chosen_backbone,h0_F6_macro_RMSE,PLANNED,2019,2020
+E2c,pressure_propagation,E1,chosen_backbone,h0_F6_macro_RMSE,PLANNED,2019,2020
+E3a,fixed_mean_scale_correlation,E1,diagonal;distance;weather,F6_pair_difference_CRPS,PLANNED,2019,2020
+E3b,joint_training,E3a,frozen_mean_covariance,RMSE_CRPS_calibration,PLANNED,2019,2020
+E4a,density_holes,E1,nested_density;matched_count_deletion,RMSE_CRPS,PLANNED,2019,2020
+E4b,long_lead_diagnostic,E1,persistence;climatology,MSE_skill_CRPS_skill,PLANNED,2019,2020
+E4c,optional_distillation,E4a,same_student_without_teacher,RMSE_cost,PLANNED,2019,2020
+E5,full_year_terminal,E1;E2a;E2b;E2c;E3a;E3b;E4a;E4b,all_frozen_registered_arms,all_registered_endpoints,PLANNED,2019,2020

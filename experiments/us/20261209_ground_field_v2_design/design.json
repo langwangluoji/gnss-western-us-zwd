@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "track": "ground_field_v2",
+  "status": "DESIGN_ONLY",
+  "activated": false,
+  "training_started": false,
+  "split_materialized": false,
+  "candidate_count": 905,
+  "split": {
+    "ratio": [
+      0.7,
+      0.15,
+      0.15
+    ],
+    "seed": 20261209,
+    "block_km": 100,
+    "physical_group_indivisible": true
+  },
+  "time": {
+    "train": [
+      2016,
+      2017,
+      2018
+    ],
+    "development": [
+      2019
+    ],
+    "final_fit": [
+      2016,
+      2017,
+      2018,
+      2019
+    ],
+    "evaluation": [
+      2020
+    ],
+    "nominal_origins": 8784,
+    "evaluation_mode": "frozen_hourly_replay_once",
+    "historically_exposed": true
+  },
+  "layouts": {
+    "density": [
+      0.1,
+      0.2,
+      0.4
+    ],
+    "primary": 0.2,
+    "seeds": [
+      20261210,
+      20261211,
+      20261212
+    ],
+    "nested": true,
+    "fixed_all_year": true
+  },
+  "model": {
+    "history_hours": 168,
+    "tokens": 72,
+    "width": 128,
+    "layers": 2,
+    "heads": 4,
+    "ffn_width": 256,
+    "anchors": [
+      64,
+      16
+    ],
+    "rank": 32,
+    "main_leads": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "diagnostic_extra_leads": [
+      12,
+      18,
+      24,
+      36,
+      48
+    ],
+    "mean_shape": "B,Q,H",
+    "factor_shape": "B,Q*H,32",
+    "diagonal_std_shape": "B,Q*H",
+    "covariance": "F F^T + diag(d^2)"
+  },
+  "budget": {
+    "gpu_hours": null,
+    "updates": null,
+    "candidate_limit": null,
+    "minimum_effect": null,
+    "noninferiority_margin": null,
+    "optimizer": null,
+    "warmup": null,
+    "loss_weights": null
+  },
+  "final_seeds": [
+    17,
+    42
+  ],
+  "bootstrap": {
+    "replicates": 2000,
+    "block_days": 7,
+    "long_lead_sensitivity_days": 10
+  },
+  "next_action": "E0 source audit and no-update throughput measurement; approve budget before training"
+}

@@ -1,0 +1,253 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="907.2pt" height="513.36pt" viewBox="0 0 907.2 513.36" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-09T18:16:44.444593</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.6, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 513.36
+L 907.2 513.36
+L 907.2 -0
+L 0 -0
+z
+" style="fill: #f8fafc"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 44.586 238.9392
+L 229.284 238.9392
+Q 237.654 238.9392 237.654 230.6232
+L 237.654 116.4168
+Q 237.654 108.1008 229.284 108.1008
+L 44.586 108.1008
+Q 36.216 108.1008 36.216 116.4168
+L 36.216 230.6232
+Q 36.216 238.9392 44.586 238.9392
+z
+" clip-path="url(#paf8f6068cc)" style="fill: #ffffff; stroke: #1d4ed8; stroke-width: 1.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 253.836 238.9392
+L 438.534 238.9392
+Q 446.904 238.9392 446.904 230.6232
+L 446.904 116.4168
+Q 446.904 108.1008 438.534 108.1008
+L 253.836 108.1008
+Q 245.466 108.1008 245.466 116.4168
+L 245.466 230.6232
+Q 245.466 238.9392 253.836 238.9392
+z
+" clip-path="url(#paf8f6068cc)" style="fill: #ffffff; stroke: #1d4ed8; stroke-width: 1.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 463.086 238.9392
+L 647.784 238.9392
+Q 656.154 238.9392 656.154 230.6232
+L 656.154 116.4168
+Q 656.154 108.1008 647.784 108.1008
+L 463.086 108.1008
+Q 454.716 108.1008 454.716 116.4168
+L 454.716 230.6232
+Q 454.716 238.9392 463.086 238.9392
+z
+" clip-path="url(#paf8f6068cc)" style="fill: #ffffff; stroke: #1d4ed8; stroke-width: 1.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 672.336 238.9392
+L 857.034 238.9392
+Q 865.404 238.9392 865.404 230.6232
+L 865.404 116.4168
+Q 865.404 108.1008 857.034 108.1008
+L 672.336 108.1008
+Q 663.966 108.1008 663.966 116.4168
+L 663.966 230.6232
+Q 663.966 238.9392 672.336 238.9392
+z
+" clip-path="url(#paf8f6068cc)" style="fill: #ffffff; stroke: #1d4ed8; stroke-width: 1.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 226.822588 173.52
+Q 235.981792 173.52 243.352142 173.52
+" clip-path="url(#paf8f6068cc)" style="fill: none; stroke: #475569; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 236.152142 169.92
+L 243.352142 173.52
+L 236.152142 177.12
+z
+" clip-path="url(#paf8f6068cc)" style="fill: #475569; stroke: #475569; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 436.072588 173.52
+Q 445.231792 173.52 452.602142 173.52
+" clip-path="url(#paf8f6068cc)" style="fill: none; stroke: #475569; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 445.402142 169.92
+L 452.602142 173.52
+L 445.402142 177.12
+z
+" clip-path="url(#paf8f6068cc)" style="fill: #475569; stroke: #475569; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 645.322588 173.52
+Q 654.481792 173.52 661.852142 173.52
+" clip-path="url(#paf8f6068cc)" style="fill: none; stroke: #475569; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 654.652142 169.92
+L 661.852142 173.52
+L 654.652142 177.12
+z
+" clip-path="url(#paf8f6068cc)" style="fill: #475569; stroke: #475569; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 44.586 360.9072
+L 857.034 360.9072
+Q 865.404 360.9072 865.404 352.5912
+L 865.404 274.4208
+Q 865.404 266.1048 857.034 266.1048
+L 44.586 266.1048
+Q 36.216 266.1048 36.216 274.4208
+L 36.216 352.5912
+Q 36.216 360.9072 44.586 360.9072
+z
+" clip-path="url(#paf8f6068cc)" style="fill: #ffffff; stroke: #475569; stroke-width: 1.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 44.586 474.5592
+L 229.284 474.5592
+Q 237.654 474.5592 237.654 466.2432
+L 237.654 388.0728
+Q 237.654 379.7568 229.284 379.7568
+L 44.586 379.7568
+Q 36.216 379.7568 36.216 388.0728
+L 36.216 466.2432
+Q 36.216 474.5592 44.586 474.5592
+z
+" clip-path="url(#paf8f6068cc)" style="fill: #ffffff; stroke: #1d4ed8; stroke-width: 1.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 253.836 474.5592
+L 438.534 474.5592
+Q 446.904 474.5592 446.904 466.2432
+L 446.904 388.0728
+Q 446.904 379.7568 438.534 379.7568
+L 253.836 379.7568
+Q 245.466 379.7568 245.466 388.0728
+L 245.466 466.2432
+Q 245.466 474.5592 253.836 474.5592
+z
+" clip-path="url(#paf8f6068cc)" style="fill: #ffffff; stroke: #1d4ed8; stroke-width: 1.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 463.086 474.5592
+L 647.784 474.5592
+Q 656.154 474.5592 656.154 466.2432
+L 656.154 388.0728
+Q 656.154 379.7568 647.784 379.7568
+L 463.086 379.7568
+Q 454.716 379.7568 454.716 388.0728
+L 454.716 466.2432
+Q 454.716 474.5592 463.086 474.5592
+z
+" clip-path="url(#paf8f6068cc)" style="fill: #ffffff; stroke: #475569; stroke-width: 1.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 672.336 474.5592
+L 857.034 474.5592
+Q 865.404 474.5592 865.404 466.2432
+L 865.404 388.0728
+Q 865.404 379.7568 857.034 379.7568
+L 672.336 379.7568
+Q 663.966 379.7568 663.966 388.0728
+L 663.966 466.2432
+Q 663.966 474.5592 672.336 474.5592
+z
+" clip-path="url(#paf8f6068cc)" style="fill: #ffffff; stroke: #475569; stroke-width: 1.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 25px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #0f172a" x="40.68" y="43.236" transform="rotate(-0 40.68 43.236)">一个后续年份，完整滚动评价</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 12px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #475569" x="40.68" y="73.728" transform="rotate(-0 40.68 73.728)">2016–2018训练 → 2019开发 → 预2020重拟合 → 2020冻结后终评</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #1d4ed8" x="50.724" y="135.8208" transform="rotate(-0 50.724 135.8208)">2016–2018</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei'; fill: #475569" transform="translate(50.724 168.453125)">训练站拟合</text>
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei'; fill: #475569" transform="translate(50.724 187.015281)">来源 / QC / 标准化</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #1d4ed8" x="259.974" y="135.8208" transform="rotate(-0 259.974 135.8208)">2019</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei'; fill: #475569" transform="translate(259.974 168.453125)">开发站选择架构</text>
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei'; fill: #475569" transform="translate(259.974 187.015281)">确定消融与训练规则</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #1d4ed8" x="469.224" y="135.8208" transform="rotate(-0 469.224 135.8208)">2016–2019</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei'; fill: #475569" transform="translate(469.224 168.453125)">合并训练与开发站</text>
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei'; fill: #475569" transform="translate(469.224 187.015281)">按冻结规则最终拟合</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #1d4ed8" x="678.474" y="135.8208" transform="rotate(-0 678.474 135.8208)">2020全年</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei'; fill: #475569" transform="translate(678.474 168.453125)">8784个名义逐时起点</text>
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei'; fill: #475569" transform="translate(678.474 187.015281)">固定权重与统计量</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #475569" x="50.724" y="293.8248" transform="rotate(-0 50.724 293.8248)">每个起点 t：观测更新，参数固定</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #475569" x="50.724" y="326.457125" transform="rotate(-0 50.724 326.457125)">截至t已到达的条件观测 → 历史编码 → 查询h0…F6；测试标签单独评分，越过2020年底的目标键不计分</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #1d4ed8" x="50.724" y="407.4768" transform="rotate(-0 50.724 407.4768)">0–6小时</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #475569" x="50.724" y="440.109125" transform="rotate(-0 50.724 440.109125)">主任务：均值 + 联合误差</text>
+   </g>
+   <g id="text_15">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #1d4ed8" x="259.974" y="407.4768" transform="rotate(-0 259.974 407.4768)">12–48小时</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #475569" x="259.974" y="440.109125" transform="rotate(-0 259.974 440.109125)">独立诊断版本 / 技能衰减</text>
+   </g>
+   <g id="text_17">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #475569" x="469.224" y="407.4768" transform="rotate(-0 469.224 407.4768)">1–7天</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #475569" x="469.224" y="440.109125" transform="rotate(-0 469.224 440.109125)">外部NWP资料与三时钟预研</text>
+   </g>
+   <g id="text_19">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #475569" x="678.474" y="407.4768" transform="rotate(-0 678.474 407.4768)">月 / 季</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #475569" x="678.474" y="440.109125" transform="rotate(-0 678.474 440.109125)">平均异常 / 独立远期课题</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #475569" x="40.68" y="500.616" transform="rotate(-0 40.68 500.616)">2020有历史开发暴露；本轮采用冻结后全年评价，不称从未暴露盲测。</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="paf8f6068cc">
+   <rect x="7.2" y="7.2" width="892.8" height="498.96"/>
+  </clipPath>
+ </defs>
+</svg>

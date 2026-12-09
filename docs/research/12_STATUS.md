@@ -1,3 +1,5 @@
+> 新研究轨道：[Ground Field v2完整设计](../research_notes/2026-12-09-ground-field-v2-design.md)。重新划分站点，预2020开发与最终拟合，2020冻结后全年一次评价；当前仅设计交付，训练未启动。下文既有结果保持历史协议含义。
+
 # 最新进展与当前问题
 
 [返回项目首页](../../README.md) · [实验对照](05_EXPERIMENTS.md) · [全部登记目录](13_EXPERIMENT_CATALOG.md) · [新方案P0](10_EXECUTION_AND_P0.md)

@@ -1,0 +1,30 @@
+{
+  "status": "passed",
+  "scope": "design_artifacts_only",
+  "links_checked": 12,
+  "experiment_rows": 11,
+  "figures": {
+    "architecture": [
+      2016,
+      1140
+    ],
+    "experiments": [
+      2016,
+      1140
+    ],
+    "timeline": [
+      2016,
+      1140
+    ]
+  },
+  "training_started": false,
+  "new_split_materialized": false,
+  "source_sha256": {
+    "2026-12-09-ground-field-v2-design.md": "d435e3c19623c9339249b2ce00ecbcf264aa66afde410dac269162579655acd4",
+    "2026-12-09-ground-field-v2-review.md": "ccb2093e96b66aa18094635dc7c83b8e11fa75520966eb884c6ca6617a463ad6",
+    "2026-12-09-ground-field-v2.md": "959376b0074b553878ac475f035a4ec16bb548f25a1d0efbfdd8749ac676f75c",
+    "2026-12-09-physics-e2e-covariance-architecture-proposal.md": "159dae88f652a2c558400db5b9ad95e3f0d73ab98a6168f92d1ff762b6edccca",
+    "gemini_review.txt": "9af239f2aebd68d5c39e80741ba3620593889d6e9678d16e9683e86000ef8e2f",
+    "PROJECT_POSITIONING_AND_VALUE_FOR_GPT.md": "53bdddcc181deb7e018ba353c24efddabfefa2080fd02b822532132dcdce5d2b"
+  }
+}

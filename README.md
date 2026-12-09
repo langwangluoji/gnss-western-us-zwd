@@ -1,3 +1,5 @@
+> 新研究轨道：[Ground Field v2完整设计](docs/research_notes/2026-12-09-ground-field-v2-design.md)。重新划分站点，预2020开发与最终拟合，2020冻结后全年一次评价；当前仅设计交付，训练未启动。下文既有结果保持历史协议含义。
+
 <div align="center">
 
 # 稀疏GNSS天顶湿延迟场重建
