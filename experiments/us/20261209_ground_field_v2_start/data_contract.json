@@ -1,0 +1,50 @@
+{
+  "status": "PRE2020_DEVELOPMENT_READY",
+  "test_sources_opened": 0,
+  "terminal_2020_read": false,
+  "audit": {
+    "region_headers": 1694,
+    "eligible": 1473,
+    "recovered_outside_old905": 568,
+    "role_counts": {
+      "train": 1028,
+      "dev": 223,
+      "test": 222
+    },
+    "physical_site_tolerance_m": 100,
+    "height_tolerance_m": 50,
+    "split_seed": 20261209,
+    "header_inventory_sha256": "066b28d630dc9701cc37ae6717f48c78a4da106a15528dcee4763fb682508e0a",
+    "coast": {
+      "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_50m_coastline.geojson",
+      "sha256": "271f1c4c1908312bac6b29d158ea1356544beafc129f260005300913aa5ea283",
+      "license": "Natural Earth public domain",
+      "scale": "1:50m",
+      "distance": "minimum projected LCC segment distance, km; not geodesic",
+      "crs": "+proj=lcc +lat_0=37.5 +lon_0=-117.5 +lat_1=30 +lat_2=45 +datum=WGS84 +units=m",
+      "segments": 10520
+    },
+    "test_sources_opened": 0,
+    "source_type": "CAS_AIR retrospective GNSS ZTD + ERA5-assisted wet/dry separation; TEMP/PRESS not certified in-situ",
+    "primary_model_inputs": [
+      "TROWET_mm"
+    ],
+    "time_basis": "nominal source product hour; publication delay unknown; replay only"
+  },
+  "files": {
+    "candidate_audit.csv": "779c7d493204cdbc5482bd11e1805c290000f474d18b82ee7edb9aaf2e81c34c",
+    "dev.npy": "33c5bf7559daeb88f5a0ef37ba3cf6b5dae882d61bd676ca0c690e747665b463",
+    "geometry.npz": "5772639c1492ac35d8cbae0ae17f4421f4ce630b82195155a146498a949e1f9d",
+    "hours.npy": "dd7d76661e734848ed961e8256f5c126d576f591aa6945f7a1ae8f40326a6d29",
+    "layouts.json": "6479d5f507abe52f8b13122a4bb48a8e21e91a1a337731cddf4fc9ddd7be7b30",
+    "normalization.json": "5f1328d10940ad765c5080e461b649aed754c74aeff64096053383cb0b93291c",
+    "sources.json": "abaa6562ca325b04cd3b7f8b24d1825d39c26f2c3aeca1b34d98c40abe092db8",
+    "source_audit.json": "6314bfaf4bcbc5df85de223ec0d16e1b9928b471941e05fba8b3c7456628b7f7",
+    "split.csv": "806afd735864e5ad4a660dda40e4ea6680c0f4736dde21c8ca7cf8998d43dfd8",
+    "train.npy": "209da70c05e25887f1432f94c9fa6938d9a74b52b881f4e6cf354c30a1b49784"
+  },
+  "normalization": {
+    "mean": 78.33574676513672,
+    "std": 44.385684967041016
+  }
+}

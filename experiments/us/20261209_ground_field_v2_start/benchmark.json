@@ -1,0 +1,33 @@
+{
+  "latency_1000_queries_7_leads_seconds": 0.0758312001125887,
+  "samples32_seconds": 0.04912440001498908,
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "torch": "2.8.0+cu129",
+  "precision": "FP32; TF32 disabled",
+  "parameters": 840106,
+  "measurements": [
+    {
+      "density": 0.1,
+      "context_stations": 101,
+      "seconds_per_forward_backward": 0.024263900006189942,
+      "peak_allocated_bytes": 135725056,
+      "peak_reserved_bytes": 174063616
+    },
+    {
+      "density": 0.2,
+      "context_stations": 206,
+      "seconds_per_forward_backward": 0.030387200007680804,
+      "peak_allocated_bytes": 253863424,
+      "peak_reserved_bytes": 367001600
+    },
+    {
+      "density": 0.4,
+      "context_stations": 410,
+      "seconds_per_forward_backward": 0.04567554994719103,
+      "peak_allocated_bytes": 472070656,
+      "peak_reserved_bytes": 700448768
+    }
+  ],
+  "optimizer_updates": 0,
+  "data_contract_sha256": "67d6a16583cd90b37eb2f1668983bb9687117bc43d9dd21e16e6113e8d66a111"
+}

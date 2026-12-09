@@ -1,0 +1,29 @@
+{
+  "region_headers": 1694,
+  "eligible": 1473,
+  "recovered_outside_old905": 568,
+  "role_counts": {
+    "train": 1028,
+    "dev": 223,
+    "test": 222
+  },
+  "physical_site_tolerance_m": 100,
+  "height_tolerance_m": 50,
+  "split_seed": 20261209,
+  "header_inventory_sha256": "066b28d630dc9701cc37ae6717f48c78a4da106a15528dcee4763fb682508e0a",
+  "coast": {
+    "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_50m_coastline.geojson",
+    "sha256": "271f1c4c1908312bac6b29d158ea1356544beafc129f260005300913aa5ea283",
+    "license": "Natural Earth public domain",
+    "scale": "1:50m",
+    "distance": "minimum projected LCC segment distance, km; not geodesic",
+    "crs": "+proj=lcc +lat_0=37.5 +lon_0=-117.5 +lat_1=30 +lat_2=45 +datum=WGS84 +units=m",
+    "segments": 10520
+  },
+  "test_sources_opened": 0,
+  "source_type": "CAS_AIR retrospective GNSS ZTD + ERA5-assisted wet/dry separation; TEMP/PRESS not certified in-situ",
+  "primary_model_inputs": [
+    "TROWET_mm"
+  ],
+  "time_basis": "nominal source product hour; publication delay unknown; replay only"
+}

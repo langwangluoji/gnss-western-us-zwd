@@ -1,0 +1,94 @@
+{
+  "scope": "2019 development pilot, 48 uniformly spaced origins, fixed layout seed20261210 density20%; no terminal evaluation",
+  "model": {
+    "0": {
+      "station_macro_rmse_mm": 20.279727380052726,
+      "micro_rmse_mm": 21.07845115661621,
+      "mae_mm": 15.541549682617188,
+      "bias_mm": 9.67246150970459,
+      "p95_absolute_mm": 44.26692199707031,
+      "valid_keys": 8896,
+      "stations": 211
+    },
+    "6": {
+      "station_macro_rmse_mm": 21.495793003949135,
+      "micro_rmse_mm": 22.6129150390625,
+      "mae_mm": 16.668495178222656,
+      "bias_mm": 7.972743988037109,
+      "p95_absolute_mm": 46.35686492919922,
+      "valid_keys": 8912,
+      "stations": 211
+    }
+  },
+  "idw_origin_persistence": {
+    "0": {
+      "station_macro_rmse_mm": 19.47647953859363,
+      "micro_rmse_mm": 21.086650848388672,
+      "mae_mm": 16.1221866607666,
+      "bias_mm": -0.05912594124674797,
+      "p95_absolute_mm": 41.256065368652344,
+      "valid_keys": 8896,
+      "stations": 211
+    },
+    "6": {
+      "station_macro_rmse_mm": 22.927225044671466,
+      "micro_rmse_mm": 24.407554626464844,
+      "mae_mm": 18.5284481048584,
+      "bias_mm": -0.6760392785072327,
+      "p95_absolute_mm": 49.715213775634766,
+      "valid_keys": 8912,
+      "stations": 211
+    }
+  },
+  "marginal_crps_mm": 14.292524991515183,
+  "coverage90": 0.9995499694622135,
+  "interval90_width_mm": 157.042137708961,
+  "nll_per_observed_coordinate_mm": 3.7490676597964154,
+  "f6_pair_difference_crps_mm": 11.931622641312867,
+  "f6_pair_distance_strata": [
+    {
+      "distance_km": "0-50",
+      "registered_pairs": 128,
+      "scored_pairs": 108,
+      "zero_valid_pairs": 20,
+      "valid_pair_origins": 4077,
+      "crps_mm": 6.706968132545328
+    },
+    {
+      "distance_km": "50-150",
+      "registered_pairs": 128,
+      "scored_pairs": 111,
+      "zero_valid_pairs": 17,
+      "valid_pair_origins": 3892,
+      "crps_mm": 10.178480546509144
+    },
+    {
+      "distance_km": "150-300",
+      "registered_pairs": 128,
+      "scored_pairs": 114,
+      "zero_valid_pairs": 14,
+      "valid_pair_origins": 4544,
+      "crps_mm": 13.12057391530162
+    },
+    {
+      "distance_km": ">300",
+      "registered_pairs": 128,
+      "scored_pairs": 111,
+      "zero_valid_pairs": 17,
+      "valid_pair_origins": 4355,
+      "crps_mm": 17.72046797089537
+    }
+  ],
+  "hourly_increment_crps_mm": 3.8443176028127057,
+  "origins": 48,
+  "evaluation_complete": true,
+  "status": "COMPLETED",
+  "updates": 2000,
+  "training_seconds": 74.82900000002701,
+  "peak_allocated_bytes": 480381952,
+  "parameters_allocated": 840106,
+  "parameters_with_gradient": 443428,
+  "first50_mse": 0.860371095314622,
+  "last50_mse": 0.1958547731116414,
+  "checkpoint_sha256": "48a57dd9510ff513e411a87f3adcde77db8fba6a652661939aa39f7941fdc873"
+}

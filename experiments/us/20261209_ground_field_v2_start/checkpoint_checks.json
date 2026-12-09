@@ -1,0 +1,46 @@
+{
+  "point_17": {
+    "strict_state_load": true,
+    "actual_updates": 2000,
+    "mean_shape": [
+      1,
+      2,
+      7
+    ],
+    "finite_mm_prediction": true,
+    "positive_definite": true
+  },
+  "point_42": {
+    "strict_state_load": true,
+    "actual_updates": 2000,
+    "mean_shape": [
+      1,
+      2,
+      7
+    ],
+    "finite_mm_prediction": true,
+    "positive_definite": true
+  },
+  "latent_17": {
+    "strict_state_load": true,
+    "actual_updates": 2000,
+    "mean_shape": [
+      1,
+      2,
+      7
+    ],
+    "finite_mm_prediction": true,
+    "positive_definite": true
+  },
+  "latent_42": {
+    "strict_state_load": true,
+    "actual_updates": 2000,
+    "mean_shape": [
+      1,
+      2,
+      7
+    ],
+    "finite_mm_prediction": true,
+    "positive_definite": true
+  }
+}

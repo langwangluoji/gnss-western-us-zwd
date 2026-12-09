@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "pytest_command": "python -m pytest -q",
+  "tests_passed": 625,
+  "suite_seconds": 221.28,
+  "new_focused_tests": 14,
+  "split_physical_and_spatial_disjoint": true,
+  "layouts_nested": true,
+  "checkpoints_reload": 4,
+  "training_code_hashes_unchanged": true,
+  "actual_optimizer_updates": 8000,
+  "terminal_2020_evaluation": false,
+  "relative_links_checked": 7
+}

@@ -1,0 +1,61 @@
+{
+  "training_completed": true,
+  "total_actual_optimizer_updates": 8000,
+  "terminal_2020_evaluation": false,
+  "new_test_sources_opened": 0,
+  "local_checkpoint_root": "artifacts/ground_field_v2/pilot_v1",
+  "source_code_sha256": {
+    "src\\gnss_field\\ground_field\\data.py": "0ed20721d0698238b0aedf74e8638c030fc2055a3ca0ee84df510d2f97ef1105",
+    "src\\gnss_field\\ground_field\\model.py": "14f85590a3e243407cba111dca5fe6dc87628da81152eb6a7419c16cb3a909ba",
+    "src\\gnss_field\\ground_field\\training.py": "3bab8bb4eaacb8f02b61d50e41dee546e95fc17ab1c8057b30047b133796674d",
+    "research\\ground_field_v2\\export.py": "e46dc551dcc3bc9c3f78020c5e0ce8097d8bb92fb5a45110f43b787391dad6ea",
+    "research\\ground_field_v2\\prepare.py": "23c03a8e924ef3e6a39542c85fd065c0cc526edee7a1752a4de2f09943d86a98",
+    "research\\ground_field_v2\\run.py": "db7adf74ee33eb255409bb58f14f50c442cc0da17743b56213b574b72d216a73"
+  },
+  "summary": [
+    {
+      "run": "point_17",
+      "h0_macro_rmse_mm": 20.279727380052726,
+      "f6_macro_rmse_mm": 21.495793003949135,
+      "f6_pair_crps_mm": 11.931622641312867,
+      "coverage90": 0.9995499694622135,
+      "interval90_width_mm": 157.042137708961,
+      "training_seconds": 74.82900000002701,
+      "parameters_active": 443428,
+      "updates": 2000
+    },
+    {
+      "run": "point_42",
+      "h0_macro_rmse_mm": 18.810520843546414,
+      "f6_macro_rmse_mm": 20.181025366186052,
+      "f6_pair_crps_mm": 11.895266989192734,
+      "coverage90": 0.998248095406474,
+      "interval90_width_mm": 155.53070218781733,
+      "training_seconds": 72.375,
+      "parameters_active": 443428,
+      "updates": 2000
+    },
+    {
+      "run": "latent_17",
+      "h0_macro_rmse_mm": 20.8469082504639,
+      "f6_macro_rmse_mm": 22.491057271350375,
+      "f6_pair_crps_mm": 12.187549361471287,
+      "coverage90": 0.9958693625638882,
+      "interval90_width_mm": 142.01578792138056,
+      "training_seconds": 85.75,
+      "parameters_active": 840106,
+      "updates": 2000
+    },
+    {
+      "run": "latent_42",
+      "h0_macro_rmse_mm": 19.547412565931705,
+      "f6_macro_rmse_mm": 19.84632161254591,
+      "f6_pair_crps_mm": 11.28187750674741,
+      "coverage90": 0.9906618663409302,
+      "interval90_width_mm": 115.78232844455512,
+      "training_seconds": 85.95400000002701,
+      "parameters_active": 840106,
+      "updates": 2000
+    }
+  ]
+}

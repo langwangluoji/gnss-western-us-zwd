@@ -1,0 +1,118 @@
+{
+  "operator": "latent",
+  "seed": 17,
+  "activation": {
+    "authorized": true,
+    "authorization": "User explicitly requested code, model construction and training in this chat",
+    "scope": "local paired development pilot; not final annual evaluation",
+    "gpu_hours": 1.0,
+    "updates": 2000,
+    "candidate_limit": 4,
+    "operators": [
+      "point",
+      "latent"
+    ],
+    "seeds": [
+      17,
+      42
+    ],
+    "minimum_effect": 0.1,
+    "noninferiority_margin": 0.2,
+    "effect_units": "mm station macro RMSE; pilot alone cannot establish significance",
+    "optimizer": {
+      "name": "AdamW",
+      "lr": 0.0003,
+      "weight_decay": 0.01
+    },
+    "warmup": 300,
+    "loss_weights": {
+      "mse": 1.0,
+      "nll": 0.1
+    },
+    "gradient_clip_norm": 1.0,
+    "precision": "FP32; TF32 disabled",
+    "history_hours": 168,
+    "queries_per_update": 32,
+    "batch_size": 1,
+    "density_probabilities": {
+      "0.1": 0.3333333333,
+      "0.2": 0.3333333333,
+      "0.4": 0.3333333334
+    },
+    "training_years": [
+      2016,
+      2017,
+      2018
+    ],
+    "evaluation_year": 2019,
+    "development_origins": 48,
+    "development_origin_policy": "uniform throughout 2019, common to all four runs",
+    "evaluation_layout": "20261210_0.2",
+    "terminal_2020_enabled": false,
+    "paid_compute_enabled": false
+  },
+  "normalization": {
+    "mean": [
+      78.33574676513672
+    ],
+    "std": [
+      44.385684967041016
+    ]
+  },
+  "data_contract_sha256": "67d6a16583cd90b37eb2f1668983bb9687117bc43d9dd21e16e6113e8d66a111",
+  "evaluation_origins": [
+    429528,
+    429714,
+    429900,
+    430086,
+    430272,
+    430459,
+    430645,
+    430831,
+    431017,
+    431204,
+    431390,
+    431576,
+    431762,
+    431949,
+    432135,
+    432321,
+    432507,
+    432693,
+    432880,
+    433066,
+    433252,
+    433438,
+    433625,
+    433811,
+    433997,
+    434183,
+    434370,
+    434556,
+    434742,
+    434928,
+    435115,
+    435301,
+    435487,
+    435673,
+    435859,
+    436046,
+    436232,
+    436418,
+    436604,
+    436791,
+    436977,
+    437163,
+    437349,
+    437536,
+    437722,
+    437908,
+    438094,
+    438281
+  ],
+  "code_sha256": {
+    "data.py": "0ed20721d0698238b0aedf74e8638c030fc2055a3ca0ee84df510d2f97ef1105",
+    "model.py": "14f85590a3e243407cba111dca5fe6dc87628da81152eb6a7419c16cb3a909ba",
+    "training.py": "3bab8bb4eaacb8f02b61d50e41dee546e95fc17ab1c8057b30047b133796674d"
+  }
+}
