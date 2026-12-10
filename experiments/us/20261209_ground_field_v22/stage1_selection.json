@@ -1,0 +1,88 @@
+{
+  "stage": "stage1",
+  "comparisons": [
+    {
+      "arm": "clock",
+      "reference": "latent",
+      "composite_delta_mm": -0.5725298175326308,
+      "reference_composite_delta_mm": -0.5725298175326308,
+      "h0_delta_mm": -0.4934817107468854,
+      "F6_delta_mm": -0.6515779243183761,
+      "h0_delta_vs_latent_mm": -0.4934817107468854,
+      "seed_primary_deltas": [
+        0.18809326582988284,
+        -1.3331529008951444
+      ],
+      "F6_delta_vs_latent_mm": -0.6515779243183761,
+      "F6_vs_latent_adjusted_interval": {
+        "low": -0.845324417812498,
+        "high": -0.44727077701064144
+      },
+      "primary_ci95": {
+        "low": -0.6862384226136554,
+        "high": -0.4605336079138137
+      },
+      "stage_adjusted_interval": {
+        "low": -0.716662150676089,
+        "high": -0.43575351989678973
+      },
+      "accepted": false
+    },
+    {
+      "arm": "direction",
+      "reference": "latent",
+      "composite_delta_mm": -0.10747066617290102,
+      "reference_composite_delta_mm": -0.10747066617290102,
+      "h0_delta_mm": 0.06561617186199076,
+      "F6_delta_mm": -0.2805575042077928,
+      "h0_delta_vs_latent_mm": 0.06561617186199076,
+      "seed_primary_deltas": [
+        -0.040580133252752226,
+        -0.1743611990930498
+      ],
+      "F6_delta_vs_latent_mm": -0.2805575042077928,
+      "F6_vs_latent_adjusted_interval": {
+        "low": -0.5206030981527884,
+        "high": -0.029016510641648337
+      },
+      "primary_ci95": {
+        "low": -0.2666626966884925,
+        "high": 0.03465148413761029
+      },
+      "stage_adjusted_interval": {
+        "low": -0.30528641300891396,
+        "high": 0.0576665068183337
+      },
+      "accepted": false
+    },
+    {
+      "arm": "hole",
+      "reference": "latent",
+      "composite_delta_mm": -0.645470032084082,
+      "reference_composite_delta_mm": -0.645470032084082,
+      "h0_delta_mm": -0.5473151723879175,
+      "F6_delta_mm": -0.7436248917802466,
+      "h0_delta_vs_latent_mm": -0.5473151723879175,
+      "seed_primary_deltas": [
+        0.018222924847928645,
+        -1.3091629890160927
+      ],
+      "F6_delta_vs_latent_mm": -0.7436248917802466,
+      "F6_vs_latent_adjusted_interval": {
+        "low": -0.9479004815654137,
+        "high": -0.55192306931757
+      },
+      "primary_ci95": {
+        "low": -0.7625242557927877,
+        "high": -0.5340524699117561
+      },
+      "stage_adjusted_interval": {
+        "low": -0.7905607229774483,
+        "high": -0.5094024769887247
+      },
+      "accepted": false
+    }
+  ],
+  "accepted": [],
+  "population": "2019 development; no independent confirmation"
+}
