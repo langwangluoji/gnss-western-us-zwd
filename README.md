@@ -5,22 +5,26 @@
 **稀疏 GNSS 天顶湿延迟（ZWD）连续时空场重建、短临预报与解耦联合概率建模**
 
 [![v2.1 Status](https://img.shields.io/badge/Ground_Field_v2.1-Complete-16a34a?style=flat-square)](experiments/us/20261209_ground_field_v2_refinement/README.md)
-[![v2.2 Status](https://img.shields.io/badge/Ground_Field_v2.2-Running-7c3aed?style=flat-square)](experiments/us/20261209_ground_field_v22/README.md)
+[![v2.2 Status](https://img.shields.io/badge/Ground_Field_v2.2-Complete-16a34a?style=flat-square)](experiments/us/20261209_ground_field_v22/REPORT.md)
 [![Tests](https://img.shields.io/badge/pytest-656_passed-2563eb?style=flat-square)](experiments/us/20261209_ground_field_v22/README.md)
 [![2020 Terminal](https://img.shields.io/badge/2020_Terminal_Eval-Locked-dc2626?style=flat-square)](docs/research_notes/2026-12-09-ground-field-v2-design.md)
 [![Region](https://img.shields.io/badge/Region-Western_US_%2B_Europe-0891b2?style=flat-square)](docs/research/02_DATA_AND_TASKS.md)
 
-[v2.1 完整成果](experiments/us/20261209_ground_field_v2_refinement/README.md) · [v2.2 运行中队列](experiments/us/20261209_ground_field_v22/README.md) · [研究导读](docs/research/11_RESEARCH_GUIDE.md) · [模型原理](docs/research/03_MODELS.md) · [指标详解](docs/research/04_EVALUATION.md) · [历史基准对照](docs/research/05_EXPERIMENTS.md) · [全部实验目录](docs/research/13_EXPERIMENT_CATALOG.md)
+[v2.2 完成报告](experiments/us/20261209_ground_field_v22/REPORT.md) · [v2.1 基准成果](experiments/us/20261209_ground_field_v2_refinement/README.md) · [研究导读](docs/research/11_RESEARCH_GUIDE.md) · [模型原理](docs/research/03_MODELS.md) · [指标详解](docs/research/04_EVALUATION.md) · [历史基准对照](docs/research/05_EXPERIMENTS.md) · [全部实验目录](docs/research/13_EXPERIMENT_CATALOG.md)
 
 </div>
 
 ---
 
 > [!IMPORTANT]
-> **最新状态（2026-12-09）**：
-> - ✅ **[Ground Field v2.1](experiments/us/20261209_ground_field_v2_refinement/README.md) 已完成发布**（1,473 站新空间块划分、纯 ZWD 输入、2019 开发集 180 起点 × 9 布局）：直接点查询当前场 **`h0 = 10.757 mm`**（40% 密度 **`9.81 mm`**），双尺度潜空间 6 小时预报 **`F6 = 14.662 mm`**，相对高度归算 IDW 均降低约 **19%**；解耦联合协方差模型在严格同均值、同边际方差下将 F6 站对差值 CRPS 降低 **`0.570 mm`**，90% 覆盖率校准至 **`91.84%`**。
-> - 🔄 **[Ground Field v2.2](experiments/us/20261209_ground_field_v22/README.md) 精简双种子队列运行中**（全仓 656 项测试通过）：正在系统消融目标时刻时钟、方向性边特征、100 km 空间挖洞、6 帧历史潜场、残差 GRU 递推与增量差分损失。
-> - 🔒 **科学隔离**：2020 全年逐时滚动终评与 222 个独立测试站继续保持零读取，待 2019 开发选型冻结后唯一一次执行。
+> **最新状态（2026-12-10）**：
+> - ✅ **[Ground Field v2.2](experiments/us/20261209_ground_field_v22/REPORT.md) 8 臂机制消融与 Rank-64 概率校准已全部完成归档**（全仓 656 项 `pytest` 通过）。
+> - 🏆 **当前最优模型（2019 开发集，1,473 站新轨道，纯 ZWD，20% 主密度）**：
+>   - **单模型综合 & F6 预报最佳（双种子）**：`latent + hole`（100 km 空间挖洞）—— **`h0 = 10.924 mm` / `F6 = 14.492 mm`**（40% 稠密 `F6 = 13.958 mm`，10% 极稀疏 `11.667 / 15.252 mm`，全密度综合第一且双种子最稳）；
+>   - **单模型当前场 `h0` 最佳（双种子）**：`point_local`（v2.1）—— **`h0 = 10.757 mm`**（40% 稠密 **`9.81 mm`**）；
+>   - **跨算子零训练融合参考（`seed17`，校准站选权）**：`0.3 point + 0.7 latent` —— **`h0 = 10.497 mm` / `F6 = 14.419 mm`**（40% 稠密 **`9.823 / 13.863 mm`**）；
+>   - **联合概率建模最佳**：`CalibratedField (Rank-64)` —— 同均值、同边际方差下，F6 站对差值 CRPS 相对对角高斯改善 **`−0.600 mm`**（时间块与 100 km 空间组重采样双重显著），小时增量 CRPS 改善 **`~−1.61 mm`**。
+> - 🔒 **科学隔离**：2020 全年逐时滚动终评与 222 个独立测试站继续保持零读取，待 2019 开发设计最终冻结后唯一一次执行。
 
 ---
 
@@ -72,15 +76,32 @@ F_i = \frac{s_i B_i}{\sqrt{1 + \|B_i\|^2}}, \qquad d_i = \frac{s_i}{\sqrt{1 + \|
 
 ---
 
-## 3. 研究演进与正在运行的 Ground Field v2.2
+## 3. Ground Field v2.2 机制消融与 Rank-64 概率突破（已完成）
 
 ![项目演进路线与数据隔离协议](docs/figures/readme_20261209/research_roadmap.svg)
 
-当前正在运行的 **[Ground Field v2.2 精简队列](experiments/us/20261209_ground_field_v22/README.md)**（提交 `2331843`，全仓 656 项 `pytest` 通过）针对 v2.1 发现的瓶颈做单变量配对验证：
-- **工程基准修复**：解耦 `best.pt` 保存与早停阈值；仅由 908 拟合站固定锚点地理域；
-- **第一阶段（空间/时钟/采样）**：查询端目标时刻日/年时钟、有符号方向性边特征（`Δx, Δy, Δh` 末层零初始化）、已通过距离诊断触发的 **100 km 空间挖洞**（训练近邻 P50/P90 为 `27.1/81.4 km` vs 开发集 `52.5/107.7 km`），外加在 120 内部校准站拟合的零训练点/潜凸组合；
-- **第二阶段（时序预报专项）**：**6 帧历史潜场**（`t−12..t`）、**共享残差 GRU 逐时递推**、**增量输出 + 差分损失（权重 0.2）**；
-- **概率升级**：冻结最优均值后对比对角、Rank-32 与 Rank-64，并补齐 64 样本 **Energy Score** 与 100 km 空间组重采样敏感性。
+**[Ground Field v2.2 完整报告](experiments/us/20261209_ground_field_v22/REPORT.md)** 在修复早停保存解耦与固定 908 拟合站锚点域的基础上，完成了 8 组双种子机制消融、零训练融合与 Rank-32/64 概率比较（2019 开发集，180 起点 × 9 布局）：
+
+### 3.1 v2.2 机制消融结果（双种子均值，站宏 RMSE / mm）
+
+| 模型 / 机制 | 10% 极稀疏 (`h0 / F6`) | **20% 主比较 (`h0 / F6`)** | 40% 稠密 (`h0 / F6`) | 结论 |
+|---|---:|---:|---:|---|
+| 🏆 **`hole`（100 km 空间挖洞）** | **`11.667 / 15.252`** | **`10.924 / 14.492`** | `10.407` / **`13.958`** | **全场双种子综合第一**；双种子稳跑满 16k 步，全密度超越 v2.1 潜空间 |
+| `clock`（目标时刻日/年时钟） | `11.722 / 15.323` | `10.978 / 14.584` | `10.477 / 14.041` | 双种子稳定，次佳 |
+| `history`（6 帧历史潜场） | `11.801 / 15.376` | `11.024 / 14.654` | `10.505 / 14.154` | 双种子稳定，未超单帧潜空间 |
+| `rollout`（6 帧 + 残差 GRU） | `11.791 / 15.438` | `11.044 / 14.688` | `10.473 / 14.092` | 与 `history` 持平，未见额外递推增益 |
+| `point` / `latent` / `direction` | `12.23–12.39 / 15.66–16.44` | `11.24–11.54 / 14.95–15.65` | `10.31–11.07 / 14.44–15.10` | `seed17` 强（`direction_17` 达 `10.77/14.45`），均值受 `seed42` 6–7k 步早停拖高 |
+| `increment`（增量 + 差分损失） | `12.737 / 16.222` | `11.927 / 15.508` | `11.456 / 15.054` | 明确负收益，淘汰 |
+| 🌟 **`fusion_17`（0.3 点 + 0.7 潜）** | **`11.369 / 15.176`** | **`10.497 / 14.419`** | **`9.823 / 13.863`** | 零训练融合（120 校准站选权），单种子 `40% F6` 跌破 14 mm |
+
+### 3.2 v2.2 独立概率比较（冻结相同均值与边际方差，2,000 次 Bootstrap）
+
+| 相关模式（相对对角高斯） | F6 站对差值 CRPS 改善 | 7 日历日时间 95% CI | 100 km 空间组 95% CI | 小时增量 CRPS 95% CI | Energy Score 95% CI |
+|---|---:|---|---|---|---|
+| `Rank-32` | `−0.579 mm` | `[−0.637, −0.522]` | `[−0.768, −0.284]` | `[−1.536, −1.349]` | `[−0.012, +0.023]` |
+| 🏆 **`Rank-64`** | **`−0.600 mm`** | **`[−0.664, −0.537]`** | **`[−0.809, −0.269]`** | **`[−1.718, −1.497]`** | `[−0.022, +0.010]` |
+
+> 完整原始证据：[v2.2 报告](experiments/us/20261209_ground_field_v22/REPORT.md) · [阶段筛选](experiments/us/20261209_ground_field_v22/stage1_selection.json) · [概率比较](experiments/us/20261209_ground_field_v22/probability_comparison.json) · [融合对照](experiments/us/20261209_ground_field_v22/fusion.json)。（注：自动筛选因双种子严格同向阈值将概率校准锚定在 `latent`；下一阶段终选前应推迟早停起算步数以消除 `seed42` 早期误停。）
 
 ---
 

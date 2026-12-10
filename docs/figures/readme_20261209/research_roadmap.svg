@@ -61,18 +61,18 @@
 
   <!-- Card 3: Ground Field v2.2 -->
   <g filter="url(#s3)">
-    <rect x="622" y="82" width="268" height="226" rx="14" fill="#faf5ff" stroke="#7c3aed" stroke-width="1.8" stroke-dasharray="6 3"/>
+    <rect x="622" y="82" width="268" height="226" rx="14" fill="#ffffff" stroke="#7c3aed" stroke-width="2"/>
   </g>
   <rect x="638" y="96" width="100" height="22" rx="11" fill="#ede9fe"/>
-  <text x="688" y="111" text-anchor="middle" class="font tag" fill="#6d28d9">运行中 · 自动同步</text>
+  <text x="688" y="111" text-anchor="middle" class="font tag" fill="#6d28d9">已完成 · 已发布</text>
   <text x="638" y="140" class="font ctitle" fill="#4c1d95">③ Ground Field v2.2</text>
-  <text x="638" y="162" class="font body">• 工程修复：早停解耦 + 固定锚点域</text>
-  <text x="638" y="180" class="font body">• 机制：时钟 / 方向边 / 100 km 挖洞</text>
-  <text x="638" y="198" class="font body">• 时序：6 帧潜场 / GRU / 增量差分</text>
-  <rect x="638" y="216" width="236" height="76" rx="9" fill="#ffffff" stroke="#ddd6fe"/>
-  <text x="648" y="236" class="font kpi" fill="#5b21b6">零训练凸组合（120 校准站拟合）</text>
-  <text x="648" y="256" class="font body">补齐 Rank-64 · Energy Score</text>
-  <text x="648" y="276" class="font body">656 项测试通过 · 2019 开发选型</text>
+  <text x="638" y="162" class="font body">• 8 臂机制消融（时钟/方向/挖洞/时序）</text>
+  <text x="638" y="180" class="font body">• 100 km 挖洞双种子全场综合第一</text>
+  <text x="638" y="198" class="font body">• Rank-64 时空双重显著 + Energy Score</text>
+  <rect x="638" y="216" width="236" height="76" rx="9" fill="#faf5ff" stroke="#ddd6fe"/>
+  <text x="648" y="236" class="font kpi" fill="#5b21b6">hole：h0=10.92 · F6=14.49 mm</text>
+  <text x="648" y="256" class="font kpi" fill="#b45309">Rank-64：站对 −0.60 · 增量 −1.61</text>
+  <text x="648" y="276" class="font body">融合参考：10.50 / 14.42 (40% 13.86)</text>
 
   <line x1="890" y1="195" x2="918" y2="195" stroke="#64748b" stroke-width="2" marker-end="url(#arr)"/>
 

@@ -62,8 +62,8 @@
     <text x="36" y="26" class="font badge-text" fill="#1e3a8a">实线：v2.1 已验证</text>
     <rect x="146" y="14" width="16" height="16" rx="4" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
     <text x="168" y="26" class="font badge-text" fill="#92400e">橙色：解耦协方差 Σ</text>
-    <rect x="292" y="14" width="16" height="16" rx="4" fill="#f8fafc" stroke="#7c3aed" stroke-width="1.6" stroke-dasharray="4 3"/>
-    <text x="314" y="26" class="font badge-text" fill="#5b21b6">虚线：v2.2 运行中</text>
+    <rect x="292" y="14" width="16" height="16" rx="4" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+    <text x="314" y="26" class="font badge-text" fill="#5b21b6">紫色：v2.2 已验机制</text>
   </g>
 
   <!-- ==================== STAGE 1: CAUSAL INPUT & TEMPORAL ENCODER ==================== -->
@@ -109,11 +109,11 @@
   <text x="54" y="415" class="font card-sub">+ 8 维几何（坐标/高程/距海岸）</text>
   <text x="54" y="433" class="font mono">输出：站点时序状态 h_s(t) ∈ R^128</text>
 
-  <!-- v2.2 dashed box inside Stage 1 -->
-  <rect x="44" y="460" width="204" height="58" rx="9" fill="#faf5ff" stroke="#7c3aed" stroke-width="1.4" stroke-dasharray="5 3"/>
-  <text x="54" y="479" class="font badge-text" fill="#6d28d9">[v2.2 运行中] 100 km 空间挖洞</text>
-  <text x="54" y="496" class="font" font-size="11" fill="#4c1d95">训练 P50/P90 显著近于开发集，</text>
-  <text x="54" y="510" class="font" font-size="11" fill="#4c1d95">按 30% 概率挖洞对齐稀疏外推</text>
+  <!-- v2.2 completed hole-sampling box inside Stage 1 -->
+  <rect x="44" y="460" width="204" height="58" rx="9" fill="#faf5ff" stroke="#7c3aed" stroke-width="1.5"/>
+  <text x="54" y="479" class="font badge-text" fill="#6d28d9">★ [v2.2 最佳单模型] 100 km 挖洞</text>
+  <text x="54" y="496" class="font" font-size="11" fill="#4c1d95">按 30% 概率挖洞对齐稀疏外推，</text>
+  <text x="54" y="510" class="font" font-size="11" fill="#4c1d95">双种子稳达 10.92 / 14.49 mm</text>
 
   <!-- ==================== STAGE 2: DUAL SPATIAL OPERATORS ==================== -->
   <g filter="url(#shadow)">
@@ -156,12 +156,12 @@
   <text x="410" y="384" class="font card-sub">④ 10% 极稀疏下连 h0 也反超点查询</text>
   <text x="324" y="414" class="font metric" fill="#1d4ed8">20% 密度 F6 = 14.662 mm（胜点查询 0.496 mm）</text>
 
-  <!-- v2.2 Temporal & Directional upgrades -->
-  <rect x="310" y="440" width="314" height="78" rx="10" fill="#faf5ff" stroke="#7c3aed" stroke-width="1.5" stroke-dasharray="5 3"/>
-  <text x="324" y="460" class="font badge-text" fill="#6d28d9">[v2.2 运行中] 方向边特征 + 时序潜场推进</text>
-  <text x="324" y="479" class="font" font-size="11.5" fill="#4c1d95">• 方向性边 MLP（Δx, Δy, Δh 有符号，末层零初始化）</text>
-  <text x="324" y="496" class="font" font-size="11.5" fill="#4c1d95">• 6 帧历史潜场 (t−12..t) + 残差 GRU 逐时推进 A_t → A_{t+6}</text>
-  <text x="324" y="512" class="font" font-size="11.5" fill="#4c1d95">• 增量输出 + 差分损失（权重 0.2）· 零训练点/潜凸组合</text>
+  <!-- v2.2 completed mechanism summary -->
+  <rect x="310" y="440" width="314" height="78" rx="10" fill="#faf5ff" stroke="#7c3aed" stroke-width="1.5"/>
+  <text x="324" y="460" class="font badge-text" fill="#6d28d9">[v2.2 已完成] 机制消融与零训练融合结论</text>
+  <text x="324" y="479" class="font" font-size="11.5" fill="#4c1d95">• 100 km 挖洞：双种子综合第一（40% F6 13.96 mm）</text>
+  <text x="324" y="496" class="font" font-size="11.5" fill="#4c1d95">• 零训练融合(0.3 点 + 0.7 潜)：seed17 达 10.50 / 14.42 mm</text>
+  <text x="324" y="512" class="font" font-size="11.5" fill="#4c1d95">• 6 帧潜场/GRU 未超单帧潜空间，增量差分损失已淘汰</text>
 
   <!-- Arrows Stage 1 -> Stage 2 -->
   <path d="M 264 380 C 280 380, 278 200, 306 200" fill="none" stroke="#0891b2" stroke-width="2.2" marker-end="url(#arrowTeal)"/>
@@ -237,9 +237,9 @@
   <!-- Probability Outcome Box -->
   <rect x="940" y="426" width="216" height="92" rx="10" fill="#fff7ed" stroke="#ea580c" stroke-width="1.6"/>
   <text x="952" y="447" class="font card-title" font-size="13.5" fill="#9a3412">联合高斯分布 N(μ, Σ)</text>
-  <text x="952" y="468" class="font card-sub">相对同均值/同边际对角模型：</text>
-  <text x="952" y="489" class="font metric" fill="#c2410c">F6 站对差 CRPS：−0.570 mm</text>
-  <text x="952" y="508" class="font" font-size="11" fill="#7c2d12">95% CI [−0.631, −0.512] · 高度显著</text>
+  <text x="952" y="468" class="font card-sub">v2.2 Rank-64 相对同边际对角：</text>
+  <text x="952" y="489" class="font metric" fill="#c2410c">站对 CRPS −0.600 · 增量 −1.61 mm</text>
+  <text x="952" y="508" class="font" font-size="11" fill="#7c2d12">时间块 + 100 km 空间组双重显著</text>
 
   <!-- Arrow Stage 3 -> Stage 4 -->
   <path d="M 878 330 C 904 330, 904 225, 936 225" fill="none" stroke="#d97706" stroke-width="2.2" marker-end="url(#arrowAmber)"/>
