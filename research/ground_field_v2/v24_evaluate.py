@@ -7,6 +7,7 @@ import pandas as pd
 import torch
 from torch.nn.attention import sdpa_kernel,SDPBackend
 from gnss_field.ground_field.model import ForecastRequest
+from gnss_field.ground_field.v24 import HybridField
 from gnss_field.ground_field.data import sha
 from gnss_field.ground_field.refinement import climatology_features
 from research.ground_field_v2.v24_run import ROOT,OUT,EVIDENCE
@@ -100,7 +101,7 @@ def diagnostics(ds,cfg,winner):
                         dz=np.where(d==near[:,None],dz,np.inf).min(1)
                     else:near=np.full(len(q),np.inf);dz=np.full(len(q),np.inf)
                     yy.append((y[0]*std+float(ds.mean[0])).cpu().numpy());dd.append(near);zz.append(dz)
-                    if winner=='hybrid':
+                    if isinstance(net,HybridField):
                         net(obs,req);gg.append(net.last_gate[0].reshape(len(q),7,-1).mean(-1).cpu().numpy())
                 targets.append(yy);distances.append(dd);heightdiff.append(zz)
                 if gg:gates.append(gg)
@@ -155,7 +156,7 @@ def diagnostics(ds,cfg,winner):
                 sensitivity.append(grads.detach().cpu().numpy())
             with torch.no_grad():
                 initial=net(obs,req).mean[...,:1]
-                if winner=='hybrid':
+                if isinstance(net,HybridField):
                     for mode in ood:
                         net.intervention=mode;ood[mode].append(((net(obs,req).mean-y)*std)[0].cpu().numpy())
                     net.intervention=None
@@ -183,7 +184,7 @@ def diagnostics(ds,cfg,winner):
         report['long_horizon_scope']='12 fixed origins,one20%layout,outside trained leads; descriptive skill only; persistence uses model h0, never target station observations'
         report['long_horizon_actual_origins']=len(long_e)
         report['long_horizon_excluded_origins']=len(panel)-len(long_e)
-        if winner=='hybrid':
+        if isinstance(net,HybridField):
             panel_mask=mask[keys.index(key),panel]
             report['ood_sensitivity']={mode:{str(h):mean_stats(np.asarray(v)[None,...,h],panel_mask[None,...,h]) for h in (0,6)} for mode,v in ood.items()}
         write(report_path,report)

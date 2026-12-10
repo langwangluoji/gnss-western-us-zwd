@@ -1,5 +1,7 @@
 # 实验索引
 
+- 2026-12-11：[Ground Field v2.5 气象旁路与条件时空队列](../experiments/us/20261210_ground_field_v25_plan/README.md)。
+
 - 2026-12-10：[Ground Field v2.4 双种子长训与 Hybrid 对照](../experiments/us/20261210_ground_field_v24_backbone/README.md)。
 
 > 当前阅读入口：[当前核心实验对照](research/05_EXPERIMENTS.md) · [147条完整结果目录](research/13_EXPERIMENT_CATALOG.md)。

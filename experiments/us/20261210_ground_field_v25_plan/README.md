@@ -1,6 +1,6 @@
 # v2.5 设计讨论证据
 
-状态：设计归档，未激活训练。最终采用的方案见 [Codex 核定方案](../../../docs/research_notes/2026-12-10-ground-field-v25-reviewed-plan.md)。
+状态：用户已授权执行，实施及核验记录见 [EXECUTION.md](EXECUTION.md)，实际启动以 launch.json 为准。最终采用的方案见 [Codex 核定方案](../../../docs/research_notes/2026-12-10-ground-field-v25-reviewed-plan.md)。
 
 通过 agent-cast 实际调用本机 Antigravity 原生 `pro` 档位；不能据此断言具体 Gemini 版本或独立 effort 设置。以下仅存最终公开答复，不含私有推理、凭据或数据数组。
 

@@ -1,0 +1,19 @@
+{
+  "baseline": {
+    "seconds_per_update": 0.14060000000172296,
+    "peak_MB": 413.26123046875,
+    "parameters": 997435
+  },
+  "tp": {
+    "seconds_per_update": 0.18760000000183935,
+    "peak_MB": 439.64892578125,
+    "parameters": 1014843
+  },
+  "tp_st4": {
+    "seconds_per_update": 0.2782000000006519,
+    "peak_MB": 446.93017578125,
+    "parameters": 1296064
+  },
+  "passed": true,
+  "scope": "disposable warmup2 + 5 accumulation2 updates; initial equivalence exact; no weights reused"
+}

@@ -1,0 +1,5 @@
+{
+  "passed": true,
+  "completed_unix": 1796919289.0978403,
+  "scope": "Random mean weights; real 2016-2018 internal fit/selection and 3 real 2019 origins x9 layouts x2 seeds; 1 scale/correlation update,2 generator updates plus resume. Plumbing only; no smoke weights reused."
+}

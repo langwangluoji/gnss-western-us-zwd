@@ -124,6 +124,9 @@ def build(ds,cfg,arm,seed):
     if cfg['arms'][arm].get('operator')=='hybrid':
         from gnss_field.ground_field.v24 import HybridField
         cls=HybridField
+    if cfg['arms'][arm].get('meteo') or cfg['arms'][arm].get('st4'):
+        from gnss_field.ground_field.v25 import MeteoHybrid
+        cls=MeteoHybrid
     return cls(anchor_geometry=np.load(OUT/'anchors.npy'),fine_count=cfg['fine_count'],**cfg['arms'][arm]).to(ds.device)
 
 
