@@ -167,13 +167,17 @@ def train(ds,cfg,arm,seed,samples):
         net.train();opt.zero_grad(set_to_none=True);losses=[]
         for micro in range(accum):
             index=step*accum+micro;c=np.flatnonzero(samples['context'][index]);q=samples['query'][index]
-            if arm=='hole' or 'hole' in cfg.get('combo_components',[]) and arm=='combo':
+            if arm=='hole' or arm in cfg.get('hole_arms',[]) or 'hole' in cfg.get('combo_components',[]) and arm=='combo':
                 rng=np.random.default_rng(seed*100000+index)
                 if rng.random()<cfg['hole']['probability']:
                     c,fallback=hole_context(c,ds.geometry['train'],ds.geometry['train'][q[[int(rng.integers(len(q)))]]],cfg['hole']['radius_km']);hole_fallbacks+=fallback
             obs,req,y,mask=ds.batch(int(samples['issues'][index]),c,q)
             if not mask.any():continue
             prediction=net(obs,req).mean;loss=(prediction[mask]-y[mask]).square().mean()
+            spatial_weight=cfg.get('spatial_loss_weights',{}).get(arm,0.)
+            if spatial_weight:
+                from gnss_field.ground_field.sobolev import mean_objective
+                loss=mean_objective(prediction,y,mask,req.geometry,spatial_weight)
             if arm=='increment' or (arm=='combo' and 'increment' in cfg.get('combo_components',[])):loss=loss+cfg['difference_loss_weight']*difference_loss(prediction,y,mask)
             if not torch.isfinite(loss):raise FloatingPointError('Mean loss')
             (loss/accum).backward();losses.append(float(loss.detach()))

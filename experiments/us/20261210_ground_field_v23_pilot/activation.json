@@ -1,0 +1,27 @@
+{
+  "purpose": "engineering pilot, not convergence or mechanism selection",
+  "seed": 17,
+  "updates": 500,
+  "microbatches": 2,
+  "spatial_weight": 0.25,
+  "training": "2016-2018 fit stations only",
+  "evaluation": "2019,12 origins,3 fixed 20% layouts",
+  "test_and_2020": "locked",
+  "initialization": "identical random initialization",
+  "schedule_sha256": "bb3346f6fca36ef019b95b0633c876b1859edca4b1dc0740ad0284d58e6cefe2",
+  "protocol_sha256": "17fa97acb72618b97eb59d2d1305e45a775d4a97fe9a322dda7acc7c24ca4201",
+  "normalization": {
+    "mean": [
+      78.28193664550781
+    ],
+    "std": [
+      44.62444305419922
+    ]
+  },
+  "temporal_loss": false,
+  "learning_rate_schedule": "v2.2 cosine horizon 16000; pilot stops at 500",
+  "source_hashes": {
+    "research\\ground_field_v2\\sobolev_trial.py": "86bc6d89d8c6d40b4b89f4180970ec998f5e07b00d75241730c697104bbfa33a",
+    "src\\gnss_field\\ground_field\\sobolev.py": "a9d06d539017b2421634841b87a22dfeba13b581062f8505c626604a42c63049"
+  }
+}
