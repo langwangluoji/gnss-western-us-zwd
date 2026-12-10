@@ -1,0 +1,981 @@
+{
+  "scope": "2019 development,180 origins,9 layouts; signed station differences, not independent derivative truth",
+  "by_density": {
+    "0.1": {
+      "0": {
+        "count": 99642,
+        "station_macro_rmse_mm": 11.333175655527794,
+        "micro_rmse_mm": 11.8379545211792,
+        "bias_mm": 0.2413213551044464
+      },
+      "1": {
+        "count": 99645,
+        "station_macro_rmse_mm": 11.709773905281851,
+        "micro_rmse_mm": 12.209104537963867,
+        "bias_mm": 0.2470088005065918
+      },
+      "2": {
+        "count": 99690,
+        "station_macro_rmse_mm": 12.105887377491452,
+        "micro_rmse_mm": 12.568917274475098,
+        "bias_mm": 0.3234436810016632
+      },
+      "3": {
+        "count": 99591,
+        "station_macro_rmse_mm": 12.541567458489027,
+        "micro_rmse_mm": 12.995079040527344,
+        "bias_mm": 0.2613105773925781
+      },
+      "4": {
+        "count": 99525,
+        "station_macro_rmse_mm": 13.389457117039182,
+        "micro_rmse_mm": 13.842488288879395,
+        "bias_mm": 0.18958090245723724
+      },
+      "5": {
+        "count": 99477,
+        "station_macro_rmse_mm": 14.127949992858056,
+        "micro_rmse_mm": 14.604126930236816,
+        "bias_mm": 0.4031422734260559
+      },
+      "6": {
+        "count": 99528,
+        "station_macro_rmse_mm": 15.008239091393012,
+        "micro_rmse_mm": 15.523953437805176,
+        "bias_mm": 0.3592492640018463
+      },
+      "distance": {
+        "0-50": {
+          "0": {
+            "count": 34165,
+            "station_macro_rmse_mm": 9.154348076138422,
+            "micro_rmse_mm": 9.303092002868652,
+            "bias_mm": -0.23874525725841522
+          },
+          "6": {
+            "count": 34148,
+            "station_macro_rmse_mm": 13.958886227629863,
+            "micro_rmse_mm": 14.255805969238281,
+            "bias_mm": 0.32103338837623596
+          }
+        },
+        "50-100": {
+          "0": {
+            "count": 41270,
+            "station_macro_rmse_mm": 11.389737481406925,
+            "micro_rmse_mm": 11.627883911132812,
+            "bias_mm": 0.41010192036628723
+          },
+          "6": {
+            "count": 41202,
+            "station_macro_rmse_mm": 14.858955413663155,
+            "micro_rmse_mm": 15.543270111083984,
+            "bias_mm": 0.532378613948822
+          }
+        },
+        "100-200": {
+          "0": {
+            "count": 19217,
+            "station_macro_rmse_mm": 13.407050024099444,
+            "micro_rmse_mm": 14.226327896118164,
+            "bias_mm": 0.8024733066558838
+          },
+          "6": {
+            "count": 19197,
+            "station_macro_rmse_mm": 15.0126058735075,
+            "micro_rmse_mm": 16.74941062927246,
+            "bias_mm": 0.2835105061531067
+          }
+        },
+        "200+": {
+          "0": {
+            "count": 4990,
+            "station_macro_rmse_mm": 15.439365052485304,
+            "micro_rmse_mm": 17.55228042602539,
+            "bias_mm": -0.028770724311470985
+          },
+          "6": {
+            "count": 4981,
+            "station_macro_rmse_mm": 16.27907150763353,
+            "micro_rmse_mm": 18.506959915161133,
+            "bias_mm": -0.5189523696899414
+          }
+        }
+      },
+      "height_difference": {
+        "le300": {
+          "0": {
+            "count": 47897,
+            "station_macro_rmse_mm": 11.416331238994935,
+            "micro_rmse_mm": 11.995363235473633,
+            "bias_mm": 0.030526941642165184
+          },
+          "6": {
+            "count": 47888,
+            "station_macro_rmse_mm": 15.284639941154598,
+            "micro_rmse_mm": 16.09986686706543,
+            "bias_mm": 0.08443470299243927
+          }
+        },
+        "300-500": {
+          "0": {
+            "count": 13466,
+            "station_macro_rmse_mm": 11.328075406582457,
+            "micro_rmse_mm": 11.956992149353027,
+            "bias_mm": 0.7113717794418335
+          },
+          "6": {
+            "count": 13416,
+            "station_macro_rmse_mm": 13.587989975539491,
+            "micro_rmse_mm": 14.648116111755371,
+            "bias_mm": 0.6905794143676758
+          }
+        },
+        "gt500": {
+          "0": {
+            "count": 38279,
+            "station_macro_rmse_mm": 11.24864470624284,
+            "micro_rmse_mm": 11.595108032226562,
+            "bias_mm": 0.3397230803966522
+          },
+          "6": {
+            "count": 38224,
+            "station_macro_rmse_mm": 14.475401831071226,
+            "micro_rmse_mm": 15.081476211547852,
+            "bias_mm": 0.5872525572776794
+          }
+        }
+      },
+      "elevation": {
+        "lt500": {
+          "0": {
+            "count": 44259,
+            "station_macro_rmse_mm": 12.892501730995878,
+            "micro_rmse_mm": 13.50490665435791,
+            "bias_mm": -0.4510190486907959
+          },
+          "6": {
+            "count": 44271,
+            "station_macro_rmse_mm": 17.45876087594779,
+            "micro_rmse_mm": 17.86612892150879,
+            "bias_mm": -0.3497326374053955
+          }
+        },
+        "500-1500": {
+          "0": {
+            "count": 34641,
+            "station_macro_rmse_mm": 11.055085940589537,
+            "micro_rmse_mm": 10.976384162902832,
+            "bias_mm": 0.5241246819496155
+          },
+          "6": {
+            "count": 34575,
+            "station_macro_rmse_mm": 14.219148234417936,
+            "micro_rmse_mm": 14.261279106140137,
+            "bias_mm": 0.982966959476471
+          }
+        },
+        "gt1500": {
+          "0": {
+            "count": 20742,
+            "station_macro_rmse_mm": 8.725017596274167,
+            "micro_rmse_mm": 9.100668907165527,
+            "bias_mm": 1.2463208436965942
+          },
+          "6": {
+            "count": 20682,
+            "station_macro_rmse_mm": 11.511873694986484,
+            "micro_rmse_mm": 11.681718826293945,
+            "bias_mm": 0.8341696858406067
+          }
+        }
+      },
+      "season": {
+        "DJF": {
+          "0": {
+            "count": 24189,
+            "station_macro_rmse_mm": 8.96786714637679,
+            "micro_rmse_mm": 9.641094207763672,
+            "bias_mm": 0.35780322551727295
+          },
+          "6": {
+            "count": 24198,
+            "station_macro_rmse_mm": 13.85647970027458,
+            "micro_rmse_mm": 14.59854793548584,
+            "bias_mm": -0.3344666361808777
+          }
+        },
+        "MAM": {
+          "0": {
+            "count": 25149,
+            "station_macro_rmse_mm": 10.017411670184652,
+            "micro_rmse_mm": 10.573953628540039,
+            "bias_mm": -0.22668562829494476
+          },
+          "6": {
+            "count": 25050,
+            "station_macro_rmse_mm": 12.974185060841483,
+            "micro_rmse_mm": 13.441804885864258,
+            "bias_mm": 0.24807989597320557
+          }
+        },
+        "JJA": {
+          "0": {
+            "count": 25584,
+            "station_macro_rmse_mm": 14.168158940306236,
+            "micro_rmse_mm": 14.946739196777344,
+            "bias_mm": -0.026832880452275276
+          },
+          "6": {
+            "count": 25557,
+            "station_macro_rmse_mm": 17.100148278385596,
+            "micro_rmse_mm": 17.709205627441406,
+            "bias_mm": -0.0440625362098217
+          }
+        },
+        "SON": {
+          "0": {
+            "count": 24720,
+            "station_macro_rmse_mm": 10.51438119104217,
+            "micro_rmse_mm": 11.35571002960205,
+            "bias_mm": 0.8809970617294312
+          },
+          "6": {
+            "count": 24723,
+            "station_macro_rmse_mm": 14.900535464313666,
+            "micro_rmse_mm": 15.947183609008789,
+            "bias_mm": 1.5677908658981323
+          }
+        }
+      },
+      "station_difference": {
+        "0-50": {
+          "0": {
+            "count": 368469,
+            "rmse_mm": 9.128886222839355,
+            "sign_threshold_mm": 2.0,
+            "sign_count": 325926,
+            "sign_accuracy": 0.8828813902542295
+          },
+          "6": {
+            "count": 367926,
+            "rmse_mm": 9.65554428100586,
+            "sign_threshold_mm": 2.0,
+            "sign_count": 324903,
+            "sign_accuracy": 0.874657974841722
+          }
+        },
+        "50-150": {
+          "0": {
+            "count": 622206,
+            "rmse_mm": 13.052032470703125,
+            "sign_threshold_mm": 2.0,
+            "sign_count": 588156,
+            "sign_accuracy": 0.8992937247941023
+          },
+          "6": {
+            "count": 620526,
+            "rmse_mm": 14.438154220581055,
+            "sign_threshold_mm": 2.0,
+            "sign_count": 586185,
+            "sign_accuracy": 0.8863242832894053
+          }
+        }
+      },
+      "trend6": {
+        "count": 98271,
+        "rmse_mm": 15.241952896118164,
+        "strong_count": 44199,
+        "strong_direction_accuracy": 0.7476639742980611
+      }
+    },
+    "0.2": {
+      "0": {
+        "count": 99642,
+        "station_macro_rmse_mm": 10.551385204797207,
+        "micro_rmse_mm": 10.931253433227539,
+        "bias_mm": 0.2771110534667969
+      },
+      "1": {
+        "count": 99645,
+        "station_macro_rmse_mm": 10.892337863440039,
+        "micro_rmse_mm": 11.278570175170898,
+        "bias_mm": 0.23886853456497192
+      },
+      "2": {
+        "count": 99690,
+        "station_macro_rmse_mm": 11.259207562755781,
+        "micro_rmse_mm": 11.605416297912598,
+        "bias_mm": 0.27426430583000183
+      },
+      "3": {
+        "count": 99591,
+        "station_macro_rmse_mm": 11.68096833502971,
+        "micro_rmse_mm": 12.032888412475586,
+        "bias_mm": 0.18571923673152924
+      },
+      "4": {
+        "count": 99525,
+        "station_macro_rmse_mm": 12.52504930925027,
+        "micro_rmse_mm": 12.88830280303955,
+        "bias_mm": 0.09829554706811905
+      },
+      "5": {
+        "count": 99477,
+        "station_macro_rmse_mm": 13.267904571148675,
+        "micro_rmse_mm": 13.662965774536133,
+        "bias_mm": 0.3023031949996948
+      },
+      "6": {
+        "count": 99528,
+        "station_macro_rmse_mm": 14.177491965003885,
+        "micro_rmse_mm": 14.605639457702637,
+        "bias_mm": 0.25756630301475525
+      },
+      "distance": {
+        "0-50": {
+          "0": {
+            "count": 47539,
+            "station_macro_rmse_mm": 9.072512020915255,
+            "micro_rmse_mm": 9.238286018371582,
+            "bias_mm": 0.09325958043336868
+          },
+          "6": {
+            "count": 47538,
+            "station_macro_rmse_mm": 13.444096087893048,
+            "micro_rmse_mm": 13.71204948425293,
+            "bias_mm": 0.3881799876689911
+          }
+        },
+        "50-100": {
+          "0": {
+            "count": 37272,
+            "station_macro_rmse_mm": 11.176480844505665,
+            "micro_rmse_mm": 11.191929817199707,
+            "bias_mm": 0.6376155614852905
+          },
+          "6": {
+            "count": 37173,
+            "station_macro_rmse_mm": 14.13859285609179,
+            "micro_rmse_mm": 14.693347930908203,
+            "bias_mm": 0.3372432589530945
+          }
+        },
+        "100-200": {
+          "0": {
+            "count": 13198,
+            "station_macro_rmse_mm": 13.013976110635982,
+            "micro_rmse_mm": 13.677078247070312,
+            "bias_mm": 0.30958056449890137
+          },
+          "6": {
+            "count": 13191,
+            "station_macro_rmse_mm": 14.312564728420078,
+            "micro_rmse_mm": 16.091440200805664,
+            "bias_mm": 0.001070879865437746
+          }
+        },
+        "200+": {
+          "0": {
+            "count": 1633,
+            "station_macro_rmse_mm": 17.495692262940334,
+            "micro_rmse_mm": 20.876054763793945,
+            "bias_mm": -2.861372470855713
+          },
+          "6": {
+            "count": 1626,
+            "station_macro_rmse_mm": 19.47815338456321,
+            "micro_rmse_mm": 22.899091720581055,
+            "bias_mm": -3.301790237426758
+          }
+        }
+      },
+      "height_difference": {
+        "le300": {
+          "0": {
+            "count": 49584,
+            "station_macro_rmse_mm": 10.434978234865417,
+            "micro_rmse_mm": 10.717572212219238,
+            "bias_mm": 0.29107528924942017
+          },
+          "6": {
+            "count": 49579,
+            "station_macro_rmse_mm": 14.210640668584242,
+            "micro_rmse_mm": 14.891077995300293,
+            "bias_mm": 0.32806041836738586
+          }
+        },
+        "300-500": {
+          "0": {
+            "count": 12030,
+            "station_macro_rmse_mm": 10.446752727931182,
+            "micro_rmse_mm": 11.223271369934082,
+            "bias_mm": 0.731130838394165
+          },
+          "6": {
+            "count": 11970,
+            "station_macro_rmse_mm": 12.714044229571472,
+            "micro_rmse_mm": 13.751118659973145,
+            "bias_mm": 0.41323357820510864
+          }
+        },
+        "gt500": {
+          "0": {
+            "count": 38028,
+            "station_macro_rmse_mm": 11.139236035049118,
+            "micro_rmse_mm": 11.112037658691406,
+            "bias_mm": 0.11527605354785919
+          },
+          "6": {
+            "count": 37979,
+            "station_macro_rmse_mm": 14.098389085381376,
+            "micro_rmse_mm": 14.490365982055664,
+            "bias_mm": 0.11647867411375046
+          }
+        }
+      },
+      "elevation": {
+        "lt500": {
+          "0": {
+            "count": 44259,
+            "station_macro_rmse_mm": 11.898007290123124,
+            "micro_rmse_mm": 12.438608169555664,
+            "bias_mm": -0.15773795545101166
+          },
+          "6": {
+            "count": 44271,
+            "station_macro_rmse_mm": 16.416664332893568,
+            "micro_rmse_mm": 16.766809463500977,
+            "bias_mm": -0.17450909316539764
+          }
+        },
+        "500-1500": {
+          "0": {
+            "count": 34641,
+            "station_macro_rmse_mm": 10.444990863814994,
+            "micro_rmse_mm": 10.252552032470703,
+            "bias_mm": 0.3024763762950897
+          },
+          "6": {
+            "count": 34575,
+            "station_macro_rmse_mm": 13.476305023155145,
+            "micro_rmse_mm": 13.463847160339355,
+            "bias_mm": 0.5350295305252075
+          }
+        },
+        "gt1500": {
+          "0": {
+            "count": 20742,
+            "station_macro_rmse_mm": 8.070118508388848,
+            "micro_rmse_mm": 8.266666412353516,
+            "bias_mm": 1.1626235246658325
+          },
+          "6": {
+            "count": 20682,
+            "station_macro_rmse_mm": 10.948715382341026,
+            "micro_rmse_mm": 11.03498363494873,
+            "bias_mm": 0.718600869178772
+          }
+        }
+      },
+      "season": {
+        "DJF": {
+          "0": {
+            "count": 24189,
+            "station_macro_rmse_mm": 8.337893955286534,
+            "micro_rmse_mm": 8.936296463012695,
+            "bias_mm": 0.4857026934623718
+          },
+          "6": {
+            "count": 24198,
+            "station_macro_rmse_mm": 13.099151856110506,
+            "micro_rmse_mm": 13.721989631652832,
+            "bias_mm": -0.21062640845775604
+          }
+        },
+        "MAM": {
+          "0": {
+            "count": 25149,
+            "station_macro_rmse_mm": 9.151460627500818,
+            "micro_rmse_mm": 9.540996551513672,
+            "bias_mm": -0.2000526785850525
+          },
+          "6": {
+            "count": 25050,
+            "station_macro_rmse_mm": 12.252482351816425,
+            "micro_rmse_mm": 12.629195213317871,
+            "bias_mm": 0.07858119904994965
+          }
+        },
+        "JJA": {
+          "0": {
+            "count": 25584,
+            "station_macro_rmse_mm": 13.201456996856718,
+            "micro_rmse_mm": 13.87108325958252,
+            "bias_mm": 0.1043037548661232
+          },
+          "6": {
+            "count": 25557,
+            "station_macro_rmse_mm": 16.149995712617226,
+            "micro_rmse_mm": 16.662790298461914,
+            "bias_mm": -0.10995004326105118
+          }
+        },
+        "SON": {
+          "0": {
+            "count": 24720,
+            "station_macro_rmse_mm": 9.880741140727343,
+            "micro_rmse_mm": 10.572053909301758,
+            "bias_mm": 0.7372917532920837
+          },
+          "6": {
+            "count": 24723,
+            "station_macro_rmse_mm": 13.961188927307829,
+            "micro_rmse_mm": 15.029008865356445,
+            "bias_mm": 1.2770832777023315
+          }
+        }
+      },
+      "station_difference": {
+        "0-50": {
+          "0": {
+            "count": 368469,
+            "rmse_mm": 9.005951881408691,
+            "sign_threshold_mm": 2.0,
+            "sign_count": 325926,
+            "sign_accuracy": 0.8844001399090591
+          },
+          "6": {
+            "count": 367926,
+            "rmse_mm": 9.54977798461914,
+            "sign_threshold_mm": 2.0,
+            "sign_count": 324903,
+            "sign_accuracy": 0.8764154224491617
+          }
+        },
+        "50-150": {
+          "0": {
+            "count": 622206,
+            "rmse_mm": 12.78813362121582,
+            "sign_threshold_mm": 2.0,
+            "sign_count": 588156,
+            "sign_accuracy": 0.9017675582668544
+          },
+          "6": {
+            "count": 620526,
+            "rmse_mm": 14.23794937133789,
+            "sign_threshold_mm": 2.0,
+            "sign_count": 586185,
+            "sign_accuracy": 0.8881632931583032
+          }
+        }
+      },
+      "trend6": {
+        "count": 98271,
+        "rmse_mm": 14.901853561401367,
+        "strong_count": 44199,
+        "strong_direction_accuracy": 0.7624154392633318
+      }
+    },
+    "0.4": {
+      "0": {
+        "count": 99642,
+        "station_macro_rmse_mm": 9.945815047832616,
+        "micro_rmse_mm": 10.263711929321289,
+        "bias_mm": 0.45320144295692444
+      },
+      "1": {
+        "count": 99645,
+        "station_macro_rmse_mm": 10.34366731562042,
+        "micro_rmse_mm": 10.668261528015137,
+        "bias_mm": 0.39556971192359924
+      },
+      "2": {
+        "count": 99690,
+        "station_macro_rmse_mm": 10.703430834740093,
+        "micro_rmse_mm": 11.000493049621582,
+        "bias_mm": 0.40468811988830566
+      },
+      "3": {
+        "count": 99591,
+        "station_macro_rmse_mm": 11.102974359809274,
+        "micro_rmse_mm": 11.40199089050293,
+        "bias_mm": 0.28872355818748474
+      },
+      "4": {
+        "count": 99525,
+        "station_macro_rmse_mm": 11.9567496177151,
+        "micro_rmse_mm": 12.266936302185059,
+        "bias_mm": 0.17732712626457214
+      },
+      "5": {
+        "count": 99477,
+        "station_macro_rmse_mm": 12.706371994692253,
+        "micro_rmse_mm": 13.058547019958496,
+        "bias_mm": 0.3575916588306427
+      },
+      "6": {
+        "count": 99528,
+        "station_macro_rmse_mm": 13.642196887997448,
+        "micro_rmse_mm": 14.00791072845459,
+        "bias_mm": 0.2947356104850769
+      },
+      "distance": {
+        "0-50": {
+          "0": {
+            "count": 59388,
+            "station_macro_rmse_mm": 9.00605458094865,
+            "micro_rmse_mm": 9.266847610473633,
+            "bias_mm": 0.18664057552814484
+          },
+          "6": {
+            "count": 59365,
+            "station_macro_rmse_mm": 13.372213556052538,
+            "micro_rmse_mm": 13.634804725646973,
+            "bias_mm": 0.24867470562458038
+          }
+        },
+        "50-100": {
+          "0": {
+            "count": 31988,
+            "station_macro_rmse_mm": 10.77601770742891,
+            "micro_rmse_mm": 10.71075439453125,
+            "bias_mm": 0.9726951122283936
+          },
+          "6": {
+            "count": 31902,
+            "station_macro_rmse_mm": 13.554250046996318,
+            "micro_rmse_mm": 14.064396858215332,
+            "bias_mm": 0.5111591815948486
+          }
+        },
+        "100-200": {
+          "0": {
+            "count": 7515,
+            "station_macro_rmse_mm": 12.383833309451381,
+            "micro_rmse_mm": 12.684385299682617,
+            "bias_mm": 0.9964975118637085
+          },
+          "6": {
+            "count": 7514,
+            "station_macro_rmse_mm": 13.504424263173457,
+            "micro_rmse_mm": 14.463103294372559,
+            "bias_mm": 0.6059966087341309
+          }
+        },
+        "200+": {
+          "0": {
+            "count": 751,
+            "station_macro_rmse_mm": 22.04328958331631,
+            "micro_rmse_mm": 26.26215934753418,
+            "bias_mm": -6.031373500823975
+          },
+          "6": {
+            "count": 747,
+            "station_macro_rmse_mm": 22.151998443230593,
+            "micro_rmse_mm": 28.596839904785156,
+            "bias_mm": -8.418456077575684
+          }
+        }
+      },
+      "height_difference": {
+        "le300": {
+          "0": {
+            "count": 53681,
+            "station_macro_rmse_mm": 9.783879598308014,
+            "micro_rmse_mm": 10.136042594909668,
+            "bias_mm": 0.5004807710647583
+          },
+          "6": {
+            "count": 53666,
+            "station_macro_rmse_mm": 13.773017239376188,
+            "micro_rmse_mm": 14.334254264831543,
+            "bias_mm": 0.29116785526275635
+          }
+        },
+        "300-500": {
+          "0": {
+            "count": 11415,
+            "station_macro_rmse_mm": 10.049586549605467,
+            "micro_rmse_mm": 11.324925422668457,
+            "bias_mm": 0.48835474252700806
+          },
+          "6": {
+            "count": 11358,
+            "station_macro_rmse_mm": 12.439354319938303,
+            "micro_rmse_mm": 13.831244468688965,
+            "bias_mm": -0.07506783306598663
+          }
+        },
+        "gt500": {
+          "0": {
+            "count": 34546,
+            "station_macro_rmse_mm": 10.133265855302003,
+            "micro_rmse_mm": 10.090619087219238,
+            "bias_mm": 0.3681184649467468
+          },
+          "6": {
+            "count": 34504,
+            "station_macro_rmse_mm": 13.317945499745521,
+            "micro_rmse_mm": 13.544541358947754,
+            "bias_mm": 0.4220164120197296
+          }
+        }
+      },
+      "elevation": {
+        "lt500": {
+          "0": {
+            "count": 44259,
+            "station_macro_rmse_mm": 11.00035006541128,
+            "micro_rmse_mm": 11.497903823852539,
+            "bias_mm": 0.12015840411186218
+          },
+          "6": {
+            "count": 44271,
+            "station_macro_rmse_mm": 15.604251633141635,
+            "micro_rmse_mm": 15.911322593688965,
+            "bias_mm": 0.0093713803216815
+          }
+        },
+        "500-1500": {
+          "0": {
+            "count": 34641,
+            "station_macro_rmse_mm": 9.928646799994645,
+            "micro_rmse_mm": 9.759666442871094,
+            "bias_mm": 0.4143740236759186
+          },
+          "6": {
+            "count": 34575,
+            "station_macro_rmse_mm": 13.055991049839857,
+            "micro_rmse_mm": 13.051499366760254,
+            "bias_mm": 0.42102164030075073
+          }
+        },
+        "gt1500": {
+          "0": {
+            "count": 20742,
+            "station_macro_rmse_mm": 7.889555903810899,
+            "micro_rmse_mm": 8.055448532104492,
+            "bias_mm": 1.2286895513534546
+          },
+          "6": {
+            "count": 20682,
+            "station_macro_rmse_mm": 10.76475193733748,
+            "micro_rmse_mm": 10.84363079071045,
+            "bias_mm": 0.6944561004638672
+          }
+        }
+      },
+      "season": {
+        "DJF": {
+          "0": {
+            "count": 24189,
+            "station_macro_rmse_mm": 7.823633539541889,
+            "micro_rmse_mm": 8.340775489807129,
+            "bias_mm": 0.5365370512008667
+          },
+          "6": {
+            "count": 24198,
+            "station_macro_rmse_mm": 12.643300435848792,
+            "micro_rmse_mm": 13.197430610656738,
+            "bias_mm": -0.15477105975151062
+          }
+        },
+        "MAM": {
+          "0": {
+            "count": 25149,
+            "station_macro_rmse_mm": 8.680177323309147,
+            "micro_rmse_mm": 9.008706092834473,
+            "bias_mm": 0.02461395226418972
+          },
+          "6": {
+            "count": 25050,
+            "station_macro_rmse_mm": 11.784615038804365,
+            "micro_rmse_mm": 12.09531307220459,
+            "bias_mm": 0.16771282255649567
+          }
+        },
+        "JJA": {
+          "0": {
+            "count": 25584,
+            "station_macro_rmse_mm": 12.45837769450062,
+            "micro_rmse_mm": 13.005027770996094,
+            "bias_mm": 0.3939480781555176
+          },
+          "6": {
+            "count": 25557,
+            "station_macro_rmse_mm": 15.633038030962568,
+            "micro_rmse_mm": 16.083467483520508,
+            "bias_mm": -0.10865211486816406
+          }
+        },
+        "SON": {
+          "0": {
+            "count": 24720,
+            "station_macro_rmse_mm": 9.37490647136908,
+            "micro_rmse_mm": 9.946904182434082,
+            "bias_mm": 0.8690057396888733
+          },
+          "6": {
+            "count": 24723,
+            "station_macro_rmse_mm": 13.349157826484033,
+            "micro_rmse_mm": 14.27672004699707,
+            "bias_mm": 1.280395269393921
+          }
+        }
+      },
+      "station_difference": {
+        "0-50": {
+          "0": {
+            "count": 368469,
+            "rmse_mm": 8.871912002563477,
+            "sign_threshold_mm": 2.0,
+            "sign_count": 325926,
+            "sign_accuracy": 0.8854065033167038
+          },
+          "6": {
+            "count": 367926,
+            "rmse_mm": 9.499983787536621,
+            "sign_threshold_mm": 2.0,
+            "sign_count": 324903,
+            "sign_accuracy": 0.8771479487724029
+          }
+        },
+        "50-150": {
+          "0": {
+            "count": 622206,
+            "rmse_mm": 12.483800888061523,
+            "sign_threshold_mm": 2.0,
+            "sign_count": 588156,
+            "sign_accuracy": 0.9040458653826536
+          },
+          "6": {
+            "count": 620526,
+            "rmse_mm": 14.109115600585938,
+            "sign_threshold_mm": 2.0,
+            "sign_count": 586185,
+            "sign_accuracy": 0.8900961300613288
+          }
+        }
+      },
+      "trend6": {
+        "count": 98271,
+        "rmse_mm": 14.503168106079102,
+        "strong_count": 44199,
+        "strong_direction_accuracy": 0.7710129188443178
+      }
+    }
+  },
+  "total_missing": 437526,
+  "height_sensitivity": {
+    "scope": "12 fixed origins,one20%layout,input sensitivity not physical column derivative",
+    "threshold_mm_per_km": 2.0,
+    "fraction_above_threshold": 0.0,
+    "mean_mm_per_km": -30.7109432220459
+  },
+  "long_horizon_extrapolation": {
+    "12": {
+      "count": 2023,
+      "station_macro_rmse_mm": 24.587210765010546,
+      "micro_rmse_mm": 25.111791610717773,
+      "bias_mm": -14.721277236938477,
+      "predicted_h0_persistence": {
+        "count": 2023,
+        "station_macro_rmse_mm": 22.651572928772175,
+        "micro_rmse_mm": 23.80927085876465,
+        "bias_mm": -3.692246198654175
+      },
+      "rmse_skill_vs_predicted_h0_persistence": -0.08545268985624,
+      "training_climatology": {
+        "count": 2023,
+        "station_macro_rmse_mm": 34.886631570454135,
+        "micro_rmse_mm": 36.30411715939591,
+        "bias_mm": 0.11013247996499093
+      },
+      "rmse_skill_vs_training_climatology": 0.2952254299657373
+    },
+    "18": {
+      "count": 2034,
+      "station_macro_rmse_mm": 31.732715771445477,
+      "micro_rmse_mm": 32.70372009277344,
+      "bias_mm": -16.9823055267334,
+      "predicted_h0_persistence": {
+        "count": 2034,
+        "station_macro_rmse_mm": 26.598291993733554,
+        "micro_rmse_mm": 27.941707611083984,
+        "bias_mm": -6.022768974304199
+      },
+      "rmse_skill_vs_predicted_h0_persistence": -0.19303584526862005,
+      "training_climatology": {
+        "count": 2034,
+        "station_macro_rmse_mm": 33.65928785632919,
+        "micro_rmse_mm": 34.622519926344964,
+        "bias_mm": -2.1665588629051884
+      },
+      "rmse_skill_vs_training_climatology": 0.05723745829403959
+    },
+    "24": {
+      "count": 2011,
+      "station_macro_rmse_mm": 26.676009234222498,
+      "micro_rmse_mm": 28.615392684936523,
+      "bias_mm": -4.1428303718566895,
+      "predicted_h0_persistence": {
+        "count": 2011,
+        "station_macro_rmse_mm": 26.97796639855319,
+        "micro_rmse_mm": 28.95315933227539,
+        "bias_mm": -4.012312889099121
+      },
+      "rmse_skill_vs_predicted_h0_persistence": 0.011192732612599232,
+      "training_climatology": {
+        "count": 2011,
+        "station_macro_rmse_mm": 28.625017370671777,
+        "micro_rmse_mm": 29.76185717354118,
+        "bias_mm": 0.9446092771757594
+      },
+      "rmse_skill_vs_training_climatology": 0.06808757916933761
+    },
+    "36": {
+      "count": 2031,
+      "station_macro_rmse_mm": 31.121788020061683,
+      "micro_rmse_mm": 32.993167877197266,
+      "bias_mm": -9.042450904846191,
+      "predicted_h0_persistence": {
+        "count": 2031,
+        "station_macro_rmse_mm": 33.30928870168843,
+        "micro_rmse_mm": 34.96863555908203,
+        "bias_mm": -0.6573530435562134
+      },
+      "rmse_skill_vs_predicted_h0_persistence": 0.06567239250341195,
+      "training_climatology": {
+        "count": 2031,
+        "station_macro_rmse_mm": 25.497695246452274,
+        "micro_rmse_mm": 27.03320547765571,
+        "bias_mm": 2.9740454709402546
+      },
+      "rmse_skill_vs_training_climatology": -0.2205725936893037
+    },
+    "48": {
+      "count": 2038,
+      "station_macro_rmse_mm": 35.1181790408326,
+      "micro_rmse_mm": 36.54366683959961,
+      "bias_mm": 3.061098575592041,
+      "predicted_h0_persistence": {
+        "count": 2038,
+        "station_macro_rmse_mm": 36.11203874548135,
+        "micro_rmse_mm": 37.58366012573242,
+        "bias_mm": 3.485934257507324
+      },
+      "rmse_skill_vs_predicted_h0_persistence": 0.027521561760982194,
+      "training_climatology": {
+        "count": 2038,
+        "station_macro_rmse_mm": 29.75827250509246,
+        "micro_rmse_mm": 30.77949774457972,
+        "bias_mm": 7.3418416655603185
+      },
+      "rmse_skill_vs_training_climatology": -0.1801148415057665
+    }
+  },
+  "long_horizon_scope": "12 fixed origins,one20%layout,outside trained leads; descriptive skill only; persistence uses model h0, never target station observations",
+  "long_horizon_actual_origins": 11,
+  "long_horizon_excluded_origins": 1
+}

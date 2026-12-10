@@ -1,0 +1,16 @@
+{
+  "status": "COMPLETE",
+  "pid": 30012,
+  "started_unix": 1796897688.4968991,
+  "completed": [
+    "latent_17",
+    "latent_42",
+    "hybrid_17",
+    "hybrid_42"
+  ],
+  "stage": "archived",
+  "arm": "hybrid",
+  "seed": 42,
+  "winner": "hybrid",
+  "finished_unix": 1796909616.3522913
+}
