@@ -30,3 +30,5 @@ Ruling：推理ODE步数在固定内部面板选择后冻结，不重训速度�
 Ruling：审查修改发生在正式均值训练之前。保留本地pre_review_protocol.json，重新冻结当前activation.json；没有覆盖任何已训练模型的合同或权重。
 
 本文件记录工程状态，不构成新模型成绩。
+
+启动核验：2026-12-11 本机PID 37124，tp/seed17完成首个1000步开发监测；best.pt与last.pt存在，stderr为空。训练继续运行，首个监测分数不是收敛或最终排名。代码提交7581fc6已与远端一致，详细快照见launch.json。

@@ -1,0 +1,15 @@
+{
+  "pid": 37124,
+  "status_at_check": "RUNNING",
+  "arm": "tp",
+  "seed": 17,
+  "first_monitor_step": 1000,
+  "first_monitor_score_mm": 16.146436278863064,
+  "best_checkpoint_exists": true,
+  "resume_checkpoint_exists": true,
+  "stderr_empty": true,
+  "source_commit": "7581fc684315f689795218d6f7edd2e2ba67e9cd",
+  "checked_unix": 1796919893.4989169,
+  "checked_local": "2026-12-11T00:24:53.498916+08:00",
+  "scope": "Launch receipt only; 1000 steps is not convergence or final ranking. A17/42 then conditional B17/42, followed by internally selected probability suite."
+}

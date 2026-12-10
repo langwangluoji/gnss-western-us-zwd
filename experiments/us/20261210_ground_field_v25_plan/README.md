@@ -2,6 +2,10 @@
 
 状态：用户已授权执行，实施及核验记录见 [EXECUTION.md](EXECUTION.md)，实际启动以 launch.json 为准。最终采用的方案见 [Codex 核定方案](../../../docs/research_notes/2026-12-10-ground-field-v25-reviewed-plan.md)。
 
+2026-12-11 已启动本机正式队列，[启动回执](launch.json)确认 tp/seed17 的首个1000步开发监测、best.pt和last.pt均已产生，stderr为空。681项全仓测试通过。此处仅为启动快照，当前进度读取本地 `artifacts/ground_field_v2/refinement_v5_meteo_st_gen/campaign_status.json` 和各臂日志，最终结果以 completion.json、REPORT.md 为准。
+
+队列：tp_17 → tp_42 → 仅在A晋级时 tp_st4_17 → tp_st4_42 → 冻结获选均值 → 90/30内部校准、Rank64与唯一隐式生成候选 → 诊断与轻量发布。每均值臂40k上限、20k后早停；断点每250步保存，所有恢复须通过代码/合同指纹与单进程锁。恢复入口为 `python -m research.ground_field_v2.v25_launch`，使用原PyTorch环境并设置项目src为PYTHONPATH。
+
 通过 agent-cast 实际调用本机 Antigravity 原生 `pro` 档位；不能据此断言具体 Gemini 版本或独立 effort 设置。以下仅存最终公开答复，不含私有推理、凭据或数据数组。
 
 - [第一轮](gemini-round1.md)：独立审查与路线讨论；尚未绑定项目。
