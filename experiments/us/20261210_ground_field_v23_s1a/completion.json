@@ -1,0 +1,54 @@
+{
+  "status": "COMPLETE",
+  "pid": 30256,
+  "started_unix": 1796876277.4199007,
+  "completed": [
+    "hole_ctrl_17",
+    "hole_ctrl_42",
+    "s1a_17",
+    "s1a_42"
+  ],
+  "arm": "s1a",
+  "seed": 42,
+  "finished_unix": 1796881477.2463233,
+  "comparison": {
+    "population": "2019 development, 180 origins,20% three layouts; all densities in per-run files",
+    "scores_mm": {
+      "17": {
+        "hole_ctrl": {
+          "h0": 10.939965708014912,
+          "F6": 14.447369587169211
+        },
+        "s1a": {
+          "h0": 10.706742855997222,
+          "F6": 14.419310215704732
+        }
+      },
+      "42": {
+        "hole_ctrl": {
+          "h0": 10.96338173427665,
+          "F6": 14.576408248811761
+        },
+        "s1a": {
+          "h0": 10.86850100704391,
+          "F6": 14.479774352521565
+        }
+      }
+    },
+    "seed_composite_delta_mm": [
+      -0.13064111174108461,
+      -0.09575731176146807
+    ],
+    "h0_F6_delta_mm": [
+      -0.16405178962521472,
+      -0.062346633877337965
+    ],
+    "composite_delta_mm": -0.11319921175127634,
+    "synchronous_7day_CI95_mm": [
+      -0.15517550283001003,
+      -0.07320115438454418
+    ],
+    "comparisons": 1,
+    "accepted": true
+  }
+}
