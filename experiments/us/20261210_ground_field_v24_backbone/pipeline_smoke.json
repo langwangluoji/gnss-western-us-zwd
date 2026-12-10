@@ -1,0 +1,6 @@
+{
+  "passed": true,
+  "scope": "Disposable random mean weights,24 real 2019 origins,9 layouts,2 seeds; one real calibration optimizer update per module. Selection,probability,diagnostics plumbing only; no convergence or performance claim. No smoke weights reused.",
+  "local_artifacts": "E:\\Document\\FILE_package\\Research\\SITP\\基于生成对抗网络(GAN)的高精度对流层模型构建\\artifacts\\ground_field_v2\\v24_engineering_smoke_20261210",
+  "completed_unix": 1796897600.419708
+}

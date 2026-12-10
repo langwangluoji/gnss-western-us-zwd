@@ -1,5 +1,7 @@
 # 实验索引
 
+- 2026-12-10：[Ground Field v2.4 双种子长训与 Hybrid 对照](../experiments/us/20261210_ground_field_v24_backbone/README.md)。
+
 > 当前阅读入口：[当前核心实验对照](research/05_EXPERIMENTS.md) · [147条完整结果目录](research/13_EXPERIMENT_CATALOG.md)。
 
 > **旧版页面（2026-12-07 前）**：编号、指标口径与结论以[新研究文档](research/README.md)为准；本页保留原文，仅用于追溯。

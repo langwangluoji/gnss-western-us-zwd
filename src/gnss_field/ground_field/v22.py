@@ -154,7 +154,7 @@ class EvolvingField(GroundField):
         if self.query_clock:
             hours=(issue[:,None]+leads[None])[:,None].expand(-1,q,-1).reshape(b,q*h)
             hidden=hidden+self.clock_projection(clock(hours))
-        if states is None:hidden=self.decode(hidden,memory,qg,mg,mv)
+        if states is None:hidden=self.decode_queries(hidden,memory,qg,mg,mv,obs,encoded,lead)
         else:
             split=hidden.reshape(b,q,h,-1);decoded=[]
             for j,l in enumerate(leads.tolist()):decoded.append(self.decode(split[:,:,j],states[int(l)],req.geometry,mg,None))
@@ -171,3 +171,6 @@ class EvolvingField(GroundField):
                 if pair not in pairs:pairs[pair]=len(pairs)
                 inverse.append(pairs[pair])
         return FieldPrediction(mu,factor,diag,torch.tensor(inverse,device=mu.device),obs.station_mask.sum(-1),'ground-field-v2.2',features)
+
+    def decode_queries(self,hidden,memory,qg,mg,mv,obs,encoded,lead):
+        return self.decode(hidden,memory,qg,mg,mv)

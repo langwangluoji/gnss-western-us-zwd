@@ -1,0 +1,21 @@
+{
+  "pytest": {
+    "command": "python -m pytest -q",
+    "passed": 667,
+    "seconds": 209.36,
+    "log_sha256": "37470ddcebab6f478512dbf18af01cafad3e4c306a813c9b311c9af11cbd0d05"
+  },
+  "review": "One independent whole-change review; both important findings fixed with failing-then-passing regressions",
+  "guards": [
+    "legacy state dictionaries",
+    "shared initial tensors exact",
+    "station/query permutation,subset,duplicates",
+    "no-real-station finite fallback",
+    "nearest-distance ties",
+    "20k late patience and restore",
+    "spatial unit ID alignment",
+    "layout-wise macro metric",
+    "integrated diagnostic mask preservation"
+  ],
+  "protocol_sha256": "0f4ad1bfb879a68dc4d84167feeb97bcdc1b302cf9efb795eb622cc5c2f602ab"
+}

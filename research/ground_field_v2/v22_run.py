@@ -120,7 +120,11 @@ def diagnose(ds,cfg,samples):
 
 def build(ds,cfg,arm,seed):
     torch.manual_seed(seed)
-    return EvolvingField(anchor_geometry=np.load(OUT/'anchors.npy'),fine_count=cfg['fine_count'],**cfg['arms'][arm]).to(ds.device)
+    cls=EvolvingField
+    if cfg['arms'][arm].get('operator')=='hybrid':
+        from gnss_field.ground_field.v24 import HybridField
+        cls=HybridField
+    return cls(anchor_geometry=np.load(OUT/'anchors.npy'),fine_count=cfg['fine_count'],**cfg['arms'][arm]).to(ds.device)
 
 
 def evaluate(net,ds,cfg,full=False,save=None):
@@ -154,11 +158,15 @@ def train(ds,cfg,arm,seed,samples):
     if (folder/'complete.json').exists():
         write(EVIDENCE/'mean'/f'{arm}_{seed}.json',json.loads((folder/'complete.json').read_text()));return
     net=build(ds,cfg,arm,seed);opt=torch.optim.AdamW(net.parameters(),lr=cfg['learning_rate'],weight_decay=.01)
-    selection=Selection();first=0;hole_fallbacks=0
+    selection_cls=Selection
+    if cfg.get('late_patience'):
+        from gnss_field.ground_field.v24 import LateSelection
+        selection_cls=LateSelection
+    selection=selection_cls();first=0;hole_fallbacks=0
     if (folder/'last.pt').exists():
         saved=torch.load(folder/'last.pt',weights_only=True,map_location=ds.device)
         if saved['architecture']!=cfg['arms'][arm] or saved['samples_sha256']!=sha(OUT/f'samples_{seed}.npz'):raise ValueError('Resume contract mismatch')
-        net.load_state_dict(saved['model']);opt.load_state_dict(saved['optimizer']);first=saved['step'];selection=Selection(**saved['selection'])
+        net.load_state_dict(saved['model']);opt.load_state_dict(saved['optimizer']);first=saved['step'];selection=selection_cls(**saved['selection'])
         torch.set_rng_state(saved['torch_rng'].cpu());torch.cuda.set_rng_state(saved['cuda_rng'].cpu())
     maximum=cfg['mean_max_updates'];accum=cfg['mean_microbatches'];step=first;started=time.monotonic()
     while step<maximum and not (step>=cfg['mean_min_updates'] and selection.stale>=cfg['mean_patience']):
@@ -169,8 +177,10 @@ def train(ds,cfg,arm,seed,samples):
             index=step*accum+micro;c=np.flatnonzero(samples['context'][index]);q=samples['query'][index]
             if arm=='hole' or arm in cfg.get('hole_arms',[]) or 'hole' in cfg.get('combo_components',[]) and arm=='combo':
                 rng=np.random.default_rng(seed*100000+index)
-                if rng.random()<cfg['hole']['probability']:
-                    c,fallback=hole_context(c,ds.geometry['train'],ds.geometry['train'][q[[int(rng.integers(len(q)))]]],cfg['hole']['radius_km']);hole_fallbacks+=fallback
+                use_hole=bool(samples['hole_apply'][index]) if 'hole_apply' in samples else rng.random()<cfg['hole']['probability']
+                if use_hole:
+                    centre=int(samples['hole_query'][index]) if 'hole_query' in samples else int(rng.integers(len(q)))
+                    c,fallback=hole_context(c,ds.geometry['train'],ds.geometry['train'][q[[centre]]],cfg['hole']['radius_km']);hole_fallbacks+=fallback
             obs,req,y,mask=ds.batch(int(samples['issues'][index]),c,q)
             if not mask.any():continue
             prediction=net(obs,req).mean;loss=(prediction[mask]-y[mask]).square().mean()
@@ -189,7 +199,8 @@ def train(ds,cfg,arm,seed,samples):
             with (folder/'training.jsonl').open('a') as stream:stream.write(json.dumps(record)+'\n')
             print(json.dumps(record),flush=True)
         if step%cfg['mean_eval_every']==0 or step==maximum:
-            report=evaluate(net,ds,cfg);improved=selection.update(report['score_h0_F6_macro_mm'],cfg['mean_min_delta_mm'])
+            report=evaluate(net,ds,cfg)
+            improved=selection.observe(report['score_h0_F6_macro_mm'],step,cfg['mean_min_updates'],cfg['mean_min_delta_mm']) if cfg.get('late_patience') else selection.update(report['score_h0_F6_macro_mm'],cfg['mean_min_delta_mm'])
             record={'step':step,**report,**asdict(selection)}
             with (folder/'validation.jsonl').open('a') as stream:stream.write(json.dumps(record)+'\n')
             if improved:save_checkpoint(folder/'best.pt',net,opt,step,selection,arm,seed,cfg)

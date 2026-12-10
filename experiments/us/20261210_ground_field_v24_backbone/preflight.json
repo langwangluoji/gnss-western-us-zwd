@@ -1,0 +1,26 @@
+{
+  "latent": {
+    "registered_parameters": 840118,
+    "mean_gradient_parameters": 831637,
+    "seconds_per_update": 0.09679999999934807,
+    "peak_allocated_MB": 410.21142578125,
+    "finite_loss": true,
+    "queries": 64,
+    "conditions": 363,
+    "forward_graph_parameters": 840118,
+    "forward_graph_definition": "parameters connected to mean, factor or diagonal outputs"
+  },
+  "hybrid": {
+    "registered_parameters": 997435,
+    "mean_gradient_parameters": 988954,
+    "seconds_per_update": 0.1092000000004191,
+    "peak_allocated_MB": 412.6591796875,
+    "finite_loss": true,
+    "queries": 64,
+    "conditions": 363,
+    "forward_graph_parameters": 997435,
+    "forward_graph_definition": "parameters connected to mean, factor or diagonal outputs"
+  },
+  "scope": "disposable warmup2 + 5 updates with accumulation2; no preflight weights reused",
+  "shared_initialization_exact": true
+}

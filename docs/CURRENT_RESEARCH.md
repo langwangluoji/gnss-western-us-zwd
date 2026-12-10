@@ -2,6 +2,8 @@
 
 # 当前研究入口
 
+2026-12-10：[v2.4 长训与动态门控双支路队列](../experiments/us/20261210_ground_field_v24_backbone/README.md)已获执行授权；完成状态与结果以该目录回执为准。2020 和 222 个测试站继续隔离。
+
 > 当前阅读入口：[最新进展与当前问题](research/12_STATUS.md) · [研究导读](research/11_RESEARCH_GUIDE.md)。
 
 > **旧版页面（2026-12-07 前）**：编号、指标口径与结论以[新研究文档](research/README.md)为准；本页保留原文，仅用于追溯。
