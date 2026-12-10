@@ -1,0 +1,12 @@
+{
+  "pid": 30012,
+  "started_unix": 1796897688.4968991,
+  "source_commit": "76fbeb770dc0259842ad6dcaa847e14321a9fdbd",
+  "first_monitor_step": 1000,
+  "first_monitor_score_mm": 21.528807741339275,
+  "best_checkpoint_exists": true,
+  "resume_checkpoint_exists": true,
+  "stderr_empty": true,
+  "scope": "Launch receipt only; not final model ranking",
+  "checked_unix": 1796897862.3086352
+}

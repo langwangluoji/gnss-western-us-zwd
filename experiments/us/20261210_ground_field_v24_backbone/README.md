@@ -1,6 +1,6 @@
 # Ground Field v2.4：长训与动态门控双支路
 
-比较 `latent + 100 km hole + S1a` 与共享历史编码的 `Hybrid + hole + S1a`，按预登记规则选择后续概率建模主干。当前处于执行准备；实际完成状态见 `completion.json`，结果生成后见 `REPORT.md`。本地运行状态位于 `artifacts/ground_field_v2/refinement_v4_backbone/campaign_status.json`。
+比较 `latent + 100 km hole + S1a` 与共享历史编码的 `Hybrid + hole + S1a`，按预登记规则选择后续概率建模主干。2026-12-10 18:14（北京时间）启动正式队列，首个 1000 步开发监测与断点保存已通过；实际完成状态见 `completion.json`，结果生成后见 `REPORT.md`。本地运行状态位于 `artifacts/ground_field_v2/refinement_v4_backbone/campaign_status.json`。
 
 两臂各从头训练 seed 17/42；每个种子共用 80,000 个微批及挖洞事件。每组最多 40,000 次更新、累积 2 微批、warmup 500、余弦周期 40,000。20k 更新建立早停参考，patience=4、minDelta=0.03 mm，最早 24k 早停；任意更低监测值独立保存最佳权重。空间站对差损失权重为 0.25。
 
