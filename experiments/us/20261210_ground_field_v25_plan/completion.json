@@ -1,0 +1,18 @@
+{
+  "status": "COMPLETE",
+  "pid": 37124,
+  "started_unix": 1796919737.9608018,
+  "completed": [
+    "tp_17",
+    "tp_42",
+    "tp_st4_17",
+    "tp_st4_42"
+  ],
+  "stage": "archived",
+  "arm": "tp_st4",
+  "seed": 42,
+  "winner": "tp",
+  "winner_root": "E:\\Document\\FILE_package\\Research\\SITP\\基于生成对抗网络(GAN)的高精度对流层模型构建\\artifacts\\ground_field_v2\\refinement_v5_meteo_st_gen",
+  "finished_unix": 1796935845.1168215,
+  "probability_selection": "rank64"
+}

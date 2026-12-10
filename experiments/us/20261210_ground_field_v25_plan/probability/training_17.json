@@ -1,0 +1,151 @@
+{
+  "scale": {
+    "updates": 2000,
+    "best_step": 750,
+    "internal_validation_nll": 0.21979010105133057
+  },
+  "correlation": {
+    "updates": 2000,
+    "best_step": 2000,
+    "internal_validation_nll": -0.3983796238899231
+  },
+  "generator": {
+    "best_step": 250,
+    "internal_validation_ES_normalized": 0.2276347279548645,
+    "only_selection": "2016-2018 internal selection stations"
+  },
+  "numerical": {
+    "passed": false,
+    "selected_steps": 2,
+    "ode_converged": true,
+    "rows": [
+      {
+        "ode_max_delta_mm": {
+          "2": 0.0077879647724330425,
+          "4": 0.0018725161207839847,
+          "8": 0.00038301467429846525
+        },
+        "ode_ES_delta_mm": {
+          "2": 0.0006476671551354229,
+          "4": 0.00015426980098709464,
+          "8": 2.925806438724976e-05
+        },
+        "center_last_doubling_max_mm": 0.10442887246608734
+      },
+      {
+        "ode_max_delta_mm": {
+          "2": 0.0019682697020471096,
+          "4": 0.00046812903019599617,
+          "8": 9.575366857461631e-05
+        },
+        "ode_ES_delta_mm": {
+          "2": 0.0005293050198815763,
+          "4": 0.00013033137656748295,
+          "8": 2.925806438724976e-05
+        },
+        "center_last_doubling_max_mm": 0.06242774426937103
+      },
+      {
+        "ode_max_delta_mm": {
+          "2": 0.002066683256998658,
+          "4": 0.0004920674255117774,
+          "8": 0.0001010733176372014
+        },
+        "ode_ES_delta_mm": {
+          "2": 0.00013565103290602565,
+          "4": 3.3247801184188575e-05,
+          "8": 5.319648153090384e-06
+        },
+        "center_last_doubling_max_mm": 0.04885103553533554
+      },
+      {
+        "ode_max_delta_mm": {
+          "2": 0.000885721412487328,
+          "4": 0.00021278593339957297,
+          "8": 4.5217009756015614e-05
+        },
+        "ode_ES_delta_mm": {
+          "2": 9.774853242561221e-05,
+          "4": 2.327346010133624e-05,
+          "8": 6.649560418736655e-06
+        },
+        "center_last_doubling_max_mm": 0.016287948936223984
+      },
+      {
+        "ode_max_delta_mm": {
+          "2": 0.008713583461940289,
+          "4": 0.002106580650433898,
+          "8": 0.0004468504339456558
+        },
+        "ode_ES_delta_mm": {
+          "2": 0.0003936539578717202,
+          "4": 9.309384040534496e-05,
+          "8": 2.1278592612361535e-05
+        },
+        "center_last_doubling_max_mm": 0.02201308123767376
+      },
+      {
+        "ode_max_delta_mm": {
+          "2": 0.0007819882594048977,
+          "4": 0.00018618768081068993,
+          "8": 3.856745024677366e-05
+        },
+        "ode_ES_delta_mm": {
+          "2": 8.976906246971339e-05,
+          "4": 2.06136373890331e-05,
+          "8": 3.3247802093683276e-06
+        },
+        "center_last_doubling_max_mm": 0.025996970012784004
+      },
+      {
+        "ode_max_delta_mm": {
+          "2": 0.007968832738697529,
+          "4": 0.0018937947461381555,
+          "8": 0.00038301467429846525
+        },
+        "ode_ES_delta_mm": {
+          "2": 0.0005000469391234219,
+          "4": 0.00011969208571827039,
+          "8": 2.2608504878007807e-05
+        },
+        "center_last_doubling_max_mm": 0.08997933566570282
+      },
+      {
+        "ode_max_delta_mm": {
+          "2": 0.003963137976825237,
+          "4": 0.0009548768284730613,
+          "8": 0.00019150733714923263
+        },
+        "ode_ES_delta_mm": {
+          "2": 0.00014562536671292037,
+          "4": 3.457771163084544e-05,
+          "8": 6.649560418736655e-06
+        },
+        "center_last_doubling_max_mm": 0.05162211135029793
+      }
+    ],
+    "scope": "Internal selection chooses smallest 2/4/8 stable relative to16; if none,16 is descriptive only and candidate rejected"
+  },
+  "continuity": {
+    "rows": [
+      {
+        "offset_m": 100.0,
+        "mean_gap_mm": 0.009905184619128704,
+        "smooth_sample_max_gap_mm": 0.016326904296875
+      },
+      {
+        "offset_m": 1.0,
+        "mean_gap_mm": 0.00010639296669978648,
+        "smooth_sample_max_gap_mm": 0.000171661376953125
+      },
+      {
+        "offset_m": 0.01,
+        "mean_gap_mm": 0.0,
+        "smooth_sample_max_gap_mm": 0.0
+      }
+    ],
+    "suspected_boundary_jump": false,
+    "nearest_station_height_difference_m": 0.07161498069763184,
+    "scope": "fixed-context closest-station Voronoi boundary; no nugget; numerical diagnostic, not proof of global continuity. Existing nearest-station gate may be discontinuous."
+  }
+}

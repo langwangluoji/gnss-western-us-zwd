@@ -1,0 +1,109 @@
+{
+  "scope": "12 predefined origins,one20%layout,fixed centre per origin,150km hole; paired diagnostic only",
+  "centre_query_indices": [
+    10,
+    161,
+    33,
+    196,
+    90,
+    142,
+    45,
+    43,
+    3,
+    159,
+    21,
+    20
+  ],
+  "seeds": {
+    "17": {
+      "v24_hybrid": {
+        "0": {
+          "count": 2223,
+          "station_macro_rmse_mm": 9.825536016301871,
+          "micro_rmse_mm": 10.25943660736084,
+          "bias_mm": -0.6329746246337891
+        },
+        "6": {
+          "count": 2217,
+          "station_macro_rmse_mm": 13.11410560380391,
+          "micro_rmse_mm": 14.095078468322754,
+          "bias_mm": -0.5515404939651489
+        }
+      },
+      "tp": {
+        "0": {
+          "count": 2223,
+          "station_macro_rmse_mm": 10.093202332613107,
+          "micro_rmse_mm": 10.389958381652832,
+          "bias_mm": -0.41505131125450134
+        },
+        "6": {
+          "count": 2217,
+          "station_macro_rmse_mm": 12.071189391707875,
+          "micro_rmse_mm": 12.854243278503418,
+          "bias_mm": -0.5101476907730103
+        }
+      },
+      "tp_st4": {
+        "0": {
+          "count": 2223,
+          "station_macro_rmse_mm": 9.231435467554954,
+          "micro_rmse_mm": 9.637533187866211,
+          "bias_mm": -1.2338320016860962
+        },
+        "6": {
+          "count": 2217,
+          "station_macro_rmse_mm": 12.525929861997085,
+          "micro_rmse_mm": 13.232951164245605,
+          "bias_mm": -0.8897155523300171
+        }
+      },
+      "empty_hole_fallbacks": 0
+    },
+    "42": {
+      "v24_hybrid": {
+        "0": {
+          "count": 2223,
+          "station_macro_rmse_mm": 9.267116723871816,
+          "micro_rmse_mm": 9.597365379333496,
+          "bias_mm": -1.1672507524490356
+        },
+        "6": {
+          "count": 2217,
+          "station_macro_rmse_mm": 12.575889529369631,
+          "micro_rmse_mm": 13.302560806274414,
+          "bias_mm": -0.22399824857711792
+        }
+      },
+      "tp": {
+        "0": {
+          "count": 2223,
+          "station_macro_rmse_mm": 9.417648559522242,
+          "micro_rmse_mm": 9.83591079711914,
+          "bias_mm": -1.0919595956802368
+        },
+        "6": {
+          "count": 2217,
+          "station_macro_rmse_mm": 12.552264270745766,
+          "micro_rmse_mm": 13.379676818847656,
+          "bias_mm": -0.6767502427101135
+        }
+      },
+      "tp_st4": {
+        "0": {
+          "count": 2223,
+          "station_macro_rmse_mm": 9.868805675480989,
+          "micro_rmse_mm": 10.471695899963379,
+          "bias_mm": -2.3599538803100586
+        },
+        "6": {
+          "count": 2217,
+          "station_macro_rmse_mm": 13.366933630082984,
+          "micro_rmse_mm": 14.286089897155762,
+          "bias_mm": -3.326329231262207
+        }
+      },
+      "empty_hole_fallbacks": 0
+    }
+  }
+}

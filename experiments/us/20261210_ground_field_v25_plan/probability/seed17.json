@@ -1,0 +1,51 @@
+{
+  "diagonal": {
+    "energy": 8.501861466007469,
+    "pair": 7.51276969909668,
+    "increment": 4.606853485107422,
+    "marginal": 6.451752185821533,
+    "coverage": 0.8587200045585632,
+    "width": 34.90081787109375,
+    "negative": 0.0005167615017853677
+  },
+  "rank64": {
+    "energy": 8.546127641789708,
+    "pair": 6.717411994934082,
+    "increment": 3.4839422702789307,
+    "marginal": 6.458323955535889,
+    "coverage": 0.858676016330719,
+    "width": 34.92144012451172,
+    "negative": 0.0004974714247509837
+  },
+  "generated": {
+    "energy": 8.56966517265932,
+    "pair": 6.639317035675049,
+    "increment": 3.4876904487609863,
+    "marginal": 6.4773759841918945,
+    "coverage": 0.8583967685699463,
+    "width": 34.972312927246094,
+    "negative": 0.0006308648735284805
+  },
+  "centered": {
+    "energy": 8.545901470714146,
+    "pair": 6.717198848724365,
+    "increment": 3.484191417694092,
+    "marginal": 6.4579949378967285,
+    "coverage": 0.8592617511749268,
+    "width": 34.972312927246094,
+    "negative": 0.0004970450536347926
+  },
+  "shifted": {
+    "energy": 8.569546302895487,
+    "pair": 6.6394944190979,
+    "increment": 3.487429141998291,
+    "marginal": 6.4774298667907715,
+    "coverage": 0.8579152226448059,
+    "width": 34.92144012451172,
+    "negative": 0.0006310070166364312
+  },
+  "scope": "2019 development; 64 iid members; approximate mean via independent control-variate integration; group_energy is group-local ES, not full-field spatial bootstrap",
+  "ode_steps": 2,
+  "negative_denominator": "all predicted coordinates, including coordinates without observed labels",
+  "dry_negative_denominator": "observed target ZWD <20mm only"
+}

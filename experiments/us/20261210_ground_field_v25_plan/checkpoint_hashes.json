@@ -1,0 +1,16 @@
+{
+  "artifacts\\ground_field_v2\\refinement_v5_meteo_st_gen\\mean\\tp_17\\best.pt": "0c21bb98b21f1163b6c7aa13cee798341804f21d1877483ba3a919d21d17eed9",
+  "artifacts\\ground_field_v2\\refinement_v5_meteo_st_gen\\mean\\tp_17\\last.pt": "0c21bb98b21f1163b6c7aa13cee798341804f21d1877483ba3a919d21d17eed9",
+  "artifacts\\ground_field_v2\\refinement_v5_meteo_st_gen\\mean\\tp_42\\best.pt": "020172be78bfc6a95e78b36f0714f0afe193f25d8fcffea8442653f6a1348bff",
+  "artifacts\\ground_field_v2\\refinement_v5_meteo_st_gen\\mean\\tp_42\\last.pt": "5bddaa618256ed11d6e94a7367c3a1c52f6c1d1640a4eba8234e1781540ab3bf",
+  "artifacts\\ground_field_v2\\refinement_v5_meteo_st_gen\\mean\\tp_st4_17\\best.pt": "3ba97a4677350bfd6bd429ceef8c150a86da28684c7ca11b8cfdaaf623e42c61",
+  "artifacts\\ground_field_v2\\refinement_v5_meteo_st_gen\\mean\\tp_st4_17\\last.pt": "6988596901eadd321a3588a82954746993c23e55551210330d1a6dd41b5d3077",
+  "artifacts\\ground_field_v2\\refinement_v5_meteo_st_gen\\mean\\tp_st4_42\\best.pt": "d8f814a057e5f33e514c301436fc0439170ebd8ca24ba929aa481d852be35610",
+  "artifacts\\ground_field_v2\\refinement_v5_meteo_st_gen\\mean\\tp_st4_42\\last.pt": "a2b75b4def515ffd519bc87f07bf3a4e0ae1367399a6719344037b2db68e91b0",
+  "artifacts\\ground_field_v2\\refinement_v5_meteo_st_gen\\probability\\seed17\\correlation.pt": "2df2d2e4de5ab266819f4be5d30066271da1c09638398fa1d9db540698c1d200",
+  "artifacts\\ground_field_v2\\refinement_v5_meteo_st_gen\\probability\\seed17\\generator.pt": "a4bc2b7e00b079bcf8c2334234ee75a6e1e5ef6406cce4d2d69a878543437c19",
+  "artifacts\\ground_field_v2\\refinement_v5_meteo_st_gen\\probability\\seed17\\scale.pt": "6ec0661f1237a2146d203f544ab4a3155e45ee83a811ceea8ea8c6bcd5662e02",
+  "artifacts\\ground_field_v2\\refinement_v5_meteo_st_gen\\probability\\seed42\\correlation.pt": "d91ec6d80cd4c17b6984c3a1e8c255314aaacf25081b9046d3a8c097a6ef617b",
+  "artifacts\\ground_field_v2\\refinement_v5_meteo_st_gen\\probability\\seed42\\generator.pt": "88fc306768fff52866ecd392535de0f2408632a74602a3c334cc6c9cbc0b8edb",
+  "artifacts\\ground_field_v2\\refinement_v5_meteo_st_gen\\probability\\seed42\\scale.pt": "b59511dd0a96e3a3a668c58ed90ae8544ad4b4fcd4372c2b03a4fab74ed292a5"
+}
