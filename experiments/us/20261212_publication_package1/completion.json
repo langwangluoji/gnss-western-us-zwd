@@ -1,0 +1,8 @@
+{
+  "status": "COMPLETE",
+  "scope": "package1",
+  "year": 2020,
+  "freeze_sha256": "4b6325738f45d4f65e16dfb74698fc5ced5a22b6a9d4ceb5815855686bb31f30",
+  "finished_unix": 1797016297.0001717,
+  "package3_started": false
+}
