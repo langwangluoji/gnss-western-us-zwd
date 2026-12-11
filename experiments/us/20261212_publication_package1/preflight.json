@@ -1,0 +1,26 @@
+{
+  "passed": true,
+  "identity": "923844fb3e1af9feddf4ad176709485eacab896fd40553963b7fa86b5e7b4626",
+  "seconds": 0.9839999999967404,
+  "feature_shapes": [
+    [
+      223,
+      422
+    ],
+    [
+      223,
+      422
+    ],
+    [
+      223,
+      422
+    ]
+  ],
+  "gpt3_shape": [
+    2,
+    223,
+    7
+  ],
+  "real_geometry_covariance_min_eigenvalue": 1.0004644680966037,
+  "scope": "2019 inputs and synthetic CUDA only; no package1 2020 reads"
+}

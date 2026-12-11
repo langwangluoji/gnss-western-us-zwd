@@ -24,11 +24,11 @@
 
 ## Tasks
 
-- [ ] 合同审查、来源和数据哈希登记，提交推送。
-- [ ] 测试先行：因果特征、角色隔离、Kriging解析协方差与GPT3公式；实现 `publication_baselines.py`、`publication_gpt3.py`。
-- [ ] 实现固定抽样/训练/选择/校准和冻结，`publication_run.py`；真实2019预检。
-- [ ] 实现2020流式预测、配对统计和报告，`publication_evaluate.py`；合成年度与恢复测试。
-- [ ] 一次独立全改动审查、修复与针对性/相关完整测试，封存验证证据。
+- [x] 合同审查、来源和数据哈希登记，提交推送。
+- [x] 测试先行：因果特征、角色隔离、Kriging解析协方差与GPT3公式；实现 `publication_baselines.py`、`publication_gpt3.py`。
+- [x] 实现固定抽样/训练/选择/校准和冻结，`publication_run.py`；真实2019预检。
+- [x] 实现2020流式预测、配对统计和报告，`publication_evaluate.py`；合成年度与恢复测试。
+- [x] 一次独立全改动审查、修复与针对性/相关完整测试，封存验证证据。
 - [ ] 执行包1并核验阶段进展，完成后报告同步停止。
 
 ## Ledger

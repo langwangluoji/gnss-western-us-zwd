@@ -1,0 +1,36 @@
+{
+  "passed": true,
+  "identity": "923844fb3e1af9feddf4ad176709485eacab896fd40553963b7fa86b5e7b4626",
+  "tests": {
+    "related_suite": {
+      "passed": 98,
+      "seconds": 21.27
+    },
+    "final_focused_suite": {
+      "passed": 11,
+      "seconds": 5.93
+    }
+  },
+  "independent_review": {
+    "agent": "package1_review",
+    "blocking_findings": 0,
+    "addressed": [
+      "reference hashes",
+      "physical groups",
+      "remote freeze blob and ancestry",
+      "resume finalization",
+      "v22 dependency hash",
+      "no-condition counts"
+    ]
+  },
+  "files": {
+    "research\\ground_field_v2\\publication_baselines.py": "9aedbe81b63f5688a924e109c5ea897049012809f039e62160a553bc79cfa25a",
+    "research\\ground_field_v2\\publication_evaluate.py": "2c051ce9059b42d4a533b78d47e1282a7c6e17a371927bbbc3974980fa66de10",
+    "research\\ground_field_v2\\publication_gpt3.py": "9f2499b8b7a4beaf12d6261554aa79152141266a1c5cda270352cce70f497433",
+    "research\\ground_field_v2\\publication_run.py": "cbf31359e0b261e71d13769d399e95b48be74dada32d70a3578e2c9789ae969a",
+    "research\\engine\\tests\\test_publication_baselines.py": "d4a9e13e6633fde8eb46cb678605e24d3583336de6bf97f144c97134e54e7295",
+    "E:\\Document\\FILE_package\\Research\\SITP\\基于生成对抗网络(GAN)的高精度对流层模型构建\\experiments\\us\\20261212_publication_package1\\preflight.json": "40126761fe694bdaee373a8ac69a0c2a7269b3fd086a5f2cb47b462de65503d4",
+    "E:\\Document\\FILE_package\\Research\\SITP\\基于生成对抗网络(GAN)的高精度对流层模型构建\\experiments\\us\\20261212_publication_package1\\gpt3_reference_validation.json": "405a67d426832d960d4ef2334fdc131671472fc17852cf76017516a13e829efd"
+  },
+  "scope": "Pre-execution verification; no package1 terminal data reader invoked; package3 not activated"
+}

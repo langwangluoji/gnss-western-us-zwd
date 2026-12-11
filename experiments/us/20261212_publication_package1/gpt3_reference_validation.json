@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "reference": "TU Wien official gpt3_1.m and asknewet.m executed in MATLAB R2024a",
+  "cases": 18,
+  "max_abs_difference_e_hPa_Tm_K_lambda_ZWD_mm": [
+    5.968558980384842e-13,
+    1.1084466677857563e-12,
+    4.618527782440651e-13,
+    9.43600753089413e-12
+  ],
+  "source_sha256": {
+    "asknewet.m": "ddcb8fcf504eb3ea27bb202824ed4eb3e50a10af0d666e996359a37c37c12ad7",
+    "gpt3_1.m": "6f816c072c858ecbb31edb76982d80b184048952a542d57950e4dca2d967012d",
+    "validate_reference.m": "4087299419fcb4f5b126c3e2fdb989c2c51017f1d4e9299cfd9b71e46db4cd51"
+  },
+  "grid_sha256": "a0a3307ede882b8794ca429ace019e90a04dd61aa7378c67379ffc2aaf05c439",
+  "reference_sha256": "b4fe940079caa23fc6b79fd26c9e18df1c0788b10dc62c5c396bcb5b9aeac85d"
+}
