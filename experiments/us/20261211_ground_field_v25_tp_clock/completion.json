@@ -1,0 +1,17 @@
+{
+  "status": "COMPLETE",
+  "pid": 24256,
+  "started_unix": 1796947225.1155334,
+  "completed": [
+    "tp_clock_17",
+    "tp_clock_42"
+  ],
+  "stage": "archived",
+  "arm": "tp_clock",
+  "seed": 42,
+  "passed_vs_tp": false,
+  "winner": "tp",
+  "finished_unix": 1796954579.4725235,
+  "terminal_2020_read": false,
+  "test_sources_opened": 0
+}

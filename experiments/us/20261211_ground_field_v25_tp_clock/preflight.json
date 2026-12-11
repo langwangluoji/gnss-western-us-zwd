@@ -1,0 +1,15 @@
+{
+  "arm": "tp_clock",
+  "reference": "tp",
+  "parameters": 1015355,
+  "reference_parameters": 1014843,
+  "parameter_delta": 512,
+  "seconds_per_update": 0.11879999999946449,
+  "peak_MB": 439.65625,
+  "clock_sensitivity_12h_mm": 10.209588050842285,
+  "clock_sensitivity_182d_mm": 2.3689944744110107,
+  "clock_sensitivity_max_diff": 10.209588050842285,
+  "finite_loss": true,
+  "passed": true,
+  "scope": "disposable warmup2 + 5 accumulation2 updates; exact +512 clock check; no weights reused"
+}
