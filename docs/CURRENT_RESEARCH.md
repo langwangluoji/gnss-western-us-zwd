@@ -1,10 +1,10 @@
-> 新研究轨道：[v1完整成果](../experiments/us/20261209_ground_field_v2_refinement/README.md)已发布；[v2精简双种子队列](../experiments/us/20261209_ground_field_v22/README.md)已启动，无总时长截断，保留单组早停与16000步上限；2020终评未启动。
+> 新研究轨道总览：已完成 [v2.5 T/P 旁路与概率评价](../experiments/us/20261210_ground_field_v25_plan/REPORT.md)、[v2.5 tp_clock 单变量消融](../experiments/us/20261211_ground_field_v25_tp_clock/REPORT.md)、[v2.4 Hybrid 纯 ZWD 胜出骨干](../experiments/us/20261210_ground_field_v24_backbone/REPORT.md) 及 v2.1–v2.3 开发验证；2020 全年终评与 222 独立测试站继续保持零读取隔离。
 
 # 当前研究入口
 
-2026-12-11：[v2.5 有限执行队列](../experiments/us/20261210_ground_field_v25_plan/README.md)已获授权；先T/P旁路，达标后四帧时空模块，随后内部校准与一个生成候选。实际启动及完成以目录回执为准。
+2026-12-11：[v2.5 有限执行队列](../experiments/us/20261210_ground_field_v25_plan/REPORT.md) 已完成：`tp + Rank-64` 全面胜出（20% 密度 **`10.156 / 13.872 mm`**），`tp_st4`（`+0.197 mm`）、[tp_clock](../experiments/us/20261211_ground_field_v25_tp_clock/REPORT.md)（`+0.161 mm`）与隐空间 `LatentGenerator` 均未过筛选，概率模型保留 `Rank-64`。
 
-2026-12-10：[v2.4 长训与动态门控双支路队列](../experiments/us/20261210_ground_field_v24_backbone/README.md)已获执行授权；完成状态与结果以该目录回执为准。2020 和 222 个测试站继续隔离。
+2026-12-10：[v2.4 长训与动态门控双支路队列](../experiments/us/20261210_ground_field_v24_backbone/REPORT.md) 已完成：`Hybrid + Rank-64` 确立为**纯地面 ZWD 最强主干**（20% 密度 **`10.190 / 14.128 mm`**，[2019 泛化分析](../experiments/us/20261210_ground_field_v24_backbone/GENERALIZATION_ANALYSIS.md)）。2020 与 222 测试站继续保持零读取隔离。
 
 > 当前阅读入口：[最新进展与当前问题](research/12_STATUS.md) · [研究导读](research/11_RESEARCH_GUIDE.md)。
 
