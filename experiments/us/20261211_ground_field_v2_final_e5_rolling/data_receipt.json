@@ -1,0 +1,15 @@
+{
+  "status": "READY",
+  "manifest_identity": "683b466b61387c25385c450b8fdbb6a30ff0df3341fb7c8595c2f890a68d0d37",
+  "user_authorized_2020": true,
+  "condition_sources_opened": 908,
+  "test_sources_opened": 222,
+  "retained_target_year": 2020,
+  "train_hours": 43848,
+  "target_hours": 8784,
+  "files": {
+    "train.npy": "bfaa95e8a15b82f24c5ee38ec85196737ee89b33091c28519090dd1c808d241e",
+    "test_2020_targets.npy": "f5032bd2ebdf063d887982ec5dc32924be0898f20c7c7cc92505e630529010ff",
+    "hours.npy": "a82c296592825146d65a01e66d0ec5c9c8c7eea8cdeac6489fd1159692322981"
+  }
+}
