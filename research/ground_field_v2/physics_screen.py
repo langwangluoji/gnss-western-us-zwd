@@ -1,5 +1,8 @@
 """Internal paired screen. Run from repository root."""
 import json
+import sys
+
+shared = "--shared" in sys.argv
 from pathlib import Path
 
 import numpy as np
@@ -59,7 +62,8 @@ def run(c):
     target[~np.isfinite(target).all(2)] = np.nan
     features = [now,spatial(0,0,weights[1]),np.broadcast_to(z[q],now.shape),
                 *[np.broadcast_to(v[:,None],now.shape) for v in clock.T]]
-    def evaluate():
+    forecasts = {}
+    def evaluate(name):
         def design(rows,cols):
             return np.stack([v[rows,cols].reshape(-1) for v in features],1)
         tr,te = slice(None,len(train)),slice(len(train),None)
@@ -73,6 +77,10 @@ def run(c):
         beta = np.linalg.solve(X.T@X+10*np.eye(X.shape[1]),X.T@(labels[mask]-avg))
         truth = target[te,v]
         pred = (((design(te,v)-mu)/sd)@beta+avg).reshape(truth.shape)
+        forecasts[name] = pred
+        return metrics(pred,truth)
+
+    def metrics(pred,truth):
         e,f = (pred-truth).transpose(2,0,1)
         delta = truth[:,:,1]-truth[:,:,0]
         def pair(i,j):
@@ -88,7 +96,7 @@ def run(c):
     features.extend([features[10]*now,features[10]*(now-features[11]),
                      features[10]*(now-features[13])])
     base = features.copy()
-    result = {'base':evaluate()}
+    result = {'base':evaluate('base')}
     m = valid[times]
     w = weights[0]
     den = np.maximum(m.astype(float)@w.T,1e-14)
@@ -118,7 +126,16 @@ def run(c):
                            TP6=tfeat+pfeat+trends,coast=coastfeat,
                            all_aux=combined,scale=combined+[sensitivity],dynamic=combined+dynamic).items():
         features[:] = base+extra
-        result[name] = evaluate()
+        result[name] = evaluate(name)
+    if shared:
+        truth = target[len(train):,len(qfit):]
+        for ref in ('TP','TP6'):
+            # One common offset for both leads, preserving the reference increment.
+            direct = forecasts[ref]
+            shift = forecasts['dynamic'][:,:,:1]-direct[:,:,:1]
+            corrected = direct+shift
+            assert np.allclose(np.diff(corrected,axis=2),np.diff(direct,axis=2),atol=1e-10)
+            result['shared_'+ref] = metrics(corrected,truth)
     return result
 
 
@@ -143,5 +160,5 @@ with threadpool_limits(2):
         for n in (91,182,363):
             out[f'{seed}_{n}'] = run(candidates[:n])
             print(seed,n,flush=True)
-Path('experiments/us/20261212_physics_screen/scores.json').write_text(
+Path('experiments/us/20261212_v3_design/shared.json' if shared else 'experiments/us/20261212_physics_screen/scores.json').write_text(
     json.dumps(dict(audit=audit,results=out),indent=1,allow_nan=False),encoding='utf8')
