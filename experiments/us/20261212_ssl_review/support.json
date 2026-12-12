@@ -1,0 +1,79 @@
+{
+  "hours": 26304,
+  "fit": 908,
+  "observed": 21033194,
+  "near_edges": 7361,
+  "stations_with_edge": 863,
+  "seeds": {
+    "17": {
+      "6": {
+        "endpoints": 227683,
+        "potential": 262144,
+        "complete": 224792,
+        "strong": 64040,
+        "persistence_mae": 12.006579399108887
+      },
+      "12": {
+        "endpoints": 226220,
+        "potential": 262144,
+        "complete": 219973,
+        "strong": 95582,
+        "persistence_mae": 16.949613571166992
+      },
+      "24": {
+        "endpoints": 225419,
+        "potential": 262144,
+        "complete": 212472,
+        "strong": 118175,
+        "persistence_mae": 22.03312110900879
+      },
+      "history": {
+        "valid": 683078,
+        "potential": 786432,
+        "strong": 190850,
+        "unique_station_starts": 671331
+      },
+      "pairs": {
+        "mean": 29.505859375,
+        "median": 28.0,
+        "empty_fraction": 0.001953125,
+        "active_query_fraction": 0.5066345046968779
+      }
+    },
+    "42": {
+      "6": {
+        "endpoints": 227666,
+        "potential": 262144,
+        "complete": 224952,
+        "strong": 63333,
+        "persistence_mae": 11.928337097167969
+      },
+      "12": {
+        "endpoints": 226325,
+        "potential": 262144,
+        "complete": 220260,
+        "strong": 95132,
+        "persistence_mae": 16.84253692626953
+      },
+      "24": {
+        "endpoints": 225460,
+        "potential": 262144,
+        "complete": 212903,
+        "strong": 117416,
+        "persistence_mae": 21.783056259155273
+      },
+      "history": {
+        "valid": 682782,
+        "potential": 786432,
+        "strong": 189473,
+        "unique_station_starts": 671233
+      },
+      "pairs": {
+        "mean": 29.403564453125,
+        "median": 28.0,
+        "empty_fraction": 0.0,
+        "active_query_fraction": 0.504455012932492
+      }
+    }
+  }
+}
