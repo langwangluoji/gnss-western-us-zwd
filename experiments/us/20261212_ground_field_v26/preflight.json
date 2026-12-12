@@ -1,0 +1,26 @@
+{
+  "m1": {
+    "parameters": 1006459,
+    "loss": 0.7738733887672424,
+    "gradient_norm": 4.277790546417236,
+    "passed": true
+  },
+  "m2": {
+    "parameters": 1014077,
+    "loss": 0.7738733887672424,
+    "gradient_norm": 4.276641368865967,
+    "passed": true
+  },
+  "m3": {
+    "parameters": 997435,
+    "loss": 0.782400906085968,
+    "gradient_norm": 4.272738933563232,
+    "passed": true
+  },
+  "m1_m2": {
+    "parameters": 1023101,
+    "loss": 0.7738733887672424,
+    "gradient_norm": 4.277796268463135,
+    "passed": true
+  }
+}

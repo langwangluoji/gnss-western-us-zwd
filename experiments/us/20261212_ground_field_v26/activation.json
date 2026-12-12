@@ -1,0 +1,40 @@
+{
+  "inputs": {
+    "anchors.npy": "7d2b3df13bbfbb56a258af7323be69321dadebeb874603d126eb1e43db996c37",
+    "samples_17.npz": "a2b91ef36dc6ef3c290a4ae6c1e1ff93e93cad95259f21fdb303eef64d938cd7",
+    "samples_42.npz": "59faf35f49db23580cb33ec279caadfee87d4948a95462368f55a953b755e7c0",
+    "baseline_17": "f28fc6ae4ef0823bbdb7625d74410a062c3bb80fa1f55edb6c5c35451eec88f8",
+    "baseline_42": "bb71bf283084f806934b32d24df6cf45d291685e2e00e0a48de78c98ea322f93",
+    "research\\ground_field_v2\\v26_run.py": "f7b24d5aced863e77158ac5daf64c1559c2b300cbbc2016e4464dfae8350b1dd",
+    "research\\ground_field_v2\\v22_run.py": "08ceed73b08954578f8152b9c33334fc11bfed1496375e0303a7f3105f726cbc",
+    "research\\ground_field_v2\\v22_evaluate.py": "30877fd0ffadf2d50b972d4199feb5c5ec4144a543909fa6825f8c1934bff1ee",
+    "experiments\\us\\20261212_ground_field_v26\\DESIGN.md": "94017bc228c3255f650caffbb38e76afed43e45ab60061bd7904ff7644e4a13d",
+    "artifacts\\ground_field_v2\\refinement_v4_backbone\\protocol.json": "0f4ad1bfb879a68dc4d84167feeb97bcdc1b302cf9efb795eb622cc5c2f602ab",
+    "src\\gnss_field\\ground_field\\data.py": "0ed20721d0698238b0aedf74e8638c030fc2055a3ca0ee84df510d2f97ef1105",
+    "src\\gnss_field\\ground_field\\distance_calibration.py": "9d8bf9ca923062076ca238a07304548adcc20e05b389679bebe62c871556ead7",
+    "src\\gnss_field\\ground_field\\model.py": "83ee937566341bfd991d34b46704292e29879463e6e7235f067a2d177b95910b",
+    "src\\gnss_field\\ground_field\\refinement.py": "fd782ec50b5400fa50b63320edc596039fc24081ab1adb6c0aae708301525e23",
+    "src\\gnss_field\\ground_field\\sobolev.py": "a6089f8555e737b4a107b51b6eec18a8597f7947b0c5632c2e5c549d3fdada4a",
+    "src\\gnss_field\\ground_field\\statistics.py": "ff041266bbba68daccb2d7191fcb8d32934819923612823c736c8c0c5389bb61",
+    "src\\gnss_field\\ground_field\\training.py": "3bab8bb4eaacb8f02b61d50e41dee546e95fc17ab1c8057b30047b133796674d",
+    "src\\gnss_field\\ground_field\\v22.py": "8094cd87427173a25798615d6b558fb02af0a54af50adba0f2733442d3c74830",
+    "src\\gnss_field\\ground_field\\v24.py": "050b4564c7d9b97d0e272f9bfb910ca4999546dd6a3e64117a034caf979ef201",
+    "src\\gnss_field\\ground_field\\v25.py": "fb14bd8448cb975444126891aed54b8ed47061d37c847331a80b9e83acc2fa30",
+    "src\\gnss_field\\ground_field\\v25_generation.py": "52241b473cfbeb89ea69a658524960b50501a4287cf0ed066502fbbe7652c687",
+    "src\\gnss_field\\ground_field\\v26.py": "9821f91a1224dd84025839f2e4097ca61662365b374e398e19b483c2878b1799"
+  },
+  "seeds": [
+    17,
+    42
+  ],
+  "arms": [
+    "m1",
+    "m2",
+    "m3"
+  ],
+  "year": 2019,
+  "max_steps": 40000,
+  "optional_combo": 1,
+  "probability": "winner only",
+  "terminal": false
+}
