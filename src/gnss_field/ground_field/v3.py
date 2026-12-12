@@ -28,6 +28,16 @@ class GraphDataset(FieldDataset):
 
     def __init__(self, path, fit, mean, std, device="cpu", *, calibration=()):
         super().__init__(path, device)
+        if "dev_groups" not in self.geometry and "dev_ids" in self.geometry:
+            import csv
+
+            with (self.path / "split.csv").open(encoding="utf-8-sig") as f:
+                groups = {
+                    r["station"]: int(r["physical_group"])
+                    for r in csv.DictReader(f)
+                    if r["role"] == "dev"
+                }
+            self.geometry["dev_groups"] = np.asarray([groups[i] for i in self.geometry["dev_ids"]])
         self.fit = np.asarray(fit, dtype=int)
         self.calibration = np.asarray(calibration, dtype=int)
         groups = self.geometry["train_groups"]
