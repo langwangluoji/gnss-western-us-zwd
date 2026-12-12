@@ -1,0 +1,17 @@
+{
+  "hashes": {
+    "anchors.npy": "7d2b3df13bbfbb56a258af7323be69321dadebeb874603d126eb1e43db996c37",
+    "samples_17.npz": "a2b91ef36dc6ef3c290a4ae6c1e1ff93e93cad95259f21fdb303eef64d938cd7",
+    "samples_42.npz": "59faf35f49db23580cb33ec279caadfee87d4948a95462368f55a953b755e7c0"
+  },
+  "protocol": "0f4ad1bfb879a68dc4d84167feeb97bcdc1b302cf9efb795eb622cc5c2f602ab",
+  "design": "2bdc9d53597a115084de75e925495eed6cb639639ab2062b0fd9d7e683aa2116",
+  "source": "f879e367a4caae090c3aa158b93d1a188c07b7d85382bb12a258b7ff0f240571",
+  "engine": "08ceed73b08954578f8152b9c33334fc11bfed1496375e0303a7f3105f726cbc",
+  "gate": "constant 128 logits",
+  "seeds": [
+    17,
+    42
+  ],
+  "init": -0.85
+}
