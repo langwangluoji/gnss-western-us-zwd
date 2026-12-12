@@ -119,7 +119,7 @@ def pack():
     print(ARCHIVE.stat().st_size, sha)
 
 
-def deploy():
+def deploy(resume=None):
     import paramiko
 
     if not sys.stdin.isatty():
@@ -166,44 +166,60 @@ def deploy():
                 raise RuntimeError(command + " " + error[-600:])
             return result
 
-        note(
-            run(
-                f'cd {ROOT}; test "$(pwd -P)" = {ROOT}; test "$(realpath runs)" = {ROOT}/runs; '
-                "test -O . && test -O runs && test -w runs || exit 1; pwd -P; df -Pk .; "
-                'test -x "$HOME/.conda/envs/ZhouSiyu/bin/python"; sinfo -h -p A800 -o "%P %a %G"'
-            )
-        )
-        info = run('sinfo -h -p A800 -o "%a %G"')
-        if not any(line.startswith("up ") and "gpu:a800:" in line.lower() for line in info.splitlines()):
-            raise RuntimeError("Check A800 partition configuration")
-        note(
-            run(
-                f'cd {ROOT}; ls -ld runs; ls -1 runs; if test -d results && test "$(realpath results)" = {ROOT}/results; then ls -1 results; fi'
-            )
-        )
-        run(f"mkdir -m 700 {RUN}")
         here = f'cd {RUN}; test "$(pwd -P)" = {RUN}; '
-        run(
-            here
-            + "mkdir cache tmp logs checkpoints results experiments; mkdir -p experiments/us/20261212_station_graph"
-        )
-        note("Created " + RUN + "; uploading verified dev bundle")
-        with client.open_sftp() as ftp:
-            ftp.put(str(ARCHIVE), RUN + "/dev.tar.gz", confirm=True)
-        note(
+        if resume is not None:
+            job = resume
+            if not re.fullmatch("[0-9]+", job) or not re.search(
+                r"Submitted smoke job " + job + r"$", log.read_text(encoding="utf8"), re.M
+            ):
+                raise ValueError("Missing local receipt")
+            run(here + "test -O .")
+            note("Monitoring existing job " + job)
+        else:
+            note(
+                run(
+                    f'cd {ROOT}; test "$(pwd -P)" = {ROOT}; test "$(realpath runs)" = {ROOT}/runs; '
+                    "test -O . && test -O runs && test -w runs || exit 1; pwd -P; df -Pk .; "
+                    'test -x "$HOME/.conda/envs/ZhouSiyu/bin/python"; sinfo -h -p A800 -o "%P %a %G"'
+                )
+            )
+            info = run('sinfo -h -p A800 -o "%a %G"')
+            if not any(
+                line.startswith("up ") and "gpu:a800:" in line.lower() for line in info.splitlines()
+            ):
+                raise RuntimeError("Check A800 partition configuration")
+            note(
+                run(
+                    f'cd {ROOT}; ls -ld runs; ls -1 runs; if test -d results && test "$(realpath results)" = {ROOT}/results; then ls -1 results; fi'
+                )
+            )
+            run(f"mkdir -m 700 {RUN}")
             run(
                 here
-                + f'echo "{sha}  dev.tar.gz" | sha256sum -c -; tar --no-same-owner -xzf dev.tar.gz; bash -n smoke.sh'
+                + "mkdir cache tmp logs checkpoints results experiments; mkdir -p experiments/us/20261212_station_graph"
             )
-        )
-        job = run(
-            here + f"sbatch --parsable --chdir={RUN} -o {RUN}/logs/%j.out -e {RUN}/logs/%j.err smoke.sh"
-        ).split(";")[0]
-        if not re.fullmatch("[0-9]+", job):
-            raise RuntimeError("Unrecognized scheduler receipt " + job)
-        note("Submitted smoke job " + job)
+            note("Created " + RUN + "; uploading verified dev bundle")
+            with client.open_sftp() as ftp:
+                ftp.put(str(ARCHIVE), RUN + "/dev.tar.gz", confirm=True)
+            note(
+                run(
+                    here
+                    + f'echo "{sha}  dev.tar.gz" | sha256sum -c -; tar --no-same-owner -xzf dev.tar.gz; bash -n smoke.sh'
+                )
+            )
+            job = run(
+                here
+                + f"sbatch --parsable --chdir={RUN} -o {RUN}/logs/%j.out -e {RUN}/logs/%j.err smoke.sh"
+            ).split(";")[0]
+            if not re.fullmatch("[0-9]+", job):
+                raise RuntimeError("Unrecognized scheduler receipt " + job)
+            note("Submitted smoke job " + job)
+        last = None
         for _ in range(180):
             state = run(f"squeue -h -j {job} -o %T || true")
+            if state and state != last:
+                note("Job " + job + " " + state)
+                last = state
             if not state:
                 note(
                     run(
@@ -225,12 +241,12 @@ def deploy():
 if __name__ == "__main__":
     if sys.argv[1:] == ["pack"]:
         pack()
-    elif sys.argv[1:] == ["deploy"]:
+    elif sys.argv[1:] == ["deploy"] or (len(sys.argv) == 3 and sys.argv[1] == "monitor"):
         try:
-            deploy()
+            deploy(sys.argv[2] if len(sys.argv) == 3 else None)
         except Exception as e:
             with (LOCAL / "status.log").open("a", encoding="utf8") as f:
                 print(type(e).__name__, str(e), file=f)
             raise
     else:
-        raise SystemExit("Choose pack or deploy")
+        raise SystemExit("Choose pack, deploy or monitor JOB_ID")
