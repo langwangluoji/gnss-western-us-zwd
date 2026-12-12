@@ -3,6 +3,7 @@ import json
 import sys
 
 shared = "--shared" in sys.argv
+graph = "--graph" in sys.argv
 from pathlib import Path
 
 import numpy as np
@@ -96,6 +97,43 @@ def run(c):
     features.extend([features[10]*now,features[10]*(now-features[11]),
                      features[10]*(now-features[13])])
     base = features.copy()
+    if graph:
+        result = {}
+        m = valid[times]
+        level = np.nan_to_num(raw[times])
+        lag = raw[times-6]
+        change = np.where(m & np.isfinite(lag), level-lag, 0.)
+        def read(v,w):
+            return (v@w.T)/np.maximum(m.astype(float)@w.T,1e-14)
+        local = 1/(r*r+25)
+        broad = weights[1]
+        # Local and regional interpolation of changes are available to all arms.
+        direct = base+[read(change,local),read(change,broad)]
+        def message(randomize=False,uniform=False):
+            dd = d[np.ix_(c,c)]
+            if randomize:
+                perm = np.random.default_rng(92).permutation(len(c))
+                dd = dd[np.ix_(perm,perm)]
+            w = 1/(dd*dd+25)
+            if uniform: w.fill(1.)
+            np.fill_diagonal(w,0)
+            assert not w.diagonal().any()
+            active = m & ((m.astype(float)@w.T)>0)
+            return [np.where(active,v-read(v,w),0) for v in (level,change)]
+        real = message(False)
+        fake = message(True)
+        for kind,msg in [('direct',[]),('shuffled',fake),('uniform',message(uniform=True)),('graph',real)]:
+            features[:] = direct+[read(v,w) for v in msg for w in (local,broad)]
+            result[kind] = evaluate(kind)
+        # Spatial detail selector uses only observed six-hour change disagreement.
+        disagreement = read(np.abs(real[1]),local)
+        gate = disagreement/(disagreement+10)
+        contrast = [read(v,local)-read(v,broad) for v in (level,change,*real)]
+        for name,gating in [('control',np.broadcast_to(np.sin(hours[times,None]*2*np.pi/24),gate.shape)),('adaptive',gate)]:
+            features[:] = direct+[read(v,w) for v in real for w in (local,broad)]
+            features.extend(gating*v for v in contrast)
+            result[name] = evaluate(name)
+        return result
     result = {'base':evaluate('base')}
     m = valid[times]
     w = weights[0]
@@ -160,5 +198,5 @@ with threadpool_limits(2):
         for n in (91,182,363):
             out[f'{seed}_{n}'] = run(candidates[:n])
             print(seed,n,flush=True)
-Path('experiments/us/20261212_v3_design/shared.json' if shared else 'experiments/us/20261212_physics_screen/scores.json').write_text(
+Path('experiments/us/20261212_station_graph/scores.json' if graph else 'experiments/us/20261212_v3_design/shared.json' if shared else 'experiments/us/20261212_physics_screen/scores.json').write_text(
     json.dumps(dict(audit=audit,results=out),indent=1,allow_nan=False),encoding='utf8')
