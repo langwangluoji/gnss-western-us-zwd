@@ -119,7 +119,7 @@ def pack():
     print(ARCHIVE.stat().st_size, sha)
 
 
-def deploy(resume=None):
+def deploy(resume=None, *, action=None):
     import paramiko
 
     if not sys.stdin.isatty():
@@ -167,6 +167,8 @@ def deploy(resume=None):
             return result
 
         here = f'cd {RUN}; test "$(pwd -P)" = {RUN}; '
+        if action is not None:
+            return action(client,run,note)
         if resume is not None:
             job = resume
             if not re.fullmatch("[0-9]+", job) or not re.search(

@@ -26,7 +26,7 @@ class StationHistory:
 class GraphDataset(FieldDataset):
     """Fit-only context, disjoint supervision. Caller provides frozen fit statistics."""
 
-    def __init__(self, path, fit, mean, std, device="cpu", *, calibration=()):
+    def __init__(self, path, fit, mean, std, device="cpu", *, calibration=(), paired_layout=False):
         super().__init__(path, device)
         if "dev_groups" not in self.geometry and "dev_ids" in self.geometry:
             import csv
@@ -38,6 +38,7 @@ class GraphDataset(FieldDataset):
                     if r["role"] == "dev"
                 }
             self.geometry["dev_groups"] = np.asarray([groups[i] for i in self.geometry["dev_ids"]])
+        self.paired_layout = paired_layout
         self.fit = np.asarray(fit, dtype=int)
         self.calibration = np.asarray(calibration, dtype=int)
         groups = self.geometry["train_groups"]
@@ -71,7 +72,8 @@ class GraphDataset(FieldDataset):
             raise IndexError("Invalid query")
         groups = self.geometry["train_groups"][context]
         if (
-            len(np.unique(groups)) != len(groups)
+            len(np.unique(context)) != len(context)
+            or (not self.paired_layout and len(np.unique(groups)) != len(groups))
             or np.intersect1d(groups, self.geometry[role + "_groups"][query]).size
         ):
             raise ValueError("Duplicate or overlapping physical sites")
