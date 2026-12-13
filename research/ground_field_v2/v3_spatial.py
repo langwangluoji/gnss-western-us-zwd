@@ -202,6 +202,9 @@ def compare():
                 )
 
             report("all", "all", z)
+            months = pd.to_datetime(ds.origins, unit="h").month.to_numpy()
+            for si, season in enumerate(("DJF", "MAM", "JJA", "SON")):
+                report("season", season, z[:, :, (months % 12) // 3 == si])
             for kind, (values, edges) in bins.items():
                 a = values[ix] if values.ndim == 3 else values
                 for lo, hi in zip([-np.inf] + edges, edges + [np.inf]):
@@ -246,6 +249,54 @@ def compare():
     )
     print(table.query("density_pct==20 and stratum=='all'").to_string(index=False))
     table.to_csv(dst / "spatial.csv", index=False, float_format="%.6f")
+    stations = pd.DataFrame(maps, index=f.station).dropna()
+    assert len(stations) == 211
+    stations.sort_values("space", ascending=False).to_csv(
+        dst / "station_rmse.csv", float_format="%.5f"
+    )
+    fig, axes = plt.subplots(1, 3, figsize=(14, 4.5), layout="constrained")
+    for ax, (kind, title, labels) in zip(
+        axes,
+        [
+            (
+                "distance_km",
+                "最近有效站距离 (km)",
+                ["<25", "25–50", "50–100", "100–200", "≥200"],
+            ),
+            (
+                "height_gap_m",
+                "与最近有效站的高差 (m)",
+                ["<300", "300–500", "500–1000", "≥1000"],
+            ),
+            ("season", "起报季节", ["冬", "春", "夏", "秋"]),
+        ],
+    ):
+        for k, label, color in zip(
+            ["xgb_zwd", "kriging_h", "hybrid", "space"],
+            ["XGBoost-ZWD", "Kriging-H", "Hybrid", "Space"],
+            ["#D87729", "#8954AC", "#4281B9", "#006956"],
+        ):
+            part = table[
+                (table.density_pct == 20) & (table.stratum == kind) & (table.model == k)
+            ]
+            ax.plot(
+                labels,
+                part.macro_rmse,
+                marker="o",
+                label=label,
+                color=color,
+                lw=2.6 if k == "space" else 1.5,
+            )
+        ax.set(xlabel=title, ylabel="站宏 RMSE (mm)")
+        ax.grid(axis="y", alpha=0.25)
+        ax.spines[["top", "right"]].set_visible(False)
+    axes[0].legend(frameon=False)
+    fig.suptitle(
+        "当前场重建误差  |  2019 年开发集 · 20% 条件站布局  |  各组单独计算，纵轴刻度不同",
+        fontsize=14,
+    )
+    fig.savefig(dst / "strata.png", dpi=160)
+    plt.close(fig)
     ci = []
     for a, b in [("space", b) for b in errors if b != "space"] + [
         ("tp", "xgb_tp"),
@@ -321,4 +372,3 @@ if __name__ == "__main__":
         if "--cached" not in sys.argv:
             replay()
         compare()
-
