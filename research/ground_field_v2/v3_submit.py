@@ -29,7 +29,7 @@ exec "$py" -u research/ground_field_v2/v3_train.py "$1" "$2"
 )
 
 
-def pack():
+def pack(extra_paths=()):
     import hashlib
     import numpy as np
 
@@ -42,7 +42,7 @@ def pack():
     assert len(cfg["split"]["fit"]) == 908 and len(cfg["split"]["calibration"]) == 120
     cfg["data_sha256"] = (LOCAL / "sha256.txt").read_text().strip()
     files = {"train.sh": SCRIPT.encode()}
-    for path in ("research/ground_field_v2/v3_train.py", "src/gnss_field/ground_field/v3.py"):
+    for path in ("research/ground_field_v2/v3_train.py", "src/gnss_field/ground_field/v3.py", *extra_paths):
         files[path] = (REPO / path).read_bytes()
     groups = np.load(p.parent / "data_v1/geometry.npz")["train_groups"]
     fit = np.isin(np.arange(len(groups)), cfg["split"]["fit"])
@@ -69,13 +69,13 @@ def pack():
             info.size = len(content)
             info.mode = 0o600
             tar.addfile(info, io.BytesIO(content))
-    (LOCAL / "formal.sha256").write_text(digest(BUNDLE))
-    (LOCAL / "train.sh").write_bytes(files["train.sh"])
+    (BUNDLE.with_suffix("").with_suffix(".sha256")).write_text(digest(BUNDLE))
+    (BUNDLE.parent / "train.sh").write_bytes(files["train.sh"])
     print(cfg["contract"], BUNDLE.stat().st_size)
 
 
 def submit(client, run, note):
-    sha = (LOCAL / "formal.sha256").read_text()
+    sha = (BUNDLE.with_suffix("").with_suffix(".sha256")).read_text()
     if digest(BUNDLE) != sha:
         raise ValueError("Changed bundle")
     src = (LOCAL / "sha256.txt").read_text().strip()

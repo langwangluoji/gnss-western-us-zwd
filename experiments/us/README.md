@@ -3,6 +3,7 @@
 | 要找的内容 | 入口 |
 | --- | --- |
 | 汇报与模型原理 | [项目首页](../../README.md) · [逐层结构](20261212_station_graph/LAYERS.md) |
+| 时空联合演变 | [残差与平流小试](20261214_evolution/) · [E1 站点时间编码](20261214_e1_time/) |
 | v3.0 正式实验 | [训练方案](20261212_station_graph/FORMAL.md) · [结果与选型](20261212_station_graph/RESULTS.md) · [空间重建对比](20261212_station_graph/SPATIAL.md) |
 | v3.1 空间改正 | [误差分析](20261214_space_audit/) · [观测状态](20261214_signal/) · [地形尺度](20261214_terrain/) · [DEM](20261214_dem/) |
 | 多尺度地形实验设计 | [路径采样核查与十二组对照](20261214_v32_terrain_design/) |
