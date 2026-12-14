@@ -1,0 +1,17 @@
+model,seed,step,loss
+gnss_memory,17,200,0.26276654
+gnss_memory,17,400,0.14873108
+gnss_memory,17,600,0.12786154
+gnss_memory,17,800,0.11946432
+gnss_memory,17,1000,0.11760803
+gnss_memory,17,1200,0.11668663
+gnss_memory,17,1400,0.111438066
+gnss_memory,17,1600,0.108363345
+gnss_memory,42,200,0.22870629
+gnss_memory,42,400,0.14361167
+gnss_memory,42,600,0.13628046
+gnss_memory,42,800,0.12986109
+gnss_memory,42,1000,0.11712448
+gnss_memory,42,1200,0.112841435
+gnss_memory,42,1400,0.11104172
+gnss_memory,42,1600,0.11422739
