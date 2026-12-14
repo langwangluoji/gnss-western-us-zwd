@@ -5,6 +5,7 @@
 | 汇报与模型原理 | [项目首页](../../README.md) · [逐层结构](20261212_station_graph/LAYERS.md) |
 | v3.0 正式实验 | [训练方案](20261212_station_graph/FORMAL.md) · [结果与选型](20261212_station_graph/RESULTS.md) · [空间重建对比](20261212_station_graph/SPATIAL.md) |
 | v3.1 空间改正 | [误差分析](20261214_space_audit/) · [观测状态](20261214_signal/) · [地形尺度](20261214_terrain/) · [DEM](20261214_dem/) |
+| v3.1 同济正式实验 | [六布局交叉验证与选型](20261214_v31_formal/) |
 | 近站联合概率 | [校准](20261214_calibration/) · [概率头](20261214_heads/) · [背景改正与站间差值](20261214_smooth/) |
 | 历史基线 | [传统方法与 XGBoost](20261212_publication_package1/) · [v2 年度滚动评价](20261211_ground_field_v2_final_e5_rolling/REPORT_2020_ROLLING.md) |
 | 代码 | [站点图模型](../../src/gnss_field/ground_field/v3.py) · [v3.1 训练](../../research/ground_field_v2/v31_formal.py) · [测试](../../research/engine/tests/test_ground_field_v3.py) |
