@@ -1,6 +1,6 @@
 # 20261124_unet_foundation_v13_smoke
 
-当前公开来源：`experiments/us/20261124_unet_foundation_v13_smoke`；[来源目录](../../us/20261124_unet_foundation_v13_smoke)。
+当前公开来源：`experiments/archive-2026-11/20261124_unet_foundation_v13_smoke`；[来源目录](../../archive-2026-11/20261124_unet_foundation_v13_smoke)。
 
 历史路径：`research_pipeline/studies/us_dense_zwd_20261105_v1/03_code/gnss_field_server/results/20261124_unet_foundation_v13_smoke`。
 
@@ -16,7 +16,7 @@
 
 ## 状态依据
 
-- [experiments/us/20261124_unet_foundation_v13_smoke/status.json](../../us/20261124_unet_foundation_v13_smoke/status.json)，state：completed
+- [experiments/archive-2026-11/20261124_unet_foundation_v13_smoke/status.json](../../archive-2026-11/20261124_unet_foundation_v13_smoke/status.json)，state：completed
 
 ## 报告中的阶段声明
 
@@ -28,12 +28,12 @@
 
 ## 原始协议、结果与报告
 
-- [experiments/us/20261124_unet_foundation_v13_smoke/protocol.json](../../us/20261124_unet_foundation_v13_smoke/protocol.json)（protocol；read）
-- [experiments/us/20261124_unet_foundation_v13_smoke/status.json](../../us/20261124_unet_foundation_v13_smoke/status.json)（status；read）
-- [experiments/us/20261124_unet_foundation_v13_smoke/summary.json](../../us/20261124_unet_foundation_v13_smoke/summary.json)（metadata；read）
-- [experiments/us/20261124_unet_foundation_v13_smoke/E1301_mlp/s42/progress.json](../../us/20261124_unet_foundation_v13_smoke/E1301_mlp/s42/progress.json)（status；read）
-- [experiments/us/20261124_unet_foundation_v13_smoke/E1302_unet16/s42/progress.json](../../us/20261124_unet_foundation_v13_smoke/E1302_unet16/s42/progress.json)（status；read）
-- [experiments/us/20261124_unet_foundation_v13_smoke/E1303_unet24/s42/progress.json](../../us/20261124_unet_foundation_v13_smoke/E1303_unet24/s42/progress.json)（status；read）
+- [experiments/archive-2026-11/20261124_unet_foundation_v13_smoke/protocol.json](../../archive-2026-11/20261124_unet_foundation_v13_smoke/protocol.json)（protocol；read）
+- [experiments/archive-2026-11/20261124_unet_foundation_v13_smoke/status.json](../../archive-2026-11/20261124_unet_foundation_v13_smoke/status.json)（status；read）
+- [experiments/archive-2026-11/20261124_unet_foundation_v13_smoke/summary.json](../../archive-2026-11/20261124_unet_foundation_v13_smoke/summary.json)（metadata；read）
+- [experiments/archive-2026-11/20261124_unet_foundation_v13_smoke/E1301_mlp/s42/progress.json](../../archive-2026-11/20261124_unet_foundation_v13_smoke/E1301_mlp/s42/progress.json)（status；read）
+- [experiments/archive-2026-11/20261124_unet_foundation_v13_smoke/E1302_unet16/s42/progress.json](../../archive-2026-11/20261124_unet_foundation_v13_smoke/E1302_unet16/s42/progress.json)（status；read）
+- [experiments/archive-2026-11/20261124_unet_foundation_v13_smoke/E1303_unet24/s42/progress.json](../../archive-2026-11/20261124_unet_foundation_v13_smoke/E1303_unet24/s42/progress.json)（status；read）
 
 ## 待核查项
 

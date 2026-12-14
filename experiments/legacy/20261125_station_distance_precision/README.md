@@ -1,6 +1,6 @@
 # 20261125_station_distance_precision
 
-当前公开来源：`experiments/us/20261125_station_distance_precision`；[来源目录](../../us/20261125_station_distance_precision)。
+当前公开来源：`experiments/archive-2026-11/20261125_station_distance_precision`；[来源目录](../../archive-2026-11/20261125_station_distance_precision)。
 
 历史路径：`research_pipeline/studies/us_dense_zwd_20261105_v1/03_code/gnss_field_server/results/20261125_station_distance_precision`。
 
@@ -16,7 +16,7 @@
 
 ## 状态依据
 
-- [experiments/us/20261125_station_distance_precision/status.json](../../us/20261125_station_distance_precision/status.json)，status：COMPLETE_NATIVE_STATION_QUERY
+- [experiments/archive-2026-11/20261125_station_distance_precision/status.json](../../archive-2026-11/20261125_station_distance_precision/status.json)，status：COMPLETE_NATIVE_STATION_QUERY
 
 ## 报告中的阶段声明
 
@@ -28,15 +28,15 @@
 
 ## 原始协议、结果与报告
 
-- [experiments/us/20261125_station_distance_precision/protocol.json](../../us/20261125_station_distance_precision/protocol.json)（protocol；read）
-- [experiments/us/20261125_station_distance_precision/status.json](../../us/20261125_station_distance_precision/status.json)（status；read）
-- [experiments/us/20261125_station_distance_precision/summary.json](../../us/20261125_station_distance_precision/summary.json)（metadata；read）
-- [experiments/us/20261125_station_distance_precision/D_transformer_ema_s17/metrics.json](../../us/20261125_station_distance_precision/D_transformer_ema_s17/metrics.json)（metadata；read）
-- [experiments/us/20261125_station_distance_precision/D_transformer_ema_s42/metrics.json](../../us/20261125_station_distance_precision/D_transformer_ema_s42/metrics.json)（metadata；read）
-- [experiments/us/20261125_station_distance_precision/D_transformer_raw_s17/metrics.json](../../us/20261125_station_distance_precision/D_transformer_raw_s17/metrics.json)（metadata；read）
-- [experiments/us/20261125_station_distance_precision/D_transformer_raw_s42/metrics.json](../../us/20261125_station_distance_precision/D_transformer_raw_s42/metrics.json)（metadata；read）
-- [experiments/us/20261125_station_distance_precision/trajectory_s17/progress.json](../../us/20261125_station_distance_precision/trajectory_s17/progress.json)（status；read）
-- [experiments/us/20261125_station_distance_precision/trajectory_s42/progress.json](../../us/20261125_station_distance_precision/trajectory_s42/progress.json)（status；read）
+- [experiments/archive-2026-11/20261125_station_distance_precision/protocol.json](../../archive-2026-11/20261125_station_distance_precision/protocol.json)（protocol；read）
+- [experiments/archive-2026-11/20261125_station_distance_precision/status.json](../../archive-2026-11/20261125_station_distance_precision/status.json)（status；read）
+- [experiments/archive-2026-11/20261125_station_distance_precision/summary.json](../../archive-2026-11/20261125_station_distance_precision/summary.json)（metadata；read）
+- [experiments/archive-2026-11/20261125_station_distance_precision/D_transformer_ema_s17/metrics.json](../../archive-2026-11/20261125_station_distance_precision/D_transformer_ema_s17/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/20261125_station_distance_precision/D_transformer_ema_s42/metrics.json](../../archive-2026-11/20261125_station_distance_precision/D_transformer_ema_s42/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/20261125_station_distance_precision/D_transformer_raw_s17/metrics.json](../../archive-2026-11/20261125_station_distance_precision/D_transformer_raw_s17/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/20261125_station_distance_precision/D_transformer_raw_s42/metrics.json](../../archive-2026-11/20261125_station_distance_precision/D_transformer_raw_s42/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/20261125_station_distance_precision/trajectory_s17/progress.json](../../archive-2026-11/20261125_station_distance_precision/trajectory_s17/progress.json)（status；read）
+- [experiments/archive-2026-11/20261125_station_distance_precision/trajectory_s42/progress.json](../../archive-2026-11/20261125_station_distance_precision/trajectory_s42/progress.json)（status；read）
 
 ## 待核查项
 

@@ -1,6 +1,6 @@
 # 20261126_native_gap_smoke
 
-当前公开来源：`experiments/us/20261126_native_gap_smoke`；[来源目录](../../us/20261126_native_gap_smoke)。
+当前公开来源：`experiments/archive-2026-11/20261126_native_gap_smoke`；[来源目录](../../archive-2026-11/20261126_native_gap_smoke)。
 
 历史路径：`research_pipeline/studies/us_dense_zwd_20261105_v1/03_code/gnss_field_server/results/20261126_native_gap_smoke`。
 
@@ -16,11 +16,11 @@
 
 ## 状态依据
 
-- [experiments/us/20261126_native_gap_smoke/cache_s42/status.json](../../us/20261126_native_gap_smoke/cache_s42/status.json)，status：COMPLETE
-- [experiments/us/20261126_native_gap_smoke/frequency_tokens/status.json](../../us/20261126_native_gap_smoke/frequency_tokens/status.json)，status：COMPLETE_PROBABILITY
-- [experiments/us/20261126_native_gap_smoke/gaussian/status.json](../../us/20261126_native_gap_smoke/gaussian/status.json)，status：COMPLETE_PROBABILITY
-- [experiments/us/20261126_native_gap_smoke/gru/status.json](../../us/20261126_native_gap_smoke/gru/status.json)，status：COMPLETE_MEAN
-- [experiments/us/20261126_native_gap_smoke/physics_lm/status.json](../../us/20261126_native_gap_smoke/physics_lm/status.json)，status：COMPLETE_MEAN
+- [experiments/archive-2026-11/20261126_native_gap_smoke/cache_s42/status.json](../../archive-2026-11/20261126_native_gap_smoke/cache_s42/status.json)，status：COMPLETE
+- [experiments/archive-2026-11/20261126_native_gap_smoke/frequency_tokens/status.json](../../archive-2026-11/20261126_native_gap_smoke/frequency_tokens/status.json)，status：COMPLETE_PROBABILITY
+- [experiments/archive-2026-11/20261126_native_gap_smoke/gaussian/status.json](../../archive-2026-11/20261126_native_gap_smoke/gaussian/status.json)，status：COMPLETE_PROBABILITY
+- [experiments/archive-2026-11/20261126_native_gap_smoke/gru/status.json](../../archive-2026-11/20261126_native_gap_smoke/gru/status.json)，status：COMPLETE_MEAN
+- [experiments/archive-2026-11/20261126_native_gap_smoke/physics_lm/status.json](../../archive-2026-11/20261126_native_gap_smoke/physics_lm/status.json)，status：COMPLETE_MEAN
 
 ## 报告中的阶段声明
 
@@ -32,20 +32,20 @@
 
 ## 原始协议、结果与报告
 
-- [experiments/us/20261126_native_gap_smoke/cache_s42/manifest.json](../../us/20261126_native_gap_smoke/cache_s42/manifest.json)（metadata；read）
-- [experiments/us/20261126_native_gap_smoke/cache_s42/protocol.json](../../us/20261126_native_gap_smoke/cache_s42/protocol.json)（protocol；read）
-- [experiments/us/20261126_native_gap_smoke/cache_s42/status.json](../../us/20261126_native_gap_smoke/cache_s42/status.json)（status；read）
-- [experiments/us/20261126_native_gap_smoke/embeddings/manifest.json](../../us/20261126_native_gap_smoke/embeddings/manifest.json)（metadata；read）
-- [experiments/us/20261126_native_gap_smoke/frequency_tokens/protocol.json](../../us/20261126_native_gap_smoke/frequency_tokens/protocol.json)（protocol；read）
-- [experiments/us/20261126_native_gap_smoke/frequency_tokens/status.json](../../us/20261126_native_gap_smoke/frequency_tokens/status.json)（status；read）
-- [experiments/us/20261126_native_gap_smoke/gaussian/protocol.json](../../us/20261126_native_gap_smoke/gaussian/protocol.json)（protocol；read）
-- [experiments/us/20261126_native_gap_smoke/gaussian/status.json](../../us/20261126_native_gap_smoke/gaussian/status.json)（status；read）
-- [experiments/us/20261126_native_gap_smoke/gru/progress.json](../../us/20261126_native_gap_smoke/gru/progress.json)（status；read）
-- [experiments/us/20261126_native_gap_smoke/gru/protocol.json](../../us/20261126_native_gap_smoke/gru/protocol.json)（protocol；read）
-- [experiments/us/20261126_native_gap_smoke/gru/status.json](../../us/20261126_native_gap_smoke/gru/status.json)（status；read）
-- [experiments/us/20261126_native_gap_smoke/physics_lm/progress.json](../../us/20261126_native_gap_smoke/physics_lm/progress.json)（status；read）
-- [experiments/us/20261126_native_gap_smoke/physics_lm/protocol.json](../../us/20261126_native_gap_smoke/physics_lm/protocol.json)（protocol；read）
-- [experiments/us/20261126_native_gap_smoke/physics_lm/status.json](../../us/20261126_native_gap_smoke/physics_lm/status.json)（status；read）
+- [experiments/archive-2026-11/20261126_native_gap_smoke/cache_s42/manifest.json](../../archive-2026-11/20261126_native_gap_smoke/cache_s42/manifest.json)（metadata；read）
+- [experiments/archive-2026-11/20261126_native_gap_smoke/cache_s42/protocol.json](../../archive-2026-11/20261126_native_gap_smoke/cache_s42/protocol.json)（protocol；read）
+- [experiments/archive-2026-11/20261126_native_gap_smoke/cache_s42/status.json](../../archive-2026-11/20261126_native_gap_smoke/cache_s42/status.json)（status；read）
+- [experiments/archive-2026-11/20261126_native_gap_smoke/embeddings/manifest.json](../../archive-2026-11/20261126_native_gap_smoke/embeddings/manifest.json)（metadata；read）
+- [experiments/archive-2026-11/20261126_native_gap_smoke/frequency_tokens/protocol.json](../../archive-2026-11/20261126_native_gap_smoke/frequency_tokens/protocol.json)（protocol；read）
+- [experiments/archive-2026-11/20261126_native_gap_smoke/frequency_tokens/status.json](../../archive-2026-11/20261126_native_gap_smoke/frequency_tokens/status.json)（status；read）
+- [experiments/archive-2026-11/20261126_native_gap_smoke/gaussian/protocol.json](../../archive-2026-11/20261126_native_gap_smoke/gaussian/protocol.json)（protocol；read）
+- [experiments/archive-2026-11/20261126_native_gap_smoke/gaussian/status.json](../../archive-2026-11/20261126_native_gap_smoke/gaussian/status.json)（status；read）
+- [experiments/archive-2026-11/20261126_native_gap_smoke/gru/progress.json](../../archive-2026-11/20261126_native_gap_smoke/gru/progress.json)（status；read）
+- [experiments/archive-2026-11/20261126_native_gap_smoke/gru/protocol.json](../../archive-2026-11/20261126_native_gap_smoke/gru/protocol.json)（protocol；read）
+- [experiments/archive-2026-11/20261126_native_gap_smoke/gru/status.json](../../archive-2026-11/20261126_native_gap_smoke/gru/status.json)（status；read）
+- [experiments/archive-2026-11/20261126_native_gap_smoke/physics_lm/progress.json](../../archive-2026-11/20261126_native_gap_smoke/physics_lm/progress.json)（status；read）
+- [experiments/archive-2026-11/20261126_native_gap_smoke/physics_lm/protocol.json](../../archive-2026-11/20261126_native_gap_smoke/physics_lm/protocol.json)（protocol；read）
+- [experiments/archive-2026-11/20261126_native_gap_smoke/physics_lm/status.json](../../archive-2026-11/20261126_native_gap_smoke/physics_lm/status.json)（status；read）
 
 ## 待核查项
 

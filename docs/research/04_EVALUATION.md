@@ -135,7 +135,7 @@ $`F(z)`$表示预测ZWD不超过$`z`$的概率，$`\mathbf{1}`$在条件成立�
 ```
 覆盖率接近目标表示区间频率较匹配；宽度表示预测还保留多少不确定性。把区间无限放宽可以提高覆盖率，却不能带来有用预测，因此二者与CRPS联合报告。
 
-有限成员的秩区间需使用其实际校准参考：K32第3至第30顺序统计量对连续IID预测的参考覆盖为$`27/33\approx81.818\%`$；K16第2至第15参考为$`13/17\approx76.471\%`$。它们与解析10%–90%分位区间、插值分位区间、随机化80%覆盖的口径分别登记。实现与说明见[原融合诊断](../../experiments/us/20261126_best_base_diffusion_fusion/paired/DIAGNOSTICS.md)、[历史配对秩说明](../../experiments/us/20261126_independent_pair_centering/paired/REPORT.md)。
+有限成员的秩区间需使用其实际校准参考：K32第3至第30顺序统计量对连续IID预测的参考覆盖为$`27/33\approx81.818\%`$；K16第2至第15参考为$`13/17\approx76.471\%`$。它们与解析10%–90%分位区间、插值分位区间、随机化80%覆盖的口径分别登记。实现与说明见[原融合诊断](../../experiments/archive-2026-11/20261126_best_base_diffusion_fusion/paired/DIAGNOSTICS.md)、[历史配对秩说明](../../experiments/archive-2026-11/20261126_independent_pair_centering/paired/REPORT.md)。
 
 ## 4. 联合空间—时间结构
 
@@ -235,4 +235,4 @@ strict_oof=false记录残差并非由完整严格折外基础预测构造；两�
 
 - Gneiting & Raftery (2007), *Strictly Proper Scoring Rules, Prediction, and Estimation*. [DOI](https://doi.org/10.1198/016214506000001437)。用于适当评分规则、CRPS及相关概率评分概念。
 - Ferro, *Fair scores for ensemble forecasts*. [DOI](https://doi.org/10.1002/qj.2270)。用于独立集合的fair评分思想；本项目具体估计量以上述代码为准。
-- [当前融合summary](../../experiments/us/20261126_best_base_diffusion_fusion/paired/summary.json)、[点场合并JSON](../../experiments/us/20261126_final_research_summary/point_metrics.json)、[欧洲报告](../../research/europe_vmf3_20261126/REPORT.md)提供实际计算与聚合合同。
+- [当前融合summary](../../experiments/archive-2026-11/20261126_best_base_diffusion_fusion/paired/summary.json)、[点场合并JSON](../../experiments/archive-2026-11/20261126_final_research_summary/point_metrics.json)、[欧洲报告](../../research/europe_vmf3_20261126/REPORT.md)提供实际计算与聚合合同。

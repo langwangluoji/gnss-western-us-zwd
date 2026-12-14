@@ -112,3 +112,8 @@
 
 # v13 smoke event manifests are local; formal events use ignored NPZ.
 **/20261124_unet_foundation_v13_smoke/events.json
+
+# Local aliases for the November archive
+/experiments/us/202611*
+/experiments/us/local_baselines_2019_20261118
+/experiments/us/local_baselines_full2019

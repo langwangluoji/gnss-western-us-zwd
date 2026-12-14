@@ -49,8 +49,8 @@
 
 ## 证据入口
 
-- [v13点特征与U-Net直接比较](../experiments/us/20261124_unet_foundation_v13/RESULTS.md) · [p14固定支撑](../experiments/us/20261124_fixed_support_encoder_p14_formal/REPORT.md)
+- [v13点特征与U-Net直接比较](../experiments/archive-2026-11/20261124_unet_foundation_v13/RESULTS.md) · [p14固定支撑](../experiments/archive-2026-11/20261124_fixed_support_encoder_p14_formal/REPORT.md)
 - [I1与创新校正](../docs/research_notes/2026-11-25-precision-final.md) · [逐站时序骨干](../docs/research_notes/2026-11-26-native-weather-diffusion.md) · [地形路径审计](../research/terrain_path_audit_20261126/REPORT.md)
-- [joint直接对照](../docs/research_notes/2026-11-26-directed-lag-v2-results.md) · [最新joint＋概率配对报告](../experiments/us/20261126_best_base_diffusion_fusion/paired/REPORT.md)
+- [joint直接对照](../docs/research_notes/2026-11-26-directed-lag-v2-results.md) · [最新joint＋概率配对报告](../experiments/archive-2026-11/20261126_best_base_diffusion_fusion/paired/REPORT.md)
 - [天气过程与强控制](../docs/research_notes/2026-11-26-weather-controls-final.md) · [频域比较](../docs/research_notes/2026-11-26-spectral-and-mean-centering.md)
 - [欧洲VMF直接对照](../research/europe_vmf3_20261126/REPORT.md) · [欧洲点指标](../research/europe_vmf3_20261126/point_results.json) · [概率指标与区间](../research/europe_vmf3_20261126/probability_results.json)

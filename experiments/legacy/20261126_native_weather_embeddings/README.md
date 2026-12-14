@@ -1,6 +1,6 @@
 # 20261126_native_weather_embeddings
 
-当前公开来源：`experiments/us/20261126_native_weather_embeddings`；[来源目录](../../us/20261126_native_weather_embeddings)。
+当前公开来源：`experiments/archive-2026-11/20261126_native_weather_embeddings`；[来源目录](../../archive-2026-11/20261126_native_weather_embeddings)。
 
 历史路径：`research_pipeline/studies/us_dense_zwd_20261105_v1/03_code/gnss_field_server/results/20261126_native_weather_embeddings`。
 
@@ -28,18 +28,18 @@
 
 ## 原始协议、结果与报告
 
-- [experiments/us/20261126_native_weather_embeddings/gru72_ema_dev_s42/manifest.json](../../us/20261126_native_weather_embeddings/gru72_ema_dev_s42/manifest.json)（metadata；read）
-- [experiments/us/20261126_native_weather_embeddings/gru72_last_dev_s42/manifest.json](../../us/20261126_native_weather_embeddings/gru72_last_dev_s42/manifest.json)（metadata；read）
-- [experiments/us/20261126_native_weather_embeddings/history_mlp_ema_dev_s42/manifest.json](../../us/20261126_native_weather_embeddings/history_mlp_ema_dev_s42/manifest.json)（metadata；read）
-- [experiments/us/20261126_native_weather_embeddings/history_mlp_last_dev_s42/manifest.json](../../us/20261126_native_weather_embeddings/history_mlp_last_dev_s42/manifest.json)（metadata；read）
-- [experiments/us/20261126_native_weather_embeddings/lstm72_ema_dev_s42/manifest.json](../../us/20261126_native_weather_embeddings/lstm72_ema_dev_s42/manifest.json)（metadata；read）
-- [experiments/us/20261126_native_weather_embeddings/lstm72_last_dev_s42/manifest.json](../../us/20261126_native_weather_embeddings/lstm72_last_dev_s42/manifest.json)（metadata；read）
-- [experiments/us/20261126_native_weather_embeddings/transformer24_ema_dev_s42/manifest.json](../../us/20261126_native_weather_embeddings/transformer24_ema_dev_s42/manifest.json)（metadata；read）
-- [experiments/us/20261126_native_weather_embeddings/transformer24_last_dev_s42/manifest.json](../../us/20261126_native_weather_embeddings/transformer24_last_dev_s42/manifest.json)（metadata；read）
-- [experiments/us/20261126_native_weather_embeddings/transformer72_ema_dev_s42/manifest.json](../../us/20261126_native_weather_embeddings/transformer72_ema_dev_s42/manifest.json)（metadata；read）
-- [experiments/us/20261126_native_weather_embeddings/transformer72_last_dev_s42/manifest.json](../../us/20261126_native_weather_embeddings/transformer72_last_dev_s42/manifest.json)（metadata；read）
-- [experiments/us/20261126_native_weather_embeddings/weather_mlp_ema_dev_s42/manifest.json](../../us/20261126_native_weather_embeddings/weather_mlp_ema_dev_s42/manifest.json)（metadata；read）
-- [experiments/us/20261126_native_weather_embeddings/weather_mlp_last_dev_s42/manifest.json](../../us/20261126_native_weather_embeddings/weather_mlp_last_dev_s42/manifest.json)（metadata；read）
+- [experiments/archive-2026-11/20261126_native_weather_embeddings/gru72_ema_dev_s42/manifest.json](../../archive-2026-11/20261126_native_weather_embeddings/gru72_ema_dev_s42/manifest.json)（metadata；read）
+- [experiments/archive-2026-11/20261126_native_weather_embeddings/gru72_last_dev_s42/manifest.json](../../archive-2026-11/20261126_native_weather_embeddings/gru72_last_dev_s42/manifest.json)（metadata；read）
+- [experiments/archive-2026-11/20261126_native_weather_embeddings/history_mlp_ema_dev_s42/manifest.json](../../archive-2026-11/20261126_native_weather_embeddings/history_mlp_ema_dev_s42/manifest.json)（metadata；read）
+- [experiments/archive-2026-11/20261126_native_weather_embeddings/history_mlp_last_dev_s42/manifest.json](../../archive-2026-11/20261126_native_weather_embeddings/history_mlp_last_dev_s42/manifest.json)（metadata；read）
+- [experiments/archive-2026-11/20261126_native_weather_embeddings/lstm72_ema_dev_s42/manifest.json](../../archive-2026-11/20261126_native_weather_embeddings/lstm72_ema_dev_s42/manifest.json)（metadata；read）
+- [experiments/archive-2026-11/20261126_native_weather_embeddings/lstm72_last_dev_s42/manifest.json](../../archive-2026-11/20261126_native_weather_embeddings/lstm72_last_dev_s42/manifest.json)（metadata；read）
+- [experiments/archive-2026-11/20261126_native_weather_embeddings/transformer24_ema_dev_s42/manifest.json](../../archive-2026-11/20261126_native_weather_embeddings/transformer24_ema_dev_s42/manifest.json)（metadata；read）
+- [experiments/archive-2026-11/20261126_native_weather_embeddings/transformer24_last_dev_s42/manifest.json](../../archive-2026-11/20261126_native_weather_embeddings/transformer24_last_dev_s42/manifest.json)（metadata；read）
+- [experiments/archive-2026-11/20261126_native_weather_embeddings/transformer72_ema_dev_s42/manifest.json](../../archive-2026-11/20261126_native_weather_embeddings/transformer72_ema_dev_s42/manifest.json)（metadata；read）
+- [experiments/archive-2026-11/20261126_native_weather_embeddings/transformer72_last_dev_s42/manifest.json](../../archive-2026-11/20261126_native_weather_embeddings/transformer72_last_dev_s42/manifest.json)（metadata；read）
+- [experiments/archive-2026-11/20261126_native_weather_embeddings/weather_mlp_ema_dev_s42/manifest.json](../../archive-2026-11/20261126_native_weather_embeddings/weather_mlp_ema_dev_s42/manifest.json)（metadata；read）
+- [experiments/archive-2026-11/20261126_native_weather_embeddings/weather_mlp_last_dev_s42/manifest.json](../../archive-2026-11/20261126_native_weather_embeddings/weather_mlp_last_dev_s42/manifest.json)（metadata；read）
 
 ## 待核查项
 

@@ -1,6 +1,6 @@
 # 20261119_local_method_research_v01
 
-当前公开来源：`experiments/us/20261119_local_method_research_v01`；[来源目录](../../us/20261119_local_method_research_v01)。
+当前公开来源：`experiments/archive-2026-11/20261119_local_method_research_v01`；[来源目录](../../archive-2026-11/20261119_local_method_research_v01)。
 
 历史路径：`research_pipeline/studies/us_dense_zwd_20261105_v1/03_code/gnss_field_server/results/20261119_local_method_research_v01`。
 
@@ -24,17 +24,17 @@
 
 ## 历史证据范围与信息条件
 
-- [experiments/us/20261119_local_method_research_v01/results.json](../../us/20261119_local_method_research_v01/results.json)，M0.metrics.fine.scope：common complete coarsening stencils intersected with S0
-- [experiments/us/20261119_local_method_research_v01/results.json](../../us/20261119_local_method_research_v01/results.json)，blend.metrics.fine.scope：common complete coarsening stencils intersected with S0
-- [experiments/us/20261119_local_method_research_v01/results.json](../../us/20261119_local_method_research_v01/results.json)，innovation_two_scale.metrics.fine.scope：common complete coarsening stencils intersected with S0
-- [experiments/us/20261119_local_method_research_v01/results.json](../../us/20261119_local_method_research_v01/results.json)，local_basic.metrics.fine.scope：common complete coarsening stencils intersected with S0
-- [experiments/us/20261119_local_method_research_v01/results.json](../../us/20261119_local_method_research_v01/results.json)，local_rich.metrics.fine.scope：common complete coarsening stencils intersected with S0
+- [experiments/archive-2026-11/20261119_local_method_research_v01/results.json](../../archive-2026-11/20261119_local_method_research_v01/results.json)，M0.metrics.fine.scope：common complete coarsening stencils intersected with S0
+- [experiments/archive-2026-11/20261119_local_method_research_v01/results.json](../../archive-2026-11/20261119_local_method_research_v01/results.json)，blend.metrics.fine.scope：common complete coarsening stencils intersected with S0
+- [experiments/archive-2026-11/20261119_local_method_research_v01/results.json](../../archive-2026-11/20261119_local_method_research_v01/results.json)，innovation_two_scale.metrics.fine.scope：common complete coarsening stencils intersected with S0
+- [experiments/archive-2026-11/20261119_local_method_research_v01/results.json](../../archive-2026-11/20261119_local_method_research_v01/results.json)，local_basic.metrics.fine.scope：common complete coarsening stencils intersected with S0
+- [experiments/archive-2026-11/20261119_local_method_research_v01/results.json](../../archive-2026-11/20261119_local_method_research_v01/results.json)，local_rich.metrics.fine.scope：common complete coarsening stencils intersected with S0
 
 ## 原始协议、结果与报告
 
-- [experiments/us/20261119_local_method_research_v01/B_only_parameters.lock.json](../../us/20261119_local_method_research_v01/B_only_parameters.lock.json)（protocol；read）
-- [experiments/us/20261119_local_method_research_v01/local_method.lock.json](../../us/20261119_local_method_research_v01/local_method.lock.json)（protocol；read）
-- [experiments/us/20261119_local_method_research_v01/results.json](../../us/20261119_local_method_research_v01/results.json)（metadata；read）
+- [experiments/archive-2026-11/20261119_local_method_research_v01/B_only_parameters.lock.json](../../archive-2026-11/20261119_local_method_research_v01/B_only_parameters.lock.json)（protocol；read）
+- [experiments/archive-2026-11/20261119_local_method_research_v01/local_method.lock.json](../../archive-2026-11/20261119_local_method_research_v01/local_method.lock.json)（protocol；read）
+- [experiments/archive-2026-11/20261119_local_method_research_v01/results.json](../../archive-2026-11/20261119_local_method_research_v01/results.json)（metadata；read）
 
 ## 待核查项
 

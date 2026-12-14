@@ -1,6 +1,6 @@
 # 20261119_frozen_m0_audit
 
-当前公开来源：`experiments/us/20261119_frozen_m0_audit`；[来源目录](../../us/20261119_frozen_m0_audit)。
+当前公开来源：`experiments/archive-2026-11/20261119_frozen_m0_audit`；[来源目录](../../archive-2026-11/20261119_frozen_m0_audit)。
 
 历史路径：`research_pipeline/studies/us_dense_zwd_20261105_v1/03_code/gnss_field_server/results/20261119_frozen_m0_audit`。
 
@@ -24,11 +24,11 @@
 
 ## 历史证据范围与信息条件
 
-- [experiments/us/20261119_frozen_m0_audit/release/seed_42/mean_base/full2019/5000/metrics.json](../../us/20261119_frozen_m0_audit/release/seed_42/mean_base/full2019/5000/metrics.json)，metrics.fine.scope：common complete coarsening stencils intersected with S0
+- [experiments/archive-2026-11/20261119_frozen_m0_audit/release/seed_42/mean_base/full2019/5000/metrics.json](../../archive-2026-11/20261119_frozen_m0_audit/release/seed_42/mean_base/full2019/5000/metrics.json)，metrics.fine.scope：common complete coarsening stencils intersected with S0
 
 ## 原始协议、结果与报告
 
-- [experiments/us/20261119_frozen_m0_audit/release/seed_42/mean_base/full2019/5000/metrics.json](../../us/20261119_frozen_m0_audit/release/seed_42/mean_base/full2019/5000/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/20261119_frozen_m0_audit/release/seed_42/mean_base/full2019/5000/metrics.json](../../archive-2026-11/20261119_frozen_m0_audit/release/seed_42/mean_base/full2019/5000/metrics.json)（metadata；read）
 
 ## 待核查项
 

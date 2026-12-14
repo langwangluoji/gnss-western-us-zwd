@@ -1,6 +1,6 @@
 # 20261126_centered_shape_gap
 
-当前公开来源：`experiments/us/20261126_centered_shape_gap`；[来源目录](../../us/20261126_centered_shape_gap)。
+当前公开来源：`experiments/archive-2026-11/20261126_centered_shape_gap`；[来源目录](../../archive-2026-11/20261126_centered_shape_gap)。
 
 历史路径：`research_pipeline/studies/us_dense_zwd_20261105_v1/03_code/gnss_field_server/results/20261126_centered_shape_gap`。
 
@@ -16,9 +16,9 @@
 
 ## 状态依据
 
-- [experiments/us/20261126_centered_shape_gap/both/status.json](../../us/20261126_centered_shape_gap/both/status.json)，status：ENGINEERING_SMOKE_COMPLETE
-- [experiments/us/20261126_centered_shape_gap/scale/status.json](../../us/20261126_centered_shape_gap/scale/status.json)，status：ENGINEERING_SMOKE_COMPLETE
-- [experiments/us/20261126_centered_shape_gap/shape/status.json](../../us/20261126_centered_shape_gap/shape/status.json)，status：ENGINEERING_SMOKE_COMPLETE
+- [experiments/archive-2026-11/20261126_centered_shape_gap/both/status.json](../../archive-2026-11/20261126_centered_shape_gap/both/status.json)，status：ENGINEERING_SMOKE_COMPLETE
+- [experiments/archive-2026-11/20261126_centered_shape_gap/scale/status.json](../../archive-2026-11/20261126_centered_shape_gap/scale/status.json)，status：ENGINEERING_SMOKE_COMPLETE
+- [experiments/archive-2026-11/20261126_centered_shape_gap/shape/status.json](../../archive-2026-11/20261126_centered_shape_gap/shape/status.json)，status：ENGINEERING_SMOKE_COMPLETE
 
 ## 报告中的阶段声明
 
@@ -30,15 +30,15 @@
 
 ## 原始协议、结果与报告
 
-- [experiments/us/20261126_centered_shape_gap/both/progress.json](../../us/20261126_centered_shape_gap/both/progress.json)（status；read）
-- [experiments/us/20261126_centered_shape_gap/both/protocol.json](../../us/20261126_centered_shape_gap/both/protocol.json)（protocol；read）
-- [experiments/us/20261126_centered_shape_gap/both/status.json](../../us/20261126_centered_shape_gap/both/status.json)（status；read）
-- [experiments/us/20261126_centered_shape_gap/scale/progress.json](../../us/20261126_centered_shape_gap/scale/progress.json)（status；read）
-- [experiments/us/20261126_centered_shape_gap/scale/protocol.json](../../us/20261126_centered_shape_gap/scale/protocol.json)（protocol；read）
-- [experiments/us/20261126_centered_shape_gap/scale/status.json](../../us/20261126_centered_shape_gap/scale/status.json)（status；read）
-- [experiments/us/20261126_centered_shape_gap/shape/progress.json](../../us/20261126_centered_shape_gap/shape/progress.json)（status；read）
-- [experiments/us/20261126_centered_shape_gap/shape/protocol.json](../../us/20261126_centered_shape_gap/shape/protocol.json)（protocol；read）
-- [experiments/us/20261126_centered_shape_gap/shape/status.json](../../us/20261126_centered_shape_gap/shape/status.json)（status；read）
+- [experiments/archive-2026-11/20261126_centered_shape_gap/both/progress.json](../../archive-2026-11/20261126_centered_shape_gap/both/progress.json)（status；read）
+- [experiments/archive-2026-11/20261126_centered_shape_gap/both/protocol.json](../../archive-2026-11/20261126_centered_shape_gap/both/protocol.json)（protocol；read）
+- [experiments/archive-2026-11/20261126_centered_shape_gap/both/status.json](../../archive-2026-11/20261126_centered_shape_gap/both/status.json)（status；read）
+- [experiments/archive-2026-11/20261126_centered_shape_gap/scale/progress.json](../../archive-2026-11/20261126_centered_shape_gap/scale/progress.json)（status；read）
+- [experiments/archive-2026-11/20261126_centered_shape_gap/scale/protocol.json](../../archive-2026-11/20261126_centered_shape_gap/scale/protocol.json)（protocol；read）
+- [experiments/archive-2026-11/20261126_centered_shape_gap/scale/status.json](../../archive-2026-11/20261126_centered_shape_gap/scale/status.json)（status；read）
+- [experiments/archive-2026-11/20261126_centered_shape_gap/shape/progress.json](../../archive-2026-11/20261126_centered_shape_gap/shape/progress.json)（status；read）
+- [experiments/archive-2026-11/20261126_centered_shape_gap/shape/protocol.json](../../archive-2026-11/20261126_centered_shape_gap/shape/protocol.json)（protocol；read）
+- [experiments/archive-2026-11/20261126_centered_shape_gap/shape/status.json](../../archive-2026-11/20261126_centered_shape_gap/shape/status.json)（status；read）
 
 ## 待核查项
 

@@ -1,6 +1,6 @@
 # 20261126_lead_mean_audit_v2
 
-当前公开来源：`experiments/us/20261126_lead_mean_audit_v2`；[来源目录](../../us/20261126_lead_mean_audit_v2)。
+当前公开来源：`experiments/archive-2026-11/20261126_lead_mean_audit_v2`；[来源目录](../../archive-2026-11/20261126_lead_mean_audit_v2)。
 
 历史路径：`research_pipeline/studies/us_dense_zwd_20261105_v1/03_code/gnss_field_server/results/20261126_lead_mean_audit_v2`。
 
@@ -8,7 +8,7 @@
 
 ## 目标
 
-- [experiments/us/20261126_lead_mean_audit_v2/paired/REPORT.md](../../us/20261126_lead_mean_audit_v2/paired/REPORT.md)，第1行：# 按时效中心消融：均值与概率结构分开
+- [experiments/archive-2026-11/20261126_lead_mean_audit_v2/paired/REPORT.md](../../archive-2026-11/20261126_lead_mean_audit_v2/paired/REPORT.md)，第1行：# 按时效中心消融：均值与概率结构分开
 
 ## 类别依据
 
@@ -24,54 +24,54 @@
 
 ## 历史证据范围与信息条件
 
-- [experiments/us/20261126_lead_mean_audit_v2/paired/REPORT.md](../../us/20261126_lead_mean_audit_v2/paired/REPORT.md)，第3行：base为全时效TF3000中心；gaussian为全时效S175解析中心；hybrid为h0=TF3000、h1–h6=S175。规则及源清单在新成绩前冻结，不拟合开发门控或混合系数。A固定G265的K32随机残差，B固定独立配对后的K16随机残差；新操作均不训练网络。
+- [experiments/archive-2026-11/20261126_lead_mean_audit_v2/paired/REPORT.md](../../archive-2026-11/20261126_lead_mean_audit_v2/paired/REPORT.md)，第3行：base为全时效TF3000中心；gaussian为全时效S175解析中心；hybrid为h0=TF3000、h1–h6=S175。规则及源清单在新成绩前冻结，不拟合开发门控或混合系数。A固定G265的K32随机残差，B固定独立配对后的K16随机残差；新操作均不训练网络。
 
 ## 原始协议、结果与报告
 
-- [experiments/us/20261126_lead_mean_audit_v2/gaussian/s17/calendar15/reference/base/metrics.json](../../us/20261126_lead_mean_audit_v2/gaussian/s17/calendar15/reference/base/metrics.json)（metadata；read）
-- [experiments/us/20261126_lead_mean_audit_v2/gaussian/s17/calendar15/reference/gaussian/metrics.json](../../us/20261126_lead_mean_audit_v2/gaussian/s17/calendar15/reference/gaussian/metrics.json)（metadata；read）
-- [experiments/us/20261126_lead_mean_audit_v2/gaussian/s17/calendar15/reference/hybrid/metrics.json](../../us/20261126_lead_mean_audit_v2/gaussian/s17/calendar15/reference/hybrid/metrics.json)（metadata；read）
-- [experiments/us/20261126_lead_mean_audit_v2/gaussian/s17/calendar8/reference/base/metrics.json](../../us/20261126_lead_mean_audit_v2/gaussian/s17/calendar8/reference/base/metrics.json)（metadata；read）
-- [experiments/us/20261126_lead_mean_audit_v2/gaussian/s17/calendar8/reference/gaussian/metrics.json](../../us/20261126_lead_mean_audit_v2/gaussian/s17/calendar8/reference/gaussian/metrics.json)（metadata；read）
-- [experiments/us/20261126_lead_mean_audit_v2/gaussian/s17/calendar8/reference/hybrid/metrics.json](../../us/20261126_lead_mean_audit_v2/gaussian/s17/calendar8/reference/hybrid/metrics.json)（metadata；read）
-- [experiments/us/20261126_lead_mean_audit_v2/gaussian/s42/calendar15/reference/base/metrics.json](../../us/20261126_lead_mean_audit_v2/gaussian/s42/calendar15/reference/base/metrics.json)（metadata；read）
-- [experiments/us/20261126_lead_mean_audit_v2/gaussian/s42/calendar15/reference/gaussian/metrics.json](../../us/20261126_lead_mean_audit_v2/gaussian/s42/calendar15/reference/gaussian/metrics.json)（metadata；read）
-- [experiments/us/20261126_lead_mean_audit_v2/gaussian/s42/calendar15/reference/hybrid/metrics.json](../../us/20261126_lead_mean_audit_v2/gaussian/s42/calendar15/reference/hybrid/metrics.json)（metadata；read）
-- [experiments/us/20261126_lead_mean_audit_v2/gaussian/s42/calendar8/reference/base/metrics.json](../../us/20261126_lead_mean_audit_v2/gaussian/s42/calendar8/reference/base/metrics.json)（metadata；read）
-- [experiments/us/20261126_lead_mean_audit_v2/gaussian/s42/calendar8/reference/gaussian/metrics.json](../../us/20261126_lead_mean_audit_v2/gaussian/s42/calendar8/reference/gaussian/metrics.json)（metadata；read）
-- [experiments/us/20261126_lead_mean_audit_v2/gaussian/s42/calendar8/reference/hybrid/metrics.json](../../us/20261126_lead_mean_audit_v2/gaussian/s42/calendar8/reference/hybrid/metrics.json)（metadata；read）
-- [experiments/us/20261126_lead_mean_audit_v2/paired/REPORT.md](../../us/20261126_lead_mean_audit_v2/paired/REPORT.md)（report；read）
-- [experiments/us/20261126_lead_mean_audit_v2/paired/summary.json](../../us/20261126_lead_mean_audit_v2/paired/summary.json)（metadata；linked_only_size_limit）
-- [experiments/us/20261126_lead_mean_audit_v2/paired/s17/calendar8/affine_ddim/base/metrics.json](../../us/20261126_lead_mean_audit_v2/paired/s17/calendar8/affine_ddim/base/metrics.json)（metadata；read）
-- [experiments/us/20261126_lead_mean_audit_v2/paired/s17/calendar8/affine_ddim/gaussian/metrics.json](../../us/20261126_lead_mean_audit_v2/paired/s17/calendar8/affine_ddim/gaussian/metrics.json)（metadata；read）
-- [experiments/us/20261126_lead_mean_audit_v2/paired/s17/calendar8/affine_ddim/hybrid/metrics.json](../../us/20261126_lead_mean_audit_v2/paired/s17/calendar8/affine_ddim/hybrid/metrics.json)（metadata；read）
-- [experiments/us/20261126_lead_mean_audit_v2/paired/s17/calendar8/affine_heun0/base/metrics.json](../../us/20261126_lead_mean_audit_v2/paired/s17/calendar8/affine_heun0/base/metrics.json)（metadata；read）
-- [experiments/us/20261126_lead_mean_audit_v2/paired/s17/calendar8/affine_heun0/gaussian/metrics.json](../../us/20261126_lead_mean_audit_v2/paired/s17/calendar8/affine_heun0/gaussian/metrics.json)（metadata；read）
-- [experiments/us/20261126_lead_mean_audit_v2/paired/s17/calendar8/affine_heun0/hybrid/metrics.json](../../us/20261126_lead_mean_audit_v2/paired/s17/calendar8/affine_heun0/hybrid/metrics.json)（metadata；read）
-- [experiments/us/20261126_lead_mean_audit_v2/paired/s17/calendar8/local_ddim/base/metrics.json](../../us/20261126_lead_mean_audit_v2/paired/s17/calendar8/local_ddim/base/metrics.json)（metadata；read）
-- [experiments/us/20261126_lead_mean_audit_v2/paired/s17/calendar8/local_ddim/gaussian/metrics.json](../../us/20261126_lead_mean_audit_v2/paired/s17/calendar8/local_ddim/gaussian/metrics.json)（metadata；read）
-- [experiments/us/20261126_lead_mean_audit_v2/paired/s17/calendar8/local_ddim/hybrid/metrics.json](../../us/20261126_lead_mean_audit_v2/paired/s17/calendar8/local_ddim/hybrid/metrics.json)（metadata；read）
-- [experiments/us/20261126_lead_mean_audit_v2/paired/s17/calendar8/local_heun0/base/metrics.json](../../us/20261126_lead_mean_audit_v2/paired/s17/calendar8/local_heun0/base/metrics.json)（metadata；read）
-- [experiments/us/20261126_lead_mean_audit_v2/paired/s17/calendar8/local_heun0/gaussian/metrics.json](../../us/20261126_lead_mean_audit_v2/paired/s17/calendar8/local_heun0/gaussian/metrics.json)（metadata；read）
-- [experiments/us/20261126_lead_mean_audit_v2/paired/s17/calendar8/local_heun0/hybrid/metrics.json](../../us/20261126_lead_mean_audit_v2/paired/s17/calendar8/local_heun0/hybrid/metrics.json)（metadata；read）
-- [experiments/us/20261126_lead_mean_audit_v2/paired/s17/calendar8/reference/base/metrics.json](../../us/20261126_lead_mean_audit_v2/paired/s17/calendar8/reference/base/metrics.json)（metadata；read）
-- [experiments/us/20261126_lead_mean_audit_v2/paired/s17/calendar8/reference/gaussian/metrics.json](../../us/20261126_lead_mean_audit_v2/paired/s17/calendar8/reference/gaussian/metrics.json)（metadata；read）
-- [experiments/us/20261126_lead_mean_audit_v2/paired/s17/calendar8/reference/hybrid/metrics.json](../../us/20261126_lead_mean_audit_v2/paired/s17/calendar8/reference/hybrid/metrics.json)（metadata；read）
-- [experiments/us/20261126_lead_mean_audit_v2/paired/s42/calendar8/affine_ddim/base/metrics.json](../../us/20261126_lead_mean_audit_v2/paired/s42/calendar8/affine_ddim/base/metrics.json)（metadata；read）
-- [experiments/us/20261126_lead_mean_audit_v2/paired/s42/calendar8/affine_ddim/gaussian/metrics.json](../../us/20261126_lead_mean_audit_v2/paired/s42/calendar8/affine_ddim/gaussian/metrics.json)（metadata；read）
-- [experiments/us/20261126_lead_mean_audit_v2/paired/s42/calendar8/affine_ddim/hybrid/metrics.json](../../us/20261126_lead_mean_audit_v2/paired/s42/calendar8/affine_ddim/hybrid/metrics.json)（metadata；read）
-- [experiments/us/20261126_lead_mean_audit_v2/paired/s42/calendar8/affine_heun0/base/metrics.json](../../us/20261126_lead_mean_audit_v2/paired/s42/calendar8/affine_heun0/base/metrics.json)（metadata；read）
-- [experiments/us/20261126_lead_mean_audit_v2/paired/s42/calendar8/affine_heun0/gaussian/metrics.json](../../us/20261126_lead_mean_audit_v2/paired/s42/calendar8/affine_heun0/gaussian/metrics.json)（metadata；read）
-- [experiments/us/20261126_lead_mean_audit_v2/paired/s42/calendar8/affine_heun0/hybrid/metrics.json](../../us/20261126_lead_mean_audit_v2/paired/s42/calendar8/affine_heun0/hybrid/metrics.json)（metadata；read）
-- [experiments/us/20261126_lead_mean_audit_v2/paired/s42/calendar8/local_ddim/base/metrics.json](../../us/20261126_lead_mean_audit_v2/paired/s42/calendar8/local_ddim/base/metrics.json)（metadata；read）
-- [experiments/us/20261126_lead_mean_audit_v2/paired/s42/calendar8/local_ddim/gaussian/metrics.json](../../us/20261126_lead_mean_audit_v2/paired/s42/calendar8/local_ddim/gaussian/metrics.json)（metadata；read）
-- [experiments/us/20261126_lead_mean_audit_v2/paired/s42/calendar8/local_ddim/hybrid/metrics.json](../../us/20261126_lead_mean_audit_v2/paired/s42/calendar8/local_ddim/hybrid/metrics.json)（metadata；read）
-- [experiments/us/20261126_lead_mean_audit_v2/paired/s42/calendar8/local_heun0/base/metrics.json](../../us/20261126_lead_mean_audit_v2/paired/s42/calendar8/local_heun0/base/metrics.json)（metadata；read）
-- [experiments/us/20261126_lead_mean_audit_v2/paired/s42/calendar8/local_heun0/gaussian/metrics.json](../../us/20261126_lead_mean_audit_v2/paired/s42/calendar8/local_heun0/gaussian/metrics.json)（metadata；read）
-- [experiments/us/20261126_lead_mean_audit_v2/paired/s42/calendar8/local_heun0/hybrid/metrics.json](../../us/20261126_lead_mean_audit_v2/paired/s42/calendar8/local_heun0/hybrid/metrics.json)（metadata；read）
-- [experiments/us/20261126_lead_mean_audit_v2/paired/s42/calendar8/reference/base/metrics.json](../../us/20261126_lead_mean_audit_v2/paired/s42/calendar8/reference/base/metrics.json)（metadata；read）
-- [experiments/us/20261126_lead_mean_audit_v2/paired/s42/calendar8/reference/gaussian/metrics.json](../../us/20261126_lead_mean_audit_v2/paired/s42/calendar8/reference/gaussian/metrics.json)（metadata；read）
-- [experiments/us/20261126_lead_mean_audit_v2/paired/s42/calendar8/reference/hybrid/metrics.json](../../us/20261126_lead_mean_audit_v2/paired/s42/calendar8/reference/hybrid/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/20261126_lead_mean_audit_v2/gaussian/s17/calendar15/reference/base/metrics.json](../../archive-2026-11/20261126_lead_mean_audit_v2/gaussian/s17/calendar15/reference/base/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/20261126_lead_mean_audit_v2/gaussian/s17/calendar15/reference/gaussian/metrics.json](../../archive-2026-11/20261126_lead_mean_audit_v2/gaussian/s17/calendar15/reference/gaussian/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/20261126_lead_mean_audit_v2/gaussian/s17/calendar15/reference/hybrid/metrics.json](../../archive-2026-11/20261126_lead_mean_audit_v2/gaussian/s17/calendar15/reference/hybrid/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/20261126_lead_mean_audit_v2/gaussian/s17/calendar8/reference/base/metrics.json](../../archive-2026-11/20261126_lead_mean_audit_v2/gaussian/s17/calendar8/reference/base/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/20261126_lead_mean_audit_v2/gaussian/s17/calendar8/reference/gaussian/metrics.json](../../archive-2026-11/20261126_lead_mean_audit_v2/gaussian/s17/calendar8/reference/gaussian/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/20261126_lead_mean_audit_v2/gaussian/s17/calendar8/reference/hybrid/metrics.json](../../archive-2026-11/20261126_lead_mean_audit_v2/gaussian/s17/calendar8/reference/hybrid/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/20261126_lead_mean_audit_v2/gaussian/s42/calendar15/reference/base/metrics.json](../../archive-2026-11/20261126_lead_mean_audit_v2/gaussian/s42/calendar15/reference/base/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/20261126_lead_mean_audit_v2/gaussian/s42/calendar15/reference/gaussian/metrics.json](../../archive-2026-11/20261126_lead_mean_audit_v2/gaussian/s42/calendar15/reference/gaussian/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/20261126_lead_mean_audit_v2/gaussian/s42/calendar15/reference/hybrid/metrics.json](../../archive-2026-11/20261126_lead_mean_audit_v2/gaussian/s42/calendar15/reference/hybrid/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/20261126_lead_mean_audit_v2/gaussian/s42/calendar8/reference/base/metrics.json](../../archive-2026-11/20261126_lead_mean_audit_v2/gaussian/s42/calendar8/reference/base/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/20261126_lead_mean_audit_v2/gaussian/s42/calendar8/reference/gaussian/metrics.json](../../archive-2026-11/20261126_lead_mean_audit_v2/gaussian/s42/calendar8/reference/gaussian/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/20261126_lead_mean_audit_v2/gaussian/s42/calendar8/reference/hybrid/metrics.json](../../archive-2026-11/20261126_lead_mean_audit_v2/gaussian/s42/calendar8/reference/hybrid/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/20261126_lead_mean_audit_v2/paired/REPORT.md](../../archive-2026-11/20261126_lead_mean_audit_v2/paired/REPORT.md)（report；read）
+- [experiments/archive-2026-11/20261126_lead_mean_audit_v2/paired/summary.json](../../archive-2026-11/20261126_lead_mean_audit_v2/paired/summary.json)（metadata；linked_only_size_limit）
+- [experiments/archive-2026-11/20261126_lead_mean_audit_v2/paired/s17/calendar8/affine_ddim/base/metrics.json](../../archive-2026-11/20261126_lead_mean_audit_v2/paired/s17/calendar8/affine_ddim/base/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/20261126_lead_mean_audit_v2/paired/s17/calendar8/affine_ddim/gaussian/metrics.json](../../archive-2026-11/20261126_lead_mean_audit_v2/paired/s17/calendar8/affine_ddim/gaussian/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/20261126_lead_mean_audit_v2/paired/s17/calendar8/affine_ddim/hybrid/metrics.json](../../archive-2026-11/20261126_lead_mean_audit_v2/paired/s17/calendar8/affine_ddim/hybrid/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/20261126_lead_mean_audit_v2/paired/s17/calendar8/affine_heun0/base/metrics.json](../../archive-2026-11/20261126_lead_mean_audit_v2/paired/s17/calendar8/affine_heun0/base/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/20261126_lead_mean_audit_v2/paired/s17/calendar8/affine_heun0/gaussian/metrics.json](../../archive-2026-11/20261126_lead_mean_audit_v2/paired/s17/calendar8/affine_heun0/gaussian/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/20261126_lead_mean_audit_v2/paired/s17/calendar8/affine_heun0/hybrid/metrics.json](../../archive-2026-11/20261126_lead_mean_audit_v2/paired/s17/calendar8/affine_heun0/hybrid/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/20261126_lead_mean_audit_v2/paired/s17/calendar8/local_ddim/base/metrics.json](../../archive-2026-11/20261126_lead_mean_audit_v2/paired/s17/calendar8/local_ddim/base/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/20261126_lead_mean_audit_v2/paired/s17/calendar8/local_ddim/gaussian/metrics.json](../../archive-2026-11/20261126_lead_mean_audit_v2/paired/s17/calendar8/local_ddim/gaussian/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/20261126_lead_mean_audit_v2/paired/s17/calendar8/local_ddim/hybrid/metrics.json](../../archive-2026-11/20261126_lead_mean_audit_v2/paired/s17/calendar8/local_ddim/hybrid/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/20261126_lead_mean_audit_v2/paired/s17/calendar8/local_heun0/base/metrics.json](../../archive-2026-11/20261126_lead_mean_audit_v2/paired/s17/calendar8/local_heun0/base/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/20261126_lead_mean_audit_v2/paired/s17/calendar8/local_heun0/gaussian/metrics.json](../../archive-2026-11/20261126_lead_mean_audit_v2/paired/s17/calendar8/local_heun0/gaussian/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/20261126_lead_mean_audit_v2/paired/s17/calendar8/local_heun0/hybrid/metrics.json](../../archive-2026-11/20261126_lead_mean_audit_v2/paired/s17/calendar8/local_heun0/hybrid/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/20261126_lead_mean_audit_v2/paired/s17/calendar8/reference/base/metrics.json](../../archive-2026-11/20261126_lead_mean_audit_v2/paired/s17/calendar8/reference/base/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/20261126_lead_mean_audit_v2/paired/s17/calendar8/reference/gaussian/metrics.json](../../archive-2026-11/20261126_lead_mean_audit_v2/paired/s17/calendar8/reference/gaussian/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/20261126_lead_mean_audit_v2/paired/s17/calendar8/reference/hybrid/metrics.json](../../archive-2026-11/20261126_lead_mean_audit_v2/paired/s17/calendar8/reference/hybrid/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/20261126_lead_mean_audit_v2/paired/s42/calendar8/affine_ddim/base/metrics.json](../../archive-2026-11/20261126_lead_mean_audit_v2/paired/s42/calendar8/affine_ddim/base/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/20261126_lead_mean_audit_v2/paired/s42/calendar8/affine_ddim/gaussian/metrics.json](../../archive-2026-11/20261126_lead_mean_audit_v2/paired/s42/calendar8/affine_ddim/gaussian/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/20261126_lead_mean_audit_v2/paired/s42/calendar8/affine_ddim/hybrid/metrics.json](../../archive-2026-11/20261126_lead_mean_audit_v2/paired/s42/calendar8/affine_ddim/hybrid/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/20261126_lead_mean_audit_v2/paired/s42/calendar8/affine_heun0/base/metrics.json](../../archive-2026-11/20261126_lead_mean_audit_v2/paired/s42/calendar8/affine_heun0/base/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/20261126_lead_mean_audit_v2/paired/s42/calendar8/affine_heun0/gaussian/metrics.json](../../archive-2026-11/20261126_lead_mean_audit_v2/paired/s42/calendar8/affine_heun0/gaussian/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/20261126_lead_mean_audit_v2/paired/s42/calendar8/affine_heun0/hybrid/metrics.json](../../archive-2026-11/20261126_lead_mean_audit_v2/paired/s42/calendar8/affine_heun0/hybrid/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/20261126_lead_mean_audit_v2/paired/s42/calendar8/local_ddim/base/metrics.json](../../archive-2026-11/20261126_lead_mean_audit_v2/paired/s42/calendar8/local_ddim/base/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/20261126_lead_mean_audit_v2/paired/s42/calendar8/local_ddim/gaussian/metrics.json](../../archive-2026-11/20261126_lead_mean_audit_v2/paired/s42/calendar8/local_ddim/gaussian/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/20261126_lead_mean_audit_v2/paired/s42/calendar8/local_ddim/hybrid/metrics.json](../../archive-2026-11/20261126_lead_mean_audit_v2/paired/s42/calendar8/local_ddim/hybrid/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/20261126_lead_mean_audit_v2/paired/s42/calendar8/local_heun0/base/metrics.json](../../archive-2026-11/20261126_lead_mean_audit_v2/paired/s42/calendar8/local_heun0/base/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/20261126_lead_mean_audit_v2/paired/s42/calendar8/local_heun0/gaussian/metrics.json](../../archive-2026-11/20261126_lead_mean_audit_v2/paired/s42/calendar8/local_heun0/gaussian/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/20261126_lead_mean_audit_v2/paired/s42/calendar8/local_heun0/hybrid/metrics.json](../../archive-2026-11/20261126_lead_mean_audit_v2/paired/s42/calendar8/local_heun0/hybrid/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/20261126_lead_mean_audit_v2/paired/s42/calendar8/reference/base/metrics.json](../../archive-2026-11/20261126_lead_mean_audit_v2/paired/s42/calendar8/reference/base/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/20261126_lead_mean_audit_v2/paired/s42/calendar8/reference/gaussian/metrics.json](../../archive-2026-11/20261126_lead_mean_audit_v2/paired/s42/calendar8/reference/gaussian/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/20261126_lead_mean_audit_v2/paired/s42/calendar8/reference/hybrid/metrics.json](../../archive-2026-11/20261126_lead_mean_audit_v2/paired/s42/calendar8/reference/hybrid/metrics.json)（metadata；read）
 
 ## 待核查项
 

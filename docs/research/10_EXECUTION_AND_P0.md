@@ -6,11 +6,11 @@
 
 | 工作 | 已有材料 | 本次/下一步动作 |
 |---|---|---|
-| 当前场与F6模型选择 | 两日历配对报告与[点场合并JSON](../../experiments/us/20261126_final_research_summary/point_metrics.json) | 当前场I1、预报Joint分别报告 |
-| 概率中心与非高斯收益 | [当前融合raw/K16](../../experiments/us/20261126_best_base_diffusion_fusion/paired/REPORT.md) | 分表、说明分布中心与有限成员均值 |
-| 逐站与尾部 | [站点尾部](../../experiments/us/20261126_directed_lag_v2/station_tail_audit/REPORT.md) | 先汇总PLTX/P786等重点站与P95，不重复生成同类报告 |
-| 距离/季节/地形概率层 | [融合summary](../../experiments/us/20261126_best_base_diffusion_fusion/paired/summary.json)的records/comparisons | 先检索distance_300-inf、season、height等层及NA区间，再登记缺口 |
-| 覆盖与重点站概率 | [DIAGNOSTICS](../../experiments/us/20261126_best_base_diffusion_fusion/paired/DIAGNOSTICS.md) | 与raw/K16版本共同解释；覆盖须同时核对成员秩口径和区间宽度 |
+| 当前场与F6模型选择 | 两日历配对报告与[点场合并JSON](../../experiments/archive-2026-11/20261126_final_research_summary/point_metrics.json) | 当前场I1、预报Joint分别报告 |
+| 概率中心与非高斯收益 | [当前融合raw/K16](../../experiments/archive-2026-11/20261126_best_base_diffusion_fusion/paired/REPORT.md) | 分表、说明分布中心与有限成员均值 |
+| 逐站与尾部 | [站点尾部](../../experiments/archive-2026-11/20261126_directed_lag_v2/station_tail_audit/REPORT.md) | 先汇总PLTX/P786等重点站与P95，不重复生成同类报告 |
+| 距离/季节/地形概率层 | [融合summary](../../experiments/archive-2026-11/20261126_best_base_diffusion_fusion/paired/summary.json)的records/comparisons | 先检索distance_300-inf、season、height等层及NA区间，再登记缺口 |
+| 覆盖与重点站概率 | [DIAGNOSTICS](../../experiments/archive-2026-11/20261126_best_base_diffusion_fusion/paired/DIAGNOSTICS.md) | 与raw/K16版本共同解释；覆盖须同时核对成员秩口径和区间宽度 |
 | 欧洲外部区域证据 | [独立训练报告](../../research/europe_transfer_20261126/REPORT.md)及[VMF3报告](../../research/europe_vmf3_20261126/REPORT.md) | 区分架构复现、物理信息增量、概率增量 |
 
 ## 2. 新增实验的登记顺序

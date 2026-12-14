@@ -6,18 +6,18 @@
 
 `US_RESULTS = artifacts/legacy_layout/research_pipeline/studies/us_dense_zwd_20261105_v1/03_code/gnss_field_server/results`，是本机真实产物路径。`research/engine/results`为兼容入口；公开Git中的轻量证据在`experiments/us`，不把两个位置当作同一份完整数据。
 
-美国当前链：[连续小时合同](../../experiments/us/20261125_temporal_continuous_data/contract.json) → v2天气缓存 → 冻结Joint → Joint残差概率分支。数据与模型配置还须核对各protocol的cache、embeddings及source哈希。欧洲：[站点及来源合同](../../research/europe_transfer_20261126/REPORT.md) → [VMF3数据收据](../../research/europe_vmf3_20261126/vmf3_data_receipt.json) → 2023选择 → 概率锁。训练期归一化、I1系数、Gaussian位置/尺度和GP相关参数都属于模型依赖。
+美国当前链：[连续小时合同](../../experiments/archive-2026-11/20261125_temporal_continuous_data/contract.json) → v2天气缓存 → 冻结Joint → Joint残差概率分支。数据与模型配置还须核对各protocol的cache、embeddings及source哈希。欧洲：[站点及来源合同](../../research/europe_transfer_20261126/REPORT.md) → [VMF3数据收据](../../research/europe_vmf3_20261126/vmf3_data_receipt.json) → 2023选择 → 概率锁。训练期归一化、I1系数、Gaussian位置/尺度和GP相关参数都属于模型依赖。
 
 ## 2. 模型到实现及权重
 
 | 模型 | 实现与符号 | 配置/合同来源 | 本地参数示例 |
 |---|---|---|---|
-| M1 | [P14Fusion](../../research/engine/tools/terrain_diffusion/p14_fusion.py) | [合同/选择](../../experiments/us/20261125_p14_continuous_fusion/gru_s42/fit.json) | `US_RESULTS/20261125_p14_continuous_fusion/gru_s42/last.pt` |
-| M2 | [innovation_fields / causal_features](../../research/engine/tools/terrain_diffusion/innovation_refinement.py) | [合同/选择](../../experiments/us/20261125_observed_innovation_precision/I1_history_s42/fit.json) | `US_RESULTS/20261125_observed_innovation_precision/I1_history_s42/coefficients.pt` |
-| M3 | [NativeDirectedLagV2](../../research/engine/tools/terrain_diffusion/native_directed_lag_v2.py) | [合同/选择](../../experiments/us/20261126_directed_lag_v2/joint_s42/protocol.json) | `US_RESULTS/20261126_directed_lag_v2/joint_s42/last.pt` |
-| M4 | [WeatherProjectiveGP](../../research/engine/tools/terrain_diffusion/native_weather_gp.py) | [合同/选择](../../experiments/us/20261126_best_base_diffusion_fusion/s42/G265/protocol.json) | `US_RESULTS/20261126_best_base_diffusion_fusion/s42/G265/last.pt` |
-| M5 | [AffineTrajectoryVelocity](../../research/engine/tools/terrain_diffusion/native_process_models.py) | [合同/选择](../../experiments/us/20261126_best_base_diffusion_fusion/s42/affine/protocol.json) | `US_RESULTS/20261126_best_base_diffusion_fusion/s42/affine/last.pt` |
-| M6 | [LocalTrajectoryVelocity](../../research/engine/tools/terrain_diffusion/native_process_models.py) | [合同/选择](../../experiments/us/20261126_best_base_diffusion_fusion/s42/local/protocol.json) | `US_RESULTS/20261126_best_base_diffusion_fusion/s42/local/last.pt` |
+| M1 | [P14Fusion](../../research/engine/tools/terrain_diffusion/p14_fusion.py) | [合同/选择](../../experiments/archive-2026-11/20261125_p14_continuous_fusion/gru_s42/fit.json) | `US_RESULTS/20261125_p14_continuous_fusion/gru_s42/last.pt` |
+| M2 | [innovation_fields / causal_features](../../research/engine/tools/terrain_diffusion/innovation_refinement.py) | [合同/选择](../../experiments/archive-2026-11/20261125_observed_innovation_precision/I1_history_s42/fit.json) | `US_RESULTS/20261125_observed_innovation_precision/I1_history_s42/coefficients.pt` |
+| M3 | [NativeDirectedLagV2](../../research/engine/tools/terrain_diffusion/native_directed_lag_v2.py) | [合同/选择](../../experiments/archive-2026-11/20261126_directed_lag_v2/joint_s42/protocol.json) | `US_RESULTS/20261126_directed_lag_v2/joint_s42/last.pt` |
+| M4 | [WeatherProjectiveGP](../../research/engine/tools/terrain_diffusion/native_weather_gp.py) | [合同/选择](../../experiments/archive-2026-11/20261126_best_base_diffusion_fusion/s42/G265/protocol.json) | `US_RESULTS/20261126_best_base_diffusion_fusion/s42/G265/last.pt` |
+| M5 | [AffineTrajectoryVelocity](../../research/engine/tools/terrain_diffusion/native_process_models.py) | [合同/选择](../../experiments/archive-2026-11/20261126_best_base_diffusion_fusion/s42/affine/protocol.json) | `US_RESULTS/20261126_best_base_diffusion_fusion/s42/affine/last.pt` |
+| M6 | [LocalTrajectoryVelocity](../../research/engine/tools/terrain_diffusion/native_process_models.py) | [合同/选择](../../experiments/archive-2026-11/20261126_best_base_diffusion_fusion/s42/local/protocol.json) | `US_RESULTS/20261126_best_base_diffusion_fusion/s42/local/last.pt` |
 | M7 | [BackgroundCorrection](../../research/europe_vmf3_20261126/model.py) | [合同/选择](../../research/europe_vmf3_20261126/selection_2023.json) | `artifacts/campaigns/europe_vmf3_20261126/runs/vmf3_s42/best.pt` |
 
 M1此处登记当前连续p14/GRU链，早期p14 formal保留为历史底座，不能替换当前来源。M2的coefficients.pt是拟合参数。M4–M6必须同时恢复冻结Joint、S175位置/尺度、G265、归一化与对应embedding，不是单独加载一个last.pt即可推理。欧洲概率实现位于[prob_models.py](../../research/europe_vmf3_20261126/prob_models.py)，在欧洲新残差上拟合；不是使用美国概率权重。
@@ -26,8 +26,8 @@ M1此处登记当前连续p14/GRU链，早期p14 formal保留为历史底座，�
 
 | 对象 | 身份/选择 | 指标JSON | 评分/汇总入口 |
 |---|---|---|---|
-| 美国当前与F6 | [Joint协议](../../experiments/us/20261126_directed_lag_v2/joint_s42/protocol.json)；两日历paired summary的sources | [合并点指标](../../experiments/us/20261126_final_research_summary/point_metrics.json) | [final_point_metrics.py](../../research/weather_native_20261126/final_point_metrics.py) |
-| 美国raw K32 / Joint-K16 | [融合lock](../../research/joint_fusion_20261126/lock.json)；[交付回执](../../research/joint_fusion_20261126/delivery_verification.json) | [融合summary](../../experiments/us/20261126_best_base_diffusion_fusion/paired/summary.json) | [summary.py](../../research/joint_fusion_20261126/summary.py)及[fair Energy](../../research/weather_native_20261126/probability_joint_audit.py) |
+| 美国当前与F6 | [Joint协议](../../experiments/archive-2026-11/20261126_directed_lag_v2/joint_s42/protocol.json)；两日历paired summary的sources | [合并点指标](../../experiments/archive-2026-11/20261126_final_research_summary/point_metrics.json) | [final_point_metrics.py](../../research/weather_native_20261126/final_point_metrics.py) |
+| 美国raw K32 / Joint-K16 | [融合lock](../../research/joint_fusion_20261126/lock.json)；[交付回执](../../research/joint_fusion_20261126/delivery_verification.json) | [融合summary](../../experiments/archive-2026-11/20261126_best_base_diffusion_fusion/paired/summary.json) | [summary.py](../../research/joint_fusion_20261126/summary.py)及[fair Energy](../../research/weather_native_20261126/probability_joint_audit.py) |
 | 欧洲点场 | [2023选择](../../research/europe_vmf3_20261126/selection_2023.json) | [point_results.json](../../research/europe_vmf3_20261126/point_results.json) | [results.py](../../research/europe_vmf3_20261126/results.py) |
 | 欧洲概率 | [probability_lock.json](../../research/europe_vmf3_20261126/probability_lock.json) | [probability_results.json](../../research/europe_vmf3_20261126/probability_results.json) | [prob_evaluate.py](../../research/europe_vmf3_20261126/prob_evaluate.py) |
 

@@ -42,7 +42,7 @@
 |---|---|---|---|
 | 历史ABCD | A174/B511/C110/D110旧包与原科学锁 | 按原信息条件复现历史实验 | 与新训练池分表，按具体锁说明历史C/D暴露 |
 | 11月23日几何划分 | 410/137/138角色CSV与划分收据 | 站点/空间组元数据 | 本身不代表训练或质控完成 |
-| 11月23–25日开发合同 | [允许变量读取实现](../../research/engine/tools/terrain_diffusion/data.py)；[连续数据合同](../../experiments/us/20261125_temporal_continuous_data/contract.json) | 410训练、137开发；ZWD/T/P独立记录质控；已用于当前模型 | 历史站网筛选谱系、候选池选择限制、严格折外残差仍需处理 |
+| 11月23–25日开发合同 | [允许变量读取实现](../../research/engine/tools/terrain_diffusion/data.py)；[连续数据合同](../../experiments/archive-2026-11/20261125_temporal_continuous_data/contract.json) | 410训练、137开发；ZWD/T/P独立记录质控；已用于当前模型 | 历史站网筛选谱系、候选池选择限制、严格折外残差仍需处理 |
 | 连续生成新方案 | [原规格P0–P5](../superpowers/specs/2026-11-23-terrain-temporal-diffusion-v2.md) | 已有方案与可复用底座 | 新方案完整P0验收及后续模型实验未完成 |
 
 开发合同的记录级质控已重新按ZWD、T、P逐变量处理，未用PWV数值决定该层记录掩码；站点队列仍继承历史PWV完整性筛选。两个层次分别报告。美国时间为源产品名义小时，部分源头的时间系统未声明；复现保持原合同，不自行换算为已核验UTC。

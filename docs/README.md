@@ -1,5 +1,7 @@
 # 文档导航
 
+[当前模型、结果与代码](../experiments/us/README.md) · [2026 年 11 月美国实验归档](../experiments/archive-2026-11/)
+
 从 2026-12-07 起，研究主叙事集中在[docs/research](research/README.md)；本页按“读者要做什么”给出入口。旧页面保留原文用于追溯，编号与口径以新研究文档为准。
 
 ## 1. 第一次了解项目

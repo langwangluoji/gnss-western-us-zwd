@@ -1,6 +1,6 @@
 # 20261124_residual_field_v12_smoke2
 
-当前公开来源：`experiments/us/20261124_residual_field_v12_smoke2`；[来源目录](../../us/20261124_residual_field_v12_smoke2)。
+当前公开来源：`experiments/archive-2026-11/20261124_residual_field_v12_smoke2`；[来源目录](../../archive-2026-11/20261124_residual_field_v12_smoke2)。
 
 历史路径：`research_pipeline/studies/us_dense_zwd_20261105_v1/03_code/gnss_field_server/results/20261124_residual_field_v12_smoke2`。
 
@@ -8,7 +8,7 @@
 
 ## 目标
 
-- [experiments/us/20261124_residual_field_v12_smoke2/RESULTS.md](../../us/20261124_residual_field_v12_smoke2/RESULTS.md)，第3行：# v12 overnight residual field results
+- [experiments/archive-2026-11/20261124_residual_field_v12_smoke2/RESULTS.md](../../archive-2026-11/20261124_residual_field_v12_smoke2/RESULTS.md)，第3行：# v12 overnight residual field results
 
 ## 类别依据
 
@@ -16,69 +16,69 @@
 
 ## 状态依据
 
-- [experiments/us/20261124_residual_field_v12_smoke2/status.json](../../us/20261124_residual_field_v12_smoke2/status.json)，state：completed
+- [experiments/archive-2026-11/20261124_residual_field_v12_smoke2/status.json](../../archive-2026-11/20261124_residual_field_v12_smoke2/status.json)，state：completed
 
 ## 报告中的阶段声明
 
-- [experiments/us/20261124_residual_field_v12_smoke2/RESULTS.md](../../us/20261124_residual_field_v12_smoke2/RESULTS.md)，第5行：All experiments completed.
+- [experiments/archive-2026-11/20261124_residual_field_v12_smoke2/RESULTS.md](../../archive-2026-11/20261124_residual_field_v12_smoke2/RESULTS.md)，第5行：All experiments completed.
 
 ## 历史证据范围与信息条件
 
-- [experiments/us/20261124_residual_field_v12_smoke2/RESULTS.md](../../us/20261124_residual_field_v12_smoke2/RESULTS.md)，第19行：K1 deterministic CRPS is MAE; probability arms K16 at expansion (matches post-calibration ensemble features). Independent selection K16. Baseline is selected by two-seed quarterly RMSE. Model-family budgets include its own fold fitting; downstream dependencies are extra cost. Trees can early-stop. Fixed spatial Gaussian covariance is a meaningful correlated baseline, not a learned temporal model. Diffusion has full point residual support but retains query-graph dependence. Post-XGBoost common correction preserves ensemble spread. Historical PWV station-cohort selection remains.
+- [experiments/archive-2026-11/20261124_residual_field_v12_smoke2/RESULTS.md](../../archive-2026-11/20261124_residual_field_v12_smoke2/RESULTS.md)，第19行：K1 deterministic CRPS is MAE; probability arms K16 at expansion (matches post-calibration ensemble features). Independent selection K16. Baseline is selected by two-seed quarterly RMSE. Model-family budgets include its own fold fitting; downstream dependencies are extra cost. Trees can early-stop. Fixed spatial Gaussian covariance is a meaningful correlated baseline, not a learned temporal model. Diffusion has full point residual support but retains query-graph dependence. Post-XGBoost common correction preserves ensemble spread. Historical PWV station-cohort selection remains.
 
 ## 原始协议、结果与报告
 
-- [experiments/us/20261124_residual_field_v12_smoke2/RESULTS.md](../../us/20261124_residual_field_v12_smoke2/RESULTS.md)（report；read）
-- [experiments/us/20261124_residual_field_v12_smoke2/protocol.json](../../us/20261124_residual_field_v12_smoke2/protocol.json)（protocol；read）
-- [experiments/us/20261124_residual_field_v12_smoke2/status.json](../../us/20261124_residual_field_v12_smoke2/status.json)（status；read）
-- [experiments/us/20261124_residual_field_v12_smoke2/E1201_mlp/s17/expanded/metrics.json](../../us/20261124_residual_field_v12_smoke2/E1201_mlp/s17/expanded/metrics.json)（metadata；read）
-- [experiments/us/20261124_residual_field_v12_smoke2/E1201_mlp/s17/final/progress.json](../../us/20261124_residual_field_v12_smoke2/E1201_mlp/s17/final/progress.json)（status；read）
-- [experiments/us/20261124_residual_field_v12_smoke2/E1201_mlp/s17/fold0/progress.json](../../us/20261124_residual_field_v12_smoke2/E1201_mlp/s17/fold0/progress.json)（status；read）
-- [experiments/us/20261124_residual_field_v12_smoke2/E1201_mlp/s17/fold1/progress.json](../../us/20261124_residual_field_v12_smoke2/E1201_mlp/s17/fold1/progress.json)（status；read）
-- [experiments/us/20261124_residual_field_v12_smoke2/E1201_mlp/s17/fold2/progress.json](../../us/20261124_residual_field_v12_smoke2/E1201_mlp/s17/fold2/progress.json)（status；read）
-- [experiments/us/20261124_residual_field_v12_smoke2/E1201_mlp/s17/selection/metrics.json](../../us/20261124_residual_field_v12_smoke2/E1201_mlp/s17/selection/metrics.json)（metadata；read）
-- [experiments/us/20261124_residual_field_v12_smoke2/E1201_mlp/s42/expanded/metrics.json](../../us/20261124_residual_field_v12_smoke2/E1201_mlp/s42/expanded/metrics.json)（metadata；read）
-- [experiments/us/20261124_residual_field_v12_smoke2/E1201_mlp/s42/final/progress.json](../../us/20261124_residual_field_v12_smoke2/E1201_mlp/s42/final/progress.json)（status；read）
-- [experiments/us/20261124_residual_field_v12_smoke2/E1201_mlp/s42/fold0/progress.json](../../us/20261124_residual_field_v12_smoke2/E1201_mlp/s42/fold0/progress.json)（status；read）
-- [experiments/us/20261124_residual_field_v12_smoke2/E1201_mlp/s42/fold1/progress.json](../../us/20261124_residual_field_v12_smoke2/E1201_mlp/s42/fold1/progress.json)（status；read）
-- [experiments/us/20261124_residual_field_v12_smoke2/E1201_mlp/s42/fold2/progress.json](../../us/20261124_residual_field_v12_smoke2/E1201_mlp/s42/fold2/progress.json)（status；read）
-- [experiments/us/20261124_residual_field_v12_smoke2/E1201_mlp/s42/selection/metrics.json](../../us/20261124_residual_field_v12_smoke2/E1201_mlp/s42/selection/metrics.json)（metadata；read）
-- [experiments/us/20261124_residual_field_v12_smoke2/E1202_cnn_lstm/s17/expanded/metrics.json](../../us/20261124_residual_field_v12_smoke2/E1202_cnn_lstm/s17/expanded/metrics.json)（metadata；read）
-- [experiments/us/20261124_residual_field_v12_smoke2/E1202_cnn_lstm/s17/final/progress.json](../../us/20261124_residual_field_v12_smoke2/E1202_cnn_lstm/s17/final/progress.json)（status；read）
-- [experiments/us/20261124_residual_field_v12_smoke2/E1202_cnn_lstm/s17/fold0/progress.json](../../us/20261124_residual_field_v12_smoke2/E1202_cnn_lstm/s17/fold0/progress.json)（status；read）
-- [experiments/us/20261124_residual_field_v12_smoke2/E1202_cnn_lstm/s17/fold1/progress.json](../../us/20261124_residual_field_v12_smoke2/E1202_cnn_lstm/s17/fold1/progress.json)（status；read）
-- [experiments/us/20261124_residual_field_v12_smoke2/E1202_cnn_lstm/s17/fold2/progress.json](../../us/20261124_residual_field_v12_smoke2/E1202_cnn_lstm/s17/fold2/progress.json)（status；read）
-- [experiments/us/20261124_residual_field_v12_smoke2/E1202_cnn_lstm/s17/selection/metrics.json](../../us/20261124_residual_field_v12_smoke2/E1202_cnn_lstm/s17/selection/metrics.json)（metadata；read）
-- [experiments/us/20261124_residual_field_v12_smoke2/E1202_cnn_lstm/s42/expanded/metrics.json](../../us/20261124_residual_field_v12_smoke2/E1202_cnn_lstm/s42/expanded/metrics.json)（metadata；read）
-- [experiments/us/20261124_residual_field_v12_smoke2/E1202_cnn_lstm/s42/final/progress.json](../../us/20261124_residual_field_v12_smoke2/E1202_cnn_lstm/s42/final/progress.json)（status；read）
-- [experiments/us/20261124_residual_field_v12_smoke2/E1202_cnn_lstm/s42/fold0/progress.json](../../us/20261124_residual_field_v12_smoke2/E1202_cnn_lstm/s42/fold0/progress.json)（status；read）
-- [experiments/us/20261124_residual_field_v12_smoke2/E1202_cnn_lstm/s42/fold1/progress.json](../../us/20261124_residual_field_v12_smoke2/E1202_cnn_lstm/s42/fold1/progress.json)（status；read）
-- [experiments/us/20261124_residual_field_v12_smoke2/E1202_cnn_lstm/s42/fold2/progress.json](../../us/20261124_residual_field_v12_smoke2/E1202_cnn_lstm/s42/fold2/progress.json)（status；read）
-- [experiments/us/20261124_residual_field_v12_smoke2/E1202_cnn_lstm/s42/selection/metrics.json](../../us/20261124_residual_field_v12_smoke2/E1202_cnn_lstm/s42/selection/metrics.json)（metadata；read）
-- [experiments/us/20261124_residual_field_v12_smoke2/E1203_xgboost/s17/expanded/metrics.json](../../us/20261124_residual_field_v12_smoke2/E1203_xgboost/s17/expanded/metrics.json)（metadata；read）
-- [experiments/us/20261124_residual_field_v12_smoke2/E1203_xgboost/s17/selection/metrics.json](../../us/20261124_residual_field_v12_smoke2/E1203_xgboost/s17/selection/metrics.json)（metadata；read）
-- [experiments/us/20261124_residual_field_v12_smoke2/E1203_xgboost/s42/expanded/metrics.json](../../us/20261124_residual_field_v12_smoke2/E1203_xgboost/s42/expanded/metrics.json)（metadata；read）
-- [experiments/us/20261124_residual_field_v12_smoke2/E1203_xgboost/s42/selection/metrics.json](../../us/20261124_residual_field_v12_smoke2/E1203_xgboost/s42/selection/metrics.json)（metadata；read）
-- [experiments/us/20261124_residual_field_v12_smoke2/E1204_xgb_residual/s17/expanded/metrics.json](../../us/20261124_residual_field_v12_smoke2/E1204_xgb_residual/s17/expanded/metrics.json)（metadata；read）
-- [experiments/us/20261124_residual_field_v12_smoke2/E1204_xgb_residual/s17/selection/metrics.json](../../us/20261124_residual_field_v12_smoke2/E1204_xgb_residual/s17/selection/metrics.json)（metadata；read）
-- [experiments/us/20261124_residual_field_v12_smoke2/E1204_xgb_residual/s42/expanded/metrics.json](../../us/20261124_residual_field_v12_smoke2/E1204_xgb_residual/s42/expanded/metrics.json)（metadata；read）
-- [experiments/us/20261124_residual_field_v12_smoke2/E1204_xgb_residual/s42/selection/metrics.json](../../us/20261124_residual_field_v12_smoke2/E1204_xgb_residual/s42/selection/metrics.json)（metadata；read）
-- [experiments/us/20261124_residual_field_v12_smoke2/E1205_correlated_gaussian/s17/progress.json](../../us/20261124_residual_field_v12_smoke2/E1205_correlated_gaussian/s17/progress.json)（status；read）
-- [experiments/us/20261124_residual_field_v12_smoke2/E1205_correlated_gaussian/s17/expanded/metrics.json](../../us/20261124_residual_field_v12_smoke2/E1205_correlated_gaussian/s17/expanded/metrics.json)（metadata；read）
-- [experiments/us/20261124_residual_field_v12_smoke2/E1205_correlated_gaussian/s17/selection/metrics.json](../../us/20261124_residual_field_v12_smoke2/E1205_correlated_gaussian/s17/selection/metrics.json)（metadata；read）
-- [experiments/us/20261124_residual_field_v12_smoke2/E1205_correlated_gaussian/s42/progress.json](../../us/20261124_residual_field_v12_smoke2/E1205_correlated_gaussian/s42/progress.json)（status；read）
-- [experiments/us/20261124_residual_field_v12_smoke2/E1205_correlated_gaussian/s42/expanded/metrics.json](../../us/20261124_residual_field_v12_smoke2/E1205_correlated_gaussian/s42/expanded/metrics.json)（metadata；read）
-- [experiments/us/20261124_residual_field_v12_smoke2/E1205_correlated_gaussian/s42/selection/metrics.json](../../us/20261124_residual_field_v12_smoke2/E1205_correlated_gaussian/s42/selection/metrics.json)（metadata；read）
-- [experiments/us/20261124_residual_field_v12_smoke2/E1206_diffusion/s17/progress.json](../../us/20261124_residual_field_v12_smoke2/E1206_diffusion/s17/progress.json)（status；read）
-- [experiments/us/20261124_residual_field_v12_smoke2/E1206_diffusion/s17/expanded/metrics.json](../../us/20261124_residual_field_v12_smoke2/E1206_diffusion/s17/expanded/metrics.json)（metadata；read）
-- [experiments/us/20261124_residual_field_v12_smoke2/E1206_diffusion/s17/selection/metrics.json](../../us/20261124_residual_field_v12_smoke2/E1206_diffusion/s17/selection/metrics.json)（metadata；read）
-- [experiments/us/20261124_residual_field_v12_smoke2/E1206_diffusion/s42/progress.json](../../us/20261124_residual_field_v12_smoke2/E1206_diffusion/s42/progress.json)（status；read）
-- [experiments/us/20261124_residual_field_v12_smoke2/E1206_diffusion/s42/expanded/metrics.json](../../us/20261124_residual_field_v12_smoke2/E1206_diffusion/s42/expanded/metrics.json)（metadata；read）
-- [experiments/us/20261124_residual_field_v12_smoke2/E1206_diffusion/s42/selection/metrics.json](../../us/20261124_residual_field_v12_smoke2/E1206_diffusion/s42/selection/metrics.json)（metadata；read）
-- [experiments/us/20261124_residual_field_v12_smoke2/E1207_diffusion_xgb/s17/expanded/metrics.json](../../us/20261124_residual_field_v12_smoke2/E1207_diffusion_xgb/s17/expanded/metrics.json)（metadata；read）
-- [experiments/us/20261124_residual_field_v12_smoke2/E1207_diffusion_xgb/s17/selection/metrics.json](../../us/20261124_residual_field_v12_smoke2/E1207_diffusion_xgb/s17/selection/metrics.json)（metadata；read）
-- [experiments/us/20261124_residual_field_v12_smoke2/E1207_diffusion_xgb/s42/expanded/metrics.json](../../us/20261124_residual_field_v12_smoke2/E1207_diffusion_xgb/s42/expanded/metrics.json)（metadata；read）
-- [experiments/us/20261124_residual_field_v12_smoke2/E1207_diffusion_xgb/s42/selection/metrics.json](../../us/20261124_residual_field_v12_smoke2/E1207_diffusion_xgb/s42/selection/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/20261124_residual_field_v12_smoke2/RESULTS.md](../../archive-2026-11/20261124_residual_field_v12_smoke2/RESULTS.md)（report；read）
+- [experiments/archive-2026-11/20261124_residual_field_v12_smoke2/protocol.json](../../archive-2026-11/20261124_residual_field_v12_smoke2/protocol.json)（protocol；read）
+- [experiments/archive-2026-11/20261124_residual_field_v12_smoke2/status.json](../../archive-2026-11/20261124_residual_field_v12_smoke2/status.json)（status；read）
+- [experiments/archive-2026-11/20261124_residual_field_v12_smoke2/E1201_mlp/s17/expanded/metrics.json](../../archive-2026-11/20261124_residual_field_v12_smoke2/E1201_mlp/s17/expanded/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/20261124_residual_field_v12_smoke2/E1201_mlp/s17/final/progress.json](../../archive-2026-11/20261124_residual_field_v12_smoke2/E1201_mlp/s17/final/progress.json)（status；read）
+- [experiments/archive-2026-11/20261124_residual_field_v12_smoke2/E1201_mlp/s17/fold0/progress.json](../../archive-2026-11/20261124_residual_field_v12_smoke2/E1201_mlp/s17/fold0/progress.json)（status；read）
+- [experiments/archive-2026-11/20261124_residual_field_v12_smoke2/E1201_mlp/s17/fold1/progress.json](../../archive-2026-11/20261124_residual_field_v12_smoke2/E1201_mlp/s17/fold1/progress.json)（status；read）
+- [experiments/archive-2026-11/20261124_residual_field_v12_smoke2/E1201_mlp/s17/fold2/progress.json](../../archive-2026-11/20261124_residual_field_v12_smoke2/E1201_mlp/s17/fold2/progress.json)（status；read）
+- [experiments/archive-2026-11/20261124_residual_field_v12_smoke2/E1201_mlp/s17/selection/metrics.json](../../archive-2026-11/20261124_residual_field_v12_smoke2/E1201_mlp/s17/selection/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/20261124_residual_field_v12_smoke2/E1201_mlp/s42/expanded/metrics.json](../../archive-2026-11/20261124_residual_field_v12_smoke2/E1201_mlp/s42/expanded/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/20261124_residual_field_v12_smoke2/E1201_mlp/s42/final/progress.json](../../archive-2026-11/20261124_residual_field_v12_smoke2/E1201_mlp/s42/final/progress.json)（status；read）
+- [experiments/archive-2026-11/20261124_residual_field_v12_smoke2/E1201_mlp/s42/fold0/progress.json](../../archive-2026-11/20261124_residual_field_v12_smoke2/E1201_mlp/s42/fold0/progress.json)（status；read）
+- [experiments/archive-2026-11/20261124_residual_field_v12_smoke2/E1201_mlp/s42/fold1/progress.json](../../archive-2026-11/20261124_residual_field_v12_smoke2/E1201_mlp/s42/fold1/progress.json)（status；read）
+- [experiments/archive-2026-11/20261124_residual_field_v12_smoke2/E1201_mlp/s42/fold2/progress.json](../../archive-2026-11/20261124_residual_field_v12_smoke2/E1201_mlp/s42/fold2/progress.json)（status；read）
+- [experiments/archive-2026-11/20261124_residual_field_v12_smoke2/E1201_mlp/s42/selection/metrics.json](../../archive-2026-11/20261124_residual_field_v12_smoke2/E1201_mlp/s42/selection/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/20261124_residual_field_v12_smoke2/E1202_cnn_lstm/s17/expanded/metrics.json](../../archive-2026-11/20261124_residual_field_v12_smoke2/E1202_cnn_lstm/s17/expanded/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/20261124_residual_field_v12_smoke2/E1202_cnn_lstm/s17/final/progress.json](../../archive-2026-11/20261124_residual_field_v12_smoke2/E1202_cnn_lstm/s17/final/progress.json)（status；read）
+- [experiments/archive-2026-11/20261124_residual_field_v12_smoke2/E1202_cnn_lstm/s17/fold0/progress.json](../../archive-2026-11/20261124_residual_field_v12_smoke2/E1202_cnn_lstm/s17/fold0/progress.json)（status；read）
+- [experiments/archive-2026-11/20261124_residual_field_v12_smoke2/E1202_cnn_lstm/s17/fold1/progress.json](../../archive-2026-11/20261124_residual_field_v12_smoke2/E1202_cnn_lstm/s17/fold1/progress.json)（status；read）
+- [experiments/archive-2026-11/20261124_residual_field_v12_smoke2/E1202_cnn_lstm/s17/fold2/progress.json](../../archive-2026-11/20261124_residual_field_v12_smoke2/E1202_cnn_lstm/s17/fold2/progress.json)（status；read）
+- [experiments/archive-2026-11/20261124_residual_field_v12_smoke2/E1202_cnn_lstm/s17/selection/metrics.json](../../archive-2026-11/20261124_residual_field_v12_smoke2/E1202_cnn_lstm/s17/selection/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/20261124_residual_field_v12_smoke2/E1202_cnn_lstm/s42/expanded/metrics.json](../../archive-2026-11/20261124_residual_field_v12_smoke2/E1202_cnn_lstm/s42/expanded/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/20261124_residual_field_v12_smoke2/E1202_cnn_lstm/s42/final/progress.json](../../archive-2026-11/20261124_residual_field_v12_smoke2/E1202_cnn_lstm/s42/final/progress.json)（status；read）
+- [experiments/archive-2026-11/20261124_residual_field_v12_smoke2/E1202_cnn_lstm/s42/fold0/progress.json](../../archive-2026-11/20261124_residual_field_v12_smoke2/E1202_cnn_lstm/s42/fold0/progress.json)（status；read）
+- [experiments/archive-2026-11/20261124_residual_field_v12_smoke2/E1202_cnn_lstm/s42/fold1/progress.json](../../archive-2026-11/20261124_residual_field_v12_smoke2/E1202_cnn_lstm/s42/fold1/progress.json)（status；read）
+- [experiments/archive-2026-11/20261124_residual_field_v12_smoke2/E1202_cnn_lstm/s42/fold2/progress.json](../../archive-2026-11/20261124_residual_field_v12_smoke2/E1202_cnn_lstm/s42/fold2/progress.json)（status；read）
+- [experiments/archive-2026-11/20261124_residual_field_v12_smoke2/E1202_cnn_lstm/s42/selection/metrics.json](../../archive-2026-11/20261124_residual_field_v12_smoke2/E1202_cnn_lstm/s42/selection/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/20261124_residual_field_v12_smoke2/E1203_xgboost/s17/expanded/metrics.json](../../archive-2026-11/20261124_residual_field_v12_smoke2/E1203_xgboost/s17/expanded/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/20261124_residual_field_v12_smoke2/E1203_xgboost/s17/selection/metrics.json](../../archive-2026-11/20261124_residual_field_v12_smoke2/E1203_xgboost/s17/selection/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/20261124_residual_field_v12_smoke2/E1203_xgboost/s42/expanded/metrics.json](../../archive-2026-11/20261124_residual_field_v12_smoke2/E1203_xgboost/s42/expanded/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/20261124_residual_field_v12_smoke2/E1203_xgboost/s42/selection/metrics.json](../../archive-2026-11/20261124_residual_field_v12_smoke2/E1203_xgboost/s42/selection/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/20261124_residual_field_v12_smoke2/E1204_xgb_residual/s17/expanded/metrics.json](../../archive-2026-11/20261124_residual_field_v12_smoke2/E1204_xgb_residual/s17/expanded/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/20261124_residual_field_v12_smoke2/E1204_xgb_residual/s17/selection/metrics.json](../../archive-2026-11/20261124_residual_field_v12_smoke2/E1204_xgb_residual/s17/selection/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/20261124_residual_field_v12_smoke2/E1204_xgb_residual/s42/expanded/metrics.json](../../archive-2026-11/20261124_residual_field_v12_smoke2/E1204_xgb_residual/s42/expanded/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/20261124_residual_field_v12_smoke2/E1204_xgb_residual/s42/selection/metrics.json](../../archive-2026-11/20261124_residual_field_v12_smoke2/E1204_xgb_residual/s42/selection/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/20261124_residual_field_v12_smoke2/E1205_correlated_gaussian/s17/progress.json](../../archive-2026-11/20261124_residual_field_v12_smoke2/E1205_correlated_gaussian/s17/progress.json)（status；read）
+- [experiments/archive-2026-11/20261124_residual_field_v12_smoke2/E1205_correlated_gaussian/s17/expanded/metrics.json](../../archive-2026-11/20261124_residual_field_v12_smoke2/E1205_correlated_gaussian/s17/expanded/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/20261124_residual_field_v12_smoke2/E1205_correlated_gaussian/s17/selection/metrics.json](../../archive-2026-11/20261124_residual_field_v12_smoke2/E1205_correlated_gaussian/s17/selection/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/20261124_residual_field_v12_smoke2/E1205_correlated_gaussian/s42/progress.json](../../archive-2026-11/20261124_residual_field_v12_smoke2/E1205_correlated_gaussian/s42/progress.json)（status；read）
+- [experiments/archive-2026-11/20261124_residual_field_v12_smoke2/E1205_correlated_gaussian/s42/expanded/metrics.json](../../archive-2026-11/20261124_residual_field_v12_smoke2/E1205_correlated_gaussian/s42/expanded/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/20261124_residual_field_v12_smoke2/E1205_correlated_gaussian/s42/selection/metrics.json](../../archive-2026-11/20261124_residual_field_v12_smoke2/E1205_correlated_gaussian/s42/selection/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/20261124_residual_field_v12_smoke2/E1206_diffusion/s17/progress.json](../../archive-2026-11/20261124_residual_field_v12_smoke2/E1206_diffusion/s17/progress.json)（status；read）
+- [experiments/archive-2026-11/20261124_residual_field_v12_smoke2/E1206_diffusion/s17/expanded/metrics.json](../../archive-2026-11/20261124_residual_field_v12_smoke2/E1206_diffusion/s17/expanded/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/20261124_residual_field_v12_smoke2/E1206_diffusion/s17/selection/metrics.json](../../archive-2026-11/20261124_residual_field_v12_smoke2/E1206_diffusion/s17/selection/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/20261124_residual_field_v12_smoke2/E1206_diffusion/s42/progress.json](../../archive-2026-11/20261124_residual_field_v12_smoke2/E1206_diffusion/s42/progress.json)（status；read）
+- [experiments/archive-2026-11/20261124_residual_field_v12_smoke2/E1206_diffusion/s42/expanded/metrics.json](../../archive-2026-11/20261124_residual_field_v12_smoke2/E1206_diffusion/s42/expanded/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/20261124_residual_field_v12_smoke2/E1206_diffusion/s42/selection/metrics.json](../../archive-2026-11/20261124_residual_field_v12_smoke2/E1206_diffusion/s42/selection/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/20261124_residual_field_v12_smoke2/E1207_diffusion_xgb/s17/expanded/metrics.json](../../archive-2026-11/20261124_residual_field_v12_smoke2/E1207_diffusion_xgb/s17/expanded/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/20261124_residual_field_v12_smoke2/E1207_diffusion_xgb/s17/selection/metrics.json](../../archive-2026-11/20261124_residual_field_v12_smoke2/E1207_diffusion_xgb/s17/selection/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/20261124_residual_field_v12_smoke2/E1207_diffusion_xgb/s42/expanded/metrics.json](../../archive-2026-11/20261124_residual_field_v12_smoke2/E1207_diffusion_xgb/s42/expanded/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/20261124_residual_field_v12_smoke2/E1207_diffusion_xgb/s42/selection/metrics.json](../../archive-2026-11/20261124_residual_field_v12_smoke2/E1207_diffusion_xgb/s42/selection/metrics.json)（metadata；read）
 
 ## 待核查项
 

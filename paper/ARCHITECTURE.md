@@ -142,7 +142,7 @@ base与vmf两组概率模型共享同一个新VMF确定性场；base将额外VMF
 | [native_weather_models.py](../research/engine/tools/terrain_diffusion/native_weather_models.py) | 逐站因果状态与均值模型 |
 | [native_directed_lag_v2.py](../research/engine/tools/terrain_diffusion/native_directed_lag_v2.py) | 有向站点–时滞传递与变量mask归一 |
 | [native_weather_gp.py](../research/engine/tools/terrain_diffusion/native_weather_gp.py)、[native_weather_gp_diffusion.py](../research/engine/tools/terrain_diffusion/native_weather_gp_diffusion.py) | 天气相关核、白化轨迹与生成 |
-| [美国最新融合报告](../experiments/us/20261126_best_base_diffusion_fusion/paired/REPORT.md) | raw K32、中心保持K16、概率归因与区间 |
+| [美国最新融合报告](../experiments/archive-2026-11/20261126_best_base_diffusion_fusion/paired/REPORT.md) | raw K32、中心保持K16、概率归因与区间 |
 | [欧洲VMF完整报告](../research/europe_vmf3_20261126/REPORT.md) | 欧洲实现、点场与概率直接对照 |
 
 原始数据、权重和大型数组保留本地。美国抽样开发、欧洲年度回看、严格折外残差状态与历史筛选谱系见各报告，架构功能和实际可支持的贡献由[模块证据矩阵](MODULE_CONTRIBUTIONS.md)对应。

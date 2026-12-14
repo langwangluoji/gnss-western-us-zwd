@@ -62,17 +62,17 @@
 
 | 主题 | 路径 |
 |---|---|
-| 背景场 p14 | [20261124_fixed_support_encoder_p14_formal](../../experiments/us/20261124_fixed_support_encoder_p14_formal) |
-| 历史创新 I1 | [20261125_innovation_calendar15](../../experiments/us/20261125_innovation_calendar15) |
-| 时序筛查 | [20261125_temporal_forecast_screen](../../experiments/us/20261125_temporal_forecast_screen) |
-| 有向时序 Joint v2 | [20261126_directed_lag_v2](../../experiments/us/20261126_directed_lag_v2) |
-| 站点尾部审计 | [20261126_directed_lag_v2/station_tail_audit](../../experiments/us/20261126_directed_lag_v2/station_tail_audit) |
-| 概率融合主对照 | [20261126_best_base_diffusion_fusion](../../experiments/us/20261126_best_base_diffusion_fusion) |
-| 天气相关 GP | [20261126_gp_process](../../experiments/us/20261126_gp_process) |
-| 均值融合 v2 | [20261126_mean_fusion_v2](../../experiments/us/20261126_mean_fusion_v2) |
-| K16 均值保持 | [20261126_independent_pair_centering](../../experiments/us/20261126_independent_pair_centering) |
-| 重尾 | [20261126_weather_scale_tail](../../experiments/us/20261126_weather_scale_tail) |
-| 频域 | [20261125_joint_spectral_pilot_v2](../../experiments/us/20261125_joint_spectral_pilot_v2) |
+| 背景场 p14 | [20261124_fixed_support_encoder_p14_formal](../../experiments/archive-2026-11/20261124_fixed_support_encoder_p14_formal) |
+| 历史创新 I1 | [20261125_innovation_calendar15](../../experiments/archive-2026-11/20261125_innovation_calendar15) |
+| 时序筛查 | [20261125_temporal_forecast_screen](../../experiments/archive-2026-11/20261125_temporal_forecast_screen) |
+| 有向时序 Joint v2 | [20261126_directed_lag_v2](../../experiments/archive-2026-11/20261126_directed_lag_v2) |
+| 站点尾部审计 | [20261126_directed_lag_v2/station_tail_audit](../../experiments/archive-2026-11/20261126_directed_lag_v2/station_tail_audit) |
+| 概率融合主对照 | [20261126_best_base_diffusion_fusion](../../experiments/archive-2026-11/20261126_best_base_diffusion_fusion) |
+| 天气相关 GP | [20261126_gp_process](../../experiments/archive-2026-11/20261126_gp_process) |
+| 均值融合 v2 | [20261126_mean_fusion_v2](../../experiments/archive-2026-11/20261126_mean_fusion_v2) |
+| K16 均值保持 | [20261126_independent_pair_centering](../../experiments/archive-2026-11/20261126_independent_pair_centering) |
+| 重尾 | [20261126_weather_scale_tail](../../experiments/archive-2026-11/20261126_weather_scale_tail) |
+| 频域 | [20261125_joint_spectral_pilot_v2](../../experiments/archive-2026-11/20261125_joint_spectral_pilot_v2) |
 
 每个实验通常包含 protocol.json、REPORT.md、summary.json 与图；以 REPORT.md 为准，summary.json 用于机器复核。旧目录不改名，避免破坏实验锁与外部引用。
 

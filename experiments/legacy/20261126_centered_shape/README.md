@@ -1,6 +1,6 @@
 # 20261126_centered_shape
 
-当前公开来源：`experiments/us/20261126_centered_shape`；[来源目录](../../us/20261126_centered_shape)。
+当前公开来源：`experiments/archive-2026-11/20261126_centered_shape`；[来源目录](../../archive-2026-11/20261126_centered_shape)。
 
 历史路径：`research_pipeline/studies/us_dense_zwd_20261105_v1/03_code/gnss_field_server/results/20261126_centered_shape`。
 
@@ -8,7 +8,7 @@
 
 ## 目标
 
-- [experiments/us/20261126_centered_shape/paired/REPORT.md](../../us/20261126_centered_shape/paired/REPORT.md)，第1行：# 固定基础场均值：尺度与非Gaussian形状
+- [experiments/archive-2026-11/20261126_centered_shape/paired/REPORT.md](../../archive-2026-11/20261126_centered_shape/paired/REPORT.md)，第1行：# 固定基础场均值：尺度与非Gaussian形状
 
 ## 类别依据
 
@@ -16,12 +16,12 @@
 
 ## 状态依据
 
-- [experiments/us/20261126_centered_shape/s17/both/status.json](../../us/20261126_centered_shape/s17/both/status.json)，status：COMPLETE_CENTERED_SHAPE
-- [experiments/us/20261126_centered_shape/s17/scale/status.json](../../us/20261126_centered_shape/s17/scale/status.json)，status：COMPLETE_CENTERED_SHAPE
-- [experiments/us/20261126_centered_shape/s17/shape/status.json](../../us/20261126_centered_shape/s17/shape/status.json)，status：COMPLETE_CENTERED_SHAPE
-- [experiments/us/20261126_centered_shape/s42/both/status.json](../../us/20261126_centered_shape/s42/both/status.json)，status：COMPLETE_CENTERED_SHAPE
-- [experiments/us/20261126_centered_shape/s42/scale/status.json](../../us/20261126_centered_shape/s42/scale/status.json)，status：COMPLETE_CENTERED_SHAPE
-- [experiments/us/20261126_centered_shape/s42/shape/status.json](../../us/20261126_centered_shape/s42/shape/status.json)，status：COMPLETE_CENTERED_SHAPE
+- [experiments/archive-2026-11/20261126_centered_shape/s17/both/status.json](../../archive-2026-11/20261126_centered_shape/s17/both/status.json)，status：COMPLETE_CENTERED_SHAPE
+- [experiments/archive-2026-11/20261126_centered_shape/s17/scale/status.json](../../archive-2026-11/20261126_centered_shape/s17/scale/status.json)，status：COMPLETE_CENTERED_SHAPE
+- [experiments/archive-2026-11/20261126_centered_shape/s17/shape/status.json](../../archive-2026-11/20261126_centered_shape/s17/shape/status.json)，status：COMPLETE_CENTERED_SHAPE
+- [experiments/archive-2026-11/20261126_centered_shape/s42/both/status.json](../../archive-2026-11/20261126_centered_shape/s42/both/status.json)，status：COMPLETE_CENTERED_SHAPE
+- [experiments/archive-2026-11/20261126_centered_shape/s42/scale/status.json](../../archive-2026-11/20261126_centered_shape/s42/scale/status.json)，status：COMPLETE_CENTERED_SHAPE
+- [experiments/archive-2026-11/20261126_centered_shape/s42/shape/status.json](../../archive-2026-11/20261126_centered_shape/s42/shape/status.json)，status：COMPLETE_CENTERED_SHAPE
 
 ## 报告中的阶段声明
 
@@ -33,34 +33,34 @@
 
 ## 原始协议、结果与报告
 
-- [experiments/us/20261126_centered_shape/paired/REPORT.md](../../us/20261126_centered_shape/paired/REPORT.md)（report；read）
-- [experiments/us/20261126_centered_shape/paired/summary.json](../../us/20261126_centered_shape/paired/summary.json)（metadata；read）
-- [experiments/us/20261126_centered_shape/s17/both/progress.json](../../us/20261126_centered_shape/s17/both/progress.json)（status；read）
-- [experiments/us/20261126_centered_shape/s17/both/protocol.json](../../us/20261126_centered_shape/s17/both/protocol.json)（protocol；read）
-- [experiments/us/20261126_centered_shape/s17/both/status.json](../../us/20261126_centered_shape/s17/both/status.json)（status；read）
-- [experiments/us/20261126_centered_shape/s17/both/eval/metrics.json](../../us/20261126_centered_shape/s17/both/eval/metrics.json)（metadata；read）
-- [experiments/us/20261126_centered_shape/s17/reference/metrics.json](../../us/20261126_centered_shape/s17/reference/metrics.json)（metadata；read）
-- [experiments/us/20261126_centered_shape/s17/scale/progress.json](../../us/20261126_centered_shape/s17/scale/progress.json)（status；read）
-- [experiments/us/20261126_centered_shape/s17/scale/protocol.json](../../us/20261126_centered_shape/s17/scale/protocol.json)（protocol；read）
-- [experiments/us/20261126_centered_shape/s17/scale/status.json](../../us/20261126_centered_shape/s17/scale/status.json)（status；read）
-- [experiments/us/20261126_centered_shape/s17/scale/eval/metrics.json](../../us/20261126_centered_shape/s17/scale/eval/metrics.json)（metadata；read）
-- [experiments/us/20261126_centered_shape/s17/shape/progress.json](../../us/20261126_centered_shape/s17/shape/progress.json)（status；read）
-- [experiments/us/20261126_centered_shape/s17/shape/protocol.json](../../us/20261126_centered_shape/s17/shape/protocol.json)（protocol；read）
-- [experiments/us/20261126_centered_shape/s17/shape/status.json](../../us/20261126_centered_shape/s17/shape/status.json)（status；read）
-- [experiments/us/20261126_centered_shape/s17/shape/eval/metrics.json](../../us/20261126_centered_shape/s17/shape/eval/metrics.json)（metadata；read）
-- [experiments/us/20261126_centered_shape/s42/both/progress.json](../../us/20261126_centered_shape/s42/both/progress.json)（status；read）
-- [experiments/us/20261126_centered_shape/s42/both/protocol.json](../../us/20261126_centered_shape/s42/both/protocol.json)（protocol；read）
-- [experiments/us/20261126_centered_shape/s42/both/status.json](../../us/20261126_centered_shape/s42/both/status.json)（status；read）
-- [experiments/us/20261126_centered_shape/s42/both/eval/metrics.json](../../us/20261126_centered_shape/s42/both/eval/metrics.json)（metadata；read）
-- [experiments/us/20261126_centered_shape/s42/reference/metrics.json](../../us/20261126_centered_shape/s42/reference/metrics.json)（metadata；read）
-- [experiments/us/20261126_centered_shape/s42/scale/progress.json](../../us/20261126_centered_shape/s42/scale/progress.json)（status；read）
-- [experiments/us/20261126_centered_shape/s42/scale/protocol.json](../../us/20261126_centered_shape/s42/scale/protocol.json)（protocol；read）
-- [experiments/us/20261126_centered_shape/s42/scale/status.json](../../us/20261126_centered_shape/s42/scale/status.json)（status；read）
-- [experiments/us/20261126_centered_shape/s42/scale/eval/metrics.json](../../us/20261126_centered_shape/s42/scale/eval/metrics.json)（metadata；read）
-- [experiments/us/20261126_centered_shape/s42/shape/progress.json](../../us/20261126_centered_shape/s42/shape/progress.json)（status；read）
-- [experiments/us/20261126_centered_shape/s42/shape/protocol.json](../../us/20261126_centered_shape/s42/shape/protocol.json)（protocol；read）
-- [experiments/us/20261126_centered_shape/s42/shape/status.json](../../us/20261126_centered_shape/s42/shape/status.json)（status；read）
-- [experiments/us/20261126_centered_shape/s42/shape/eval/metrics.json](../../us/20261126_centered_shape/s42/shape/eval/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/20261126_centered_shape/paired/REPORT.md](../../archive-2026-11/20261126_centered_shape/paired/REPORT.md)（report；read）
+- [experiments/archive-2026-11/20261126_centered_shape/paired/summary.json](../../archive-2026-11/20261126_centered_shape/paired/summary.json)（metadata；read）
+- [experiments/archive-2026-11/20261126_centered_shape/s17/both/progress.json](../../archive-2026-11/20261126_centered_shape/s17/both/progress.json)（status；read）
+- [experiments/archive-2026-11/20261126_centered_shape/s17/both/protocol.json](../../archive-2026-11/20261126_centered_shape/s17/both/protocol.json)（protocol；read）
+- [experiments/archive-2026-11/20261126_centered_shape/s17/both/status.json](../../archive-2026-11/20261126_centered_shape/s17/both/status.json)（status；read）
+- [experiments/archive-2026-11/20261126_centered_shape/s17/both/eval/metrics.json](../../archive-2026-11/20261126_centered_shape/s17/both/eval/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/20261126_centered_shape/s17/reference/metrics.json](../../archive-2026-11/20261126_centered_shape/s17/reference/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/20261126_centered_shape/s17/scale/progress.json](../../archive-2026-11/20261126_centered_shape/s17/scale/progress.json)（status；read）
+- [experiments/archive-2026-11/20261126_centered_shape/s17/scale/protocol.json](../../archive-2026-11/20261126_centered_shape/s17/scale/protocol.json)（protocol；read）
+- [experiments/archive-2026-11/20261126_centered_shape/s17/scale/status.json](../../archive-2026-11/20261126_centered_shape/s17/scale/status.json)（status；read）
+- [experiments/archive-2026-11/20261126_centered_shape/s17/scale/eval/metrics.json](../../archive-2026-11/20261126_centered_shape/s17/scale/eval/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/20261126_centered_shape/s17/shape/progress.json](../../archive-2026-11/20261126_centered_shape/s17/shape/progress.json)（status；read）
+- [experiments/archive-2026-11/20261126_centered_shape/s17/shape/protocol.json](../../archive-2026-11/20261126_centered_shape/s17/shape/protocol.json)（protocol；read）
+- [experiments/archive-2026-11/20261126_centered_shape/s17/shape/status.json](../../archive-2026-11/20261126_centered_shape/s17/shape/status.json)（status；read）
+- [experiments/archive-2026-11/20261126_centered_shape/s17/shape/eval/metrics.json](../../archive-2026-11/20261126_centered_shape/s17/shape/eval/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/20261126_centered_shape/s42/both/progress.json](../../archive-2026-11/20261126_centered_shape/s42/both/progress.json)（status；read）
+- [experiments/archive-2026-11/20261126_centered_shape/s42/both/protocol.json](../../archive-2026-11/20261126_centered_shape/s42/both/protocol.json)（protocol；read）
+- [experiments/archive-2026-11/20261126_centered_shape/s42/both/status.json](../../archive-2026-11/20261126_centered_shape/s42/both/status.json)（status；read）
+- [experiments/archive-2026-11/20261126_centered_shape/s42/both/eval/metrics.json](../../archive-2026-11/20261126_centered_shape/s42/both/eval/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/20261126_centered_shape/s42/reference/metrics.json](../../archive-2026-11/20261126_centered_shape/s42/reference/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/20261126_centered_shape/s42/scale/progress.json](../../archive-2026-11/20261126_centered_shape/s42/scale/progress.json)（status；read）
+- [experiments/archive-2026-11/20261126_centered_shape/s42/scale/protocol.json](../../archive-2026-11/20261126_centered_shape/s42/scale/protocol.json)（protocol；read）
+- [experiments/archive-2026-11/20261126_centered_shape/s42/scale/status.json](../../archive-2026-11/20261126_centered_shape/s42/scale/status.json)（status；read）
+- [experiments/archive-2026-11/20261126_centered_shape/s42/scale/eval/metrics.json](../../archive-2026-11/20261126_centered_shape/s42/scale/eval/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/20261126_centered_shape/s42/shape/progress.json](../../archive-2026-11/20261126_centered_shape/s42/shape/progress.json)（status；read）
+- [experiments/archive-2026-11/20261126_centered_shape/s42/shape/protocol.json](../../archive-2026-11/20261126_centered_shape/s42/shape/protocol.json)（protocol；read）
+- [experiments/archive-2026-11/20261126_centered_shape/s42/shape/status.json](../../archive-2026-11/20261126_centered_shape/s42/shape/status.json)（status；read）
+- [experiments/archive-2026-11/20261126_centered_shape/s42/shape/eval/metrics.json](../../archive-2026-11/20261126_centered_shape/s42/shape/eval/metrics.json)（metadata；read）
 
 ## 待核查项
 

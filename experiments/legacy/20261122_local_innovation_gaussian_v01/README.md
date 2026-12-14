@@ -1,6 +1,6 @@
 # 20261122_local_innovation_gaussian_v01
 
-当前公开来源：`experiments/us/20261122_local_innovation_gaussian_v01`；[来源目录](../../us/20261122_local_innovation_gaussian_v01)。
+当前公开来源：`experiments/archive-2026-11/20261122_local_innovation_gaussian_v01`；[来源目录](../../archive-2026-11/20261122_local_innovation_gaussian_v01)。
 
 历史路径：`research_pipeline/studies/us_dense_zwd_20261105_v1/03_code/gnss_field_server/results/20261122_local_innovation_gaussian_v01`。
 
@@ -8,7 +8,7 @@
 
 ## 目标
 
-- [experiments/us/20261122_local_innovation_gaussian_v01/PROGRESS.md](../../us/20261122_local_innovation_gaussian_v01/PROGRESS.md)，第1行：# Local pilot ledger
+- [experiments/archive-2026-11/20261122_local_innovation_gaussian_v01/PROGRESS.md](../../archive-2026-11/20261122_local_innovation_gaussian_v01/PROGRESS.md)，第1行：# Local pilot ledger
 
 ## 类别依据
 
@@ -16,9 +16,9 @@
 
 ## 状态依据
 
-- [experiments/us/20261122_local_innovation_gaussian_v01/status.json](../../us/20261122_local_innovation_gaussian_v01/status.json)，stage：PREPARING
-- [experiments/us/20261122_local_innovation_gaussian_v01/engineering/constant/continuous/status.json](../../us/20261122_local_innovation_gaussian_v01/engineering/constant/continuous/status.json)，status：COMPLETE
-- [experiments/us/20261122_local_innovation_gaussian_v01/engineering/constant/split/status.json](../../us/20261122_local_innovation_gaussian_v01/engineering/constant/split/status.json)，status：PAUSED
+- [experiments/archive-2026-11/20261122_local_innovation_gaussian_v01/status.json](../../archive-2026-11/20261122_local_innovation_gaussian_v01/status.json)，stage：PREPARING
+- [experiments/archive-2026-11/20261122_local_innovation_gaussian_v01/engineering/constant/continuous/status.json](../../archive-2026-11/20261122_local_innovation_gaussian_v01/engineering/constant/continuous/status.json)，status：COMPLETE
+- [experiments/archive-2026-11/20261122_local_innovation_gaussian_v01/engineering/constant/split/status.json](../../archive-2026-11/20261122_local_innovation_gaussian_v01/engineering/constant/split/status.json)，status：PAUSED
 
 ## 报告中的阶段声明
 
@@ -30,11 +30,11 @@
 
 ## 原始协议、结果与报告
 
-- [experiments/us/20261122_local_innovation_gaussian_v01/PROGRESS.md](../../us/20261122_local_innovation_gaussian_v01/PROGRESS.md)（documentation；read）
-- [experiments/us/20261122_local_innovation_gaussian_v01/experiment.lock.json](../../us/20261122_local_innovation_gaussian_v01/experiment.lock.json)（protocol；read）
-- [experiments/us/20261122_local_innovation_gaussian_v01/status.json](../../us/20261122_local_innovation_gaussian_v01/status.json)（status；read）
-- [experiments/us/20261122_local_innovation_gaussian_v01/engineering/constant/continuous/status.json](../../us/20261122_local_innovation_gaussian_v01/engineering/constant/continuous/status.json)（status；read）
-- [experiments/us/20261122_local_innovation_gaussian_v01/engineering/constant/split/status.json](../../us/20261122_local_innovation_gaussian_v01/engineering/constant/split/status.json)（status；read）
+- [experiments/archive-2026-11/20261122_local_innovation_gaussian_v01/PROGRESS.md](../../archive-2026-11/20261122_local_innovation_gaussian_v01/PROGRESS.md)（documentation；read）
+- [experiments/archive-2026-11/20261122_local_innovation_gaussian_v01/experiment.lock.json](../../archive-2026-11/20261122_local_innovation_gaussian_v01/experiment.lock.json)（protocol；read）
+- [experiments/archive-2026-11/20261122_local_innovation_gaussian_v01/status.json](../../archive-2026-11/20261122_local_innovation_gaussian_v01/status.json)（status；read）
+- [experiments/archive-2026-11/20261122_local_innovation_gaussian_v01/engineering/constant/continuous/status.json](../../archive-2026-11/20261122_local_innovation_gaussian_v01/engineering/constant/continuous/status.json)（status；read）
+- [experiments/archive-2026-11/20261122_local_innovation_gaussian_v01/engineering/constant/split/status.json](../../archive-2026-11/20261122_local_innovation_gaussian_v01/engineering/constant/split/status.json)（status；read）
 
 ## 待核查项
 

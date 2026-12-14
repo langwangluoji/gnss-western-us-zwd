@@ -1,5 +1,7 @@
 # 实验索引
 
+[当前模型、结果与代码](../experiments/us/README.md) · [2026 年 11 月美国实验归档](../experiments/archive-2026-11/)
+
 - 2026-12-11：[Ground Field v2.5 气象旁路与条件时空队列](../experiments/us/20261210_ground_field_v25_plan/README.md)。
 
 - 2026-12-10：[Ground Field v2.4 双种子长训与 Hybrid 对照](../experiments/us/20261210_ground_field_v24_backbone/README.md)。

@@ -1,6 +1,6 @@
 # local_baselines_full2019
 
-当前公开来源：`experiments/us/local_baselines_full2019`；[来源目录](../../us/local_baselines_full2019)。
+当前公开来源：`experiments/archive-2026-11/local_baselines_full2019`；[来源目录](../../archive-2026-11/local_baselines_full2019)。
 
 历史路径：`research_pipeline/studies/us_dense_zwd_20261105_v1/03_code/gnss_field_server/results/local_baselines_full2019`。
 
@@ -28,7 +28,7 @@
 
 ## 原始协议、结果与报告
 
-- [experiments/us/local_baselines_full2019/metrics.json](../../us/local_baselines_full2019/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/local_baselines_full2019/metrics.json](../../archive-2026-11/local_baselines_full2019/metrics.json)（metadata；read）
 
 ## 待核查项
 

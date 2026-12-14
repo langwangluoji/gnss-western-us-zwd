@@ -1,5 +1,7 @@
 # 实验与结果导航
 
+[当前模型、结果与代码](us/README.md) · [2026 年 11 月美国实验归档](archive-2026-11/)
+
 [项目首页](../README.md) · [核心实验优化对照](../docs/research/05_EXPERIMENTS.md) · [147条完整登记目录](../docs/research/13_EXPERIMENT_CATALOG.md) · [最新进展](../docs/research/12_STATUS.md)
 
 ## 怎样看每个实验的效果
@@ -13,9 +15,9 @@
 | 实验族 | 看什么改进 | 原始证据入口 |
 |---|---|---|
 | E1 数据合同 | 条件站、目标站、允许变量与评价日期 | [数据与任务](../docs/research/02_DATA_AND_TASKS.md) |
-| E2 当前重建 | 背景续训、空间特征、时间模块、I0/I1/I2及Joint当前输出 | [背景对照](us/20261125_p14_continuous_fusion/REPORT.md)、[创新同队列](us/20261125_warm_joint_precision/combined_precision/REPORT.md) |
-| E3 六小时预报 | 持久性、历史分支H_delta、factorized与Joint | [主日期](us/20261126_directed_lag_v2/paired_calendar8/REPORT.md)、[补充日期](us/20261126_directed_lag_v2/paired_calendar15/REPORT.md) |
-| E4 概率 | 当前Joint匹配G265/Affine/Local、raw/K16、历史重尾与频域 | [当前融合raw/K16](us/20261126_best_base_diffusion_fusion/paired/REPORT.md) |
+| E2 当前重建 | 背景续训、空间特征、时间模块、I0/I1/I2及Joint当前输出 | [背景对照](archive-2026-11/20261125_p14_continuous_fusion/REPORT.md)、[创新同队列](archive-2026-11/20261125_warm_joint_precision/combined_precision/REPORT.md) |
+| E3 六小时预报 | 持久性、历史分支H_delta、factorized与Joint | [主日期](archive-2026-11/20261126_directed_lag_v2/paired_calendar8/REPORT.md)、[补充日期](archive-2026-11/20261126_directed_lag_v2/paired_calendar15/REPORT.md) |
+| E4 概率 | 当前Joint匹配G265/Affine/Local、raw/K16、历史重尾与频域 | [当前融合raw/K16](archive-2026-11/20261126_best_base_diffusion_fusion/paired/REPORT.md) |
 | E5 欧洲 | 区域内独立训练、物理背景对齐/融合、匹配概率 | [独立训练](../research/europe_transfer_20261126/REPORT.md)、[VMF3融合](../research/europe_vmf3_20261126/REPORT.md) |
 | E6 探索与新方案 | 未形成稳定收益的对照、完整连续生成方案P0 | [当前问题](../docs/research/12_STATUS.md)、[P0验收](../docs/research/10_EXECUTION_AND_P0.md) |
 

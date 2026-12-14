@@ -32,3 +32,7 @@ foreach ($entry in (Get-ChildItem -LiteralPath (Join-Path $taskRoot 'research') 
 foreach ($studyName in @('europe_transfer_20261126','europe_vmf3_20261126')) {
     foreach ($name in @('cache','runs','probability','evaluation')) { Junction "research/$studyName/$name" "artifacts/campaigns/$studyName/$name" }
 }
+
+if (Test-Path -LiteralPath (Join-Path $taskRoot 'experiments/archive-2026-11')) {
+    & (Join-Path $taskRoot 'research/restore_november.ps1') -Root $taskRoot
+}

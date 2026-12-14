@@ -19,7 +19,7 @@
 
 以上为站宏RMSE：每站按有效时刻计算RMSE，再平均站、布局及种子；合并日历先合并各站平方误差与计数。**9.806169mm是主抽样日历的当前场成绩，全年成绩尚未建立。** joint相对I1的合并当前差值为+0.007210mm，95%共同月份区间跨零，当前重建保留I1。joint相对同参数factorized的合并F6减少0.028948mm，区间[-0.042988,-0.015651]mm，支持其预报用途。
 
-[点场合并指标](../experiments/us/20261126_final_research_summary/point_metrics.json) · [I1说明](../docs/research_notes/2026-11-25-precision-final.md) · [joint v2直接对照](../docs/research_notes/2026-11-26-directed-lag-v2-results.md)
+[点场合并指标](../experiments/archive-2026-11/20261126_final_research_summary/point_metrics.json) · [I1说明](../docs/research_notes/2026-11-25-precision-final.md) · [joint v2直接对照](../docs/research_notes/2026-11-26-directed-lag-v2-results.md)
 
 ## 美国：已接入joint v2的概率场
 
@@ -35,7 +35,7 @@ Local相对G265改善0.230%/0.243%；相对Affine的额外改善为0.201%/0.061%
 
 确定性点输出仍为冻结joint，随机成员的平均值另行诊断。新概率分支的存在不改变上表点RMSE，也不能把概率评分改善写成确定性精度提高。旧TF3000残差模型与本轮joint残差模型分别保留来源。
 
-[最新融合架构与解释](../docs/research_notes/2026-11-26-best-base-diffusion-fusion.md) · [完整配对指标](../experiments/us/20261126_best_base_diffusion_fusion/paired/REPORT.md) · [分层与区间JSON](../experiments/us/20261126_best_base_diffusion_fusion/paired/summary.json)
+[最新融合架构与解释](../docs/research_notes/2026-11-26-best-base-diffusion-fusion.md) · [完整配对指标](../experiments/archive-2026-11/20261126_best_base_diffusion_fusion/paired/REPORT.md) · [分层与区间JSON](../experiments/archive-2026-11/20261126_best_base_diffusion_fusion/paired/summary.json)
 
 ## 欧洲：VMF3-FC物理背景与概率融合
 

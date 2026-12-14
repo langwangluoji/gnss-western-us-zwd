@@ -1,6 +1,6 @@
 # 20261126_condition_distance_audit
 
-当前公开来源：`experiments/us/20261126_condition_distance_audit`；[来源目录](../../us/20261126_condition_distance_audit)。
+当前公开来源：`experiments/archive-2026-11/20261126_condition_distance_audit`；[来源目录](../../archive-2026-11/20261126_condition_distance_audit)。
 
 历史路径：`research_pipeline/studies/us_dense_zwd_20261105_v1/03_code/gnss_field_server/results/20261126_condition_distance_audit`。
 

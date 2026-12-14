@@ -1,6 +1,6 @@
 # 20261122_df_gan_architecture_review_v01
 
-当前公开来源：`experiments/us/20261122_df_gan_architecture_review_v01`；[来源目录](../../us/20261122_df_gan_architecture_review_v01)。
+当前公开来源：`experiments/archive-2026-11/20261122_df_gan_architecture_review_v01`；[来源目录](../../archive-2026-11/20261122_df_gan_architecture_review_v01)。
 
 历史路径：`research_pipeline/studies/us_dense_zwd_20261105_v1/03_code/gnss_field_server/results/20261122_df_gan_architecture_review_v01`。
 

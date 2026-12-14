@@ -25,9 +25,14 @@ def bootstrap(root=ROOT):
     for entry in (root/'research').iterdir():
         if entry.is_dir() and entry.name != 'engine' and (entry.name.endswith(('20261123','20261125','20261126'))):
             links[root/'maintenance'/entry.name] = entry
+    archive = root/'experiments/archive-2026-11'
+    if archive.is_dir():
+        for entry in archive.iterdir():
+            if entry.name.startswith(('202611', 'local_baselines_')) and not entry.is_symlink():
+                links[p['results_public']/entry.name] = entry
     for link, target in links.items():
         if target.exists() and not link.exists():
-            link.parent.mkdir(parents=True,exist_ok=True); link.symlink_to(os.path.relpath(target,link.parent),target_is_directory=True)
+            link.parent.mkdir(parents=True,exist_ok=True); link.symlink_to(os.path.relpath(target,link.parent),target_is_directory=target.is_dir())
 
 
 if __name__ == '__main__': bootstrap()

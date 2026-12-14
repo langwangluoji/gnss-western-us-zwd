@@ -1,6 +1,6 @@
 # 20261126_weather_transport
 
-当前公开来源：`experiments/us/20261126_weather_transport`；[来源目录](../../us/20261126_weather_transport)。
+当前公开来源：`experiments/archive-2026-11/20261126_weather_transport`；[来源目录](../../archive-2026-11/20261126_weather_transport)。
 
 历史路径：`research_pipeline/studies/us_dense_zwd_20261105_v1/03_code/gnss_field_server/results/20261126_weather_transport`。
 
@@ -8,7 +8,7 @@
 
 ## 目标
 
-- [experiments/us/20261126_weather_transport/s17/affine/protocol.json](../../us/20261126_weather_transport/s17/affine/protocol.json)，objective：marginal seven-lead v score; GP-coupled query-local deterministic transport, not full joint score
+- [experiments/archive-2026-11/20261126_weather_transport/s17/affine/protocol.json](../../archive-2026-11/20261126_weather_transport/s17/affine/protocol.json)，objective：marginal seven-lead v score; GP-coupled query-local deterministic transport, not full joint score
 
 ## 类别依据
 
@@ -16,10 +16,10 @@
 
 ## 状态依据
 
-- [experiments/us/20261126_weather_transport/s17/affine/status.json](../../us/20261126_weather_transport/s17/affine/status.json)，status：COMPLETE_WEATHER_TRANSPORT
-- [experiments/us/20261126_weather_transport/s17/local/status.json](../../us/20261126_weather_transport/s17/local/status.json)，status：COMPLETE_WEATHER_TRANSPORT
-- [experiments/us/20261126_weather_transport/s42/affine/status.json](../../us/20261126_weather_transport/s42/affine/status.json)，status：COMPLETE_WEATHER_TRANSPORT
-- [experiments/us/20261126_weather_transport/s42/local/status.json](../../us/20261126_weather_transport/s42/local/status.json)，status：COMPLETE_WEATHER_TRANSPORT
+- [experiments/archive-2026-11/20261126_weather_transport/s17/affine/status.json](../../archive-2026-11/20261126_weather_transport/s17/affine/status.json)，status：COMPLETE_WEATHER_TRANSPORT
+- [experiments/archive-2026-11/20261126_weather_transport/s17/local/status.json](../../archive-2026-11/20261126_weather_transport/s17/local/status.json)，status：COMPLETE_WEATHER_TRANSPORT
+- [experiments/archive-2026-11/20261126_weather_transport/s42/affine/status.json](../../archive-2026-11/20261126_weather_transport/s42/affine/status.json)，status：COMPLETE_WEATHER_TRANSPORT
+- [experiments/archive-2026-11/20261126_weather_transport/s42/local/status.json](../../archive-2026-11/20261126_weather_transport/s42/local/status.json)，status：COMPLETE_WEATHER_TRANSPORT
 
 ## 报告中的阶段声明
 
@@ -31,28 +31,28 @@
 
 ## 原始协议、结果与报告
 
-- [experiments/us/20261126_weather_transport/paired/REPORT.md](../../us/20261126_weather_transport/paired/REPORT.md)（report；read）
-- [experiments/us/20261126_weather_transport/paired/summary.json](../../us/20261126_weather_transport/paired/summary.json)（metadata；read）
-- [experiments/us/20261126_weather_transport/s17/affine/progress.json](../../us/20261126_weather_transport/s17/affine/progress.json)（status；read）
-- [experiments/us/20261126_weather_transport/s17/affine/protocol.json](../../us/20261126_weather_transport/s17/affine/protocol.json)（protocol；read）
-- [experiments/us/20261126_weather_transport/s17/affine/status.json](../../us/20261126_weather_transport/s17/affine/status.json)（status；read）
-- [experiments/us/20261126_weather_transport/s17/affine/eval_ddim/metrics.json](../../us/20261126_weather_transport/s17/affine/eval_ddim/metrics.json)（metadata；read）
-- [experiments/us/20261126_weather_transport/s17/affine/eval_heun0/metrics.json](../../us/20261126_weather_transport/s17/affine/eval_heun0/metrics.json)（metadata；read）
-- [experiments/us/20261126_weather_transport/s17/local/progress.json](../../us/20261126_weather_transport/s17/local/progress.json)（status；read）
-- [experiments/us/20261126_weather_transport/s17/local/protocol.json](../../us/20261126_weather_transport/s17/local/protocol.json)（protocol；read）
-- [experiments/us/20261126_weather_transport/s17/local/status.json](../../us/20261126_weather_transport/s17/local/status.json)（status；read）
-- [experiments/us/20261126_weather_transport/s17/local/eval_ddim/metrics.json](../../us/20261126_weather_transport/s17/local/eval_ddim/metrics.json)（metadata；read）
-- [experiments/us/20261126_weather_transport/s17/local/eval_heun0/metrics.json](../../us/20261126_weather_transport/s17/local/eval_heun0/metrics.json)（metadata；read）
-- [experiments/us/20261126_weather_transport/s42/affine/progress.json](../../us/20261126_weather_transport/s42/affine/progress.json)（status；read）
-- [experiments/us/20261126_weather_transport/s42/affine/protocol.json](../../us/20261126_weather_transport/s42/affine/protocol.json)（protocol；read）
-- [experiments/us/20261126_weather_transport/s42/affine/status.json](../../us/20261126_weather_transport/s42/affine/status.json)（status；read）
-- [experiments/us/20261126_weather_transport/s42/affine/eval_ddim/metrics.json](../../us/20261126_weather_transport/s42/affine/eval_ddim/metrics.json)（metadata；read）
-- [experiments/us/20261126_weather_transport/s42/affine/eval_heun0/metrics.json](../../us/20261126_weather_transport/s42/affine/eval_heun0/metrics.json)（metadata；read）
-- [experiments/us/20261126_weather_transport/s42/local/progress.json](../../us/20261126_weather_transport/s42/local/progress.json)（status；read）
-- [experiments/us/20261126_weather_transport/s42/local/protocol.json](../../us/20261126_weather_transport/s42/local/protocol.json)（protocol；read）
-- [experiments/us/20261126_weather_transport/s42/local/status.json](../../us/20261126_weather_transport/s42/local/status.json)（status；read）
-- [experiments/us/20261126_weather_transport/s42/local/eval_ddim/metrics.json](../../us/20261126_weather_transport/s42/local/eval_ddim/metrics.json)（metadata；read）
-- [experiments/us/20261126_weather_transport/s42/local/eval_heun0/metrics.json](../../us/20261126_weather_transport/s42/local/eval_heun0/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/20261126_weather_transport/paired/REPORT.md](../../archive-2026-11/20261126_weather_transport/paired/REPORT.md)（report；read）
+- [experiments/archive-2026-11/20261126_weather_transport/paired/summary.json](../../archive-2026-11/20261126_weather_transport/paired/summary.json)（metadata；read）
+- [experiments/archive-2026-11/20261126_weather_transport/s17/affine/progress.json](../../archive-2026-11/20261126_weather_transport/s17/affine/progress.json)（status；read）
+- [experiments/archive-2026-11/20261126_weather_transport/s17/affine/protocol.json](../../archive-2026-11/20261126_weather_transport/s17/affine/protocol.json)（protocol；read）
+- [experiments/archive-2026-11/20261126_weather_transport/s17/affine/status.json](../../archive-2026-11/20261126_weather_transport/s17/affine/status.json)（status；read）
+- [experiments/archive-2026-11/20261126_weather_transport/s17/affine/eval_ddim/metrics.json](../../archive-2026-11/20261126_weather_transport/s17/affine/eval_ddim/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/20261126_weather_transport/s17/affine/eval_heun0/metrics.json](../../archive-2026-11/20261126_weather_transport/s17/affine/eval_heun0/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/20261126_weather_transport/s17/local/progress.json](../../archive-2026-11/20261126_weather_transport/s17/local/progress.json)（status；read）
+- [experiments/archive-2026-11/20261126_weather_transport/s17/local/protocol.json](../../archive-2026-11/20261126_weather_transport/s17/local/protocol.json)（protocol；read）
+- [experiments/archive-2026-11/20261126_weather_transport/s17/local/status.json](../../archive-2026-11/20261126_weather_transport/s17/local/status.json)（status；read）
+- [experiments/archive-2026-11/20261126_weather_transport/s17/local/eval_ddim/metrics.json](../../archive-2026-11/20261126_weather_transport/s17/local/eval_ddim/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/20261126_weather_transport/s17/local/eval_heun0/metrics.json](../../archive-2026-11/20261126_weather_transport/s17/local/eval_heun0/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/20261126_weather_transport/s42/affine/progress.json](../../archive-2026-11/20261126_weather_transport/s42/affine/progress.json)（status；read）
+- [experiments/archive-2026-11/20261126_weather_transport/s42/affine/protocol.json](../../archive-2026-11/20261126_weather_transport/s42/affine/protocol.json)（protocol；read）
+- [experiments/archive-2026-11/20261126_weather_transport/s42/affine/status.json](../../archive-2026-11/20261126_weather_transport/s42/affine/status.json)（status；read）
+- [experiments/archive-2026-11/20261126_weather_transport/s42/affine/eval_ddim/metrics.json](../../archive-2026-11/20261126_weather_transport/s42/affine/eval_ddim/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/20261126_weather_transport/s42/affine/eval_heun0/metrics.json](../../archive-2026-11/20261126_weather_transport/s42/affine/eval_heun0/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/20261126_weather_transport/s42/local/progress.json](../../archive-2026-11/20261126_weather_transport/s42/local/progress.json)（status；read）
+- [experiments/archive-2026-11/20261126_weather_transport/s42/local/protocol.json](../../archive-2026-11/20261126_weather_transport/s42/local/protocol.json)（protocol；read）
+- [experiments/archive-2026-11/20261126_weather_transport/s42/local/status.json](../../archive-2026-11/20261126_weather_transport/s42/local/status.json)（status；read）
+- [experiments/archive-2026-11/20261126_weather_transport/s42/local/eval_ddim/metrics.json](../../archive-2026-11/20261126_weather_transport/s42/local/eval_ddim/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/20261126_weather_transport/s42/local/eval_heun0/metrics.json](../../archive-2026-11/20261126_weather_transport/s42/local/eval_heun0/metrics.json)（metadata；read）
 
 ## 待核查项
 

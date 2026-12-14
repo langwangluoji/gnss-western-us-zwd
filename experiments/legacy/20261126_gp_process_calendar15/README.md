@@ -1,6 +1,6 @@
 # 20261126_gp_process_calendar15
 
-当前公开来源：`experiments/us/20261126_gp_process_calendar15`；[来源目录](../../us/20261126_gp_process_calendar15)。
+当前公开来源：`experiments/archive-2026-11/20261126_gp_process_calendar15`；[来源目录](../../archive-2026-11/20261126_gp_process_calendar15)。
 
 历史路径：`research_pipeline/studies/us_dense_zwd_20261105_v1/03_code/gnss_field_server/results/20261126_gp_process_calendar15`。
 
@@ -28,12 +28,12 @@
 
 ## 原始协议、结果与报告
 
-- [experiments/us/20261126_gp_process_calendar15/s17/full/metrics.json](../../us/20261126_gp_process_calendar15/s17/full/metrics.json)（metadata；read）
-- [experiments/us/20261126_gp_process_calendar15/s17/local/metrics.json](../../us/20261126_gp_process_calendar15/s17/local/metrics.json)（metadata；read）
-- [experiments/us/20261126_gp_process_calendar15/s17/reference/metrics.json](../../us/20261126_gp_process_calendar15/s17/reference/metrics.json)（metadata；read）
-- [experiments/us/20261126_gp_process_calendar15/s42/full/metrics.json](../../us/20261126_gp_process_calendar15/s42/full/metrics.json)（metadata；read）
-- [experiments/us/20261126_gp_process_calendar15/s42/local/metrics.json](../../us/20261126_gp_process_calendar15/s42/local/metrics.json)（metadata；read）
-- [experiments/us/20261126_gp_process_calendar15/s42/reference/metrics.json](../../us/20261126_gp_process_calendar15/s42/reference/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/20261126_gp_process_calendar15/s17/full/metrics.json](../../archive-2026-11/20261126_gp_process_calendar15/s17/full/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/20261126_gp_process_calendar15/s17/local/metrics.json](../../archive-2026-11/20261126_gp_process_calendar15/s17/local/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/20261126_gp_process_calendar15/s17/reference/metrics.json](../../archive-2026-11/20261126_gp_process_calendar15/s17/reference/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/20261126_gp_process_calendar15/s42/full/metrics.json](../../archive-2026-11/20261126_gp_process_calendar15/s42/full/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/20261126_gp_process_calendar15/s42/local/metrics.json](../../archive-2026-11/20261126_gp_process_calendar15/s42/local/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/20261126_gp_process_calendar15/s42/reference/metrics.json](../../archive-2026-11/20261126_gp_process_calendar15/s42/reference/metrics.json)（metadata；read）
 
 ## 待核查项
 

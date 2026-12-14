@@ -1,6 +1,6 @@
 # 20261126_frozen_event_audit
 
-当前公开来源：`experiments/us/20261126_frozen_event_audit`；[来源目录](../../us/20261126_frozen_event_audit)。
+当前公开来源：`experiments/archive-2026-11/20261126_frozen_event_audit`；[来源目录](../../archive-2026-11/20261126_frozen_event_audit)。
 
 历史路径：`research_pipeline/studies/us_dense_zwd_20261105_v1/03_code/gnss_field_server/results/20261126_frozen_event_audit`。
 
@@ -8,11 +8,11 @@
 
 ## 目标
 
-- [experiments/us/20261126_frozen_event_audit/calendar8/REPORT.md](../../us/20261126_frozen_event_audit/calendar8/REPORT.md)，第1行：# 六小时快速增湿/减湿概率诊断
+- [experiments/archive-2026-11/20261126_frozen_event_audit/calendar8/REPORT.md](../../archive-2026-11/20261126_frozen_event_audit/calendar8/REPORT.md)，第1行：# 六小时快速增湿/减湿概率诊断
 
 ## 类别依据
 
-- [experiments/us/20261126_frozen_event_audit/calendar8/REPORT.md](../../us/20261126_frozen_event_audit/calendar8/REPORT.md)，第1行：# 六小时快速增湿/减湿概率诊断
+- [experiments/archive-2026-11/20261126_frozen_event_audit/calendar8/REPORT.md](../../archive-2026-11/20261126_frozen_event_audit/calendar8/REPORT.md)，第1行：# 六小时快速增湿/减湿概率诊断
 
 ## 状态依据
 
@@ -24,11 +24,11 @@
 
 ## 历史证据范围与信息条件
 
-- [experiments/us/20261126_frozen_event_audit/calendar8/REPORT.md](../../us/20261126_frozen_event_audit/calendar8/REPORT.md)，第3行：阈值10/20/30mm及主阈值20mm在读取事件分数前固定。目标为同一预报起点的ZWD(+6h)−ZWD(current)，正负两侧全部保留。2020为已暴露开发诊断。
+- [experiments/archive-2026-11/20261126_frozen_event_audit/calendar8/REPORT.md](../../archive-2026-11/20261126_frozen_event_audit/calendar8/REPORT.md)，第3行：阈值10/20/30mm及主阈值20mm在读取事件分数前固定。目标为同一预报起点的ZWD(+6h)−ZWD(current)，正负两侧全部保留。2020为已暴露开发诊断。
 
 ## 原始协议、结果与报告
 
-- [experiments/us/20261126_frozen_event_audit/calendar8/REPORT.md](../../us/20261126_frozen_event_audit/calendar8/REPORT.md)（report；read）
+- [experiments/archive-2026-11/20261126_frozen_event_audit/calendar8/REPORT.md](../../archive-2026-11/20261126_frozen_event_audit/calendar8/REPORT.md)（report；read）
 
 ## 待核查项
 

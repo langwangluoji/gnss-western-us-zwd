@@ -1,6 +1,6 @@
 # local_baselines_2019_20261118
 
-当前公开来源：`experiments/us/local_baselines_2019_20261118`；[来源目录](../../us/local_baselines_2019_20261118)。
+当前公开来源：`experiments/archive-2026-11/local_baselines_2019_20261118`；[来源目录](../../archive-2026-11/local_baselines_2019_20261118)。
 
 历史路径：`research_pipeline/studies/us_dense_zwd_20261105_v1/03_code/gnss_field_server/results/local_baselines_2019_20261118`。
 
@@ -24,15 +24,15 @@
 
 ## 历史证据范围与信息条件
 
-- [experiments/us/local_baselines_2019_20261118/comparison.json](../../us/local_baselines_2019_20261118/comparison.json)，scope：2019 development subset; C stations; normal A support S0
-- [experiments/us/local_baselines_2019_20261118/A_IDW/metrics.json](../../us/local_baselines_2019_20261118/A_IDW/metrics.json)，metrics.fine.scope：common complete coarsening stencils intersected with S0
-- [experiments/us/local_baselines_2019_20261118/coarse_bilinear/metrics.json](../../us/local_baselines_2019_20261118/coarse_bilinear/metrics.json)，metrics.fine.scope：common complete coarsening stencils intersected with S0
+- [experiments/archive-2026-11/local_baselines_2019_20261118/comparison.json](../../archive-2026-11/local_baselines_2019_20261118/comparison.json)，scope：2019 development subset; C stations; normal A support S0
+- [experiments/archive-2026-11/local_baselines_2019_20261118/A_IDW/metrics.json](../../archive-2026-11/local_baselines_2019_20261118/A_IDW/metrics.json)，metrics.fine.scope：common complete coarsening stencils intersected with S0
+- [experiments/archive-2026-11/local_baselines_2019_20261118/coarse_bilinear/metrics.json](../../archive-2026-11/local_baselines_2019_20261118/coarse_bilinear/metrics.json)，metrics.fine.scope：common complete coarsening stencils intersected with S0
 
 ## 原始协议、结果与报告
 
-- [experiments/us/local_baselines_2019_20261118/comparison.json](../../us/local_baselines_2019_20261118/comparison.json)（metadata；read）
-- [experiments/us/local_baselines_2019_20261118/A_IDW/metrics.json](../../us/local_baselines_2019_20261118/A_IDW/metrics.json)（metadata；read）
-- [experiments/us/local_baselines_2019_20261118/coarse_bilinear/metrics.json](../../us/local_baselines_2019_20261118/coarse_bilinear/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/local_baselines_2019_20261118/comparison.json](../../archive-2026-11/local_baselines_2019_20261118/comparison.json)（metadata；read）
+- [experiments/archive-2026-11/local_baselines_2019_20261118/A_IDW/metrics.json](../../archive-2026-11/local_baselines_2019_20261118/A_IDW/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/local_baselines_2019_20261118/coarse_bilinear/metrics.json](../../archive-2026-11/local_baselines_2019_20261118/coarse_bilinear/metrics.json)（metadata；read）
 
 ## 待核查项
 

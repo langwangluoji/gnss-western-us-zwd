@@ -62,11 +62,11 @@ K16表中的方差扣除均值MSE是单次噪声流的Monte Carlo诊断，可能
 
 后续可用同预算消融检验最终预测/有向修正的显式条件接口，再比较固定中心下重拟合尺度和扩散。这里记录具体可检验的接口，未据此继续启动新训练，也不将其写成已取得收益。
 
-[完整数值、点预测与采样均值表](../../experiments/us/20261126_best_base_diffusion_fusion/paired/REPORT.md) · [全部区间与分层JSON](../../experiments/us/20261126_best_base_diffusion_fusion/paired/summary.json) · [覆盖和重点站](../../experiments/us/20261126_best_base_diffusion_fusion/paired/DIAGNOSTICS.md)
+[完整数值、点预测与采样均值表](../../experiments/archive-2026-11/20261126_best_base_diffusion_fusion/paired/REPORT.md) · [全部区间与分层JSON](../../experiments/archive-2026-11/20261126_best_base_diffusion_fusion/paired/summary.json) · [覆盖和重点站](../../experiments/archive-2026-11/20261126_best_base_diffusion_fusion/paired/DIAGNOSTICS.md)
 
 ![概率性能](../figures/best_base_diffusion_fusion_20261126/performance.png)
 
-![配对收益与区间](../../experiments/us/20261126_best_base_diffusion_fusion/paired/fusion_effects.png)
+![配对收益与区间](../../experiments/archive-2026-11/20261126_best_base_diffusion_fusion/paired/fusion_effects.png)
 
 ## 训练与核验
 

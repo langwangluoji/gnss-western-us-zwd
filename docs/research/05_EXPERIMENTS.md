@@ -12,7 +12,7 @@
 
 **目的：** 先确定哪些输入、哪些站点与日期属于同一个可比实验。当前美国410训练/137登记开发已执行，实际135站有当前与六小时标签，138确认隔离；三种条件布局与两个训练种子分别报告。连续自由生成新方案的完整P0另行验收。
 
-**产物：** [连续数据合同](../../experiments/us/20261125_temporal_continuous_data/contract.json)、[数据角色与沿革](02_DATA_AND_TASKS.md)、[指标与聚合定义](04_EVALUATION.md)。本组是合同核验，不给出一个可与RMSE混排的精度分数。
+**产物：** [连续数据合同](../../experiments/archive-2026-11/20261125_temporal_continuous_data/contract.json)、[数据角色与沿革](02_DATA_AND_TASKS.md)、[指标与聚合定义](04_EVALUATION.md)。本组是合同核验，不给出一个可与RMSE混排的精度分数。
 
 ## E2 当前场：怎样提高同一时刻隐藏位置的精度
 
@@ -31,7 +31,7 @@
 | 加入LSTM历史编码 | 9.930408 | -0.016898 |
 | 加入Transformer历史编码 | 9.950066 | +0.002760 |
 
-**解释：** 此阶段GRU为后续参考背景；空间特征是海岸、高差、坡度/粗糙度与边消息的组合，不能将全部收益归给某一个变量。上表是描述性均值，配对区间、分层和曲线见[原报告](../../experiments/us/20261125_p14_continuous_fusion/REPORT.md)、[summary](../../experiments/us/20261125_p14_continuous_fusion/summary.json)。
+**解释：** 此阶段GRU为后续参考背景；空间特征是海岸、高差、坡度/粗糙度与边消息的组合，不能将全部收益归给某一个变量。上表是描述性均值，配对区间、分层和曲线见[原报告](../../experiments/archive-2026-11/20261125_p14_continuous_fusion/REPORT.md)、[summary](../../experiments/archive-2026-11/20261125_p14_continuous_fusion/summary.json)。
 
 ### E2.2 观测创新：当前创新、历史创新、季节项
 
@@ -46,7 +46,7 @@
 
 **效果与选择：** I1从主日期9.929151降至9.817064，补充日期10.869282降至10.740343；两日历合并为10.319804。I2主日期略低、补充日期略高，历史合并值与I1近乎相同，继续保留已冻结的I1选择。I0的小时增量代价说明当前误差下降与时间变化质量需要分别评价。
 
-**证据：** [主日期同队列报告](../../experiments/us/20261125_warm_joint_precision/combined_precision/REPORT.md)、[补充日期报告](../../experiments/us/20261125_innovation_calendar15/REPORT.md)、[I1来源](../../experiments/us/20261125_observed_innovation_precision/summary.json)。
+**证据：** [主日期同队列报告](../../experiments/archive-2026-11/20261125_warm_joint_precision/combined_precision/REPORT.md)、[补充日期报告](../../experiments/archive-2026-11/20261125_innovation_calendar15/REPORT.md)、[I1来源](../../experiments/archive-2026-11/20261125_observed_innovation_precision/summary.json)。
 
 ### E2.3 Joint的当前输出能否替代I1
 
@@ -82,7 +82,7 @@
 | H_delta | −0.125856 | [−0.166287,−0.084262] | 加入有向时滞路径的增量 |
 | factorized | −0.028948 | [−0.042988,−0.015651] | 联合历史读取与非可分离评分的组合增量 |
 
-**判定：** Joint用于六小时预报；最后一行的小幅稳定增量不能扩展为所有任务都由Joint领先。逐时效轨迹、尾部与来源见[主日期报告](../../experiments/us/20261126_directed_lag_v2/paired_calendar8/REPORT.md)、[补充日期报告](../../experiments/us/20261126_directed_lag_v2/paired_calendar15/REPORT.md)、[逐站尾部](../../experiments/us/20261126_directed_lag_v2/station_tail_audit/REPORT.md)。
+**判定：** Joint用于六小时预报；最后一行的小幅稳定增量不能扩展为所有任务都由Joint领先。逐时效轨迹、尾部与来源见[主日期报告](../../experiments/archive-2026-11/20261126_directed_lag_v2/paired_calendar8/REPORT.md)、[补充日期报告](../../experiments/archive-2026-11/20261126_directed_lag_v2/paired_calendar15/REPORT.md)、[逐站尾部](../../experiments/archive-2026-11/20261126_directed_lag_v2/station_tail_audit/REPORT.md)。
 
 ## E4 概率场：强高斯基线、仿射和非线性传输
 
@@ -112,7 +112,7 @@
 
 ![raw与均值保持版的配对区间](../figures/handoff_20261207/probability_intervals.png)
 
-**证据：** [当前Joint融合raw/K16报告](../../experiments/us/20261126_best_base_diffusion_fusion/paired/REPORT.md)、[summary与全部分层](../../experiments/us/20261126_best_base_diffusion_fusion/paired/summary.json)、[覆盖与重点站](../../experiments/us/20261126_best_base_diffusion_fusion/paired/DIAGNOSTICS.md)。较早[独立配对诊断](../../experiments/us/20261126_independent_pair_centering/paired/REPORT.md)属于历史TF3000底座，单独追溯。
+**证据：** [当前Joint融合raw/K16报告](../../experiments/archive-2026-11/20261126_best_base_diffusion_fusion/paired/REPORT.md)、[summary与全部分层](../../experiments/archive-2026-11/20261126_best_base_diffusion_fusion/paired/summary.json)、[覆盖与重点站](../../experiments/archive-2026-11/20261126_best_base_diffusion_fusion/paired/DIAGNOSTICS.md)。较早[独立配对诊断](../../experiments/archive-2026-11/20261126_independent_pair_centering/paired/REPORT.md)属于历史TF3000底座，单独追溯。
 
 ### E4.5 重尾：匹配协方差后是否还有收益
 
@@ -125,7 +125,7 @@
 | 天气Student-t | 7.830358 |
 | 天气Gaussian | 7.841648 |
 
-**判定：** 天气Student-t较天气Gaussian低约0.011290 mm，但较冻结Affine高约0.020500 mm，时间增量及部分事件评分未形成稳定额外收益。[完整配对报告](../../experiments/us/20261126_weather_scale_tail/paired/REPORT.md)。
+**判定：** 天气Student-t较天气Gaussian低约0.011290 mm，但较冻结Affine高约0.020500 mm，时间增量及部分事件评分未形成稳定额外收益。[完整配对报告](../../experiments/archive-2026-11/20261126_weather_scale_tail/paired/REPORT.md)。
 
 ### E4.6 频域：表示压缩与概率增益分别判断
 
@@ -133,7 +133,7 @@
 
 **结果：** 完整GFT×DCT最大逆变换误差约0.000107 mm；16/32/64图频重构RMSE为8.598/7.608/6.232 mm，说明截断会丢失信息。C64频率token较近同容量joint扩散的F6 CRPS改善约1.53%–1.96%，超过强Gaussian的额外收益不稳定。这一“joint扩散”是历史概率实验名，不等于当前确定性Joint v2；DCT作用于白化残差变量，不直接代表物理ZWD频谱。
 
-**证据：** [联合谱试点](../../experiments/us/20261125_joint_spectral_pilot_v2/REPORT.md)、[频率token对照](../../experiments/us/20261126_native_weather_probability/paired_spectral/REPORT.md)。
+**证据：** [联合谱试点](../../experiments/archive-2026-11/20261125_joint_spectral_pilot_v2/REPORT.md)、[频率token对照](../../experiments/archive-2026-11/20261126_native_weather_probability/paired_spectral/REPORT.md)。
 
 ## E5 欧洲：独立训练的区域复现与物理背景融合
 

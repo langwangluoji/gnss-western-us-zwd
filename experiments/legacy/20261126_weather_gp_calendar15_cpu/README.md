@@ -1,6 +1,6 @@
 # 20261126_weather_gp_calendar15_cpu
 
-当前公开来源：`experiments/us/20261126_weather_gp_calendar15_cpu`；[来源目录](../../us/20261126_weather_gp_calendar15_cpu)。
+当前公开来源：`experiments/archive-2026-11/20261126_weather_gp_calendar15_cpu`；[来源目录](../../archive-2026-11/20261126_weather_gp_calendar15_cpu)。
 
 历史路径：`research_pipeline/studies/us_dense_zwd_20261105_v1/03_code/gnss_field_server/results/20261126_weather_gp_calendar15_cpu`。
 
@@ -8,7 +8,7 @@
 
 ## 目标
 
-- [experiments/us/20261126_weather_gp_calendar15_cpu/paired/REPORT.md](../../us/20261126_weather_gp_calendar15_cpu/paired/REPORT.md)，第1行：# 冻结天气GP：补充日期双种子验证
+- [experiments/archive-2026-11/20261126_weather_gp_calendar15_cpu/paired/REPORT.md](../../archive-2026-11/20261126_weather_gp_calendar15_cpu/paired/REPORT.md)，第1行：# 冻结天气GP：补充日期双种子验证
 
 ## 类别依据
 
@@ -28,14 +28,14 @@
 
 ## 原始协议、结果与报告
 
-- [experiments/us/20261126_weather_gp_calendar15_cpu/paired/REPORT.md](../../us/20261126_weather_gp_calendar15_cpu/paired/REPORT.md)（report；read）
-- [experiments/us/20261126_weather_gp_calendar15_cpu/paired/summary.json](../../us/20261126_weather_gp_calendar15_cpu/paired/summary.json)（metadata；read）
-- [experiments/us/20261126_weather_gp_calendar15_cpu/s17/c175/metrics.json](../../us/20261126_weather_gp_calendar15_cpu/s17/c175/metrics.json)（metadata；read）
-- [experiments/us/20261126_weather_gp_calendar15_cpu/s17/c265/metrics.json](../../us/20261126_weather_gp_calendar15_cpu/s17/c265/metrics.json)（metadata；read）
-- [experiments/us/20261126_weather_gp_calendar15_cpu/s17/reference/metrics.json](../../us/20261126_weather_gp_calendar15_cpu/s17/reference/metrics.json)（metadata；read）
-- [experiments/us/20261126_weather_gp_calendar15_cpu/s42/c175/metrics.json](../../us/20261126_weather_gp_calendar15_cpu/s42/c175/metrics.json)（metadata；read）
-- [experiments/us/20261126_weather_gp_calendar15_cpu/s42/c265/metrics.json](../../us/20261126_weather_gp_calendar15_cpu/s42/c265/metrics.json)（metadata；read）
-- [experiments/us/20261126_weather_gp_calendar15_cpu/s42/reference/metrics.json](../../us/20261126_weather_gp_calendar15_cpu/s42/reference/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/20261126_weather_gp_calendar15_cpu/paired/REPORT.md](../../archive-2026-11/20261126_weather_gp_calendar15_cpu/paired/REPORT.md)（report；read）
+- [experiments/archive-2026-11/20261126_weather_gp_calendar15_cpu/paired/summary.json](../../archive-2026-11/20261126_weather_gp_calendar15_cpu/paired/summary.json)（metadata；read）
+- [experiments/archive-2026-11/20261126_weather_gp_calendar15_cpu/s17/c175/metrics.json](../../archive-2026-11/20261126_weather_gp_calendar15_cpu/s17/c175/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/20261126_weather_gp_calendar15_cpu/s17/c265/metrics.json](../../archive-2026-11/20261126_weather_gp_calendar15_cpu/s17/c265/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/20261126_weather_gp_calendar15_cpu/s17/reference/metrics.json](../../archive-2026-11/20261126_weather_gp_calendar15_cpu/s17/reference/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/20261126_weather_gp_calendar15_cpu/s42/c175/metrics.json](../../archive-2026-11/20261126_weather_gp_calendar15_cpu/s42/c175/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/20261126_weather_gp_calendar15_cpu/s42/c265/metrics.json](../../archive-2026-11/20261126_weather_gp_calendar15_cpu/s42/c265/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/20261126_weather_gp_calendar15_cpu/s42/reference/metrics.json](../../archive-2026-11/20261126_weather_gp_calendar15_cpu/s42/reference/metrics.json)（metadata；read）
 
 ## 待核查项
 

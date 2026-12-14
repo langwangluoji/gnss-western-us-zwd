@@ -1,6 +1,6 @@
 # 20261119_local_conditional_probability_v01
 
-当前公开来源：`experiments/us/20261119_local_conditional_probability_v01`；[来源目录](../../us/20261119_local_conditional_probability_v01)。
+当前公开来源：`experiments/archive-2026-11/20261119_local_conditional_probability_v01`；[来源目录](../../archive-2026-11/20261119_local_conditional_probability_v01)。
 
 历史路径：`research_pipeline/studies/us_dense_zwd_20261105_v1/03_code/gnss_field_server/results/20261119_local_conditional_probability_v01`。
 
@@ -8,7 +8,7 @@
 
 ## 目标
 
-- [experiments/us/20261119_local_conditional_probability_v01/B_only_parameters.lock.json](../../us/20261119_local_conditional_probability_v01/B_only_parameters.lock.json)，objective：0.4693121214195369
+- [experiments/archive-2026-11/20261119_local_conditional_probability_v01/B_only_parameters.lock.json](../../archive-2026-11/20261119_local_conditional_probability_v01/B_only_parameters.lock.json)，objective：0.4693121214195369
 
 ## 类别依据
 
@@ -28,9 +28,9 @@
 
 ## 原始协议、结果与报告
 
-- [experiments/us/20261119_local_conditional_probability_v01/B_only_parameters.lock.json](../../us/20261119_local_conditional_probability_v01/B_only_parameters.lock.json)（protocol；read）
-- [experiments/us/20261119_local_conditional_probability_v01/protocol.lock.json](../../us/20261119_local_conditional_probability_v01/protocol.lock.json)（protocol；read）
-- [experiments/us/20261119_local_conditional_probability_v01/results.json](../../us/20261119_local_conditional_probability_v01/results.json)（metadata；read）
+- [experiments/archive-2026-11/20261119_local_conditional_probability_v01/B_only_parameters.lock.json](../../archive-2026-11/20261119_local_conditional_probability_v01/B_only_parameters.lock.json)（protocol；read）
+- [experiments/archive-2026-11/20261119_local_conditional_probability_v01/protocol.lock.json](../../archive-2026-11/20261119_local_conditional_probability_v01/protocol.lock.json)（protocol；read）
+- [experiments/archive-2026-11/20261119_local_conditional_probability_v01/results.json](../../archive-2026-11/20261119_local_conditional_probability_v01/results.json)（metadata；read）
 
 ## 待核查项
 

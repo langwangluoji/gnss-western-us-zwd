@@ -1,6 +1,6 @@
 # 20261119_local_fused_probability_v01
 
-当前公开来源：`experiments/us/20261119_local_fused_probability_v01`；[来源目录](../../us/20261119_local_fused_probability_v01)。
+当前公开来源：`experiments/archive-2026-11/20261119_local_fused_probability_v01`；[来源目录](../../archive-2026-11/20261119_local_fused_probability_v01)。
 
 历史路径：`research_pipeline/studies/us_dense_zwd_20261105_v1/03_code/gnss_field_server/results/20261119_local_fused_probability_v01`。
 
@@ -8,7 +8,7 @@
 
 ## 目标
 
-- [experiments/us/20261119_local_fused_probability_v01/B_only_parameters.lock.json](../../us/20261119_local_fused_probability_v01/B_only_parameters.lock.json)，model.objective：3.3941169523845645
+- [experiments/archive-2026-11/20261119_local_fused_probability_v01/B_only_parameters.lock.json](../../archive-2026-11/20261119_local_fused_probability_v01/B_only_parameters.lock.json)，model.objective：3.3941169523845645
 
 ## 类别依据
 
@@ -28,8 +28,8 @@
 
 ## 原始协议、结果与报告
 
-- [experiments/us/20261119_local_fused_probability_v01/B_only_parameters.lock.json](../../us/20261119_local_fused_probability_v01/B_only_parameters.lock.json)（protocol；read）
-- [experiments/us/20261119_local_fused_probability_v01/full2019/protocol.lock.json](../../us/20261119_local_fused_probability_v01/full2019/protocol.lock.json)（protocol；read）
+- [experiments/archive-2026-11/20261119_local_fused_probability_v01/B_only_parameters.lock.json](../../archive-2026-11/20261119_local_fused_probability_v01/B_only_parameters.lock.json)（protocol；read）
+- [experiments/archive-2026-11/20261119_local_fused_probability_v01/full2019/protocol.lock.json](../../archive-2026-11/20261119_local_fused_probability_v01/full2019/protocol.lock.json)（protocol；read）
 
 ## 待核查项
 

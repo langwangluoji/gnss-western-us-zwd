@@ -1,6 +1,6 @@
 # 20261125_query_precision_s17_retry
 
-当前公开来源：`experiments/us/20261125_query_precision_s17_retry`；[来源目录](../../us/20261125_query_precision_s17_retry)。
+当前公开来源：`experiments/archive-2026-11/20261125_query_precision_s17_retry`；[来源目录](../../archive-2026-11/20261125_query_precision_s17_retry)。
 
 历史路径：`research_pipeline/studies/us_dense_zwd_20261105_v1/03_code/gnss_field_server/results/20261125_query_precision_s17_retry`。
 
@@ -16,7 +16,7 @@
 
 ## 状态依据
 
-- [experiments/us/20261125_query_precision_s17_retry/status.json](../../us/20261125_query_precision_s17_retry/status.json)，status：COMPLETE_QUERY_LOCAL_2_SEEDS
+- [experiments/archive-2026-11/20261125_query_precision_s17_retry/status.json](../../archive-2026-11/20261125_query_precision_s17_retry/status.json)，status：COMPLETE_QUERY_LOCAL_2_SEEDS
 
 ## 报告中的阶段声明
 
@@ -28,12 +28,12 @@
 
 ## 原始协议、结果与报告
 
-- [experiments/us/20261125_query_precision_s17_retry/protocol.json](../../us/20261125_query_precision_s17_retry/protocol.json)（protocol；read）
-- [experiments/us/20261125_query_precision_s17_retry/status.json](../../us/20261125_query_precision_s17_retry/status.json)（status；read）
-- [experiments/us/20261125_query_precision_s17_retry/summary.json](../../us/20261125_query_precision_s17_retry/summary.json)（metadata；read）
-- [experiments/us/20261125_query_precision_s17_retry/Qema_s17/metrics.json](../../us/20261125_query_precision_s17_retry/Qema_s17/metrics.json)（metadata；read）
-- [experiments/us/20261125_query_precision_s17_retry/Qraw_s17/metrics.json](../../us/20261125_query_precision_s17_retry/Qraw_s17/metrics.json)（metadata；read）
-- [experiments/us/20261125_query_precision_s17_retry/trajectory_s17/progress.json](../../us/20261125_query_precision_s17_retry/trajectory_s17/progress.json)（status；read）
+- [experiments/archive-2026-11/20261125_query_precision_s17_retry/protocol.json](../../archive-2026-11/20261125_query_precision_s17_retry/protocol.json)（protocol；read）
+- [experiments/archive-2026-11/20261125_query_precision_s17_retry/status.json](../../archive-2026-11/20261125_query_precision_s17_retry/status.json)（status；read）
+- [experiments/archive-2026-11/20261125_query_precision_s17_retry/summary.json](../../archive-2026-11/20261125_query_precision_s17_retry/summary.json)（metadata；read）
+- [experiments/archive-2026-11/20261125_query_precision_s17_retry/Qema_s17/metrics.json](../../archive-2026-11/20261125_query_precision_s17_retry/Qema_s17/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/20261125_query_precision_s17_retry/Qraw_s17/metrics.json](../../archive-2026-11/20261125_query_precision_s17_retry/Qraw_s17/metrics.json)（metadata；read）
+- [experiments/archive-2026-11/20261125_query_precision_s17_retry/trajectory_s17/progress.json](../../archive-2026-11/20261125_query_precision_s17_retry/trajectory_s17/progress.json)（status；read）
 
 ## 待核查项
 

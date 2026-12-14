@@ -10,9 +10,9 @@
 
 | 任务 | 已形成的结果 | 当前选择 | 原始证据 |
 |---|---|---|---|
-| 美国当前场 | I1合并站宏RMSE 10.319804 mm；Joint当前差+0.007210 mm、区间跨零 | 保留历史创新I1 | [点场JSON](../../experiments/us/20261126_final_research_summary/point_metrics.json) |
+| 美国当前场 | I1合并站宏RMSE 10.319804 mm；Joint当前差+0.007210 mm、区间跨零 | 保留历史创新I1 | [点场JSON](../../experiments/archive-2026-11/20261126_final_research_summary/point_metrics.json) |
 | 美国六小时预报 | Joint 15.053927 mm，较持久性降低7.19%，较同参数factorized低0.028948 mm | 使用Joint v2的未来输出 | [两组日期对照](05_EXPERIMENTS.md#e3-六小时预报整体能力与有向模块增量) |
-| 美国raw K32概率场 | Local F6 CRPS 7.657557/8.750280 mm，较G265约低0.23%/0.24%；对Affine仅主日期区间低于零 | 保留Local与Affine的不同用途 | [raw/K16报告](../../experiments/us/20261126_best_base_diffusion_fusion/paired/REPORT.md) |
+| 美国raw K32概率场 | Local F6 CRPS 7.657557/8.750280 mm，较G265约低0.23%/0.24%；对Affine仅主日期区间低于零 | 保留Local与Affine的不同用途 | [raw/K16报告](../../experiments/archive-2026-11/20261126_best_base_diffusion_fusion/paired/REPORT.md) |
 | Joint均值保持K16 | Local相对同版本Affine两组日期区间均跨零 | 作为解析均值一致的后处理版本单列 | [分版本结果](06_RESULTS.md) |
 | 欧洲当前场 | VMF3融合micro RMSE 11.406422 mm，较原I1降低28.39% | 采用物理信息融合场 | [欧洲报告](../../research/europe_vmf3_20261126/REPORT.md) |
 | 欧洲概率场 | +6小时Local相对GP有小幅改善，对Affine的额外差区间跨零 | 不把边际收益扩展为全面领先 | [概率JSON](../../research/europe_vmf3_20261126/probability_results.json) |
@@ -44,7 +44,7 @@
 
 **已有证据：** 逐站尾部和概率分层已存在；例如主日期PLTX的Joint六小时RMSE约24.745 mm、P95约53.847 mm，补充日期P786约27.999 mm、P95约55.804 mm。它们属于不同日期和人口分层，不与总体RMSE直接互换。
 
-**影响与下一项：** 先汇总已保存的距离、季节、地形、海岸及重点站JSON，明确哪些层缺区间或样本，再列最小补实验，避免重复已有分析。状态：已有审计，细化联合解释待完成。[站点尾部](../../experiments/us/20261126_directed_lag_v2/station_tail_audit/REPORT.md) · [概率分层](../../experiments/us/20261126_best_base_diffusion_fusion/paired/summary.json)。
+**影响与下一项：** 先汇总已保存的距离、季节、地形、海岸及重点站JSON，明确哪些层缺区间或样本，再列最小补实验，避免重复已有分析。状态：已有审计，细化联合解释待完成。[站点尾部](../../experiments/archive-2026-11/20261126_directed_lag_v2/station_tail_audit/REPORT.md) · [概率分层](../../experiments/archive-2026-11/20261126_best_base_diffusion_fusion/paired/summary.json)。
 
 ### 问题D：概率条件接口与固定中心训练仍可继续检验
 

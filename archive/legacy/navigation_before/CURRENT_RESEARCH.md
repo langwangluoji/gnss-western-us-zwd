@@ -12,7 +12,7 @@
 
 当前重建保留I1：主9.817064、补充10.740343、合并72抽样日10.319804mm。有向时滞joint v2主当前9.806169mm，但合并10.327014mm，对I1差异区间跨零；其六小时预报为主13.852222、补充16.077837、合并15.053927mm，推荐用于未来预报。
 
-[最后一轮天气尺度/同协方差Student-t](../../../experiments/us/20261126_weather_scale_tail/paired/REPORT.md)六模型与十二评价全部完成、独立复算通过。天气t对天气G的F6 CRPS减少0.011290mm，区间[-0.019208,-0.005174]；天气自适应尾部对常数t的额外收益未成立。原Affine time保留本轮最低F6 CRPS7.809858mm。概率分支沿用原TF3000均值，尚未在joint v2上重训，不能拼接精度。[最终执行台账](../../../docs/superpowers/plans/2026-11-26-final-weather-calibration.md)记录完成状态。
+[最后一轮天气尺度/同协方差Student-t](../../../experiments/archive-2026-11/20261126_weather_scale_tail/paired/REPORT.md)六模型与十二评价全部完成、独立复算通过。天气t对天气G的F6 CRPS减少0.011290mm，区间[-0.019208,-0.005174]；天气自适应尾部对常数t的额外收益未成立。原Affine time保留本轮最低F6 CRPS7.809858mm。概率分支沿用原TF3000均值，尚未在joint v2上重训，不能拼接精度。[最终执行台账](../../../docs/superpowers/plans/2026-11-26-final-weather-calibration.md)记录完成状态。
 
 以下为阶段历史记录；“待启动／进行中／下一项”按当时状态保留，当前状态以上述总报告和实际实验锁为准，不表示继续执行新队列。
 
@@ -20,7 +20,7 @@
 
 最新[共享诱导创新流完整结果](../../../docs/research_notes/2026-11-26-inducing-flow-results.md)：双种子四臂各3000连续块及10组K32评价完成，实际监督2999/3000。Affine time相对冻结Gaussian六小时CRPS改善0.366%、内部增量1.855%、近邻1.853%、20mm增湿/减湿Brier1.029%/2.118%；odd_frequency相对Affine frequency主差值+0.002953mm、区间跨零，补充触发为false。当前覆盖率变窄，非线性额外收益未成立；新无标签代理诊断显示解码后非线性残差方差约0.01745%/0.00372%。独立审阅与全部Adam状态覆盖核验通过。下一项优先完整场重尾信号与物理时间坐标诊断，未宣称突破。
 
-共享诱导创新流双种子四臂连续训练已启动，Affine两域已完成。[实际监督时钟与评价补充](../../../docs/research_notes/2026-11-26-inducing-evaluation-amendment.md)记录seed42零基索引1686（第1687块）Q32无标签：3000块对应2999/3000监督更新，四臂同源mask、训练行为不变。原锁/代码/权重保留，v2完成核验从实际标签重建；已训练候选开发成绩尚未读取。新增[逐站与尾部报告](../../../experiments/us/20261126_directed_lag_v2/station_tail_audit/REPORT.md)与有限成员覆盖诊断。
+共享诱导创新流双种子四臂连续训练已启动，Affine两域已完成。[实际监督时钟与评价补充](../../../docs/research_notes/2026-11-26-inducing-evaluation-amendment.md)记录seed42零基索引1686（第1687块）Q32无标签：3000块对应2999/3000监督更新，四臂同源mask、训练行为不变。原锁/代码/权重保留，v2完成核验从实际标签重建；已训练候选开发成绩尚未读取。新增[逐站与尾部报告](../../../experiments/archive-2026-11/20261126_directed_lag_v2/station_tail_audit/REPORT.md)与有限成员覆盖诊断。
 
 最新[有向时滞v2完整结果](../../../docs/research_notes/2026-11-26-directed-lag-v2-results.md)：双种子各3000及raw/EMA、冻结补充日期全部完成。joint主当前/六小时站宏RMSE9.806169/13.852222mm，相对匹配H_delta六小时改善0.120905mm；补充改善0.129961mm。相对同参数factorized两日历额外改善0.025453/0.031809mm，区间均为负。远条件站>300km仍无稳定收益，主当前近邻站对有小代价；独立审阅复算通过，旧I1与概率来源保留。
 
@@ -34,7 +34,7 @@
 
 最新实测：[固定H架构的内部增量监督结果](../../../docs/research_notes/2026-11-26-increment-supervision-results.md)。双种子各3000与主/补充日历raw/EMA完成；同起点内部增量microRMSE由5.803134/6.598862降至5.801856/6.597349mm，跨起点增量同向改善。六小时站宏RMSE改善0.004579/0.003326mm，补充区间跨零，属于微小收益。下一项优先审计留站创新与有向时滞传递，旧I1及概率来源保留。实数组审计同时确认nearest为当前有效GNSS最近站距，相关文字据此更正，数值不变。
 
-最新H＋S双种子各3000更新及raw/EMA评价完成：[正式结果与训练曲线](../../../experiments/us/20261126_mean_hs/paired/REPORT.md)。HS当前/六小时站宏RMSE为9.811297/13.972726mm；相对同预算H六小时改善0.004979mm，相对普通续训C的六小时区间跨零，当前小时增量有代价。风险交互不支持超加性互补，未据此替换I1或旧概率残差来源。[最新研究重点](../../../docs/research_notes/2026-11-26-next-research-after-hs.md)据此优先安排留站创新审计、有向站点×滞后传递、内部增量监督和冻结均值的联合概率评分；近海、低地、远条件站及夏秋过程是重点诊断人口。下方“HS正式待生成”等为阶段历史，以本段及实际结果为准。
+最新H＋S双种子各3000更新及raw/EMA评价完成：[正式结果与训练曲线](../../../experiments/archive-2026-11/20261126_mean_hs/paired/REPORT.md)。HS当前/六小时站宏RMSE为9.811297/13.972726mm；相对同预算H六小时改善0.004979mm，相对普通续训C的六小时区间跨零，当前小时增量有代价。风险交互不支持超加性互补，未据此替换I1或旧概率残差来源。[最新研究重点](../../../docs/research_notes/2026-11-26-next-research-after-hs.md)据此优先安排留站创新审计、有向站点×滞后传递、内部增量监督和冻结均值的联合概率评分；近海、低地、远条件站及夏秋过程是重点诊断人口。下方“HS正式待生成”等为阶段历史，以本段及实际结果为准。
 
 新增[按时效中心的42组实测](../../../docs/research_notes/2026-11-26-lead-mean-results.md)：纯中心移动保留随机残差，hybrid保持当前9.818254mm，六小时主/补充日历由14.127401/16.393360变为14.073517/16.213485mm；主日历额外点值收益区间跨零。内部增量CRPS增加0.572%/0.425%，证明所测中心路径本身可产生增量代价。新H＋S组合已实现并通过真实4更新及来源/EMA守卫测试，正式结果待生成。几何守卫补强后的v2复算与v1所有42组原有数值字段精确相同。
 
@@ -42,9 +42,9 @@
 
 最新完整归因：[天气相关核、Local/Affine与固定均值三臂](../../../docs/research_notes/2026-11-26-weather-controls-final.md)。三组双种子配对汇总和事件诊断已完成；G265近邻六小时差值解析CRPS在主/补充日期改善20.76%/22.42%。新Local相对Affine的六小时边际额外收益0.165%、近邻0.454%，内部增量收益-0.397%；DDIM方向一致。固定基础场均值的scale/shape/both均完成，非Gaussian相对scale的额外边际收益区间跨零。当前场继续保留约9.818mm基础场。下文旧执行状态按阶段保留，以本段及锁定结果为准。
 
-最新G175/G265双种子各3000块完成：[天气相关核完整配对报告](../../../experiments/us/20261126_weather_projective_gp/paired/REPORT.md)。近邻F6差值解析CRPS分别改善20.29%/20.76%，G265相对G175额外改善0.59%；基础场点预测与S175解析均值/标准差逐值不变。G265→Local/Affine以及[固定基础场均值的形状/尺度三臂](../../../docs/superpowers/specs/2026-11-26-centered-nongaussian-control.md)均完成双种子各3000更新，完整配对汇总尚待完成。阶段旧状态见下文，当前以本段和实际实验锁为准。
+最新G175/G265双种子各3000块完成：[天气相关核完整配对报告](../../../experiments/archive-2026-11/20261126_weather_projective_gp/paired/REPORT.md)。近邻F6差值解析CRPS分别改善20.29%/20.76%，G265相对G175额外改善0.59%；基础场点预测与S175解析均值/标准差逐值不变。G265→Local/Affine以及[固定基础场均值的形状/尺度三臂](../../../docs/superpowers/specs/2026-11-26-centered-nongaussian-control.md)均完成双种子各3000更新，完整配对汇总尚待完成。阶段旧状态见下文，当前以本段和实际实验锁为准。
 
-新增[研究优先级与尚待解决的问题](../../../docs/research_notes/2026-11-26-research-priorities-after-weather-gp.md)：优先比较自条件/留站创新、检验有向时滞传递、建立严格折外残差，再评估强Gaussian之上的扩散收益。[逐站诊断](../../../experiments/us/20261126_weather_projective_gp/g175_locality/REPORT.md)显示PLTX/P475/PTEX六小时误差约22–25mm；137注册查询中当前/F6有标签站均为135个。
+新增[研究优先级与尚待解决的问题](../../../docs/research_notes/2026-11-26-research-priorities-after-weather-gp.md)：优先比较自条件/留站创新、检验有向时滞传递、建立严格折外残差，再评估强Gaussian之上的扩散收益。[逐站诊断](../../../experiments/archive-2026-11/20261126_weather_projective_gp/g175_locality/REPORT.md)显示PLTX/P475/PTEX六小时误差约22–25mm；137注册查询中当前/F6有标签站均为135个。
 
 研究优先级已据实测重排：[下一步突破方向](../../../docs/research_notes/2026-11-26-next-breakthrough-directions.md)。优先固定均值、校准天气/lead相关性，再检验有向时滞创新传递和训练空间分布；长历史、连续滚动场与频域作为独立后续候选。
 
@@ -53,9 +53,9 @@
 新增执行：[逐站因果编码、天气条件核与轨迹扩散](../../../docs/research_notes/2026-11-26-weather-projective-trajectory.md)。同历史12配置和C/H/S续训全部双种子完成；Full近邻站对F6差值CRPS改善13%–15%，同图Gaussian控制约11%，支持优先校准空间依赖。天气GP两臂双种子正式3000块训练进行中；其Local/Affine衔接已实现并通过真实缺测4更新，尚未正式训练。项目默认568测试、研究模块165测试通过。[全流程PNG/SVG](../../../docs/figures/weather_native_20261126/weather_projective_trajectory.png)与精确公式已归档。
 
 
-新增执行：[逐站原生天气、因果时间编码与残差扩散](../../../docs/research_notes/2026-11-26-native-weather-diffusion.md)。两种子各12组、每组3000连续块与raw/EMA评价已完成。相同72h状态历史下，完整联合GRU/LSTM/Transformer的双种子F6宏RMSE分别为14.177009/14.251512/14.127401mm；Transformer相对原Transformer的F6差值95%共同月份区间[−0.288695,−0.110130]mm，当前R差异区间跨零。详见[双种子配对报告与曲线](../../../experiments/us/20261126_native_mean_analysis/paired/REPORT.md)。逐站模型误差、GNSS/T/P、mask/age、身份、有向地形/海岸查询和新增均值头零初始化已列为[必做目标](../../../docs/research_notes/2026-11-26-goal-update.md)。C/H/S各新增3000步的均值续训及强Gaussian参考轨迹扩散正在执行；[全流程架构图](../../../docs/figures/weather_native_20261126/gp_trajectory_process.png)区分这两条独立实验线。
+新增执行：[逐站原生天气、因果时间编码与残差扩散](../../../docs/research_notes/2026-11-26-native-weather-diffusion.md)。两种子各12组、每组3000连续块与raw/EMA评价已完成。相同72h状态历史下，完整联合GRU/LSTM/Transformer的双种子F6宏RMSE分别为14.177009/14.251512/14.127401mm；Transformer相对原Transformer的F6差值95%共同月份区间[−0.288695,−0.110130]mm，当前R差异区间跨零。详见[双种子配对报告与曲线](../../../experiments/archive-2026-11/20261126_native_mean_analysis/paired/REPORT.md)。逐站模型误差、GNSS/T/P、mask/age、身份、有向地形/海岸查询和新增均值头零初始化已列为[必做目标](../../../docs/research_notes/2026-11-26-goal-update.md)。C/H/S各新增3000步的均值续训及强Gaussian参考轨迹扩散正在执行；[全流程架构图](../../../docs/figures/weather_native_20261126/gp_trajectory_process.png)区分这两条独立实验线。
 
-**最新主评价：历史观测创新校正达到9.817064 mm。** 原GRU+p14为9.929151 mm；I1_history两种子9.867690/9.766438 mm，平均改善0.112086 mm，共同月份95%区间[−0.193456,−0.042281] mm；小时增量平均5.577307 mm，原参考5.583871 mm。I0仅当前创新会增加小时增量误差；I2年度交互相对I1的额外收益区间跨零，因此冻结9维I1作为补充验证的主候选。详见[设计、架构与训练记录](../../../docs/superpowers/plans/2026-11-25-observed-innovation-refinement.md)及[统一配对报告](../../../experiments/us/20261125_warm_joint_precision/combined_precision/REPORT.md)。I系列是3000个连续训练块的解析拟合，不是新增Transformer或diffusion训练；原14条神经训练轨迹各3000更新也已完成。
+**最新主评价：历史观测创新校正达到9.817064 mm。** 原GRU+p14为9.929151 mm；I1_history两种子9.867690/9.766438 mm，平均改善0.112086 mm，共同月份95%区间[−0.193456,−0.042281] mm；小时增量平均5.577307 mm，原参考5.583871 mm。I0仅当前创新会增加小时增量误差；I2年度交互相对I1的额外收益区间跨零，因此冻结9维I1作为补充验证的主候选。详见[设计、架构与训练记录](../../../docs/superpowers/plans/2026-11-25-observed-innovation-refinement.md)及[统一配对报告](../../../experiments/archive-2026-11/20261125_warm_joint_precision/combined_precision/REPORT.md)。I系列是3000个连续训练块的解析拟合，不是新增Transformer或diffusion训练；原14条神经训练轨迹各3000更新也已完成。
 
 主候选和六个系数哈希已在读取新增日期前锁定。冻结模型在2020每月15–17日由10.869282改善至10.740343 mm，两种子均改善，增量6.355685→6.334460 mm；合并72个抽样日后为10.441761→10.319804 mm，仍非完整年度。完整成果、六类误差、逐站地图与下一步见[结果和编码方案](../../../docs/research_notes/2026-11-25-precision-final.md)。主日历海岸150–300 km档增加0.104 mm，补充日历同档改善0.110 mm，后续需关注天气过程与地形的联合影响；新diffusion尚未在此基础场上重训。
 
@@ -65,7 +65,7 @@
 
 精度优先级更新：[在既有约10mm基础场上的3000步正式衔接](../../../docs/superpowers/plans/2026-11-25-warm-joint-precision.md)。最佳GRU+p14参考、原归一化与8×8历史完整接回新16×16Transformer；seed42复现9.99836mm，保存预测最大差7.63e-6mm。冻结参考T2/T5与低学习率联合T5双种子3000步均已完成，未形成稳定晋级收益；后续I1结果见上。
 
-代码与实测：[时空融合与谱残差实验全流程及12张架构图](../../../docs/research_notes/2026-11-25-joint-spectral-implementation.md)。修正版T0–T5各60步、五折T5各60步、表示100步、九组概率及Gaussian各100步、四组v及Gaussian各100步已完成；[报告](../../../experiments/us/20261125_joint_spectral_pilot_v2/REPORT.md)。规则256锚点自重构6.85/8.61mm，几何适应256诊断降至0.61/0.68mm，物理组留出仍20.21mm。A0同100步epsilon/v为344.63/33.13mm，支持先解决表示及高噪声端数值问题。该进展更新下列“尚未实现”设计状态；随后基础场T2/T5、Q/S/A/D已完成双种子3000更新，概率分支仍为工程短训。
+代码与实测：[时空融合与谱残差实验全流程及12张架构图](../../../docs/research_notes/2026-11-25-joint-spectral-implementation.md)。修正版T0–T5各60步、五折T5各60步、表示100步、九组概率及Gaussian各100步、四组v及Gaussian各100步已完成；[报告](../../../experiments/archive-2026-11/20261125_joint_spectral_pilot_v2/REPORT.md)。规则256锚点自重构6.85/8.61mm，几何适应256诊断降至0.61/0.68mm，物理组留出仍20.21mm。A0同100步epsilon/v为344.63/33.13mm，支持先解决表示及高噪声端数值问题。该进展更新下列“尚未实现”设计状态；随后基础场T2/T5、Q/S/A/D已完成双种子3000更新，概率分支仍为工程短训。
 
 频域探索：[Transformer与时空频域残差扩散可行性](../../../docs/research_notes/2026-11-25-spectral-diffusion-feasibility.md)。已归档时域/频域、空域/图谱及双频域架构、风险与分阶段对照；本机用已有p14开发残差完成1384个72小时站点窗的谱诊断和不规则Fourier/GFT代数核验。该结果不代表新频域网络训练收益。
 
@@ -77,27 +77,27 @@
 
 p14完整载体融合已完成12个3000步训练配置与2个冻结对照：[连续训练计划](../../../docs/superpowers/plans/2026-11-25-p14-continuous-fusion.md)。训练2016–2019连续小时、2020每月72小时×3布局开发评价，双种子站宏RMSE：p14续训9.947306、空间特征9.936249、Transformer9.950066 mm；来源见[完成快照](../../../research/transformer_architecture_20261125/evidence_snapshot.json)。新Transformer架构着重检验时间特征与空间场的融合机制，尚无新增结构成绩。
 
-2026-11-25真实本机预报首轮完成：[结果与图件](../../../experiments/us/20261125_temporal_forecast_screen/REPORT.md)及[分析与后续决策](../../../experiments/us/20261125_temporal_forecast_screen/ANALYSIS.md)。26配置、双种子、12/48/72h；2016–2018内层拟合、2019选模、2016–2019重拟合、2020抽样开发。六小时宏RMSE：空间持久性15.163、当前帧14.203、Transformer72为13.914mm；小时增量尚未改善。本轮小型空间载体及C1海岸输入，尚非p14复现、完整年度或diffusion结果。
+2026-11-25真实本机预报首轮完成：[结果与图件](../../../experiments/archive-2026-11/20261125_temporal_forecast_screen/REPORT.md)及[分析与后续决策](../../../experiments/archive-2026-11/20261125_temporal_forecast_screen/ANALYSIS.md)。26配置、双种子、12/48/72h；2016–2018内层拟合、2019选模、2016–2019重拟合、2020抽样开发。六小时宏RMSE：空间持久性15.163、当前帧14.203、Transformer72为13.914mm；小时增量尚未改善。本轮小型空间载体及C1海岸输入，尚非p14复现、完整年度或diffusion结果。
 
 下一阶段统一入口：[计划与审阅修订](../../../docs/NEXT_STAGE.md)。新时间分支处于设计阶段；历史重建指标与未来预报分开评价。
 
 长历史数据核验：[时空模型与数据组织审阅](../../../docs/superpowers/specs/2026-11-25-temporal-history-data-organization.md)。现有731段训练包已复算连续小时、重复、缺测和滞后相关；建议新建唯一小时轴后比较12/24/48/72/168小时。该核验不代表新时序模型训练结果。
 
-最新正式结果：[p14 固定支撑编码器](../../../experiments/us/20261124_fixed_support_encoder_p14_formal/REPORT.md)。410 个训练站、137 个验证站、12 个月×24 小时×3 布局、两种子完成 600 秒训练；扩展宏 RMSE 为 **10.806 mm**，CRPS 为 8.286 mm，小时增量宏 RMSE 为 5.809 mm。相对 v13 点特征＋小 U-Net 的 10.828 mm 改善 0.022 mm，属于同一精度水平。`architecture_comparison.png` 和 `learning_curves.png` 已提供架构与训练曲线对比。p14 是确定性基础场，历史 diffusion 数值未在 p14 残差上重训。
+最新正式结果：[p14 固定支撑编码器](../../../experiments/archive-2026-11/20261124_fixed_support_encoder_p14_formal/REPORT.md)。410 个训练站、137 个验证站、12 个月×24 小时×3 布局、两种子完成 600 秒训练；扩展宏 RMSE 为 **10.806 mm**，CRPS 为 8.286 mm，小时增量宏 RMSE 为 5.809 mm。相对 v13 点特征＋小 U-Net 的 10.828 mm 改善 0.022 mm，属于同一精度水平。`architecture_comparison.png` 和 `learning_curves.png` 已提供架构与训练曲线对比。p14 是确定性基础场，历史 diffusion 数值未在 p14 残差上重训。
 
-最新空间采样筛查：[p15 空间支撑采样](../../../experiments/us/20261124_optimization_campaign_p15/REPORT.md)。在 120 秒固定时间监控中，random 6.286 mm、hole100 6.526 mm、hole150 7.155 mm、distance_stratified 7.782 mm；这些是内部筛查分数，不能与 p14 扩展宏 RMSE 混排。当前保留 random 控制并加入 hole100 空间外推臂，其他采样需完整扩展评价。
+最新空间采样筛查：[p15 空间支撑采样](../../../experiments/archive-2026-11/20261124_optimization_campaign_p15/REPORT.md)。在 120 秒固定时间监控中，random 6.286 mm、hole100 6.526 mm、hole150 7.155 mm、distance_stratified 7.782 mm；这些是内部筛查分数，不能与 p14 扩展宏 RMSE 混排。当前保留 random 控制并加入 hole100 空间外推臂，其他采样需完整扩展评价。
 
-最新完成：[v13 同输入 U-Net 基础场比较](../../../experiments/us/20261124_unet_foundation_v13/RESULTS.md)。五组十次拟合全部完成，包含大宽度 U-Net48。双种子平均宏 RMSE：MLP11.175、U-Net16为11.745、U-Net24为11.400、点特征＋U-Net16为10.828、大U-Net48为11.800 mm。融合模型是优先候选；开发日历重采样区间跨零，下一步优先空间留出监控和天气日期覆盖。29项测试及22组预测核验通过，确认及C/D标签未读取。
+最新完成：[v13 同输入 U-Net 基础场比较](../../../experiments/archive-2026-11/20261124_unet_foundation_v13/RESULTS.md)。五组十次拟合全部完成，包含大宽度 U-Net48。双种子平均宏 RMSE：MLP11.175、U-Net16为11.745、U-Net24为11.400、点特征＋U-Net16为10.828、大U-Net48为11.800 mm。融合模型是优先候选；开发日历重采样区间跨零，下一步优先空间留出监控和天气日期覆盖。29项测试及22组预测核验通过，确认及C/D标签未读取。
 
-最新完成： [v12夜间残差场实验分析](../../../experiments/us/20261124_residual_field_v12/ANALYSIS.md)。E1201–E1207七组、两个种子、32次拟合全部完成，主队列4小时12分34秒。K16扩展开发评价中，相关高斯残差宏RMSE为11.880 mm，残差扩散12.055 mm，扩散后XGBoost为12.386 mm；26项测试通过。基础场与残差分工有效，后期过拟合和空间联合分布是下一步重点。E1208冻结采样复核见同一报告；下列v11及历史结果使用各自评价口径。
-
-
-最新实践：[v11观测编码与直接扩散](../../../experiments/us/20261123_observation_transport_v11/RESULTS.md)。10组真实训练、24,000次更新完成。2018每个月月1日24小时、137验证站、3布局的扩展评分中，两种子平均宏RMSE：base14.307、raw12.456、transport12.231、高斯12.285、扩散12.339mm；固定高程IDW12.066mm。raw按季度选模规则进入B，未用扩展结果回改。扩散对50km以内站对差值CRPS比独立高斯改善约5.0%，保边际空间shuffle使其变差0.135/0.131mm，支持局地联合生成；50–150km关联仍需校准。C门槛未通过，自生成历史时序训练未启动。下一步优先空间空洞训练和固定支撑查询：训练/验证最近观测中位距离39.69/77.93km，查询64→137也会改变输出。18测试、20组预测复算和4组门槛复算通过；确认138及C/D标签未读取，未达8mm。
+最新完成： [v12夜间残差场实验分析](../../../experiments/archive-2026-11/20261124_residual_field_v12/ANALYSIS.md)。E1201–E1207七组、两个种子、32次拟合全部完成，主队列4小时12分34秒。K16扩展开发评价中，相关高斯残差宏RMSE为11.880 mm，残差扩散12.055 mm，扩散后XGBoost为12.386 mm；26项测试通过。基础场与残差分工有效，后期过拟合和空间联合分布是下一步重点。E1208冻结采样复核见同一报告；下列v11及历史结果使用各自评价口径。
 
 
-最新冻结权重诊断：[v10瓶颈分析](../../../experiments/us/20261123_terrain_diffusion_v10_diagnosis/ANALYSIS.md)。同人口固定高程IDW12.290mm优于当前B1平均16.299mm，优先改进观测/高差编码。训练真实目标历史带来明显优势，自生成历史在layout0的两种子诊断中没有稳定点值收益；查询32→137有输出敏感性，K4→K32约减少1.3mm集合均值评分误差。优化有有效学习，尚不能判定收敛或统一过拟合；本次未重训、未读取确认/C/D标签。
+最新实践：[v11观测编码与直接扩散](../../../experiments/archive-2026-11/20261123_observation_transport_v11/RESULTS.md)。10组真实训练、24,000次更新完成。2018每个月月1日24小时、137验证站、3布局的扩展评分中，两种子平均宏RMSE：base14.307、raw12.456、transport12.231、高斯12.285、扩散12.339mm；固定高程IDW12.066mm。raw按季度选模规则进入B，未用扩展结果回改。扩散对50km以内站对差值CRPS比独立高斯改善约5.0%，保边际空间shuffle使其变差0.135/0.131mm，支持局地联合生成；50–150km关联仍需校准。C门槛未通过，自生成历史时序训练未启动。下一步优先空间空洞训练和固定支撑查询：训练/验证最近观测中位距离39.69/77.93km，查询64→137也会改变输出。18测试、20组预测复算和4组门槛复算通过；确认138及C/D标签未读取，未达8mm。
 
-最新实现：[v10真实本机筛查](../../../experiments/us/20261123_terrain_diffusion_v10/RESULTS.md)。已按允许变量独立QC激活410训练/137验证合同，确认138及C/D标签保持隔离。B1/B2/D0/D1两种子各1000步，平均宏RMSE分别16.299/18.820/19.338/18.860mm；这是新人口下的缩减筛查，不能与旧v04约9mm直接比较。已提供真实训练曲线、概率/地形诊断、24h生成及完整4h×K4×DDIM20反向验证；正式P2/P3未完成，当前未达8mm。
+
+最新冻结权重诊断：[v10瓶颈分析](../../../experiments/archive-2026-11/20261123_terrain_diffusion_v10_diagnosis/ANALYSIS.md)。同人口固定高程IDW12.290mm优于当前B1平均16.299mm，优先改进观测/高差编码。训练真实目标历史带来明显优势，自生成历史在layout0的两种子诊断中没有稳定点值收益；查询32→137有输出敏感性，K4→K32约减少1.3mm集合均值评分误差。优化有有效学习，尚不能判定收敛或统一过拟合；本次未重训、未读取确认/C/D标签。
+
+最新实现：[v10真实本机筛查](../../../experiments/archive-2026-11/20261123_terrain_diffusion_v10/RESULTS.md)。已按允许变量独立QC激活410训练/137验证合同，确认138及C/D标签保持隔离。B1/B2/D0/D1两种子各1000步，平均宏RMSE分别16.299/18.820/19.338/18.860mm；这是新人口下的缩减筛查，不能与旧v04约9mm直接比较。已提供真实训练曲线、概率/地形诊断、24h生成及完整4h×K4×DDIM20反向验证；正式P2/P3未完成，当前未达8mm。
 
 设计入口：[地形感知时空图扩散v2](../../../docs/superpowers/specs/2026-11-23-terrain-temporal-diffusion-v2.md)。旧A+B685站按100km块与物理组形成训练410、验证137、空间确认138；原C/D各110保留登记角色。训练池内动态条件/目标轮换，直接生成ZWD。旧A-only协议用于历史复现，不再作为新轨道的唯一条件规则。v10原型与正式设计的差异在代码README逐项列出。
 

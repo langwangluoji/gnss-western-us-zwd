@@ -65,7 +65,7 @@ K16的Local−Affine配对差：主日历−0.004540 mm，95%月份区间[−0.0
 
 ![raw与均值保持版本的配对证据](../figures/handoff_20261207/probability_intervals.png)
 
-图中为Local−Affine的F6 fair CRPS差和95%共同月份区间，负值表示Local评分更低；两个日历、K32/K16分别显示。来源：[当前融合summary](../../experiments/us/20261126_best_base_diffusion_fusion/paired/summary.json)。
+图中为Local−Affine的F6 fair CRPS差和95%共同月份区间，负值表示Local评分更低；两个日历、K32/K16分别显示。来源：[当前融合summary](../../experiments/archive-2026-11/20261126_best_base_diffusion_fusion/paired/summary.json)。
 
 ## 5. 欧洲当前场
 
@@ -135,9 +135,9 @@ fair CRPS，单位 mm，越小越好；0、+6 h、+36 h 三个时效。
 ## 9. 数字来源
 
 - [阶段总报告](../research_notes/2026-11-26-final-research-summary.md)
-- [美国概率融合 summary](../../experiments/us/20261126_best_base_diffusion_fusion/paired/summary.json)
-- [Joint 主日历 summary](../../experiments/us/20261126_directed_lag_v2/paired_calendar8/summary.json)
-- [Joint 补日历 summary](../../experiments/us/20261126_directed_lag_v2/paired_calendar15/summary.json)
+- [美国概率融合 summary](../../experiments/archive-2026-11/20261126_best_base_diffusion_fusion/paired/summary.json)
+- [Joint 主日历 summary](../../experiments/archive-2026-11/20261126_directed_lag_v2/paired_calendar8/summary.json)
+- [Joint 补日历 summary](../../experiments/archive-2026-11/20261126_directed_lag_v2/paired_calendar15/summary.json)
 - [欧洲点场结果](../../research/europe_vmf3_20261126/point_results.json)
 - [欧洲概率结果](../../research/europe_vmf3_20261126/probability_results.json)
 

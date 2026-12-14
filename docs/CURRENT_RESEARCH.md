@@ -1,3 +1,7 @@
+> [当前模型与结果](../experiments/us/README.md) · [已完成的 v2 2020 年滚动评价](../experiments/us/20261211_ground_field_v2_final_e5_rolling/REPORT_2020_ROLLING.md)
+
+## 历史研究记录（数据隔离状态以当时协议为准）
+
 > 新研究轨道总览：已完成 [v2.5 T/P 旁路与概率评价](../experiments/us/20261210_ground_field_v25_plan/REPORT.md)、[v2.5 tp_clock 单变量消融](../experiments/us/20261211_ground_field_v25_tp_clock/REPORT.md)、[v2.4 Hybrid 纯 ZWD 胜出骨干](../experiments/us/20261210_ground_field_v24_backbone/REPORT.md) 及 v2.1–v2.3 开发验证；2020 全年终评与 222 独立测试站继续保持零读取隔离。
 
 # 当前研究入口

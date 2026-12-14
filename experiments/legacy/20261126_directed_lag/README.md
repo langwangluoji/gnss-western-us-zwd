@@ -1,6 +1,6 @@
 # 20261126_directed_lag
 
-当前公开来源：`experiments/us/20261126_directed_lag`；[来源目录](../../us/20261126_directed_lag)。
+当前公开来源：`experiments/archive-2026-11/20261126_directed_lag`；[来源目录](../../archive-2026-11/20261126_directed_lag)。
 
 历史路径：`research_pipeline/studies/us_dense_zwd_20261105_v1/03_code/gnss_field_server/results/20261126_directed_lag`。
 
@@ -16,8 +16,8 @@
 
 ## 状态依据
 
-- [experiments/us/20261126_directed_lag/factorized_s17/status.json](../../us/20261126_directed_lag/factorized_s17/status.json)，status：STOPPED_AT_BUDGET
-- [experiments/us/20261126_directed_lag/factorized_s42/status.json](../../us/20261126_directed_lag/factorized_s42/status.json)，status：STOPPED_AT_BUDGET
+- [experiments/archive-2026-11/20261126_directed_lag/factorized_s17/status.json](../../archive-2026-11/20261126_directed_lag/factorized_s17/status.json)，status：STOPPED_AT_BUDGET
+- [experiments/archive-2026-11/20261126_directed_lag/factorized_s42/status.json](../../archive-2026-11/20261126_directed_lag/factorized_s42/status.json)，status：STOPPED_AT_BUDGET
 
 ## 报告中的阶段声明
 
@@ -29,12 +29,12 @@
 
 ## 原始协议、结果与报告
 
-- [experiments/us/20261126_directed_lag/factorized_s17/progress.json](../../us/20261126_directed_lag/factorized_s17/progress.json)（status；read）
-- [experiments/us/20261126_directed_lag/factorized_s17/protocol.json](../../us/20261126_directed_lag/factorized_s17/protocol.json)（protocol；read）
-- [experiments/us/20261126_directed_lag/factorized_s17/status.json](../../us/20261126_directed_lag/factorized_s17/status.json)（status；read）
-- [experiments/us/20261126_directed_lag/factorized_s42/progress.json](../../us/20261126_directed_lag/factorized_s42/progress.json)（status；read）
-- [experiments/us/20261126_directed_lag/factorized_s42/protocol.json](../../us/20261126_directed_lag/factorized_s42/protocol.json)（protocol；read）
-- [experiments/us/20261126_directed_lag/factorized_s42/status.json](../../us/20261126_directed_lag/factorized_s42/status.json)（status；read）
+- [experiments/archive-2026-11/20261126_directed_lag/factorized_s17/progress.json](../../archive-2026-11/20261126_directed_lag/factorized_s17/progress.json)（status；read）
+- [experiments/archive-2026-11/20261126_directed_lag/factorized_s17/protocol.json](../../archive-2026-11/20261126_directed_lag/factorized_s17/protocol.json)（protocol；read）
+- [experiments/archive-2026-11/20261126_directed_lag/factorized_s17/status.json](../../archive-2026-11/20261126_directed_lag/factorized_s17/status.json)（status；read）
+- [experiments/archive-2026-11/20261126_directed_lag/factorized_s42/progress.json](../../archive-2026-11/20261126_directed_lag/factorized_s42/progress.json)（status；read）
+- [experiments/archive-2026-11/20261126_directed_lag/factorized_s42/protocol.json](../../archive-2026-11/20261126_directed_lag/factorized_s42/protocol.json)（protocol；read）
+- [experiments/archive-2026-11/20261126_directed_lag/factorized_s42/status.json](../../archive-2026-11/20261126_directed_lag/factorized_s42/status.json)（status；read）
 
 ## 待核查项
 
