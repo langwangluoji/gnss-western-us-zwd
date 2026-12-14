@@ -109,7 +109,15 @@ class Head(nn.Module):
                 0.6 * gate[:, 6, None, None].tanh() * directional[:, :, None]
             )
         feature = torch.cat([base, pool(torch.exp(-energy.clamp_max(32)))], 1)
-        amp = 0.25 + 6 * nn.functional.softplus(self.net(feature))
+        if stage == -1:
+            feature = torch.cat([feature[:, :8], torch.zeros_like(feature[:, 8:])], 1)
+        raw = self.net(feature)
+        if stage == -2:
+            no_p = self.net(
+                torch.cat([feature[:, :12], torch.zeros_like(feature[:, 12:])], 1)
+            )
+            raw = torch.cat([no_p[:, :3], raw[:, 3:4], no_p[:, 4:]], 1)
+        amp = 0.25 + 6 * nn.functional.softplus(raw)
         factor = (
             torch.exp(0.8 * self.cov_scale(gate_input).squeeze(-1).tanh())
             if stage in (6, 9, 10)
