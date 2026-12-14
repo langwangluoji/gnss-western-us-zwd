@@ -1,6 +1,6 @@
 # 地形如何进入 ZWD 场模型｜v3.2 综合实验设计
 
-**首要检验目标是降低 10 km 内站间 ZWD 差值的六小时预报误差，同时守住单站精度。** 先判断地形信息在条件站之间和从条件站到查询点两条路径上分别有多少价值，再测试山脊方向、天气状态和空间分辨率的交互。仅地形采样审计已完成，模型训练待执行。
+**首要检验目标是降低 10 km 内站间 ZWD 差值的六小时预报误差，同时守住单站精度。** 先判断地形信息在条件站之间和从条件站到查询点两条路径上分别有多少价值，再测试山脊方向、天气状态和空间分辨率的交互。2026-12-14 已通过 G0 并启动本机 G1 筛选。[启动记录](activation.json)保存设计与源码校验值。原 design.json 保留设计时的状态。G2 选型及 G3 正式训练尚未启动。
 
 [机器可读设计](design.json) · [采样核查](profiles.csv) · [复算程序](audit.py) · [原型成绩](../20261214_v32/) · [联合概率对照](../20261214_v31_transfer/)
 
@@ -101,3 +101,9 @@ flowchart TD
 ## 6　产物
 
 [design.json](design.json) 固定候选开关与预算，状态为设计。运行本目录 audit.py 可复算 [profiles.csv](profiles.csv)，只依赖本地拟合布局、站点坐标和 SRTM。训练阶段另保存每种子逐布局逐时效评分、分层样本数、区间、置乱对照、显存和推理耗时。权重、地形块与原始数据留在本地。
+
+## 7　启动与复算
+
+仓库根目录设置 PYTHONPATH 为 src 和根目录。使用既有 v3.2 数据块，依次运行 [地形缓存](../../../research/ground_field_v2/terrain_cache.py)、[筛选程序](../../../research/ground_field_v2/terrain_screen.py) 的 check 和 screen 子命令。先核实没有活动队列。screen 会复用已完成的组，已保存末步权重及损失的组可恢复评分，未保存末步权重的组从头训练。[工程检查](../../../research/ground_field_v2/terrain_verify.py) · [图模型](../../../src/gnss_field/ground_field/terrain.py) · [配对选型](../../../research/ground_field_v2/terrain_select.py)。
+
+本地目录为 artifacts/ground_field_v2/terrain_r1。live.json 每 100 步更新，scores.csv 在每组评估后更新。运行 terrain_select.py 只比较两种子均完成的配置，齐全后才输出候选。五步工程测试包含首次优化器初始化，千点耗时仅含已缓存地形的预测。历史权重与数据留在本地。

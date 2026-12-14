@@ -1,0 +1,35 @@
+{
+  "loss": [
+    0.7271900773048401,
+    0.6212925910949707,
+    0.5732710957527161,
+    1.5544065237045288,
+    0.49533072113990784
+  ],
+  "seconds_per_step": 0.47528518000035547,
+  "query1000_ms": 25.39043999859132,
+  "peak_MiB": 1394.8857421875,
+  "cache_bytes": 131820372,
+  "design_sha256": "20446d7cae4a6404b5ff93b90e58e3d4e2887481a6451a37f195f94d8e2dc693",
+  "phase": "G1_started",
+  "device": "RTX 4060 Laptop",
+  "profile_count": 452272,
+  "screen_groups": 24,
+  "steps_per_group": 4000,
+  "formal_started": false,
+  "source_sha256": {
+    "research/ground_field_v2/terrain_cache.py": "e238587df9a768ba7520b6ea9bcb10c235f40200e5cae2fafd3ee2afe5bbf4aa",
+    "research/ground_field_v2/terrain_screen.py": "58b49da0707828ead53f34d201571fc4d97f962d31f4db161196cf9dccd2fbce",
+    "research/ground_field_v2/terrain_select.py": "421d549ebfd4fa7d417eb0d26806e1baa97d47cdafa71edf621688b881ecd78c",
+    "research/ground_field_v2/terrain_verify.py": "e42476445cebc0b5a8b2d3048628ff3f4cd0c7e28691cca14e3af4c1ca64e44a",
+    "src/gnss_field/ground_field/terrain.py": "55be7153d84640a4e45f784847dd70662eb36c90ddc706f7e4c2374aa134f23d",
+    "research/ground_field_v2/v32_prepare.py": "d8e8346f7f4f9fbdae82638c0676bfce020935cd15d4c33649df0eafd8d9f6ea",
+    "research/ground_field_v2/v32_screen.py": "cd1ae965f62c5c47c8d330ed3880faa3ea2bca2444c1e72ba0c7fd0abb203f76",
+    "src/gnss_field/ground_field/v32.py": "c755b37ed2a423b33ef6c5ccc6188058cd95d94d8d0e1ce81fdde2a44c46a882",
+    "experiments/us/20261214_v32_terrain_design/design.json": "20446d7cae4a6404b5ff93b90e58e3d4e2887481a6451a37f195f94d8e2dc693"
+  },
+  "cache_sha256": {
+    "edges.npy": "53be65ba9e6755eef4906d1c22c4ac7f4cfb14076bac7ed15e29662c6605c881",
+    "patch.npy": "a51b89b6c6037e009dc1f6bc899fab839f642233f20af5a512854792231bc468"
+  }
+}
