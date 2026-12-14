@@ -1,0 +1,15 @@
+{
+  "sha256": "d6ceb08582473e03ccc593879589bea94e07e622069a83a82a44ef11574d6a5d",
+  "egm96": "db493027562c9b004d7220fa881f5603adada4e1c5029b933fa7de4547b0e78d",
+  "valid": 360408831,
+  "stations": 1251,
+  "direct": 1249,
+  "missing": 1,
+  "median_abs_m": 7.840582848724679,
+  "p95_abs_m": 31.65656670102981,
+  "low_support": [
+    19,
+    35,
+    46
+  ]
+}

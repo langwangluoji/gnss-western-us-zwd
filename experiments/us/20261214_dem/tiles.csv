@@ -1,0 +1,15 @@
+tile,url,sha256,valid
+srtm_12_03,https://srtm.csi.cgiar.org/wp-content/uploads/files/srtm_5x5/TIFF/srtm_12_03.zip,8c0d186081949086f2bbd3c726727afa5a394d91bd78770d74565aba5d16d167,28966088
+srtm_13_03,https://srtm.csi.cgiar.org/wp-content/uploads/files/srtm_5x5/TIFF/srtm_13_03.zip,79e3169c8c639fce9087b2a1cdfc2b47dcae0474eed02a5cd0102910bb7134cc,36000000
+srtm_14_03,https://srtm.csi.cgiar.org/wp-content/uploads/files/srtm_5x5/TIFF/srtm_14_03.zip,488fd2b05848fdc302a2c228414cc1b739f32a5d91f8dab2c4f7beae4aff73e5,36000000
+srtm_12_04,https://srtm.csi.cgiar.org/wp-content/uploads/files/srtm_5x5/TIFF/srtm_12_04.zip,177d40900984a1c702a097c27492643793e2f6b6a4a49036dfb7dd1387b0bd10,30483964
+srtm_13_04,https://srtm.csi.cgiar.org/wp-content/uploads/files/srtm_5x5/TIFF/srtm_13_04.zip,d33dab3cc666a3d7aa64a5cb96a356951179ff19a010fc2adbeddc0b02992e83,36000000
+srtm_14_04,https://srtm.csi.cgiar.org/wp-content/uploads/files/srtm_5x5/TIFF/srtm_14_04.zip,bbde73054b66ae2c738d595c1a5e0a5a82efaa78c994b26f7a6e1dc3cc8ed580,36000000
+srtm_12_05,https://srtm.csi.cgiar.org/wp-content/uploads/files/srtm_5x5/TIFF/srtm_12_05.zip,b8650ac03eef94ed2b108ea3f37fb68a7aa65618a4a149ee37ff503e1f2bda52,17733681
+srtm_13_05,https://srtm.csi.cgiar.org/wp-content/uploads/files/srtm_5x5/TIFF/srtm_13_05.zip,fd8075988ad481df0d450f9a32a2fd2209644bf0fff670db596e07f54152c70a,36000000
+srtm_14_05,https://srtm.csi.cgiar.org/wp-content/uploads/files/srtm_5x5/TIFF/srtm_14_05.zip,f41863cc7b58759fd4f9f978d5626e8be60b7885771666e1e2101696a2358fcd,36000000
+srtm_12_06,https://srtm.csi.cgiar.org/wp-content/uploads/files/srtm_5x5/TIFF/srtm_12_06.zip,7db95f32dd074f86fe22f6abc7fde7fa40019514f203cb3e45d861c9ec547733,506447
+srtm_13_06,https://srtm.csi.cgiar.org/wp-content/uploads/files/srtm_5x5/TIFF/srtm_13_06.zip,011f4b971c4a28b683150507c2d9157e544a664edf562ee8e46d0d24eb18b197,17521368
+srtm_14_06,https://srtm.csi.cgiar.org/wp-content/uploads/files/srtm_5x5/TIFF/srtm_14_06.zip,c3734439ce68c08b0e06e8600897d1b31e6eb26e8f7efc8de76f2d7920bfa522,32244427
+srtm_13_07,https://srtm.csi.cgiar.org/wp-content/uploads/files/srtm_5x5/TIFF/srtm_13_07.zip,8b71e8d368aa401abedcbc5bf65bd2d4cb3fbb33b20c1c96075abb3c2c06ebab,547134
+srtm_14_07,https://srtm.csi.cgiar.org/wp-content/uploads/files/srtm_5x5/TIFF/srtm_14_07.zip,b5696f63df8805e940142cbb52ee9e3cd405e28aaf7f00c4f410e4dc90cfefc0,16405722
