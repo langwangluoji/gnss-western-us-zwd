@@ -40,134 +40,118 @@ PALETTE = {
 
 
 def draw_architecture():
-    fig, ax = plt.subplots(figsize=(15.2, 6.6), dpi=300)
-    ax.set_xlim(0, 100)
-    ax.set_ylim(0, 48)
+    """Space mean path at lead zero. All shapes omit the batch dimension."""
+    from matplotlib.patches import Circle
+    fig = plt.figure(figsize=(10, 13.2))
+    ax = fig.add_axes([0, 0, 1, 1], xlim=(0, 1000), ylim=(1320, 0))
     ax.axis("off")
+    ink, muted, line = "#102A43", "#465C72", "#56718A"
+    blue, teal, gold = "#2357B4", "#08776F", "#AB5214"
+    sky, mint, sand = "#EAF2FF", "#E3F6F1", "#FFF2E2"
 
-    def card(x, y, w, h, fc, ec, title, title_color):
-        box = FancyBboxPatch(
-            (x, y), w, h,
-            boxstyle="round,pad=0.4,rounding_size=1.2",
-            facecolor=fc, edgecolor=ec, linewidth=1.4, zorder=1
-        )
-        ax.add_patch(box)
-        ax.text(
-            x + w / 2, y + h - 1.5, title,
-            ha="center", va="top", fontsize=11.2, fontweight="bold", color=title_color, zorder=3
-        )
+    def label(x, y, s, size=14, color=ink, bold=False, align="center"):
+        ax.text(x, y, s, fontsize=size, ha=align, va="center", color=color,
+                weight="bold" if bold else "normal", zorder=6)
 
-    def node(x, y, w, h, text, fc="white", ec="#94A3B8", lw=1.1, fs=9.3, tc="#0F172A", bold=False):
-        box = FancyBboxPatch(
-            (x, y), w, h,
-            boxstyle="round,pad=0.25,rounding_size=0.7",
-            facecolor=fc, edgecolor=ec, linewidth=lw, zorder=2
-        )
-        ax.add_patch(box)
-        ax.text(
-            x + w / 2, y + h / 2, text,
-            ha="center", va="center", fontsize=fs,
-            fontweight="bold" if bold else "normal",
-            color=tc, linespacing=1.32, zorder=3
-        )
+    def box(x, y, w, h, fill, edge="none", radius=10):
+        ax.add_patch(FancyBboxPatch((x,y), w,h, boxstyle=f"round,pad=0,rounding_size={radius}",
+                                    facecolor=fill, edgecolor=edge, lw=1.15, zorder=2))
 
-    def arrow(x1, y1, x2, y2, color="#475569", lw=1.4, rad=0.0):
-        arr = FancyArrowPatch(
-            (x1, y1), (x2, y2),
-            connectionstyle=f"arc3,rad={rad}",
-            arrowstyle="-|>,head_length=5.5,head_width=3.2",
-            color=color, linewidth=lw, zorder=4
-        )
-        ax.add_patch(arr)
+    def link(points, color=line, tip=True):
+        x,y = zip(*points)
+        ax.plot(x,y,lw=1.55,color=color,zorder=3,solid_capstyle="round")
+        if tip:
+            ax.add_patch(FancyArrowPatch(points[-2],points[-1],arrowstyle="-|>",
+                         color=color,lw=1.6,mutation_scale=13,shrinkA=0,shrinkB=0,zorder=4))
 
-    ax.text(
-        50, 46.6,
-        "自适应站点图模型（Space）前向重建原理示意",
-        ha="center", va="top", fontsize=14.5, fontweight="bold", color="#0F172A"
-    )
-    ax.text(
-        50, 44.1,
-        "输入为可见站的 ZWD 观测序列、静态地理特征与时间信息",
-        ha="center", va="top", fontsize=10.0, color="#475569"
-    )
+    def down(x, a, b, color=line):
+        link([(x,a),(x,b)], color)
 
-    # Stage 1: Temporal encoding
-    card(1.2, 6.8, 28.8, 35.0, "#F8FAFC", "#CBD5E1", "1. 多尺度因果时序编码（按站独立）", "#1E293B")
-    node(2.8, 33.0, 25.6, 5.2, "可见条件站因果序列与 8 维地理地形\n(ZWD、缺失掩码、观测年龄、日/年时钟、高程)")
-    node(2.8, 24.8, 25.6, 6.0, "四窗口先裁剪再分箱（防长窗渗入短窗）\n6h (6×1h)、24h (24×1h)\n168h (48 单元)、720h (71 单元)", fs=8.8)
-    node(2.8, 17.3, 25.6, 5.1, "共享 2 层 4 头因果 Transformer（d = 128）\n取各非空窗口末单元归一化隐状态 $z_i^{(L)}$")
-    node(
-        2.8, 8.6, 25.6, 6.2,
-        "四窗口固定等权融合\n$h_i^{(0)} = \\frac{1}{|\\mathcal{W}_i|} \\sum_{L \\in \\mathcal{W}_i} z_i^{(L)}$（屏蔽空窗）",
-        fc="#ECFDF5", ec="#0F766E", lw=1.4, tc="#065F46", bold=True
-    )
-    arrow(15.6, 33.0, 15.6, 31.05)
-    arrow(15.6, 24.8, 15.6, 22.65)
-    arrow(15.6, 17.3, 15.6, 15.05)
+    def section(y, num, title, color, note):
+        box(28,y,944,42,color,radius=7)
+        label(46,y+21,num+"    "+title,15,"white",True,"left")
+        label(954,y+21,note,13,"white",False,"right")
 
-    # Stage 2: True station graph
-    card(32.8, 6.8, 32.8, 35.0, "#F0FDFA", "#5EEAD4", "2. 真实站点图双支路消息传递（× 2 层）", "#0F766E")
-    node(
-        34.6, 33.0, 29.2, 5.2,
-        "动态重构当前有效观测节点集 $S_{\\mathrm{act}}(t)$\n真实物理测站即图节点，按实际可用观测构建拓扑",
-        fc="white", ec="#0F766E", lw=1.1
-    )
-    node(
-        34.5, 19.6, 15.2, 10.6,
-        "局地多尺度注意力\n（排除自环）\n最近 8 / 32 / 96 异站\n4 维几何边偏置\n$(\\Delta x,\\Delta y,\\Delta z,\\ln d)$\n粗到细门控聚合",
-        fc="white", ec="#0D9488", lw=1.1, fs=8.7
-    )
-    node(
-        51.1, 19.6, 12.8, 10.6,
-        "区域共同趋势\n（剔除自身）\n其余有效站均值\n$\\bar{h}_{-i}$ 与站际偏差\n$h_i - \\bar{h}_{-i}$\n映射提取大尺度背景",
-        fc="white", ec="#0D9488", lw=1.1, fs=8.7
-    )
-    node(
-        34.6, 8.6, 29.2, 7.6,
-        "双支路残差融合与层更新\n$h_i \\leftarrow h_i + B_{\\mathrm{adapt}}(i) + R(i)$，再经 LN + FFN\n输出各观测站的空间增强节点表征",
-        fc="#CCFBF1", ec="#0F766E", lw=1.3, tc="#115E59", fs=9.0
-    )
-    arrow(49.2, 33.0, 42.1, 30.45, color="#0F766E")
-    arrow(49.2, 33.0, 57.5, 30.45, color="#0F766E")
-    arrow(42.1, 19.6, 45.8, 16.45, color="#0F766E")
-    arrow(57.5, 19.6, 52.6, 16.45, color="#0F766E")
+    label(30,36,"Space   /   稀疏 GNSS 站网的湿延迟场重建",22,ink,True,"left")
+    label(30,76,"当前时刻  h = 0      ·      S 个参考站      ·      Q 个目标位置      ·      图中省略批次维",13,muted,False,"left")
+    section(106,"01","逐站时间编码",blue,"各站共享参数，独立提取历史特征")
+    box(40,166,536,75,sky)
+    label(308,187,"参考站 ZWD 序列  ·  S × 720 小时",15,blue,True)
+    label(308,218,"观测值、缺测标记与时间信息",13)
+    box(612,166,348,75,sky)
+    label(786,187,"站点地理特征  ·  S × 8",15,blue,True)
+    label(786,218,"位置、高程、海岸距离等",13)
+    link([(308,241),(308,256)],blue,False)
+    link([(104,256),(512,256)],blue,False)
+    for x,t,n in zip([104,240,376,512],["6 小时","24 小时","7 天","30 天"],[6,24,48,71]):
+        down(x,256,272,blue)
+        box(x-63,272,126,68,"white","#91B2EA",7)
+        label(x,292,t,14,blue,True)
+        label(x,320,f"{n} 个单元",12,muted)
+        down(x,340,365,blue)
+    down(786,241,272,blue)
+    box(612,272,348,68,"white","#91B2EA")
+    label(786,293,"地理特征映射",14,blue,True)
+    label(786,320,"8 → 128 → 128",13)
+    down(786,340,365,blue)
+    box(40,365,920,80,sky)
+    label(500,387,"各窗口序列投影  +  地理嵌入    →    因果 Transformer × 2",16,blue,True)
+    label(500,420,"4 头自注意力   ·   隐层 128 维   ·   每个窗口取最后一个时间单元的状态",13)
+    down(500,445,467)
+    box(155,467,690,48,"white","#91B2EA")
+    label(500,491,"有效窗口等权融合    →    站点初始表示   S × 128",15,blue,True)
 
-    # Stage 3: Continuous spatial query
-    card(68.4, 6.8, 30.4, 35.0, "#EFF6FF", "#93C5FD", "3. 连续坐标单向查询与邻域门控", "#1D4ED8")
-    node(
-        70.0, 33.0, 27.2, 5.2,
-        "任意查询坐标 $(x_q, y_q, z_q)$ 与目标时钟\n无需目标站历史或气象；查询间无边，子集无关"
-    )
-    node(
-        70.0, 24.4, 27.2, 6.0,
-        "跨尺度条件站图读取（边界同距全并入）\n并行计算 $B_8(q), B_{32}(q), B_{96}(q)$ 读出向量"
-    )
-    node(
-        70.0, 15.2, 27.2, 6.8,
-        "粗到细单调自适应门控\n$B_{\\mathrm{adapt}}(q) = B_{96} + g_{32}(B_{32}-B_{96}) + g_8(B_8-B_{32})$\n其中 $0 \\leq g_8 = g_{32}\\tilde{g}_8 \\leq g_{32} \\leq 1$",
-        fc="#DBEAFE", ec="#2563EB", lw=1.3, tc="#1E3A8A", bold=True, fs=8.8
-    )
-    node(
-        70.0, 8.6, 27.2, 4.6,
-        "回归头（LN → 128 → 256 → SiLU → 1）\n输出当前天顶湿延迟 $\\hat{Z}_q(t)$（mm）",
-        fc="#0F766E", ec="#0F766E", lw=1.2, tc="white", bold=True
-    )
-    arrow(83.6, 33.0, 83.6, 30.65, color="#1D4ED8")
-    arrow(83.6, 24.4, 83.6, 22.25, color="#1D4ED8")
-    arrow(83.6, 15.2, 83.6, 13.45, color="#1D4ED8")
-
-    # Inter-stage connections
-    arrow(28.65, 11.7, 34.35, 35.6, color="#0F766E", lw=1.6, rad=-0.16)
-    arrow(64.05, 12.4, 69.75, 27.4, color="#1D4ED8", lw=1.6, rad=-0.12)
-
-    # Bottom training banner
-    node(
-        1.2, 1.0, 97.6, 4.1,
-        "训练约束与空间正则：2016–2018 年 908 站拟合 | 30% 概率屏蔽查询周围 100 km 内全部条件站（空间挖洞） | 目标函数含 150 km 内站对差值正则项（权重 0.25）",
-        fc="#F1F5F9", ec="#CBD5E1", lw=1.0, fs=9.2, tc="#334155"
-    )
-
-    fig.savefig(FIG_DIR / "space_architecture.png", dpi=300, bbox_inches="tight", pad_inches=0.16)
+    section(540,"02","站点图消息传递  × 2",teal,"每层输入与输出均为 S × 128")
+    down(500,515,538)
+    down(500,582,600,teal)
+    link([(255,600),(745,600)],teal,False)
+    for x in (255,745):
+        down(x,600,618,teal)
+    for x in (40,530):
+        box(x,618,430,122,mint)
+    label(310,645,"局地多尺度注意力",15,teal,True)
+    label(310,679,"最近 8 / 32 / 96 站",14)
+    label(310,711,"按位置与高差融合邻站特征",12,muted)
+    label(798,645,"区域共同趋势",15,teal,True)
+    label(798,679,"其余有效站的均值",14)
+    label(798,711,"结合本站与区域均值的差异",12,muted)
+    pts=[(-36,-31),(10,-38),(37,-17),(-42,10),(28,33),(-12,36),(0,0)]
+    for cx in [104,594]:
+        for i,(u,v) in enumerate(pts):
+            if i<6 and (cx==594 or i in [1,2,3,5]):
+                link([(cx+u,679+v),(cx,679)],"#69ADA5",False)
+            ax.add_patch(Circle((cx+u,679+v),8 if i==6 else 5.5,
+                         fc=teal if i==6 else "white",ec=teal,lw=1.5,zorder=5))
+    for x in (255,745):
+        down(x,740,767,teal)
+    link([(500,600),(500,767)],teal)
+    box(145,767,710,50,"white","#65B6A7")
+    label(500,792,"输入 + 局地消息 + 区域消息    →    残差前馈网络",15,teal,True)
+    down(500,817,838)
+    section(840,"03","连续坐标查询与解码",gold,"目标位置之间独立查询")
+    box(40,902,430,83,mint)
+    label(255,926,"更新后的参考站表示",15,teal,True)
+    label(255,960,"S × 128    →    键 K、值 V",14)
+    box(530,902,430,83,sand)
+    label(745,926,"目标位置  Q × 8  +  时间编码",15,gold,True)
+    label(745,960,"地理、时效与时钟嵌入   →   查询向量",13)
+    link([(500,882),(500,892),(255,892),(255,902)],teal)
+    for x,c in [(255,teal),(745,gold)]:
+        down(x,985,1015,c)
+    box(70,1015,860,85,sand)
+    label(500,1040,"4 头交叉注意力    →    8 / 32 / 96 站邻域自适应融合",15,gold,True)
+    label(500,1075,"每个目标位置从参考站中读取信息，得到空间特征  Q × 128",13)
+    down(500,1100,1122,gold)
+    link([(960,944),(979,944),(979,1148),(887,1148)],gold)
+    box(113,1122,774,52,"white","#E6A56B")
+    label(500,1148,"空间特征 + 查询向量    →    层归一化    →    128 → 256    →    SiLU",14,gold,True)
+    down(500,1174,1204,gold)
+    box(72,1204,856,84,ink)
+    label(500,1229,"线性输出  256 → 1    ·    恢复物理量纲",13,"#BCD3EA")
+    label(500,1263,"每个目标位置的当前天顶湿延迟   ZWD    /    Q × 1  (mm)",17,"white",True)
+    fig.savefig(FIG_DIR/"space_architecture.png",dpi=220)
+    with plt.rc_context({"pdf.fonttype": 42}):
+        fig.savefig(FIG_DIR/"space_architecture.pdf")
     plt.close(fig)
 
 

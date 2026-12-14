@@ -44,7 +44,7 @@
 
 ![自适应站点图模型 Space 前向重建原理示意](experiments/us/20261212_station_graph/figures/space_architecture.png)
 
-**图 1**　自适应站点图模型（Space）前向架构示意。模型由按站因果时序编码、真实站图双支路消息传递以及面向连续坐标的粗到细邻域查询三部分组成。
+**图 1　Space 当前场重建的数据流。** S 表示参考站数，Q 表示目标位置数。蓝色部分提取各站的历史特征，绿色部分融合局地与区域信息，橙色部分将目标位置的查询向量与从站网读取的特征相加，输出每个位置的 ZWD。[下载矢量图（PDF）](experiments/us/20261212_station_graph/figures/space_architecture.pdf)
 
 ### 2.1 多窗口先裁剪再分箱与等权融合
 
