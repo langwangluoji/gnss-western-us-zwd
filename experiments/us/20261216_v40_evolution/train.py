@@ -1,0 +1,204 @@
+"""v4.0 paired fixed-budget training and free-run evaluation."""
+
+import math, time, sys, json, hashlib, subprocess
+from pathlib import Path
+import torch as t
+import numpy as np
+
+parent = Path(__file__).resolve().parent.parent / "20261215_v37_dynamics"
+p9 = parent.parent / "20261216_v39_history"
+p11 = parent.parent / "20261216_v310_transport"
+sys.path.extend([str(parent), str(p9), str(p11)])
+from run import (
+    schedule,
+    base,
+    orig,
+    layouts,
+    here,
+    Field,
+    objective,
+    root,
+)
+
+p8 = parent.parent / "20261216_v38_scale"
+sys.path.append(str(p8))
+from transport import composite
+
+prior = parent.parent / "20261216_v311_memory"
+sys.path.append(str(prior))
+from evolution import Evolution as Memory
+from observations import batch, evaluate
+from evaluation import assess
+import csv
+from score import macro
+
+out = root / "v40_evolution"
+out.mkdir(exist_ok=True)
+arms = ["blind", "direct", "roll", "split", "lead", "physics", "smooth", "reverse"]
+
+
+def train(seed, arm, plan, probe=False):
+    t.manual_seed(seed)
+    variant = arm
+    print("input", variant, flush=True)
+    net = Memory(arm).cuda()
+    opt = t.optim.AdamW(net.parameters(), fused=True)
+    folder = out / f"{arm}_{seed}"
+    sig = hashlib.sha256(
+        b"".join(
+            f.read_bytes()
+            for f in [
+                parent / "model.py",
+                parent / "run.py",
+                Path(__file__),
+                p8 / "scale.py",
+                p9 / "history.py",
+                p9 / "dynamics.py",
+                p11 / "transport.py",
+                prior / "dual.py",
+                Path(__file__).with_name("evolution.py"),
+                Path(__file__).with_name("observations.py"),
+                Path(__file__).with_name("evaluation.py"),
+                parent / "score.py",
+            ]
+        )
+    ).hexdigest()
+    start, best, wait = 0, 1e9, 0
+    if not probe:
+        folder.mkdir(exist_ok=True)
+        if (folder / "last.pt").exists():
+            a = t.load(folder / "last.pt", map_location="cpu", weights_only=True)
+            assert a["sig"] == sig and a["variant"] == variant
+            net.load_state_dict(a["net"])
+            opt.load_state_dict(a["opt"])
+            start, best, wait = a["step"], a["best"], a["wait"]
+    cur = [a[0].clone() for a in plan]
+
+    def fb():
+        opt.zero_grad(set_to_none=True)
+        args, y = batch(*cur)
+        pred, r, params = net(*args)
+        mode = {"balance": "physical", "damp": "smooth"}.get(arm, arm)
+        loss = (
+            sum(
+                objective(
+                    pred[i : i + 1],
+                    r[i : i + 1],
+                    y[i : i + 1],
+                    args[2][i : i + 1],
+                    mode,
+                )
+                for i in range(2)
+            )
+            * 0.5
+        )
+        loss = loss + 0.035 * composite(pred, params, y, args[2])
+        loss = loss + 0.35 * net.penalty
+        loss.backward()
+        return loss.detach(), t.nn.utils.clip_grad_norm_(net.parameters(), 3)
+
+    stream = t.cuda.Stream()
+    stream.wait_stream(t.cuda.current_stream())
+    with t.cuda.stream(stream):
+        for _ in range(4):
+            fb()
+    t.cuda.current_stream().wait_stream(stream)
+    graph = t.cuda.CUDAGraph()
+    with t.cuda.graph(graph):
+        loss, norm = fb()
+    tick = time.monotonic()
+    n = len(plan[0])
+    for j in range(start, n):
+
+        for dst, src in zip(cur, plan):
+            dst.copy_(src[j])
+        opt.param_groups[0]["lr"] = (
+            0.0003
+            * min((j + 1) / 500, 1)
+            * (0.05 + 0.475 * (1 + math.cos(math.pi * j / 40000)))
+        )
+        graph.replay()
+        opt.step()
+        step = j + 1
+        if step % 100 == 0:
+            assert np.isfinite(float(loss) + float(norm))
+        if step % 1000 and step < n:
+            continue
+        score = macro(evaluate(net))[[0, 6]]
+        key = float(score.mean())
+        assert np.isfinite(key)
+        print(
+            time.ctime(),
+            arm,
+            seed,
+            step,
+            float(loss),
+            score,
+            round(time.monotonic() - tick, 2),
+            flush=True,
+        )
+        if probe:
+            return
+        best = min(best, key)
+        t.save(
+            dict(
+                sig=sig,
+                variant=variant,
+                net=net.state_dict(),
+                opt=opt.state_dict(),
+                step=step,
+                best=best,
+                wait=wait,
+            ),
+            folder / "tmp.pt",
+        )
+        (folder / "tmp.pt").replace(folder / "last.pt")
+        with (folder / "log.jsonl").open("a") as f:
+            print(
+                json.dumps(dict(step=step, score=score.tolist(), best=best, wait=wait)),
+                file=f,
+            )
+        while (
+            int(
+                subprocess.check_output(
+                    [
+                        "nvidia-smi",
+                        "--query-gpu=temperature.gpu",
+                        "--format=csv,noheader,nounits",
+                    ]
+                ).splitlines()[0]
+            )
+            >= 85
+        ):
+            time.sleep(45)
+        tick = time.monotonic()
+    t.save(net.state_dict(), folder / "final.pt")
+    ref = np.load(base / f"checkpoints/joint_off_mean_{seed}/errors.npz")
+    assert np.array_equal(orig, ref["origins"]) and np.array_equal(
+        layouts, ref["layouts"]
+    )
+    for mode in [""]:
+        file = folder / ((mode or "errors") + ".npz")
+        if file.exists():
+            continue
+        e = assess(net, folder)
+        assert np.array_equal(np.isfinite(e), np.isfinite(ref["errors"]))
+        print(arm, seed, mode, macro(e[1::3]), flush=True)
+        np.savez(folder / "tmp.npz", errors=e, origins=orig, layouts=layouts)
+        (folder / "tmp.npz").replace(file)
+    (folder / "done").write_text(sig)
+
+
+if __name__ == "__main__":
+    if sys.argv[1] == "probe":
+        train(17, "physics", schedule(17, 200), True)
+    elif sys.argv[1] == "run":
+        plans = {}
+        for arm in arms:
+            for seed in (17, 42):
+                if (out / f"{arm}_{seed}" / "done").exists():
+                    continue
+                if seed not in plans:
+                    plans[seed] = schedule(seed, 26000)
+                train(seed, arm, plans[seed])
+                t.cuda.empty_cache()
