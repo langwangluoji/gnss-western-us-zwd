@@ -17,14 +17,27 @@ def save(name, columns, rows):
 
 
 def folders():
-    return sorted((root/'v40_evolution').glob('*/done'))
+    return sorted((root / "v40_evolution").glob("*/done"))
+
 
 def refs(arm):
-    return {'direct':['blind'],'roll':['direct'],'split':['roll','direct'],'lead':['split','direct'],'physics':['lead','smooth','reverse','direct'],'reverse':['lead'],'smooth':['lead']}.get(arm,[])
+    return {
+        "latest": ["blind"],
+        "robust": ["direct", "blind", "latest"],
+        "robustphysics": ["physics", "robust", "latest"],
+        "direct": ["blind", "latest"],
+        "roll": ["direct"],
+        "split": ["roll", "direct"],
+        "lead": ["split", "direct"],
+        "physics": ["lead", "smooth", "reverse", "direct"],
+        "reverse": ["lead"],
+        "smooth": ["lead"],
+    }.get(arm, [])
+
 
 def points():
-    runs=[]
-    blocks={}
+    runs = []
+    blocks = {}
     for marker in folders():
         p = marker.parent
         arm, seed = p.name.split("_")
@@ -51,7 +64,9 @@ def points():
         assert np.array_equal(np.isfinite(x["errors"]), np.isfinite(ref["errors"]))
         blocks.setdefault(arm, {})[seed] = bootstrap(x["errors"][1::3])
     save(
-        "runs.csv", "arm seed steps selected code_sha256 final_sha256 error_sha256", runs
+        "runs.csv",
+        "arm seed steps selected code_sha256 final_sha256 error_sha256",
+        runs,
     )
     rows = []
     for arm, v in blocks.items():
@@ -146,5 +161,3 @@ def summarize():
 if __name__ == "__main__":
     summarize()
     points()
-
-
