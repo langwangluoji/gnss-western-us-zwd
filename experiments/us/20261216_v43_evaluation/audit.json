@@ -1,0 +1,30 @@
+[
+  {
+    "model": "blind_17",
+    "rows": 12960,
+    "max_abs_mm": 0.0,
+    "scale_sha256": "8ef6927df9053a74810f8f2e751ce6f562e84f8dcfee383ee186cf7e91cb85f6",
+    "probability_sha256": "276ba45950abbd02180062b9b2080eb8a8bb25da78ee69d65afbc09d0a632acb"
+  },
+  {
+    "model": "blind_42",
+    "rows": 12960,
+    "max_abs_mm": 0.0,
+    "scale_sha256": "2656a5460e8be60c6adccaa14094bb2ff799dcef0523809903bc9512779f6772",
+    "probability_sha256": "dd597368d22233e142a246ca58ba904d5d24f2995a5fe2987a33e7321c7b9f45"
+  },
+  {
+    "model": "robustphysics_17",
+    "rows": 12960,
+    "max_abs_mm": 0.0,
+    "scale_sha256": "4c9bd5ed1f7c8b5e03943a5468fc4e23d73770b9aaa1e1b8c8cb4d1c16f81006",
+    "probability_sha256": "bf8bfbc7d99ee771c19ca4b0e9b4f94e7b38cdf0486f6abcb7d44ebf1348caea"
+  },
+  {
+    "model": "robustphysics_42",
+    "rows": 12960,
+    "max_abs_mm": 0.0,
+    "scale_sha256": "3275101b5e7785f233e5940abff32f7fd756c29ed217a705fb1d7f8d73af1e65",
+    "probability_sha256": "bd01e730d3b98390a01b1f8da5a1af24a8043eb19f5c43e6e0b7b4a5ba5c2751"
+  }
+]

@@ -1,0 +1,74 @@
+{
+  "version": "v4.3",
+  "source_commit": "53d0068e10227d04c54bda73fc33af8e09399d2c",
+  "fit": "2016-2018",
+  "development": 2019,
+  "ref_end": 0,
+  "own_lags": {
+    "blind": [],
+    "robustphysics": [
+      -168,
+      -1
+    ]
+  },
+  "runs": [
+    {
+      "arm": "blind",
+      "seed": "17",
+      "steps": "26000",
+      "selected": "26000",
+      "code_sha256": "09c460f673b9e4a1f106d389dfbf93dc3f781010c7b1019884ce0aebac79eb92",
+      "final_sha256": "29fd1c3bd064d0b79e753e56defcb39de30ff34c3dd2dc6e915172ab8e3886a4",
+      "error_sha256": "a173a721041e68239ea534ce0da0f52111f00467dc1ed1cd4859c8ad1a0050c4"
+    },
+    {
+      "arm": "blind",
+      "seed": "42",
+      "steps": "26000",
+      "selected": "26000",
+      "code_sha256": "09c460f673b9e4a1f106d389dfbf93dc3f781010c7b1019884ce0aebac79eb92",
+      "final_sha256": "199cc944d428ca238ff6673e4a3868e62d38deeb31bc7b55016d0493126037fe",
+      "error_sha256": "86cfec0d38d4a8ed0c948d7d381e97b1ffb6b67b86231befcd443cc70b31e554"
+    },
+    {
+      "arm": "robustphysics",
+      "seed": "17",
+      "steps": "26000",
+      "selected": "26000",
+      "code_sha256": "09c460f673b9e4a1f106d389dfbf93dc3f781010c7b1019884ce0aebac79eb92",
+      "final_sha256": "ca358d471b7c0abaa9eda6746d27eff685d06b6b473662f3ca3e61b7e04ba6cc",
+      "error_sha256": "80cd39b67cd34eebc4491ca67311e50281aa0e789aa9e31ed5a8bc303fd1489f"
+    },
+    {
+      "arm": "robustphysics",
+      "seed": "42",
+      "steps": "26000",
+      "selected": "26000",
+      "code_sha256": "09c460f673b9e4a1f106d389dfbf93dc3f781010c7b1019884ce0aebac79eb92",
+      "final_sha256": "e7f99726e92779302a0ad9dffbc942ab5e98dad251bdb9d631dc2bad1ec5e780",
+      "error_sha256": "927e5f1778913d68095bfde39a75569c943daba9045b042cbed4cd04668ffcb8"
+    }
+  ],
+  "origins_sha256": "9ab79862ce51ebf9049e3a81bf46720b2ad58a8b7c656caa8aeeb9080d028577",
+  "groups": [
+    "season",
+    "height1000m",
+    "coast50km",
+    "relief5km_sd100m",
+    "slope5km_5pct",
+    "history_age",
+    "nearest50km",
+    "height_difference500m"
+  ],
+  "metrics": [
+    "station_macro_rmse",
+    "bias",
+    "mae",
+    "crps",
+    "nll",
+    "coverage50_80_90_95",
+    "width90",
+    "ellipse95"
+  ],
+  "seeds_averaged_after_scoring": true
+}

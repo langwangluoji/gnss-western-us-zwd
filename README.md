@@ -6,6 +6,8 @@
 
 [v3.0 正式结果与消融](experiments/us/20261212_station_graph/RESULTS.md) · [空间分组与逐站分析](experiments/us/20261212_station_graph/SPATIAL.md) · [逐层技术细节](experiments/us/20261212_station_graph/LAYERS.md) · [全部美国站网实验入口](experiments/us/README.md)
 
+[v4.3 时空预报开发评价与归档](experiments/us/20261216_v43_evaluation/) · [v4.2 物理机制消融](experiments/us/20261216_v42_physics/) · [v4.1 收尾复核](experiments/us/20261216_v41_validation/)
+
 [v4.0 预测站历史与概率演变](experiments/us/20261216_v40_evolution/) · [v3.11 自适应时间编码](experiments/us/20261216_v311_memory/)
 
 </div>
