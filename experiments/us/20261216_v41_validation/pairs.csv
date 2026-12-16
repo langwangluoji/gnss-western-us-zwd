@@ -1,0 +1,13 @@
+scope,model,ref,metric,diff,lo,hi
+full,blind,v30,mean1_6,-0.211586,-0.307891,-0.126731
+full,blind,v30,h6,-0.235198,-0.385936,-0.095371
+full,robustphysics,latest,mean1_6,-0.049492,-0.104179,0.003671
+full,robustphysics,latest,h6,-0.077747,-0.140008,-0.015655
+matched,robustphysics,anchor,mean1_6,-1.526511,-1.699659,-1.361891
+matched,robustphysics,anchor,h6,-1.800273,-2.00695,-1.579668
+matched,robustphysics,hold,mean1_6,-3.637393,-3.967315,-3.25843
+matched,robustphysics,hold,h6,-5.245587,-5.671917,-4.769499
+matched,robustphysics,half,mean1_6,-1.034681,-1.210054,-0.848229
+matched,robustphysics,half,h6,-1.419386,-1.718934,-1.105498
+matched,robustphysics,blind,mean1_6,-1.494436,-1.816059,-1.174979
+matched,robustphysics,blind,h6,-0.720229,-0.86667,-0.561101
