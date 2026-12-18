@@ -3,6 +3,7 @@
 | 要找的内容 | 入口 |
 | --- | --- |
 | 汇报与模型原理 | [项目首页](../../README.md) · [逐层结构](20261212_station_graph/LAYERS.md) |
+| v5.5 误差诊断 | [分覆盖度复核](20261218_v55_predictability/coverage.csv) · [起报误差回看](20261218_v55_predictability/projection.py) · [预测尺度对照](20261218_v55_predictability/scale.py) |
 | v5.4 增量方向与厚尾 | [方向互换、创新量校准与概率区间](20261218_v54_anomaly/) |
 | v5.3 双向隐状态 | [端到端续训、移动与静止对照、注意力干预](20261218_v53_eulag/) |
 | v5.2 物理查询与路径隐藏态 | [模型对照与注意力干预](20261218_v52_physics_query/) · [方法原文](20261218_v52_physics_query/LITERATURE.md) |
