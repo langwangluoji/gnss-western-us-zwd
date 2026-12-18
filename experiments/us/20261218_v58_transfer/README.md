@@ -2,6 +2,8 @@
 
 **优先保留参考站轮换与分时效概率校准。** 美国三档开发站网中，轮换参考站均改善了重建与预报。欧洲从头训练后，联合模型的收益集中在近期预报，当前重建与固定历史图模型近似。美国 2020 和欧洲 2024 均有既往结果暴露，本轮为追加回看。欧洲检验架构在新区域重训的适用性，权重由欧洲数据拟合。
 
+[美国逐小时模型架构图](architecture/architecture.png) · [可编辑 SVG](architecture/architecture.svg) · [PDF](architecture/architecture.pdf)
+
 ![训练机制与区域评价](results.png)
 
 ## 1　自监督训练中的站点抽样
