@@ -3,6 +3,7 @@
 | 要找的内容 | 入口 |
 | --- | --- |
 | 汇报与模型原理 | [项目首页](../../README.md) · [逐层结构](20261212_station_graph/LAYERS.md) |
+| v5.8 机制与区域验证 | [参考站轮换、强基线、欧洲重训与概率校准](20261218_v58_transfer/) |
 | v5.7 冻结验证 | [2020 逐日留站、模型对比与联合概率](20261218_v57_frozen/) |
 | v5.6 主干续训 | [位移干预、联合概率与目标复核](20261218_v56_transport/) |
 | v5.5 误差诊断 | [分覆盖度复核](20261218_v55_predictability/coverage.csv) · [起报误差回看](20261218_v55_predictability/projection.py) · [预测尺度对照](20261218_v55_predictability/scale.py) |
