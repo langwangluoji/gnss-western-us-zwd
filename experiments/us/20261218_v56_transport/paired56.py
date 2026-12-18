@@ -11,18 +11,21 @@ import warnings
 
 warnings.filterwarnings("ignore", message="Mean of empty slice")
 out = root / "v56_transport"
-methods = ["base", "control", "static", "mobile", "halt", "reverse"]
+methods = ["base", "continue", "control", "static", "mobile", "halt", "reverse"]
 keys = sorted(archive.loc[17].index)
 densities = [10, 20, 40, 60, 80]
 comparisons = [("mobile", ref) for ref in methods if ref != "mobile"] + [
     ("static", "control"),
     ("control", "base"),
+    ("control", "continue"),
+    ("static", "continue"),
 ]
 
 
 def predictions(d, arm):
     paths = [
-        out / f"e_{arm}_{s}_{key}.npy"
+        (root / "v53_eulag" / "matched" if arm == "continue" else out)
+        / f"e_{arm}_{s}_{key}.npy"
         for s in [17, 42]
         for key in keys
         if key.endswith(f"0.{d//10}")
@@ -33,6 +36,8 @@ def predictions(d, arm):
 
 def run():
     df = pd.read_csv(here / "scores.csv")
+    old = pd.read_csv(here.parent / "20261218_v53_eulag/scores.csv")
+    df = pd.concat([df, old[old.arm == "continue"]])
     assert len(df) == 210 and df.select_dtypes("number").notna().all().all()
     summary = (
         df.groupby(["density", "arm"]).mean(numeric_only=True).drop(columns=["seed"])

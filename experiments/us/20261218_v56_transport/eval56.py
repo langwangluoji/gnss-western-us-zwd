@@ -25,13 +25,13 @@ def infer(net, ids):
 
     def call():
         x = obs.read_history(h[:, None, None] - int(hours[0]), idx[:, None])
-        p, _, (s, _, _) = net(x, g, q, active, h)
+        p, _, (s, r, f) = net(x, g, q, active, h)
         disp = (
             net.exchange.displacement
             if hasattr(net, "exchange")
             else t.zeros_like(x[..., 0])
         )
-        return p * 45 + 80, s, disp
+        return p * 45 + 80, s, disp, f[:, :, ::6], r[..., 1:].prod(-1)
 
     stream = t.cuda.Stream()
     stream.wait_stream(t.cuda.current_stream())
@@ -68,16 +68,56 @@ def replay(seed, arm):
             if dest.exists():
                 continue
             assert set(ids) <= set(sp["fit"])
-            p, s, m = infer(net, ids)
+            p, s, m, f, memory = infer(net, ids)
             assert np.isfinite(p).all() and np.isfinite(s).all() and (s > 0).all()
             if method in ("static", "halt", "graph"):
                 assert m.max() == 0
             if method == "mobile":
                 assert 0 < m.mean() and m.max() <= 360.01
             tmp = dest.with_suffix(".tmp.npz")
-            np.savez(tmp, p=p, s=s, disp=np.quantile(m, [0.1, 0.5, 0.9]))
+            np.savez(
+                tmp, f=f, memory=memory, p=p, s=s, disp=np.quantile(m, [0.1, 0.5, 0.9])
+            )
             tmp.replace(dest)
         print(seed, method, "elapsed", time.monotonic() - start, flush=True)
+
+
+def ellipses(method, seed, name, e, s, f, memory):
+    xy = obs.d[:, :2].cpu().numpy() * 1000
+    km = np.linalg.norm(xy[:, None] - xy[None], axis=-1)
+    i, j = np.where((km > 0) & (km <= 150))
+    same = np.arange(len(xy))
+    for kind, a, b, h in [
+        ("time", same, same, 0),
+        ("cross", i, j, 0),
+        ("space", i[i < j], j[i < j], 6),
+    ]:
+        u, v = f[:, a, h // 6], f[:, b, 1]
+        rho = (u * v).sum(-1)
+        if kind == "time":
+            local = lambda x: np.sqrt(np.maximum(0.09, 1 - (x * x).sum(-1)))
+            rho += local(u) * local(v) * memory
+        assert np.max(abs(rho)) < 1
+        sa, sb = s[:, a, h], s[:, b, 6]
+        x, y = e[:, a, h] / sa, e[:, b, 6] / sb
+        ok = np.isfinite(x + y)
+        det = 1 - rho * rho
+        q = (x * x + y * y - 2 * rho * x * y) / det
+        area = np.pi * 5.99146455 * sa * sb * np.sqrt(det)
+        correction = 0.5 * (q - x * x - y * y + np.log(det))
+        nll = np.log(2 * np.pi * sa * sb) + 0.5 * (x * x + y * y) + correction
+        yield dict(
+            arm=method,
+            seed=seed,
+            layout=name,
+            density=int(name[-1]) * 10,
+            kind=kind,
+            n=ok.sum(),
+            nll=nll[ok].mean(),
+            copula=correction[ok].mean(),
+            coverage=(q[ok] <= 5.99146455).mean(),
+            area=area[ok].mean(),
+        )
 
 
 def collect():
@@ -90,6 +130,7 @@ def collect():
     )
     assert labels.shape == (180, 223, 7)
     rows = []
+    joint_rows = []
     manifest = []
     trace = []
     for seed in [17, 42]:
@@ -114,6 +155,11 @@ def collect():
                 else:
                     with np.load(out / f"{method}_{seed}_{name}.npz") as z:
                         p, s, m = z["p"], z["s"], z["disp"]
+                        joint_rows.extend(
+                            ellipses(
+                                method, seed, name, p - labels, s, z["f"], z["memory"]
+                            )
+                        )
                 e = p - labels
                 assert np.array_equal(np.isfinite(e), np.isfinite(ref["errors"]))
                 np.save(out / f"e_{method}_{seed}_{name}.npy", e)
@@ -137,6 +183,7 @@ def collect():
                         *m,
                     ]
                 )
+    pd.DataFrame(joint_rows).to_csv(here / "ellipses.csv", index=False)
     for fn, z, col in [
         (
             "scores",
