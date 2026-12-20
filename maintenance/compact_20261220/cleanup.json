@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-20",
+  "scope": "local experiment caches",
+  "removed_files": 97,
+  "allocated_bytes_released": 7232929792,
+  "preserved_sha256_before_after": {
+    "directories": [
+      "v56_transport",
+      "v57_frozen",
+      "v58_transfer"
+    ],
+    "files": 529
+  },
+  "verified_weights": {
+    "v47_state_final": 12,
+    "v52_query": 22
+  },
+  "rebuild_from_repository_root": {
+    "v47_state_final": {
+      "script": "experiments/us/20261217_v47_state/build.py",
+      "reference": "experiments/us/20261217_v47_state/cache.csv"
+    },
+    "v52_query": {
+      "script": "experiments/us/20261218_v52_physics_query/make.py",
+      "reference": "experiments/us/20261218_v52_physics_query/grids.csv"
+    },
+    "v47_state": {
+      "status": "superseded trial, no rebuild expected"
+    }
+  },
+  "rebuild_executed": false
+}
