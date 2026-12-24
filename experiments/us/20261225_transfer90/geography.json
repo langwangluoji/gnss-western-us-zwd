@@ -1,0 +1,26 @@
+{
+  "coast": "271f1c4c1908312bac6b29d158ea1356544beafc129f260005300913aa5ea283",
+  "dem": "9d27d4b8ea8e76977e2988bca667d7c8fa68b927355feffcddd6b4875a7fd08e",
+  "east": {
+    "crs": "EPSG:9518",
+    "grid_points": 13824,
+    "maximum": 1555.0867309019577,
+    "minimum": 0.0,
+    "projected": "+proj=lcc +lat_0=37.5 +lon_0=-80 +lat_1=30 +lat_2=45 +datum=WGS84 +units=m"
+  },
+  "frame": "5109d83ef9657f8aad034d75575e4ee8d20d8c714673424e3328b654c1acd044",
+  "japan": {
+    "crs": "EPSG:9518",
+    "grid_points": 13824,
+    "maximum": 2200.073984646725,
+    "minimum": 0.0,
+    "projected": "+proj=lcc +lat_0=37.5 +lon_0=138 +lat_1=30 +lat_2=45 +datum=WGS84 +units=m"
+  },
+  "notes": "West keeps its existing 25 km grid. The two other domains sample a 60-arcsecond ETOPO 2022 terrain surface at 25 km centers by bilinear interpolation, clipping heights below sea level to zero before interpolation. Height differences with ellipsoidal GNSS heights are features, not geoid-corrected offsets. Roughness is the 5 by 5 grid standard deviation. Coast is projected distance to Natural Earth 1:50m segments.",
+  "output": "8268ea426147db67467a8fc32f6e404405b4962f78792fb0d6d910efcc20b74f",
+  "source": "https://www.ngdc.noaa.gov/mgg/global/relief/ETOPO2022/data/60s/60s_surface_elev_gtif/ETOPO_2022_v1_60s_N90W180_surface.tif",
+  "west": {
+    "geometry": "a824bd4d6f61c686c1c8a717075f4d8498a95903bb4664c4a0e6f4f8419b7e5b",
+    "projected": "+proj=lcc +lat_0=37.5 +lon_0=-117.5 +lat_1=30 +lat_2=45 +datum=WGS84 +units=m"
+  }
+}
