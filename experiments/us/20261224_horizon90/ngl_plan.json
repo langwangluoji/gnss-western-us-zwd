@@ -1,0 +1,23 @@
+{
+  "purpose": "External product and time transfer, no refitting. NOAA upper air as separate cross-instrument check. No score-based deletion.",
+  "url": "https://geodesy.unr.edu/gps_timeseries/IGS20/trop/{site}/{site}.{year}.trop.zip",
+  "version": "NGL IGS20 TRWET",
+  "references": "exact first 20% layout 20261210_0.2. Include whatever is available with verified position. No replacement.",
+  "queries": "original 222 registered GNSS test sites. Also OG sonde19 locations. Check coordinates at scoring, keep metadata exclusion ledger.",
+  "reference_years": [
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "assessment_years": [
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "independence": "Store target ZIP files sealed. No inspection of target values or paired scores until model, predictions and scripts are frozen. No NGL target labels for correction, validation or uncertainty calibration. Use fixed earlier CAS supervised geography and reference-only climate estimates.",
+  "availability": "Use verified TRWET samples at native cadence aggregated to hourly means and daily means with >=18 valid hours. Gaps and coordinate mismatches retained in logs. Never use total delay, water vapor, or temperature as inputs.",
+  "preliminary": "Inspected site directories and one ALBH training-site file for 2016. No historical scoring on 2022-25 NGL US corpus found in project methods or experiment index. Confirm missingness and role overlap explicitly."
+}

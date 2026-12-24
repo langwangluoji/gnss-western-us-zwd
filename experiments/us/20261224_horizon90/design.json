@@ -1,0 +1,14 @@
+{
+  "id": "20261224_horizon90",
+  "purpose": "Forecast daily ZWD through 90 days at unseen positions, without updates during each trajectory. Separate short memory, aggregation and persistent anomalies.",
+  "authority": "User Q1-Q8, 2026-12-24. Local computation, no paid jobs. Do not modify historical contracts. Freeze code and predictions before held evaluation.",
+  "source": "CAS_AIR retrospective TROWET in mm. Nominal product time. Input excludes PWV, humidity, all target history, and future observations.",
+  "station_roles": "Original data_v1 split. Fixed 20% physical-group layouts from tongji_v3/formal_01 over 908 fit stations. Original 223 dev for diagnostics. 222 test for frozen scoring only. Deduplicated new sites and IGRA where possible.",
+  "time": "Daily UTC-like product bins containing >=18 valid hours. Day t forecast issued just after its last nominal hour. Lead 1 is next day. No within-trajectory updates. All horizons from the same cutoff.",
+  "training": "Read 2000-2016 for fit. Use training-pool rolling origins with historical climate only. 2017-2018 development. 2019 for calibration and diagnostic reporting. No 2020 GNSS test labels. 2020 reference histories can feed forecasts, 2021 is a temporal and spatial replay, exposed in earlier work.",
+  "primary": "All daily origins with 90 days in the evaluation year. Day 30, day 90, days 1-30, 1-90 and 31-90. Also days 1, 2-7, 8-14, 15-30 and lead curve. Require >=80% observed days per window, same days for all methods. Station macro RMSE, skill vs seasonal baseline, controls with matched information, anomaly diagnostics.",
+  "inference": "Resample paired origins in time blocks; test overlapping-window sensitivity and spatial heterogeneity. Explicitly report limited independent windows. No extrapolating significance from station-day counts.",
+  "boundaries": "Annual station availability and QC based on GNSS TROWET alone. Retain results, versions and input/output digests; scientific locks of previous projects unchanged. Only public code and lightweight evidence. Manuscript and full predictions remain local.",
+  "external": "Seek separate previously unscored observations. NOAA 2021 radiosondes held for frozen scoring. If only past-exposed records available, identify scope explicitly.",
+  "compute": "Single local RTX 4060 Laptop. Conditional experiments chosen on development data only. Mechanism tests and negative controls required before freeze. No tuning on 2021."
+}
