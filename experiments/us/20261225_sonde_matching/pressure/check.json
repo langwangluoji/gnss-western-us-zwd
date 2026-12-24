@@ -1,0 +1,23 @@
+{
+  "closest": 87183,
+  "inputs": {
+    "design.json": "6d9e6c06b1f250df83acb67ea09a3c50ec6234d5f440278166d982b025ee0ec6",
+    "igra.csv": "04340788ac2fca360bc498ad32269ff5da2255f75a93bc4bd26c125d328f9021",
+    "igra_profiles.csv": "64fc2232614f5fc6645de35ea9f7d7e10b314ed59458a828cbeeb180e8c02e24",
+    "igra_sources.csv": "d99281076d1259195de9ee826672bf0e054ed1f58a9ec8390f8ba759020d2879",
+    "input_igra.csv": "a358944432d3a0b6f9b55c9346e665012fe5bcbe5dcfab6f8bc9403bd1c915ce",
+    "launches.py": "7e48b5e2db689c26877e9b5bec204caac4b511fee58d1972011d00578c29f467",
+    "local_profiles.csv": "4a114769ac52e73e9c2a7fa69e335f8fdf614a429afd0391d09cfdb78abe09f7",
+    "paired_daily.py": "47a108ccc87aa7ccb5cdc0cfa216e43f62cb6bd9d92310eadf6c455bfc46b721",
+    "receiver_sources.csv": "c89917e36d6977d6cf668e2e77a251c560ad5e3b835e088cea0e274fa394ee07",
+    "sample.json": "1d96533b4a88e8ba70c717a7b542b92bca32002f890427f50bea0f9f6e044102",
+    "selection.json": "840d16110cc1a8c36d96a26dc7974e19c3ee2bd48a19f104094e4503d61143ef",
+    "sonde_geometry.csv": "10c552eefe7ed77a37ff9ffe220464a52891882097292b32c1e6c10310b824d6",
+    "sonde_sites.csv": "154dd1fa730fdbe0131667bbcc20497933ac78ccc8853b47f9e4ad61366d19b7"
+  },
+  "matched": "d2990d6f13be39a2d04052f421b3f40a7caacdeb3907e5618047c4fdc8f46530",
+  "max_hour_mm": 1.4241536575809732e-05,
+  "releases": 87202,
+  "repeated": 3048,
+  "support": "067ae7d3f1d652681c2d860a1e7a93197061e635259403aa5eeb60cdd5b4abac"
+}

@@ -1,0 +1,15 @@
+{
+  "checker": "5a734501a3b5fe2541f410ee8595391b3188fb512c7c93a939bc2e0eee4b4fe8",
+  "consistency": "All score terms on exactly the same daily pairs. Hourly TRWET matched to the saved receiver rounding before the identities.",
+  "inputs": "944e8cf9d042e5c0f9d54da0250db3ad9523eb8b051e0279f5afcc76df69169d",
+  "maximum_mm": 4.998742912654119e-09,
+  "tables": {
+    "forecast_annual": "c8dd8620dc234f7415466eb9437a8e45744efacb89961d1ec11dc15a8cbef599",
+    "forecast_site": "5f96ee05e25e03897fdddb458fbfad67eaeb8c40367cc286fada2904be7e2d45",
+    "forecast_summary": "589ebf35b52fddf15c81a2af08f82fd8ae842c2fc42096e0689df9beab49a1cc",
+    "release_annual": "8872f856010b659e309fdb1b00b6329e306a84a89858cb533c8c0b4bcd860ecf",
+    "release_site": "e69933a415eb72700a529cb59ebcc03388de8ca17414ed6091f6609a8f8b1623",
+    "release_summary": "3c7389c073dc7e3fd3cc9970636af79ca5c5be24c7b6d969cae954fe06007e47"
+  },
+  "verified": 4332
+}
