@@ -149,11 +149,15 @@ def outputs(check=True):
     from memory_estimate import path as location_path
     from time_response import decision
     from temporal_law import load
+    from age_effect import inventory as age_inventory
     from refit import selection
     from fit_responses import NETWORK
 
     law, ranks = load()
     assert len(law) == 2 and len(ranks) == 13
+    age = age_inventory()
+    pd.testing.assert_frame_equal(age, pd.read_csv(HERE / "age_inputs.csv"))
+    assert len(age) == len(REGIONS) * len(YEARS) * 5
     plans = {
         "core": core(),
         "response": response(),
@@ -175,6 +179,7 @@ def outputs(check=True):
         summaries=summaries,
         models=len(weights),
         templates=len(ranks),
+        age_transforms=int(age["values"].sum()),
         methods={k: d[k] for k in ["near", "long", "cycle", "selected"]},
     )
 
@@ -220,6 +225,9 @@ def build():
         "audit_neighbours.py",
         "out_profiles.py",
         "law_check.py",
+        "age_plan.json",
+        "age_inputs.csv",
+        "age_effect.py",
         "carry_selection.json",
         "rank_law_fit.json",
         "refit_schedule.json",

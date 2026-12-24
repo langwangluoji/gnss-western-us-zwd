@@ -1,0 +1,35 @@
+{
+  "files": {
+    "age_daily.csv": {
+      "bytes": 6346065,
+      "rows": 30690,
+      "sha256": "bdd6ba8456085bca2d1e047511f673290494c783454c918e70b0898937e5a9cc"
+    },
+    "age_windows.csv": {
+      "bytes": 424339,
+      "rows": 2046,
+      "sha256": "77d00ceb55ad3a403c9ee5ed32660c34b6f903f424fd14de249bbf8be2134227"
+    }
+  },
+  "first": "2026-12-25",
+  "gap": 12,
+  "inputs": {
+    "age_effect.py": "84823546a5ff7f851cc1e30f40e59de3f9aa9005ba26ce14c1fceb0243adab4d",
+    "age_plan.json": "9bcf2bac725f91683e7daec9050182882d8f44b952a03f91e74f184d762d709d",
+    "delay_plan.json": "b961a9708d880318790e369d4631d4604e23271fc46fc39f15e84d32e8f3ea08",
+    "delay_summary.csv": "3f0e35ab94cba8011440e70204ecbacd720c56bbf4a8208375245d8719c3bb80",
+    "delay_years.csv": "6fca0ddd6bed937412e2d202e16c1b7feb3bab7f23f11c1e716fdc4b1b4495ca",
+    "issue.json": "6e7a45d0b1479ce4f6b444a98b4857e86f0fda12dee16fc82ad265e94d9cad12",
+    "rank_law_fit.json": "9b18be243711fbb94359b8e373c4b9c9e8767a24a60eeed599f4d45716fb8829",
+    "reference.json": "5a77c3ae4999802f186d1b153ab7951229cafc46b6461c881a9fe261e26652f5",
+    "snapshot.py": "397d5936efb3c4a691209164f818fa986c7cdcb21027b1797d5e074855fc65a1",
+    "supplement.json": "200b3e197ad9f8fde48cfd1780183939d543882555cb011c8e096eb65390805d",
+    "supplement.py": "bec3696af2cea94c2c4705a035c12a67de1952adbe3b45072c47689f44839d8e",
+    "temporal_law.py": "5cc49f94b2517d198e5e5a829a9832da41d0f3b55788c62a3d1b0151427d33e1"
+  },
+  "issued_utc": "2026-12-24T19:57:04.515444+00:00",
+  "labels_observed": false,
+  "last": "2027-03-24",
+  "origin": "2026-12-24",
+  "primary": false
+}
