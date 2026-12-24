@@ -1,0 +1,5 @@
+{
+  "timing": "During reference-only preprocessing, before either study's release. Annual histories for the calendar frames ran and the first western reference reconstruction stopped at the disjoint physical site assertion.",
+  "issue": "The 182 western reference identifiers have 177 physical labels. The initial code-level permutation separated GWN5/GWN6 and REDM/RMDB. No western fit was stored. No calendar or Pacific verification records have been read.",
+  "remedy": "The Pacific permutation counts physical sites in order of first appearance and maps all identifiers of each site to the same fold. The seed, year boundaries, slope search, evaluation, uncertainty and forecast information stay fixed. Rebuild and compare the four single-identifier calendar histories for exact agreement. Keep the usual station weights among the training responses. The annual calibration has no access to any verification-site observation."
+}
