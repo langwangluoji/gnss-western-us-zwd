@@ -1,0 +1,15 @@
+{
+  "adapter": "4d8a7c0631f6e866dbe1d562b7ce435e583f49d26502f2b0e0e8187f91768021",
+  "base": "77af9845e15e9dfb0edbd1a865197af2f2df73aa",
+  "fix": "The diagnostic now reads the right-side local levels_y. No other frame or computation receives the renamed columns. Require four partial summaries already written in the interrupted run to agree byte for byte. Keep the sealed code unchanged.",
+  "stage": "Registration after release. The input pass and transfer GNSS-only analyses can proceed independently. The first sounding pass stopped in the auxiliary layer-count summary before writing its four working tables.",
+  "support": "Low humidity-profile completeness in Japan may produce site-years with no eligible sounding scores. Only for an empty concatenation check every declared mask is empty, preserve the counts and append zero score rows. Do not relax the registered pressure, launch, coverage or sample rules. GNSS panel scoring always calls the sealed method.",
+  "symptom": "Both the IGRA integration and the local layer matching report levels. The sealed merge retained levels_x and levels_y and the diagnostic grouped the lost unsuffixed column, raising KeyError.",
+  "unaffected": {
+    "column_closure": "dfe366ff8fa02265f144a30d95c538608ab71b3411332ce910f69ef4aaa0ec65",
+    "profile_counts": "096f35225d180e7d32101296a451d54a93e2805872fe0a6861ae39b8ff86b13f",
+    "profile_join_qc": "bcd5e6e2c526ee06b2ad26e873701fea049abe2337d1b8c3a5409e701c7f182c",
+    "profile_overlap": "4d9393b24e75b6cc0b2a11bc7b124362e6a94bd0aacd139c1bdeaa6121e757ee"
+  },
+  "utc": "2026-12-24T20:17:18.859606+00:00"
+}
