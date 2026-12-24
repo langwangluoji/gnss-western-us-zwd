@@ -1,0 +1,11 @@
+{
+  "archives": 150,
+  "as_of": "2026-12-24T19:45:31.536242+00:00",
+  "cache": "6537ed0b53f27de052a4c3e91a0b27140517354e05e8d6a8d5a0f5450ac31e11",
+  "last": 9842,
+  "last_observation": "2026-12-12",
+  "manifest": "b59c670fa9f75f0cf791740f1782b9e015ceab75f936d9ea9ab1881ecf57ac77",
+  "nominal_gap": 12,
+  "sources": 182,
+  "valid_at_last": 133
+}
