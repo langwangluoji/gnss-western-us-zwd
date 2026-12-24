@@ -1,0 +1,38 @@
+{
+  "archives_scanned": 1145,
+  "caveat": "Evidence from the source inventories of five related experiments and the associated cache directories. No guarantee that an observation has never appeared elsewhere. Other sites in 2026 and these sites in earlier years were examined.",
+  "frame": "5109d83ef9657f8aad034d75575e4ee8d20d8c714673424e3328b654c1acd044",
+  "historical_years": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "ledgers": {
+    "experiments/us/20261224_horizon90/input_ngl.csv": "b59c670fa9f75f0cf791740f1782b9e015ceab75f936d9ea9ab1881ecf57ac77",
+    "experiments/us/20261225_calendar90/before_sources.csv": "ef55783e8793325b1611908e9c905c0bd839c8848abe2e01f22fa1108541be05",
+    "experiments/us/20261225_calendar90/issues_sources.csv": "1fcc1c37bedbee968fec600892e741865639d20af60de580bafb70d5acacf04d",
+    "experiments/us/20261225_calendar90/targets_sources.csv": "4c6a7b0eabb1f50f89beb667f244d5b9e0b321bb5690ea76a5594a36091ca4b6",
+    "experiments/us/20261225_pacific90/reference_sources.csv": "78dbc51a13ef677f70ba955631af68501e7e74778bf2f3a668511be5557b7c57",
+    "experiments/us/20261225_pacific90/target_sources.csv": "6c5e2ee808eb360ed3e814e0c487f61bda06aada217ee9f90fa519029b8af2d8",
+    "experiments/us/20261225_sonde_matching/receiver_sources.csv": "c89917e36d6977d6cf668e2e77a251c560ad5e3b835e088cea0e274fa394ee07",
+    "experiments/us/20261225_transfer90/history_sources.csv": "ee7c5da3359749f4305afeba32444d2b11516c749cdaec2d0d8797fc78a2d431",
+    "experiments/us/20261225_transfer90/stream_sources.csv": "d5e579b4a1f18c518cc96834031a9e7401d093cd20643f394df25dc8781ce8f6",
+    "experiments/us/20261225_transfer90/target_sources.csv": "7f87b340d3a0b68e527a4e998f33d594af97cc4ef02541531c022b361885409f"
+  },
+  "origins": 244,
+  "previous_records": 2016,
+  "protocol": "8887e78723d5ac719aa42b338ea62230a66efa2f904d17588b378feaa56ecbbe",
+  "targets": {
+    "east": 64,
+    "japan": 64,
+    "west": 96
+  },
+  "unseen_2026_station_ids": 224,
+  "western_reference_digest": "460483abb586fd1db03fec13fbbd3477323336ccdd22822b753a13621bdf2a84"
+}
