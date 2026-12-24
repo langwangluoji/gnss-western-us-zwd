@@ -1,0 +1,93 @@
+{
+  "coast": "271f1c4c1908312bac6b29d158ea1356544beafc129f260005300913aa5ea283",
+  "definition": "60 arcsecond ETOPO 2022 relief; negative cells set to zero before bilinear sampling. 25 km projected grid slopes, 5 x 5 cell relief and GNSS height minus relief as a feature, without geoid correction. Projected distances to Natural Earth 1:50m coastlines. A second segment-distance implementation checks every site.",
+  "dem": "9d27d4b8ea8e76977e2988bca667d7c8fa68b927355feffcddd6b4875a7fd08e",
+  "france": {
+    "coast_km": [
+      0.051970724016427994,
+      144.4346160888672,
+      418.8971862792969
+    ],
+    "crs": "+proj=lcc +lat_0=47.0 +lon_0=1.35 +lat_1=44 +lat_2=50 +datum=WGS84 +units=m",
+    "origin": [
+      -600000.0,
+      -575000.0
+    ],
+    "rough_m": [
+      23.715432449486794,
+      86.56514066566149,
+      793.9056676739497
+    ],
+    "shape": [
+      46,
+      49
+    ]
+  },
+  "iberia": {
+    "coast_km": [
+      0.23617984354496002,
+      92.0010986328125,
+      339.2919006347656
+    ],
+    "crs": "+proj=lcc +lat_0=39.9 +lon_0=-3.0 +lat_1=36.9 +lat_2=42.9 +datum=WGS84 +units=m",
+    "origin": [
+      -675000.0,
+      -550000.0
+    ],
+    "rough_m": [
+      16.81731076145724,
+      270.8700244013977,
+      767.9786490326326
+    ],
+    "shape": [
+      43,
+      54
+    ]
+  },
+  "nordic": {
+    "coast_km": [
+      0.08016740530729294,
+      76.1094856262207,
+      210.39173889160156
+    ],
+    "crs": "+proj=lcc +lat_0=61.0 +lon_0=17.5 +lat_1=55 +lat_2=67 +datum=WGS84 +units=m",
+    "origin": [
+      -700000.0,
+      -775000.0
+    ],
+    "rough_m": [
+      2.40234272381347,
+      81.8810456693287,
+      292.93358312986527
+    ],
+    "shape": [
+      68,
+      46
+    ]
+  },
+  "output": "991963e937ae2d3ff5bb00e1b4802af15f2d9d0c0726d152eac8e00ef9423c99",
+  "plains": {
+    "coast_km": [
+      216.72537231445312,
+      1028.1611938476562,
+      1532.235107421875
+    ],
+    "crs": "+proj=lcc +lat_0=39.0 +lon_0=-98.5 +lat_1=33 +lat_2=45 +datum=WGS84 +units=m",
+    "origin": [
+      -1000000.0,
+      -875000.0
+    ],
+    "rough_m": [
+      5.0532405558851,
+      37.863612722059884,
+      639.4938238537869
+    ],
+    "shape": [
+      72,
+      81
+    ]
+  },
+  "sites": "fd04c2c8ae18ad3fb24c860db2f65107df94e8dbc46a808d5021d7dfa6db86be",
+  "source": "https://www.ngdc.noaa.gov/mgg/global/relief/ETOPO2022/data/60s/60s_surface_elev_gtif/ETOPO_2022_v1_60s_N90W180_surface.tif",
+  "step_m": 25000.0
+}
