@@ -1,0 +1,24 @@
+{
+  "block": 90,
+  "broad_gain": {
+    "calendar": false,
+    "dynamic": false
+  },
+  "models": [
+    "calendar",
+    "dynamic"
+  ],
+  "replicates": 3999,
+  "support": "Equal-weight territory means of paired year means of station RMSE. Positive differences favor the second method.",
+  "years": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+  ]
+}

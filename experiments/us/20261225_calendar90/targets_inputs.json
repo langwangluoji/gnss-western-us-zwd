@@ -1,0 +1,38 @@
+{
+  "france": {
+    "archives": 556,
+    "available": 163015,
+    "log": "9ab873e39be3c7d91b3a09fb617411049cda47916d116511bd7d40d6fc3d1224",
+    "role": "target",
+    "series": "7e2631a731cd481e8fee5ca8dd655abf600cd3c0f829103e233b1d47f7c7fe53",
+    "start": 6210,
+    "stop": 9831
+  },
+  "iberia": {
+    "archives": 555,
+    "available": 184690,
+    "log": "f19a2deaa14419a2e01f8a7699974abf265c237e844f8c56a45080f38a35d686",
+    "role": "target",
+    "series": "059ffa4d36e457fd777cacb0fb1fb157089d20cf180cce632a7d4b96ee26432c",
+    "start": 6210,
+    "stop": 9831
+  },
+  "nordic": {
+    "archives": 560,
+    "available": 199919,
+    "log": "2c75f16d471da8b7002460f16efcc96810e120c193b124369397b028e1316f3e",
+    "role": "target",
+    "series": "96e1f654956cdebc47ee08c6da1abcc998568e65f13f6da048ce1e30c77c4262",
+    "start": 6210,
+    "stop": 9831
+  },
+  "plains": {
+    "archives": 557,
+    "available": 183833,
+    "log": "cc449976ba6666dbc53cf47c5152ef5573e01484ae466119bae7f517406c4cfb",
+    "role": "target",
+    "series": "406ac65c9f80a28474d919cf42c63dba4b8da76b85eafa70e4ca14a26fe6fb10",
+    "start": 6210,
+    "stop": 9831
+  }
+}

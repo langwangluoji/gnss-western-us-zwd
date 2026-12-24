@@ -1,0 +1,14 @@
+{
+  "daily": {
+    "records": 97200,
+    "sha256": "0540382485ee640bece7c5a6290fc1181f3a3b10a1e99d86289661854c7b3227"
+  },
+  "weekly": {
+    "records": 14040,
+    "sha256": "15573f3fb9769e1fb048a6ff448e480334fa5c8feb964f369dac914bddf0313c"
+  },
+  "windows": {
+    "records": 45360,
+    "sha256": "c53e77b6e4d6b5043a918f8a27963299bb5d5ab0acc8d001f6f742d194d6d3ba"
+  }
+}

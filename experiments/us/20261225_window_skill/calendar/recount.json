@@ -1,0 +1,40 @@
+{
+  "annual_rows": 7560,
+  "files": {
+    "checker": "b11ce808d58c8d1e295eae0a067f4f676aaf3baf87591e74dae89987b66e9647",
+    "primary": "320e7014b8ba6bae9d951c64cac31afbabd0eb30b287955c2eec53cc7555ccd8",
+    "scores": "2193331f93ed30e004f65ed1bd6228bf1834d51ca13b0afbc3b13a5b3a01aa2c"
+  },
+  "max_abs_diff": {
+    "bias": 4.999947622597034e-09,
+    "mae": 4.9995487749754375e-09,
+    "mse": 4.999833436158951e-09,
+    "pooled_bias": 4.998636171649196e-09,
+    "pooled_mae": 4.999548330886228e-09,
+    "pooled_rmse": 4.9992436856882705e-09,
+    "records": 0.0,
+    "rmse": 4.997762204084211e-09,
+    "sites": 0.0,
+    "target": 4.986091539649351e-09
+  },
+  "primary": {
+    "baselines": [
+      "season",
+      "calendar"
+    ],
+    "gains": [
+      0.04773630849412945,
+      6.238755228128568e-05
+    ],
+    "maximum_p": [
+      0.890625,
+      0.9765625
+    ],
+    "models": [
+      "calendar",
+      "dynamic"
+    ],
+    "pairs": 512
+  },
+  "study": "calendar"
+}

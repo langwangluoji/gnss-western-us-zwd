@@ -1,0 +1,22 @@
+{
+  "annual": "94558d098287e397fcbd00fd4aabe65f8823d48df1f90c788f7761864f903574",
+  "comparisons_with_repetition": 1152,
+  "max_abs_rmse_mm": 4.997762204084211e-09,
+  "release": {
+    "branch": "codex/data-compaction-20261127",
+    "checked_files": 171,
+    "commit": "f38e87155362ca4b1766d1701b29ca5d5b3d539c",
+    "law_files": 40,
+    "point_files": 1120,
+    "seal_sha256": "fd90b6b6adc4f5b1462464a6951af9ff0255feccaebc9baf486d06f87bf6f581",
+    "utc": "2026-12-24T22:20:51.059355+00:00"
+  },
+  "scores": "2193331f93ed30e004f65ed1bd6228bf1834d51ca13b0afbc3b13a5b3a01aa2c",
+  "sources": {
+    "assess_windows.py": "b7bb926885ac36b36fe9d3597b89ba0846b362f30ccdda510f51ac629f0f4cbf",
+    "design.json": "81122e1a5cf244a2cd6b15f6383f56b6992c494d0ddef2e464ca50974e12b28f",
+    "rooted.py": "dc3fc816683d1fa7d3f7de00ed1dfe5a65ca4de90fad5c402438b129fc495583"
+  },
+  "stage": "calendar",
+  "summary": "1349b48503bed145ac12830068375c6ed37874a2804af6f8eb73e72bcc047359"
+}
