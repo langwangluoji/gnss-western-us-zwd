@@ -1,0 +1,84 @@
+{
+  "choice": "06e4cba7f8ffc10a5f491e7bc959f5dd4466a5491e3b6264b52c2bd68f707b38",
+  "code": {
+    "development_plan.json": "a8a708b3f8bb0683cd994d89967d23fea8fbdcfc5b07967324c3d54ece51a382",
+    "fit_responses.py": "657843fe136b81ec168d02717f3ea4782e0cfe00c878cc64722fe81c190e8c8d",
+    "learn_data.py": "a22250a448b1f7932876285570e272c595d5c66af9067df4fd01a568ad85c1b3",
+    "response_plan.json": "c33773843eab8bc9c9a296385b9f7b2667972f0d5353af2af39b610b2df0c296",
+    "responses.py": "75e1f078ffb64a88a2919f9436c92f58384f58e789e54158b262ec3e677955c6"
+  },
+  "names": {
+    "long_gru": [
+      "pooled",
+      "gru"
+    ],
+    "long_gru_recent": [
+      "pooled",
+      "gru_recent"
+    ],
+    "long_gru_today": [
+      "pooled",
+      "gru_today"
+    ],
+    "long_other": [
+      "western",
+      "gru"
+    ],
+    "near_adaptive": [
+      "pooled",
+      "adaptive"
+    ],
+    "near_adaptive_daily": [
+      "pooled",
+      "adaptive_daily"
+    ],
+    "near_adaptive_radial": [
+      "pooled",
+      "adaptive_radial"
+    ],
+    "near_aggregate": [
+      "pooled",
+      "aggregate"
+    ],
+    "near_fixed": [
+      "pooled",
+      "fixed"
+    ],
+    "near_location": [
+      "pooled",
+      "location"
+    ],
+    "near_no_prev": [
+      "pooled",
+      "no_prev"
+    ],
+    "near_other": [
+      "western",
+      "location"
+    ]
+  },
+  "schedule": {
+    "pooled": [
+      "aggregate",
+      "fixed",
+      "location",
+      "adaptive",
+      "no_prev",
+      "adaptive_radial",
+      "adaptive_daily",
+      "gru",
+      "gru_recent",
+      "gru_today"
+    ],
+    "western": [
+      "location",
+      "gru"
+    ]
+  },
+  "seeds": [
+    17,
+    42,
+    73
+  ],
+  "train_through": 2016
+}
