@@ -1,0 +1,47 @@
+{
+  "annual": {
+    "fields": [
+      "sites",
+      "records",
+      "rmse",
+      "mae",
+      "bias",
+      "mse"
+    ],
+    "max_error": 5.018591764383018e-09,
+    "rows": 3528
+  },
+  "code": "707219ae0878b45b63c64a4d6d0aad38a30fcb327f73c1159e945b7c0d8574c8",
+  "japan_pairs": 58,
+  "release": "77af9845e15e9dfb0edbd1a865197af2f2df73aa",
+  "replication": {
+    "enumerated": 512,
+    "maximum_statistic_p": [
+      0.02734375,
+      0.00390625
+    ],
+    "mean_gain": [
+      -2.04770609519769,
+      -4.223506114164936
+    ],
+    "regions": [
+      "east_target",
+      "japan_target"
+    ]
+  },
+  "time_years": {
+    "fields": [
+      "sites",
+      "records",
+      "rmse",
+      "mae",
+      "bias"
+    ],
+    "max_error": 4.9988793104915885e-09,
+    "rows": 2520
+  },
+  "weekly": {
+    "max_error": 4.996184799210823e-09,
+    "rows": 208
+  }
+}

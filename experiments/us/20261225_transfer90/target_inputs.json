@@ -1,0 +1,26 @@
+{
+  "east": {
+    "archives": 575,
+    "days": 199854,
+    "end": 9497,
+    "log": "4ba3094d612053c42dd36c87c5caa84b57b06243c833557722c297ff8892f334",
+    "series": "771c748bf901585dd816fb7f7fa94cdf16c1fe948ea245e6dd8f8e71acf13581",
+    "start": 6210
+  },
+  "japan": {
+    "archives": 576,
+    "days": 209103,
+    "end": 9497,
+    "log": "7e4df5d1b1737d313248da84f6a2e59dbdae7bb3f484d7fc8968267a091e0ac2",
+    "series": "62f2db60a99372745971479c34271e0677728c05f8b5e442142d0505eeb1ffc8",
+    "start": 6210
+  },
+  "west": {
+    "archives": 816,
+    "days": 250202,
+    "end": 9497,
+    "log": "26a975ce2541dbfbdb078241511303b6cbcbf3f787e26bb7e34be0980dedab9a",
+    "series": "af37696bef1ab3530305d5289003412601ddf6f679248fe02ebb5116fea78e54",
+    "start": 6210
+  }
+}

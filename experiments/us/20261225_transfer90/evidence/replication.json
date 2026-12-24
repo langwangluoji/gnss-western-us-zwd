@@ -1,0 +1,25 @@
+{
+  "baseline": "season",
+  "block": 90,
+  "both_lower_positive": false,
+  "method": "gru",
+  "nine_years": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "outcome": "D31-90",
+  "regions": [
+    "east_target",
+    "japan_target"
+  ],
+  "replicates": 3999,
+  "seed": 20261225,
+  "simultaneous_critical": 2.22508225933991
+}

@@ -1,0 +1,17 @@
+[
+  {
+    "file": "endpoints.csv",
+    "records": 49628,
+    "sha256": "66d3360864209fb30031e04e527858c0a1f4dd0a8a25aee30aa6548cc2336973"
+  },
+  {
+    "file": "days.csv",
+    "records": 102456,
+    "sha256": "ebd31eb08f2a77253d8006bfe54f62609666499f096347285cab5bbbd563171e"
+  },
+  {
+    "file": "weeks.csv",
+    "records": 6552,
+    "sha256": "c9e73b2b5a162ef6facf4313d313825c5991d0fa21fdd41cc07b3787900e89c6"
+  }
+]

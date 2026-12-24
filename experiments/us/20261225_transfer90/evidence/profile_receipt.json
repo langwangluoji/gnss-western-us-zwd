@@ -1,0 +1,18 @@
+{
+  "daily": {
+    "rows": 203682,
+    "sha256": "fc2186f3c865decd77c7fe15be2cc04786063d7302f23434206fbdfc4c5db68c"
+  },
+  "igra": {
+    "rows": 166158,
+    "sha256": "04340788ac2fca360bc498ad32269ff5da2255f75a93bc4bd26c125d328f9021"
+  },
+  "joined": {
+    "rows": 31852,
+    "sha256": "f5813e6c94137dcafe49ab46cb411d209fd42711b622dec931060af3ee5e8475"
+  },
+  "layer_errors": {
+    "rows": 227209,
+    "sha256": "396c01540db710dfff546fe7cd14bf3389bf335165cbf46ab23cbc896dd11afa"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "action": "score",
+  "adapter": "844ca2384adf1341b2f30fe41a4c02073a0d69d7bc33ab115a492924c32a27e2",
+  "notice": "422f9c698ebe27e9b70f554345e3f470bfa02c89281a7cd66b50ce78e17bb255",
+  "output": "summary_receipt.json",
+  "release": "77af9845e15e9dfb0edbd1a865197af2f2df73aa",
+  "sha256": "44efd116821355ab87c898f48c05fb39c2291035dc5dce11ee6c9b61145b6aca",
+  "started_utc": "2026-12-24T20:24:38.315565+00:00"
+}
