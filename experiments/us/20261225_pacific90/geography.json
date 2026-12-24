@@ -1,0 +1,122 @@
+{
+  "boxes": {
+    "central": [
+      -5,
+      10,
+      164,
+      179.9
+    ],
+    "eastern": [
+      -3,
+      3,
+      -93,
+      -88
+    ],
+    "north": [
+      17,
+      24,
+      -161,
+      -154
+    ],
+    "south": [
+      -16,
+      -7,
+      149,
+      -165
+    ],
+    "western": [
+      -7,
+      15,
+      140,
+      164
+    ]
+  },
+  "new_min_km": 10.021301157380448,
+  "prior_min_km": 5.322082855812395,
+  "regions": {
+    "australia": {
+      "known_cas": 40,
+      "nearest_km": [
+        13.25305355248854,
+        67.11320581274393,
+        256.59602306949853
+      ],
+      "ref": 64,
+      "targets": 40
+    },
+    "japan": {
+      "known_cas": 1,
+      "nearest_km": [
+        14.599832471483904,
+        33.38593395506733,
+        56.03849250898078
+      ],
+      "ref": 88,
+      "targets": 40
+    },
+    "west": {
+      "known_cas": 8,
+      "nearest_km": [
+        5.322082855812395,
+        39.78551559507975,
+        186.38115802271702
+      ],
+      "ref": 182,
+      "targets": 40
+    },
+    "zealand": {
+      "known_cas": 36,
+      "nearest_km": [
+        10.069435070028897,
+        20.876733504894357,
+        31.940299275084005
+      ],
+      "ref": 64,
+      "targets": 40
+    }
+  },
+  "remote": {
+    "central": [
+      "KIRI",
+      "MAJB",
+      "NAUR"
+    ],
+    "eastern": [
+      "GLPS"
+    ],
+    "north": [
+      "HNLC",
+      "KAON"
+    ],
+    "south": [
+      "ASPA",
+      "FTNA",
+      "SAMO",
+      "SOLO",
+      "TUVA"
+    ],
+    "western": [
+      "GUAM",
+      "LAE1",
+      "PNGM",
+      "POHN"
+    ]
+  },
+  "seed": 202612251,
+  "sites": "f92a8f9107ae750cf25af8ab7c2f126483b14409f4a9f51370ac53945229b458",
+  "sources": {
+    "countries_11": "3e458fc036ad0a66411f2c1e6cac49c5d7bfb81cb1123bc513b22511a2b7fdeb",
+    "global_station_headers.csv_10": "066b28d630dc9701cc37ae6717f48c78a4da106a15528dcee4763fb682508e0a",
+    "holdings_8": "b97d367e4ed6aea5ea6835ac695ad76381cf35901d5e046cdba335ae90a02512",
+    "nglllh_9": "7614b7372117cc0c5930158a909ea7e634f15ae7301ca490646945c7d9340d60",
+    "protocol.json_12": "ca06d6493052bde027fea53fe94bfcca90a5fbe26175fa80bd12cc938ecc6625",
+    "sites.csv_5": "5109d83ef9657f8aad034d75575e4ee8d20d8c714673424e3328b654c1acd044",
+    "sites.csv_7": "fd04c2c8ae18ad3fb24c860db2f65107df94e8dbc46a808d5021d7dfa6db86be",
+    "sonde_geometry.csv_6": "10c552eefe7ed77a37ff9ffe220464a52891882097292b32c1e6c10310b824d6",
+    "sonde_sites.csv_4": "154dd1fa730fdbe0131667bbcc20497933ac78ccc8853b47f9e4ad61366d19b7",
+    "spatial_sites.csv_3": "6845f7c16768ec57d0c8cd29d4958853dd4ec0e93d3ad12928f63975082e525e",
+    "station_geometry.csv_2": "10aa03c4a3fe72d6d90b513afe695ff6872dec66dc8bfc8d2de5afcae51bac24",
+    "stations.csv_0": "ba46dc1fbdfa8636d22c4bddf9cb15c621c2a5c21566b04df84a3998923a9171",
+    "stations_proposal_v1.csv_1": "d2357d98dd93f33aa43672d80a98727eb3555410bb7b6ac3264ce824d6412ca7"
+  }
+}

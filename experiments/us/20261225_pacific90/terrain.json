@@ -1,0 +1,77 @@
+{
+  "australia": {
+    "coast_km": [
+      0.01079124012903776,
+      144.05810087919235,
+      646.3720202445984
+    ],
+    "grid": [
+      79,
+      77
+    ],
+    "maximum": 1961.5955721830273,
+    "minimum": 0.0,
+    "projected": "+proj=lcc +lat_0=-35.5 +lon_0=144.5 +lat_1=-43 +lat_2=-28 +datum=WGS84 +units=m",
+    "roughness_m": [
+      7.606102466583252,
+      122.32925033569336,
+      427.2469787597656
+    ]
+  },
+  "coast": "271f1c4c1908312bac6b29d158ea1356544beafc129f260005300913aa5ea283",
+  "dem": "9d27d4b8ea8e76977e2988bca667d7c8fa68b927355feffcddd6b4875a7fd08e",
+  "description": "Prior regional projection and height features in western USA and Japan. Southern domains use 25 km grids on ETOPO 2022, equal projection convention. Bilinear height with negative cells truncated to zero, 5 by 5 relief, projected coastline distance and ellipsoidal GNSS height as descriptive input.",
+  "japan": {
+    "coast_km": [
+      0.6568850949406624,
+      17.60638691484928,
+      112.73156106472015
+    ],
+    "crs": "EPSG:9518",
+    "grid_points": 13824,
+    "maximum": 2200.073984646725,
+    "minimum": 0.0,
+    "projected": "+proj=lcc +lat_0=37.5 +lon_0=138 +lat_1=30 +lat_2=45 +datum=WGS84 +units=m",
+    "roughness_m": [
+      22.2600154876709,
+      292.3112335205078,
+      529.7079467773438
+    ]
+  },
+  "output": "3d719d1fd91cd4ef1f94c2290b97bfe5bfbe8976a4a0dfe8ef5e31de8bf10e86",
+  "sites": "f92a8f9107ae750cf25af8ab7c2f126483b14409f4a9f51370ac53945229b458",
+  "url": "https://www.ngdc.noaa.gov/mgg/global/relief/ETOPO2022/data/60s/60s_surface_elev_gtif/ETOPO_2022_v1_60s_N90W180_surface.tif",
+  "west": {
+    "coast_km": [
+      0.9718713699840009,
+      214.12519365549088,
+      903.2540917396545
+    ],
+    "geometry": "a824bd4d6f61c686c1c8a717075f4d8498a95903bb4664c4a0e6f4f8419b7e5b",
+    "projected": "+proj=lcc +lat_0=37.5 +lon_0=-117.5 +lat_1=30 +lat_2=45 +datum=WGS84 +units=m",
+    "roughness_m": [
+      80.47865295410156,
+      360.0612487792969,
+      790.5494995117188
+    ]
+  },
+  "zealand": {
+    "coast_km": [
+      0.056415534345433116,
+      17.631810158491135,
+      116.41355603933334
+    ],
+    "grid": [
+      59,
+      45
+    ],
+    "maximum": 2210.826597361825,
+    "minimum": 0.0,
+    "projected": "+proj=lcc +lat_0=-40.5 +lon_0=172.5 +lat_1=-46 +lat_2=-35 +datum=WGS84 +units=m",
+    "roughness_m": [
+      36.37620162963867,
+      262.0284118652344,
+      636.01806640625
+    ]
+  }
+}
