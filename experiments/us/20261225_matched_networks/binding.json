@@ -1,0 +1,22 @@
+{
+  "cases": 99,
+  "format": "SHA-256 of contiguous row-major little-endian float32 arrays after origin alignment",
+  "sources": {
+    "experiments/us/20261225_calendar90/seal.json": "fd90b6b6adc4f5b1462464a6951af9ff0255feccaebc9baf486d06f87bf6f581",
+    "experiments/us/20261225_matched_networks/analysis.json": "26cf7668b897573fec1bd1b2d5143b791afb10c050c95778d867b8f555415fb4",
+    "experiments/us/20261225_matched_networks/calendar.csv": "46f45468537a1015be1d01453ba71034a0bb8581fb7b3bdd8848e35e0b2cf3a5",
+    "experiments/us/20261225_matched_networks/joint.py": "810d93d9563340b9f01ef8369732e0ac231a04b6814d22354f93a1b39610eeed",
+    "experiments/us/20261225_matched_networks/matched_sites.csv": "89d94be737db1cf334d9e5ba3353f3d36cdb86d5ce9da59ff5587a10a920b91a",
+    "experiments/us/20261225_matched_networks/networks.py": "1f231e9f8dd407d844bd7639132264198c85b63037c7aff034d04ab2ee70322e",
+    "experiments/us/20261225_matched_networks/pacific.csv": "72d815a9dec41d4e9630854f6c1e010fe01e263969caba7bef6f7e5f438a535b",
+    "experiments/us/20261225_matched_networks/synthesis.py": "3605fecea23d17eb640813c537830fde83e5c65d26e867d0033b09f84f0b08b7",
+    "experiments/us/20261225_matched_networks/test_joint.py": "d0f8413acc0db9b51e5f15b773244fe70c6c2e65fb15e7ad5ddb3c48cb7ed019",
+    "experiments/us/20261225_matched_networks/transfer.csv": "13ea91b98268d7318a7e94d35845997e4fa0e3d212dc01a5c920427f7f2cb82c",
+    "experiments/us/20261225_pacific90/seal.json": "060c65232a671682adc052fa6524d97c3f55c980f35bb67a671ed175a3bc1124",
+    "experiments/us/20261225_transfer90/seal.json": "f3dcdadae9bfde830a8328ac1ad3e47b6ddfc47ac5d33e75be9324dc969f47f6",
+    "experiments/us/20261225_window_skill/rooted.py": "dc3fc816683d1fa7d3f7de00ed1dfe5a65ca4de90fad5c402438b129fc495583"
+  },
+  "target_sites": 608,
+  "utc": "2026-12-24T23:07:13.614295+00:00",
+  "values": 813248640
+}

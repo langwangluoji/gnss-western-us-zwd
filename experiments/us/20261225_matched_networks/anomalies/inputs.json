@@ -1,0 +1,9 @@
+{
+  "network_binding": "bb6c6da9686fc26ed712ea29f1f0e935983575e9245df73a7411c7ec50b656d4",
+  "prespecified_checks": {
+    "check_pairs.py": "a61e1e06ea5a9b43cd738aabc4f1712b5fc7f7986f69394473246cb3bc77e195",
+    "design.json": "1938df67f483fab1c39bfb1e9ae484e3beeca7d457bb0cd09d103e441b514298",
+    "difference.py": "c6134c2c5199e569e5a18daf755d9c7da4720d8f8d4d8caea1ac1a6e34fdf25b",
+    "test_difference.py": "cb4a769d59f26998ac78d10852e040b45e009864332b88b0767bb7b0be49bbe5"
+  }
+}

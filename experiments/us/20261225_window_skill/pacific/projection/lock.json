@@ -1,0 +1,30 @@
+{
+  "checks": {
+    "files": 36,
+    "histories": 48,
+    "max_mm": 0.0,
+    "replay_max_mm": 0.0,
+    "trajectory_values": 2073600
+  },
+  "files": {
+    "experiments/us/20261225_pacific90/seal.json": "060c65232a671682adc052fa6524d97c3f55c980f35bb67a671ed175a3bc1124",
+    "experiments/us/20261225_window_skill/assess_windows.py": "b7bb926885ac36b36fe9d3597b89ba0846b362f30ccdda510f51ac629f0f4cbf",
+    "experiments/us/20261225_window_skill/design.json": "81122e1a5cf244a2cd6b15f6383f56b6992c494d0ddef2e464ca50974e12b28f",
+    "experiments/us/20261225_window_skill/fold_note.json": "ea143e008ecba9f07702ea92325b1711c655c54c50cf2eba5d318ee7f12e46aa",
+    "experiments/us/20261225_window_skill/pacific/projection/clipping.csv": "cba316748159b4894f104086fb9720a789bb229b71b7c27d9f83dcdbf2722782",
+    "experiments/us/20261225_window_skill/pacific/projection/coefficients.csv": "a59de41dcbc38fdae1867cfdcfa0098b0a9b6968ecd6d701f40d045ec3b05213",
+    "experiments/us/20261225_window_skill/pacific/projection/histories.csv": "6bc4fb7e817ddee3d89c27659ebcb582c9e3c00f6d2887be6442a9cddf4b75ba",
+    "experiments/us/20261225_window_skill/pacific/projection/issued.csv": "035f24e666698cf220165df1a65da8a4bbfdee3078e3ea9410a6f5d8d9f35625",
+    "experiments/us/20261225_window_skill/pacific/projection/prefix.csv": "0972eeb5f07739c50812385022d457f4ed3e430e531e74a06aaf580eaf1c3cb2",
+    "experiments/us/20261225_window_skill/projection.py": "74b4477e2d51ed4a027aec785e4a7ed127cd09f513390e6107773ea835ab4b0e",
+    "experiments/us/20261225_window_skill/projection_history.py": "9687459796f6fe4493d936aa3610a5e12847f2c813f1375760299bea70abe4a5",
+    "experiments/us/20261225_window_skill/projection_issue.py": "7ed7e5edbaf01e0c238e3996cb134e4cb26c71b00d150118affc9d9a0d2ebc17",
+    "experiments/us/20261225_window_skill/projection_plan.json": "e11f548b65c2dadd085571a2ba7d33f43f9e2299e72f3a40b243e3c8ce0db3dc",
+    "experiments/us/20261225_window_skill/projection_verify.py": "4ebbba9fc1fe167a22cfbde7eb7ea7780b698d0044508baff3aece027ede1d31",
+    "experiments/us/20261225_window_skill/recount.py": "b11ce808d58c8d1e295eae0a067f4f676aaf3baf87591e74dae89987b66e9647",
+    "experiments/us/20261225_window_skill/rooted.py": "dc3fc816683d1fa7d3f7de00ed1dfe5a65ca4de90fad5c402438b129fc495583",
+    "experiments/us/20261225_window_skill/test_projection.py": "c5059a239ccbd5c5423f8229a7e5f921efdb72d17240e18870a5b4da9b7644c3",
+    "experiments/us/20261225_window_skill/test_rooted.py": "12fc54af1c5377ce973ee31989adb7316c2cb8a8c95b428e7e20c306ec28c011"
+  },
+  "utc": "2026-12-24T23:06:56.496160+00:00"
+}
