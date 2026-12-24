@@ -1,0 +1,50 @@
+{
+  "id": "20261224_sonde19",
+  "region": [
+    25,
+    50,
+    -125,
+    -110
+  ],
+  "year": 2019,
+  "role": "retrospective cross-instrument check in development year, no tuning",
+  "train": "2016-18, data_v1 train only, tongji_v3/formal_01 fit subset",
+  "inputs": "reference ZWD through issue inclusive, static site geometry, UTC; no sonde meteorology, no target GNSS history, no 2020 or test labels",
+  "target": "2019 local _met station coordinates, first row H plus EGM96, all local nominal UTC hours; direct query",
+  "reference": "primary local first-row ZWD, secondary independent reintegration of matching NOAA IGRA soundings (same soundings, not independent sample)",
+  "models": [
+    "control",
+    "graph",
+    "joint",
+    "base"
+  ],
+  "steps": [
+    40000,
+    26000,
+    26000,
+    26000
+  ],
+  "seeds": [
+    17,
+    42
+  ],
+  "layouts": [
+    "20261210_0.2",
+    "20261211_0.2",
+    "20261212_0.2"
+  ],
+  "sensitivity": "control removing all references within 25 projected km of any sonde site simultaneously",
+  "baseline": "local ordinary kriging, 24 stations, range 250 km, nugget 0.01, scale height 2200m, persistence",
+  "lead_hours": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "metrics": "station RMSE then average stations, layouts and seeds. Paired calendar week block bootstrap. Signed errors model minus sonde. Compare 0 and 6 primarily. No selection.",
+  "output": "artifacts/ground_field_v2/sonde19",
+  "budget": "local frozen inference only; hashes in provenance.json"
+}
