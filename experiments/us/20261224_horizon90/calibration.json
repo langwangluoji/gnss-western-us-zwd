@@ -1,0 +1,84 @@
+{
+  "calibration_year": 2019,
+  "group": "CAS development",
+  "model": {
+    "align": "3a17cb2f5c7bb1dd819472e1c220665b7c8939f04690b9083e9df06bc9a97b42",
+    "analogue": "c250478f302b3787efa996aed2a78ef1db3c124607e2c44cb7faf6b3e8c0f9c1",
+    "background": "4fcd2d966e3c32907856f2dea4b3881f934198ffa548024e672a12620b01e73c",
+    "bank": "584006d883f74e97298aa01444c0dfa224c48602914b5e78f299d7bf3b1fd30a",
+    "compare": "da3e165ea1381952ef809563c1f0286337a7a085e09aae44b35a1a1c48e3049c",
+    "cycle_control": "992fdf844e90ebae60f07c019f537c616fe0ba494db2a869ae6dace30bfbe6bd",
+    "daily": "fc5a4f91fcb57150597248092c80f64033195e09b5cf3430103e9170c54747f6",
+    "filters": "ad538ad7a12f86c6ad5bd74ad64bb56470d30f33afc373cf43b28295c640bd7a",
+    "forecast": "ab8883bdf2bad3e3dd44a959463c4bf89b4a518ee58fc55a3c454b1ad22a254f",
+    "innovation": "b484149ede14aea033cf70c35a5ffc0a71fbea5948076e6548f2c72a24287939",
+    "neural": "b24ab806431768f5f7dc093a64d102d3075e9c71871ba437e1aca7142beb0e1b",
+    "products": "e6bf1b0e3b6511d73b07e0747563f2981c60ffbe61efad73698f0fa669757f0d",
+    "season": "a8561cac098bb382492b64bf0719578a8fd946d4d56bcd687ddfaf920bda2859",
+    "separation": "a099cebecfaa0a3ce4eb008e6aeda3145364668ee906d0773f7892c85f162766",
+    "spec": "e19236fd4a5109c6929e1f95323f7f423856583063f8b8189f2e36538c9499bb",
+    "state": "3d91b5ab919dc84c2ee8a7aef258786ba00997dc3c2582283b2f742cc05d89e2"
+  },
+  "parameters": [
+    {
+      "model": "season",
+      "path_thresholds": [
+        2.4152868003518626,
+        2.951188609204284,
+        3.2335619179965276,
+        3.4360078033407704
+      ],
+      "sha256": "49aad77de929b54ab47ca70948c338299c666e7d1c722e8e87c48e55d3404048"
+    },
+    {
+      "model": "split",
+      "path_thresholds": [
+        2.4328695719753597,
+        2.9722020346951177,
+        3.25503260442075,
+        3.476307820971661
+      ],
+      "sha256": "92c78c874ec986bdc865c2ef109c768e0fc2acf1a01a091f38e2ca9349c984d5"
+    },
+    {
+      "model": "aligned",
+      "path_thresholds": [
+        2.4113400614870337,
+        2.9468051504286237,
+        3.2318354022284446,
+        3.4440045340902325
+      ],
+      "sha256": "10119b846bf161f3270e90c9bca15fc3bb8d28400548740247284d3d1204f351"
+    },
+    {
+      "model": "innovation",
+      "path_thresholds": [
+        2.4257694039326756,
+        2.9671512047656505,
+        3.250300205067839,
+        3.479646725700335
+      ],
+      "sha256": "664648bbfcb8630eede742e96a0dd278f2794e38d452abb99b33fc9ab2710f86"
+    }
+  ],
+  "samples": [
+    {
+      "complete": 17824,
+      "layout": "20261210_0.2",
+      "origins": 275,
+      "stations": 191
+    },
+    {
+      "complete": 17824,
+      "layout": "20261211_0.2",
+      "origins": 275,
+      "stations": 191
+    },
+    {
+      "complete": 17824,
+      "layout": "20261212_0.2",
+      "origins": 275,
+      "stations": 191
+    }
+  ]
+}

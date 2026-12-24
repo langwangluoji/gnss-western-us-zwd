@@ -1,0 +1,23 @@
+{
+  "bytes": 793549824,
+  "doi": "10.5281/zenodo.5854312",
+  "equal_all": 34307,
+  "equal_zwd": 34307,
+  "local": 34434,
+  "locally_provided_station_years": 58,
+  "matched": 34307,
+  "max_zwd": 2.1316282072803006e-14,
+  "md5": "7da2dda0cf81f0cc96c8dcde7e6d8d0d",
+  "release_overlap": 54,
+  "sha256": "80500ccbd386046c0606be2a64163bf32e3c1ac43b5f405a36764a45b960c731",
+  "source": "https://zenodo.org/api/records/5854312/files/data.rar/content",
+  "tolerance": 1e-06,
+  "validated_fields": [
+    "latitude",
+    "longitude",
+    "reference_height",
+    "ZWD",
+    "ZHD",
+    "ZTD"
+  ]
+}

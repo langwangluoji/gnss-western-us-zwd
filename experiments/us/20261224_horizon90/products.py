@@ -163,7 +163,7 @@ def ngl_one(args):
     out["first_error"] = errors[0] if errors else ""
     # Daily sampling diagnostics for verification. Never exposed through state.source.
     pair = np.stack([hourly[:, [0, 12]].mean(1), hourly[:, [11, 23]].mean(1)], axis=-1)
-    return days, info[:, 3].astype("u1"), out, recent_means(hourly), pair
+    return days, info[:, 3].astype("u1"), out, recent_means(hourly), pair, hourly
 
 
 def digest_list(role, allow_partial=False):
@@ -201,6 +201,7 @@ def assemble_ngl(role, workers=4):
     hours = np.zeros_like(daily, dtype="u1")
     recent = np.full((*daily.shape, len(RECENT)), np.nan, "f4")
     pair = np.full((*daily.shape, 2), np.nan, "f4")
+    hourly = np.full((*daily.shape, 24), np.nan, "f4") if role != "prior" else None
     args = []
     for yr in years:
         for s in meta.itertuples():
@@ -216,7 +217,7 @@ def assemble_ngl(role, workers=4):
     timer = time.monotonic()
     rows = []
     with ProcessPoolExecutor(max_workers=workers) as pool:
-        for i, (y, h, rec, hr, pairs) in enumerate(
+        for i, (y, h, rec, hr, pairs, values) in enumerate(
             pool.map(ngl_one, args, chunksize=4)
         ):
             j = i % n
@@ -226,6 +227,8 @@ def assemble_ngl(role, workers=4):
             hours[offset : offset + len(y), j] = h
             recent[offset : offset + len(y), j] = hr
             pair[offset : offset + len(y), j] = pairs
+            if hourly is not None:
+                hourly[offset : offset + len(y), j] = values
             rows.append(rec)
             if j == n - 1:
                 print(
@@ -248,6 +251,14 @@ def assemble_ngl(role, workers=4):
         )
     assert np.array_equal(hours >= 18, np.isfinite(daily))
     extra = {"recent": recent} if role in REFERENCE else {"two_samples": pair}
+    if hourly is not None:
+        assert np.array_equal(np.isfinite(hourly).sum(-1), hours)
+        extra["hourly"] = hourly
+    if role == "references" and path.exists():
+        with np.load(path) as old:
+            for name, arr in [("z", daily), ("recent", recent), ("count", hours)]:
+                np.testing.assert_array_equal(old[name], arr)
+            print("Original reference summaries verified", flush=True)
     np.savez(path, z=daily, count=hours, start=start, names=np.asarray(names), **extra)
 
 

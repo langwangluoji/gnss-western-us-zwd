@@ -1,0 +1,83 @@
+{
+  "files": [
+    {
+      "missing": 0,
+      "nref": 182,
+      "origins": 1101,
+      "path": "sealed_17.npz",
+      "sha256": "049eddb4e8b71989d2394f776b7ee9a59cf788945b28d08a937448cafd87919e",
+      "targets": 222
+    },
+    {
+      "missing": 0,
+      "nref": 182,
+      "origins": 1101,
+      "path": "sealed_42.npz",
+      "sha256": "2f8b0d2b5c65fcc1cc2df31363ffa1c1d472b7390f73d8c6a5e6fe40d8eff80c",
+      "targets": 222
+    },
+    {
+      "missing": 0,
+      "nref": 182,
+      "origins": 1101,
+      "path": "sealed_krige.npz",
+      "sha256": "e66512aa97747ccd99883baf1f6cb46f352ba25c5acf55b5777ab496566e7642",
+      "targets": 222
+    },
+    {
+      "missing": 0,
+      "nref": 182,
+      "origins": 1101,
+      "path": "transfer_17.npz",
+      "sha256": "97412c34b71a771b6adbfac756ba908384fbca5df881f34713f4d629eb9004ef",
+      "targets": 100
+    },
+    {
+      "missing": 0,
+      "nref": 182,
+      "origins": 1101,
+      "path": "transfer_42.npz",
+      "sha256": "f3e5574970617ad8dfe77611bcfe5bb12785bff64782780ef9d3afc88c3db5d5",
+      "targets": 100
+    },
+    {
+      "missing": 0,
+      "nref": 182,
+      "origins": 1101,
+      "path": "transfer_krige.npz",
+      "sha256": "0253a62882b1a18d4e6b63045e0e26a1c4c31471e5c405ff01fcad49ebf0f10e",
+      "targets": 100
+    },
+    {
+      "missing": 0,
+      "nref": 179,
+      "origins": 35070,
+      "path": "sonde_17.npz",
+      "sha256": "b6f6c263c4e68e0aa428d3e75a830696dfeb4b6d0029c1b535acd11284364065",
+      "targets": 19
+    },
+    {
+      "missing": 0,
+      "nref": 179,
+      "origins": 35070,
+      "path": "sonde_42.npz",
+      "sha256": "1f5fa1376ccc7d007c866b49e5a3c3b1d55da242dc59e490a5ba290053129dc4",
+      "targets": 19
+    },
+    {
+      "missing": 0,
+      "nref": 179,
+      "origins": 35070,
+      "path": "sonde_krige.npz",
+      "sha256": "0660d981cebf637573d43b88fb0d89f34d57ee2c724ed79e97c4b623b9cb5d57",
+      "targets": 19
+    }
+  ],
+  "replay_max_mm": 0.0,
+  "seeds": {
+    "17": "8a9a79a43933db25dff351ab6d30a9883f16747837687b6221ce9a92b49830cb",
+    "42": "701a20f771c6e61e9454e2c6074ff61b215ee4cebc39035ded7b233badaa1aad"
+  },
+  "source": "be28439abd7b5960005efefd6b59933984d56015bbf3b556414242d6e8cfaea6",
+  "trained": "2016-2018 CAS"
+}

@@ -25,6 +25,8 @@ FRACTION = 0.8
 
 
 def annual(day, k=4):
+    if k == 0:
+        return np.ones((*np.asarray(day).shape, 1))
     t = np.asarray(day)[..., None] * 2 * np.pi / YEAR * np.arange(1, k + 1)
     return np.concatenate([np.ones_like(t[..., :1]), np.sin(t), np.cos(t)], -1)
 

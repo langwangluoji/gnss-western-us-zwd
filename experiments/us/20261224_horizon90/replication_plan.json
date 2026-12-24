@@ -1,0 +1,6 @@
+{
+  "intent": "Sensitivity to a change of GNSS processing product. Train a separate instance of the selected short and long responses on earlier NGL reference-station histories. The primary CAS weights and decisions remain fixed.",
+  "training": "Use only the scheduled first-layout NGL references. No NGL target IDs. Partition physical groups into four comparable folds using seed 20261224. Each reference serves once as a pseudo-query with the other three folds supplying histories. Calendar surfaces begin in 2008. Fit on all complete 90-day trajectories for annual origins in 2012–2021, with no labels after 2021-12-31. These NGL labels are reference sites only, including 2020. No historical CAS terminal test array is accessed.",
+  "parameters": "Use the same ridge penalties, slow 30-day response, 7-day neural residual, gate, rank 48, 10000 AdamW steps, batch 768 and seeds 17,42,73 as the selected model. Also produce the split linear model and a 90-output ridge regression. If fewer than 50000 complete windows are available, compute the linear comparisons only. No hyperparameter selection on NGL.",
+  "scope": "Test on original and additional GNSS sites in 2022–2025. The archive, spatial sampling and training period differ from the original CAS fit. This checks sensitivity to the training source and is not a one-factor effect of the processing center."
+}

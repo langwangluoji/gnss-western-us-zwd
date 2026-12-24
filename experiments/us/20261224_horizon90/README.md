@@ -28,6 +28,27 @@
 
 原产品的文件头标明 CAS_AIR ZTD 与 ERA5。NGL 解算也采用气象模型辅助。模型在名义产品时刻上作历史回报，资料的实际发布延迟尚未纳入。
 
+## 开发结果与评分前选择
+
+[筛选](selection_plan.json)在 2017–2018 年的两个种子上，用第 1 天和第 2–7 天平均值的对数 RMSE 等权选择近期响应。移除显式观测密度输入的模型得分最低。随后加入第三个种子，保持同一参考站和监督样本，按[补充方案](extension_plan.json)重训对照。下表是逐年、布局和种子等权平均的[开发误差](adaptive_dev.csv)，单位为 mm。每个种子独立计分。后续评价在预报值上平均三个种子。
+
+| 近期分支 | 第 1 天 | 第 2–7 天均值 |
+| --- | ---: | ---: |
+| 选定模型 | 15.179 | 21.398 |
+| 去掉起报日内的小时变化 | 20.228 | 21.834 |
+| 去掉方向核 | 16.137 | 21.498 |
+| 仅保留一个 35 km 核 | 17.079 | 21.737 |
+| 门控仅读取静态与日历背景 | 15.242 | 21.267 |
+| 去掉门控中的地理描述 | 15.225 | 21.318 |
+
+三套布局的 2006–2016 年训练样本含 2,879,034 个完整窗口。相邻窗口共享观测，同一站点可在不同布局中充当伪目标。第 1–7 天用条件残差网络修正线性响应，之后保留线性响应。自第 4 天起按指数函数把权重转移给季节面和最近 30 天的空间异常。主模型的[慢变系数](response_coefficients.csv)为 0.02486 和 −0.04438，分别乘以局地减区域的标准化异常和区域标准化异常。该权重函数是模型假设。预报价值的判断同时参考逐日直接回归与直接输出 90 天的网络。
+
+[统一历史跨度](alignment_risk.csv)后，前向开发年份第 31–90 天均值的误差由 9.541 降至 9.506 mm。这个收益只用起报年前的历史资料即可获得。在新季节面上，[加入最近一个月的异常](innovation_risk.csv)又降至 9.490 mm。开发阶段保留原主模型，并将这一组合列为补充候选，各自与对应季节面比较。
+
+2019 年 191 个开发站用于[误差分布校准](probability_plan.json)。[小时尺度回放](hourly_plan.json)沿用 v5.6 的两个冻结权重，2019 年前六个抽检起报与原存档偏差为 0 mm。[同产品拟合](replication_plan.json)另用较早的 NGL 参考站轮流充当伪目标。
+
+[本地探空来源核验](zenodo_summary.json)对照 [Zheng 等的公开数据集](https://doi.org/10.5281/zenodo.5854312)。本地 34,434 条记录中，34,307 条匹配，六个核对字段均在绝对容差 0.000001 内一致。公开包中未找到 74612 站的 126 条记录和 72493 站 2017 年的一条记录。用本地明细直接作有限高度积分，34,385 个可积廓线平均少 28.11 mm。改用 NOAA IGRA 气压层重新积分后，32,291 个通过质控的共同廓线与本地地面 ZWD 的绝对差中位数为 0.431 mm，两种处理共享原始放球观测。
+
 ## 开发阶段复现
 
 从仓库根目录运行。需要 Python 3.11 或更新版本、NumPy 2.x、SciPy、pandas、requests、PyTorch、pytest。重建新增站点的地形属性另需 rasterio 和 pyproj。静态站表和布局已随目录保存。已有产品和缓存路径由 `daily.py` 定义，下载的资料、权重和大数组保留在 `artifacts/ground_field_v2/horizon90`。
@@ -49,7 +70,12 @@ python "$h/analogue.py"
 python "$h/cycle_control.py"
 python "$h/separation.py"
 python "$h/neural.py" --build --device cuda
-python -m pytest -q "$h/test_horizon.py"
+python "$h/neural.py" --device cuda --runs today_support_off today_ns_daily today_ns_radial today_ns_noland today_ns_noclock today_ns_fixed today_ns_local today --seeds 73
+python "$h/align.py"
+python "$h/innovation.py"
+python "$h/calibrate.py"
+python "$h/forecast.py" --regions local replay balloon_cas
+python -m pytest -q "$h"
 ```
 
 NGL 按[年度压缩文件](https://geodesy.unr.edu/gps_timeseries/IGS20/trop/)获取。`acquire.py` 获取主站网和原目标站，`--extra` 获取早期参考站和新增目标站。`extra.py --profiles` 缓存 [NOAA NCEI IGRA v2.2](https://www.ncei.noaa.gov/pub/data/igra/data/data-por/) 探空资料。`soundings.py` 默认仅读 2014–2019 年，`partial.py` 复核本地低层资料。归档产品可能更新，需核对输入摘要。

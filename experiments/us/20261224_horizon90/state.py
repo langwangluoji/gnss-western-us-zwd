@@ -54,7 +54,16 @@ def calendar(yr, complete=False):
 
 
 def state(
-    z, recent, r, q, orig, cut, background=MODEL_BACKGROUND, checks=True, extras=False
+    z,
+    recent,
+    r,
+    q,
+    orig,
+    cut,
+    background=MODEL_BACKGROUND,
+    checks=True,
+    extras=False,
+    displacement=0,
 ):
     """One row per issue. Times before cut fit the seasonal background.
     Day t includes only nominal hours 00 to 23. No recurrence crosses an issue.
@@ -66,17 +75,24 @@ def state(
         assert set(q.physical_group).isdisjoint(r.physical_group)
     first = orig[0] - 364
     end = orig[-1] + 1
+    # A matched-calendar placebo can replay the earlier observation history
+    # against the current calendar. All preprocessing at displacement zero is unchanged.
+    assert isinstance(displacement, int) and 0 <= displacement <= first
+    issued = orig - displacement
+    assert not (extras and displacement)
     days = np.arange(first, end + 90)
     geom, degree = background
     good, mu, scale, qmu, qs = apply(z[:cut], r, q, days, cut, degree, geom)
     ref = r[good].reset_index(drop=True)
     assert len(ref) >= 10
-    normalized = (z[first:end, good] - mu[:-90]) / scale[:-90]
+    normalized = (
+        z[first - displacement : end - displacement, good] - mu[:-90]
+    ) / scale[:-90]
     bank, aux = history(normalized, q, ref, orig - first)
     weight, km = kernels(q, ref)
     W = weight.reshape(-1, len(ref)).T
     # Deviations of the most recent hours from the full issue-day reference mean.
-    residual = (recent[orig][:, good] - z[orig][:, good, None]) / scale[
+    residual = (recent[issued][:, good] - z[issued][:, good, None]) / scale[
         364:-90, :, None
     ]
     tail = []
@@ -92,7 +108,7 @@ def state(
         .transpose(0, 2, 1, 3)
         .copy()
     )
-    curr = np.isfinite(z[orig][:, good])
+    curr = np.isfinite(z[issued][:, good])
     density = []
     for j in range(len(orig)):
         ix = curr[j]
