@@ -1,0 +1,18 @@
+{
+  "east": {
+    "archives": 882,
+    "days": 293042,
+    "end": 6210,
+    "log": "07d4558ac8f933ca64431223a7fcd6b4b266a16c42af557be8c56c9cbb17cf12",
+    "series": "a5413235370228b6cbe19baac9a88e7ec0021da5412c373a43098bd663ee7d33",
+    "start": 2192
+  },
+  "japan": {
+    "archives": 1496,
+    "days": 538216,
+    "end": 6210,
+    "log": "21e34290e558d1f1da4e88297020d5f673565906925d1448f0a50291892e8430",
+    "series": "a38c60aa53e089e6f1fb88edf61e2fc2297a0aa17e0872a8fc5b647e21d6236d",
+    "start": 0
+  }
+}

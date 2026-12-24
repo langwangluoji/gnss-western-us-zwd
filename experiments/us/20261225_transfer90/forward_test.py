@@ -120,6 +120,7 @@ def eval_group(protocol, models, seeds, regions, device, store):
 
             for label in ("mu", "season", "twelve"):
                 add(label, 0, windows(d[label]))
+            add("mean", 0, windows((d["mu"] + d["season"] + d["twelve"]) / 3.0))
             add("linear", 0, obs.absolute(x[:, :, :196] @ ridge[:196, :7].astype("f4")))
             for kind, members in runs.items():
                 values = []
