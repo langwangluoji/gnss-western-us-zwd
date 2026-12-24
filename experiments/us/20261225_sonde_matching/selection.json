@@ -1,0 +1,27 @@
+{
+  "code": "9d854be30ffa94c11c2d9b0d7e05e1a0ecc60ef5aadfa992c5f375b720534988",
+  "cumulative": {
+    "east": {
+      "10": 1,
+      "2": 1,
+      "25": 7
+    },
+    "west": {
+      "10": 10,
+      "2": 6,
+      "25": 15
+    }
+  },
+  "geometry": "20d99b74e5f3515a2797ba2f2da2a45cf664236898fd6855cca9d3762ed50dd2",
+  "protocol": "d5c593b870508d4d40b7e0219034cc8c9c868962ec7ebd8627d505e531b2599f",
+  "sources": {
+    "20261224_horizon90/release_receipt.json": "7372e41ed3bf7d0e84195378750274ecd91d1661c2363e445b0e17880801068e",
+    "20261224_horizon90/sonde_sites.csv": "154dd1fa730fdbe0131667bbcc20497933ac78ccc8853b47f9e4ad61366d19b7",
+    "20261225_calendar90/sites.csv": "fd04c2c8ae18ad3fb24c860db2f65107df94e8dbc46a808d5021d7dfa6db86be",
+    "20261225_pacific90/sites.csv": "f92a8f9107ae750cf25af8ab7c2f126483b14409f4a9f51370ac53945229b458",
+    "20261225_transfer90/release_receipt.json": "d673f9c289e3d66c1c72b3c95dd88f43d08009246b564158e6928958eab94d1d",
+    "20261225_transfer90/sonde_geometry.csv": "10c552eefe7ed77a37ff9ffe220464a52891882097292b32c1e6c10310b824d6",
+    "sources/holdings": "b97d367e4ed6aea5ea6835ac695ad76381cf35901d5e046cdba335ae90a02512",
+    "sources/nglllh": "7614b7372117cc0c5930158a909ea7e634f15ae7301ca490646945c7d9340d60"
+  }
+}
