@@ -1,0 +1,245 @@
+{
+  "files": [
+    {
+      "case": "original_2022_20261210_0.2",
+      "name": "fixed_mix",
+      "sha256": "89427bf3f2eb76c9247d5a2d1221483a97705b8c28cc20bf9c903b1559e0ed28"
+    },
+    {
+      "case": "original_2022_20261210_0.2",
+      "name": "terrain",
+      "sha256": "5aa0196ff519d9b69834573ab681d147db4f87e12e0413666a274b504bfb221f"
+    },
+    {
+      "case": "original_2022_20261210_0.2",
+      "name": "terrain_fast",
+      "sha256": "542d219ec09781894cf7aa69cd75699f1f76ffa233d736a37cbfbd4a19021176"
+    },
+    {
+      "case": "original_2022_20261210_0.2",
+      "name": "free",
+      "sha256": "e1f4b621a8ce3ba2b7f2a1049a76e0533d707cc51bd50e20e9f8b95fe8483af1"
+    },
+    {
+      "case": "original_2023_20261210_0.2",
+      "name": "fixed_mix",
+      "sha256": "665d723548644877ead3ec6cbe5f73c4f76fec30b5a28fff93355ea4b68ae6dc"
+    },
+    {
+      "case": "original_2023_20261210_0.2",
+      "name": "terrain",
+      "sha256": "502aacbd814575c8de01e25138879b996225512f9063fac52b3b7ffe4808aaf4"
+    },
+    {
+      "case": "original_2023_20261210_0.2",
+      "name": "terrain_fast",
+      "sha256": "82754b159c80508c3221c347468c65dbfb66fb8ef0b85529a908370dc3f57602"
+    },
+    {
+      "case": "original_2023_20261210_0.2",
+      "name": "free",
+      "sha256": "ac960c8066632f240b3fe6d71917e0f027cc500a644c2e12b7e03fde233d6055"
+    },
+    {
+      "case": "original_2024_20261210_0.2",
+      "name": "fixed_mix",
+      "sha256": "7e04241773f75d2b9b631ad3db744f6da5cb9ed8e4d01c326270633ea7bd29d9"
+    },
+    {
+      "case": "original_2024_20261210_0.2",
+      "name": "terrain",
+      "sha256": "07de406bf850c3bb5b80c0334d19bac077f54d67b1156c87409616f40a6c94c0"
+    },
+    {
+      "case": "original_2024_20261210_0.2",
+      "name": "terrain_fast",
+      "sha256": "8e926610acd251bf926330a2c60b2115bbb0cadc853c3aa6eace2d1ad5e88848"
+    },
+    {
+      "case": "original_2024_20261210_0.2",
+      "name": "free",
+      "sha256": "16f97fa2cd5bdffd3b002e1bf2eb06d9402fbeaebb9ad017b867cf23d2d1f58f"
+    },
+    {
+      "case": "original_2025_20261210_0.2",
+      "name": "fixed_mix",
+      "sha256": "28e3cdbbcb3a53d98357dd73bd7cd5640cecc64b74fa881b6f88eefdf85d793b"
+    },
+    {
+      "case": "original_2025_20261210_0.2",
+      "name": "terrain",
+      "sha256": "b871b94abf6c22bad92c166e2d33ec93dbd2566db104158ce6c718540fea1fe6"
+    },
+    {
+      "case": "original_2025_20261210_0.2",
+      "name": "terrain_fast",
+      "sha256": "f60b0ac2bcce83cdc80b24be2abdc010f49c50442848cda9f5728be167d45c47"
+    },
+    {
+      "case": "original_2025_20261210_0.2",
+      "name": "free",
+      "sha256": "010b2ecb5fa399e6a657dba70559f086b430dfde99d121bdb4809e4feac36dcc"
+    },
+    {
+      "case": "additional_2022_20261210_0.2",
+      "name": "fixed_mix",
+      "sha256": "afe6ee0b640d7b3ed1543658d4e208384454b7a10e22de0155dc5a35cb8bb1f5"
+    },
+    {
+      "case": "additional_2022_20261210_0.2",
+      "name": "terrain",
+      "sha256": "17c2f61eb234368922289b1509e8a730e7d81e8218b24408e5c8452cfa968460"
+    },
+    {
+      "case": "additional_2022_20261210_0.2",
+      "name": "terrain_fast",
+      "sha256": "6b4737669a0c30a891c1a2b927a79ac289f2edfe544baad89801a295472f469d"
+    },
+    {
+      "case": "additional_2022_20261210_0.2",
+      "name": "free",
+      "sha256": "dd27c4d25e23b86f86b45228c512b81c03100bdddabb69c2f1a4841809a52d1e"
+    },
+    {
+      "case": "additional_2023_20261210_0.2",
+      "name": "fixed_mix",
+      "sha256": "4c2bbd27d4358196e60c1c65dfe12f7ce3eca0e3424cdf92a828365c4e3e78f0"
+    },
+    {
+      "case": "additional_2023_20261210_0.2",
+      "name": "terrain",
+      "sha256": "11af43981af1eff7c228dec6319df6ac8bc1c93d4351816b9316595a1a755590"
+    },
+    {
+      "case": "additional_2023_20261210_0.2",
+      "name": "terrain_fast",
+      "sha256": "8db540a9ff62dc0f6639a4714e224df2e69eaa320c5cd6c4dd36973326c0935a"
+    },
+    {
+      "case": "additional_2023_20261210_0.2",
+      "name": "free",
+      "sha256": "fc1bdf9d452c6bc49309c9525b743e077ad93b1e86191e02438824517ed47b41"
+    },
+    {
+      "case": "additional_2024_20261210_0.2",
+      "name": "fixed_mix",
+      "sha256": "10f4b27a8833ea0332049d2c0fbd0d6737cad245bb0e87b730623b6550e32879"
+    },
+    {
+      "case": "additional_2024_20261210_0.2",
+      "name": "terrain",
+      "sha256": "a31c144a77861e57ddb525d94c7ccbbeadb62c808d944a82c465a7c501f46c71"
+    },
+    {
+      "case": "additional_2024_20261210_0.2",
+      "name": "terrain_fast",
+      "sha256": "1fdb104678e4811472087c1829771fc7f3f1a9000f394312157fa2c0b41beba9"
+    },
+    {
+      "case": "additional_2024_20261210_0.2",
+      "name": "free",
+      "sha256": "cc6ab112e7ec7330b621875edcc94e5ebaf8171b34fede215364a9849aa62f51"
+    },
+    {
+      "case": "additional_2025_20261210_0.2",
+      "name": "fixed_mix",
+      "sha256": "2e23437ce8014b1102aa9b34c342ed26cfc3c8642a8555a88b35119d2aa6b28e"
+    },
+    {
+      "case": "additional_2025_20261210_0.2",
+      "name": "terrain",
+      "sha256": "6d1cb23dfc9a599cc67d938eef419a5b4887dc640123708be8b3ba665a65122e"
+    },
+    {
+      "case": "additional_2025_20261210_0.2",
+      "name": "terrain_fast",
+      "sha256": "5fff58578255fc6882a1585d08243c0b4a284ef826d6c88f7e5f278e65a5b0de"
+    },
+    {
+      "case": "additional_2025_20261210_0.2",
+      "name": "free",
+      "sha256": "b4d2ebc6d90ef2def70c1688cff6f2b0126e48d43a408f7191c0c89d56c7e28b"
+    },
+    {
+      "case": "balloon_2022_20261210_0.2",
+      "name": "fixed_mix",
+      "sha256": "8a2afde49bdcab7e0e711b9266c876985a1222b1c492d444fed660aab075fb6d"
+    },
+    {
+      "case": "balloon_2022_20261210_0.2",
+      "name": "terrain",
+      "sha256": "ed2bf9a05dd7f2e874c4cb6170a6e279e99a282b75aa8cbee16340f0e97edce5"
+    },
+    {
+      "case": "balloon_2022_20261210_0.2",
+      "name": "terrain_fast",
+      "sha256": "7ccb5f4bf8915aa361912e5b944aece25ac0c32b1fcc1c3b4d6aa7ec162e5922"
+    },
+    {
+      "case": "balloon_2022_20261210_0.2",
+      "name": "free",
+      "sha256": "ea5bc7acbe198d31a650b8edb607110b7cd0425c4a967c0b2be2a9231f321527"
+    },
+    {
+      "case": "balloon_2023_20261210_0.2",
+      "name": "fixed_mix",
+      "sha256": "58845eaa44210bfc43fe60783b9fdcc992c533df4e51a1c3abc55223172b3632"
+    },
+    {
+      "case": "balloon_2023_20261210_0.2",
+      "name": "terrain",
+      "sha256": "b5be7ecb8806da6319e128cee29fbe8c3493527470aecd7fd96260cd2340a733"
+    },
+    {
+      "case": "balloon_2023_20261210_0.2",
+      "name": "terrain_fast",
+      "sha256": "3029abdf344ef0850786754cb6395fa750105b8c1af6ce957d514c1b426dafc9"
+    },
+    {
+      "case": "balloon_2023_20261210_0.2",
+      "name": "free",
+      "sha256": "66f0838639adee056137f8c96bb47030f525332d66542e1d20247d21dcb7ed3c"
+    },
+    {
+      "case": "balloon_2024_20261210_0.2",
+      "name": "fixed_mix",
+      "sha256": "16a7c684cfea91d6f1e9e34a40a7963dec847b30e927b4c11c79a095d0f967c3"
+    },
+    {
+      "case": "balloon_2024_20261210_0.2",
+      "name": "terrain",
+      "sha256": "2cea7d3177ff24d1bb8e5e1b322b123a33624af113500e1a9bc268b4bb61ed38"
+    },
+    {
+      "case": "balloon_2024_20261210_0.2",
+      "name": "terrain_fast",
+      "sha256": "e1f890321bd7417d50a03b209d6b1a22c2a4ce12332a2b879b3e33890ddc67d6"
+    },
+    {
+      "case": "balloon_2024_20261210_0.2",
+      "name": "free",
+      "sha256": "5c039c627e3ce9e74367f1c2a423ef3f82a9df2e6992e46eb992050972a52b05"
+    },
+    {
+      "case": "balloon_2025_20261210_0.2",
+      "name": "fixed_mix",
+      "sha256": "2eeed411ed04381e3b146b1e7b07c14bf3aa8eb619a3dd122c018362cd76a02d"
+    },
+    {
+      "case": "balloon_2025_20261210_0.2",
+      "name": "terrain",
+      "sha256": "c9a14684c7fbe26f6ddc1db135a5fe84f715c9e875c676b8fb3f3607be40d6d5"
+    },
+    {
+      "case": "balloon_2025_20261210_0.2",
+      "name": "terrain_fast",
+      "sha256": "ec582978fe037f3585a5e2e2edc5f79bfa79fb6337793cece6d8bbf5d46d1960"
+    },
+    {
+      "case": "balloon_2025_20261210_0.2",
+      "name": "free",
+      "sha256": "c89dcc02bd7d0ab4dced86528bc57699d8422135187eafbe3a8c80deda227268"
+    }
+  ],
+  "selection": "7c1c08733970ba1959c5e3544c57db9d02a3864c343d00d4df1af9a3b3075225"
+}

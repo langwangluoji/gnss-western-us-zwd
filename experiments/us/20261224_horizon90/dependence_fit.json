@@ -1,0 +1,13 @@
+{
+  "calibration": "b730a9eb12db735db1524dc32d90b22a8f4b69dd649209f9bf22edc39117fbf4",
+  "complete": 53472,
+  "draws": 199,
+  "plan": "ec9b6b8be189a47fdf4b578b976b506fb5df520ac35c55df9d733bdda9e4c1e7",
+  "seeds": [
+    20261224,
+    20261225,
+    20261226
+  ],
+  "sha256": "50df51aff6efab1e68124a3e8f3f7f5263d414eb7a21a89671cca5b4095f0993",
+  "source": "1cf053295391dd3027b5dbfe16f935d896228c1794efd860e7186164f44d82c6"
+}

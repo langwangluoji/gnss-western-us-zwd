@@ -1,0 +1,12 @@
+{
+  "algorithm": "5 km circular window, standard deviation in m and gradient of fitted plane, valid area at least 50%. Static diagnostics only.",
+  "checked_development_sites": 23,
+  "coast": "271f1c4c1908312bac6b29d158ea1356544beafc129f260005300913aa5ea283",
+  "dem": "d6ceb08582473e03ccc593879589bea94e07e622069a83a82a44ef11574d6a5d",
+  "geoid": "db493027562c9b004d7220fa881f5603adada4e1c5029b933fa7de4547b0e78d",
+  "grid_source": "2151b9c363dc3d6c5c1650094a3afcc5b108744c9c70ad3d3990c3e5ba79a511",
+  "incomplete": 4,
+  "model_grid": "a824bd4d6f61c686c1c8a717075f4d8498a95903bb4664c4a0e6f4f8419b7e5b",
+  "sha256": "1cd7d5d0d636b60d88d7a66a70d8f444fe8e81407e32fdd4ddbfb6aa0319e67d",
+  "sites": 341
+}

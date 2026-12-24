@@ -1,0 +1,214 @@
+{
+  "files": [
+    {
+      "model": "season",
+      "n": 222,
+      "origins": 90,
+      "region": "original",
+      "replay_max_mm": 0.0,
+      "sha256": "af6a31e2b3664b7c5a5598f081b9579e55ee29d7223599ce818dd3c8a4cec30e"
+    },
+    {
+      "model": "split",
+      "n": 222,
+      "origins": 90,
+      "region": "original",
+      "replay_max_mm": 0.0,
+      "sha256": "6956c342f1c7be0886f778fc2bd096dc0cfde67904acdb5c2ed95ee32d93f463"
+    },
+    {
+      "model": "persistence",
+      "n": 222,
+      "origins": 90,
+      "region": "original",
+      "replay_max_mm": 0.0,
+      "sha256": "0d8ad33cd435ec3247321d4726b097231039e1acc5618b454786246d1e835510"
+    },
+    {
+      "model": "ridge",
+      "n": 222,
+      "origins": 90,
+      "region": "original",
+      "replay_max_mm": 0.0,
+      "sha256": "2e113726b413c1e9a5ce2e19c5fbf962eebc1136aa4c79438ccbe50caef868ef"
+    },
+    {
+      "model": "linear",
+      "n": 222,
+      "origins": 90,
+      "region": "original",
+      "replay_max_mm": 0.0,
+      "sha256": "b64b843288bd0be9e8c39e2adfb5919754eaa1113d7adb53cde6d36a6c1a6ae7"
+    },
+    {
+      "model": "fast_only",
+      "n": 222,
+      "origins": 90,
+      "region": "original",
+      "replay_max_mm": 0.0,
+      "sha256": "80b467b97ec5e3a7eb356fa151d9d5e042021c106eb84e2caca14c6462637b74"
+    },
+    {
+      "model": "aligned",
+      "n": 222,
+      "origins": 90,
+      "region": "original",
+      "replay_max_mm": 0.0,
+      "sha256": "b90a51df21b0f01f8f8ea315e33c1461dabe7d487cda2f8e8dfa7fb5a79d8dd7"
+    },
+    {
+      "model": "innovation",
+      "n": 222,
+      "origins": 90,
+      "region": "original",
+      "replay_max_mm": 0.0,
+      "sha256": "61496b8d1f2b91ac8b6884a51a3304d48192fc0f8636fe1032ed00146b3cd060"
+    },
+    {
+      "model": "prior_year",
+      "n": 222,
+      "origins": 90,
+      "region": "original",
+      "replay_max_mm": 0.0,
+      "sha256": "1a55b54d410c3d02bb0d3ef52f8e69a7941b02c407b50d97b8dfab1f4e30fa90"
+    },
+    {
+      "model": "terrain",
+      "n": 222,
+      "origins": 90,
+      "region": "original",
+      "replay_max_mm": 0.0,
+      "sha256": "12cade1320aa8e2b116c8a959789e4626e82c1a4d776ca439615f8c67acef6a1"
+    },
+    {
+      "model": "terrain_fast",
+      "n": 222,
+      "origins": 90,
+      "region": "original",
+      "replay_max_mm": 0.0,
+      "sha256": "4415858be1adfc0e6beec1e10735f9b1fb27f7477b242d992fffcb492054bf70"
+    },
+    {
+      "model": "free",
+      "n": 222,
+      "origins": 90,
+      "region": "original",
+      "replay_max_mm": 0.0,
+      "sha256": "c750c09b0ea3fafb7b3c819b6ab1f38f6e4df2e47954ce78552b4776ad8a0b3a"
+    },
+    {
+      "model": "fixed_mix",
+      "n": 222,
+      "origins": 90,
+      "region": "original",
+      "replay_max_mm": 0.0,
+      "sha256": "a994b72e46bd2f3a89fed0cfce8458ca68357460a15f6d0cb5ae1648317be933"
+    },
+    {
+      "model": "season",
+      "n": 100,
+      "origins": 90,
+      "region": "additional",
+      "replay_max_mm": 0.0,
+      "sha256": "060ac6d344013bb08c1a1abc4205dc1113f066c25ef8b061799ef0d1c0445c04"
+    },
+    {
+      "model": "split",
+      "n": 100,
+      "origins": 90,
+      "region": "additional",
+      "replay_max_mm": 0.0,
+      "sha256": "973b5eecea425eb8790e13927e1834395fe0d092271ad00be66b6d8c41adb620"
+    },
+    {
+      "model": "persistence",
+      "n": 100,
+      "origins": 90,
+      "region": "additional",
+      "replay_max_mm": 0.0,
+      "sha256": "0924ca5bf39671ccd2b7dea7fac92cc79cc4f62c2cb82b8ed87ad952ea4246bb"
+    },
+    {
+      "model": "ridge",
+      "n": 100,
+      "origins": 90,
+      "region": "additional",
+      "replay_max_mm": 0.0,
+      "sha256": "cc176e3b062bc15e835ca96b6d409116298a0481a7973f7f174befbeb93f707d"
+    },
+    {
+      "model": "linear",
+      "n": 100,
+      "origins": 90,
+      "region": "additional",
+      "replay_max_mm": 0.0,
+      "sha256": "5c9b0a56d0f6fbf530bb8acc8087ee517f91bbeff60523aeb033db8fb5bb3975"
+    },
+    {
+      "model": "fast_only",
+      "n": 100,
+      "origins": 90,
+      "region": "additional",
+      "replay_max_mm": 0.0,
+      "sha256": "71c63261486b1293d6a8432151632e2828a7bcf8e979cd58b6c8c1c7e434a44f"
+    },
+    {
+      "model": "aligned",
+      "n": 100,
+      "origins": 90,
+      "region": "additional",
+      "replay_max_mm": 0.0,
+      "sha256": "d34e59c5e9a9b5c99cbd4aa12f00ed4a9e2a12cbbae1b9543d995a182bbf47e9"
+    },
+    {
+      "model": "innovation",
+      "n": 100,
+      "origins": 90,
+      "region": "additional",
+      "replay_max_mm": 0.0,
+      "sha256": "5648a7a740c4609b3b558c5e1023dc7cc363783345aa7057f67dacb46534dbc7"
+    },
+    {
+      "model": "prior_year",
+      "n": 100,
+      "origins": 90,
+      "region": "additional",
+      "replay_max_mm": 0.0,
+      "sha256": "51d49fc8bf9f85394be876bcc283568556fe33ba192585b4b9c2e4ad9062648e"
+    },
+    {
+      "model": "terrain",
+      "n": 100,
+      "origins": 90,
+      "region": "additional",
+      "replay_max_mm": 0.0,
+      "sha256": "3f35b3a656051970a50d4df874a2863c1403cfa52daddd4534f1146a284759b2"
+    },
+    {
+      "model": "terrain_fast",
+      "n": 100,
+      "origins": 90,
+      "region": "additional",
+      "replay_max_mm": 0.0,
+      "sha256": "85e98f29725de014c59d299d4c75ab574db17e87e98ec3c22536f2c09f648dba"
+    },
+    {
+      "model": "free",
+      "n": 100,
+      "origins": 90,
+      "region": "additional",
+      "replay_max_mm": 0.0,
+      "sha256": "a2e3d817612b5c9c277de66917913c63f8c929a782973a7ab4706a3938bf46aa"
+    },
+    {
+      "model": "fixed_mix",
+      "n": 100,
+      "origins": 90,
+      "region": "additional",
+      "replay_max_mm": 0.0,
+      "sha256": "0621c7c035ab49442a4925aee75442cc58d73f49d3c6934955482dc095f06153"
+    }
+  ],
+  "plan": "803a3efd124f6d3b137dc5f9679320fd3e0400ceac37ab67f9a26c6027bd3230",
+  "source": "68ba92d3f6c584768b5bc4e22bdfd16c9d9b1e1d53e73786cce2beb9675be1b5"
+}

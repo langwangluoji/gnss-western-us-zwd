@@ -79,3 +79,50 @@ python -m pytest -q "$h"
 ```
 
 NGL 按[年度压缩文件](https://geodesy.unr.edu/gps_timeseries/IGS20/trop/)获取。`acquire.py` 获取主站网和原目标站，`--extra` 获取早期参考站和新增目标站。`extra.py --profiles` 缓存 [NOAA NCEI IGRA v2.2](https://www.ncei.noaa.gov/pub/data/igra/data/data-por/) 探空资料。`soundings.py` 默认仅读 2014–2019 年，`partial.py` 复核本地低层资料。归档产品可能更新，需核对输入摘要。
+
+## 评分前补充检验
+
+按[补充方案](refinement_plan.json)检验六种地形插值。给定参考站已拟合的季节曲线，逐次留出物理位置估计插值误差，再按年内相位组合六个估计。第 31–90 天均值的[前向开发误差](terrain_cycle_risk.csv)由 9.5064 mm 降至 9.4715 mm，全年固定权重为 9.4716 mm。两种权重的开发误差接近。28 组近期变化和波动幅度修正均未通过[跨年筛选](memory_risk.csv)，保留原主模型、季节组合、组合加近期响应及无指数衰减的逐日回归。另用 [XGBoost 与 Transformer](direct_plan.json) 作直接预报对照。
+
+| 证据 | 用途 |
+| --- | --- |
+| [来源](input_ngl.csv) · [参考站质控](qc_references.csv) · [站点引用](station_citations.csv) | 已规划的 5,068 个站年中，4,558 个有归档。时间跨度包括 2026 年的固定快照。缺失归档保留原站号和状态 |
+| [单次起报复算](cutoff_audit.csv) | 截断参考站序列，在 19 个日期抽取目标位置重算，2,296,530 个逐日预测值的最大绝对差低于 0.00005 mm |
+| [同来源训练](replica_input.json) · [站点折](replica_folds.csv) | NGL 参考站分四组轮流充当伪目标，2012–2021 年共 334,506 个完整窗口 |
+| [探空配对](local_plan.json) · [跨产品检验](hourly_plan.json) | 本地 2014–2019 年共同放球的两种解算。2022–2025 年另验冻结小时网络 |
+| [时间相关](dependence_plan.json) · [相关系数](temporal_lags.csv) | 在 199 个逐日分位值不变的条件下，改变未来 90 天之间的秩相关，评价整条轨迹和窗口均值 |
+| [季度](quarter_plan.json) · [不完整第五年](extension2026.json) | 四年 16 次互不重叠的起报，另给 2022–2025 全日历和 2022–2026 同期检验 |
+| [推断](inference_plan.json) · [软件环境](runtime.json) | 双层时段重抽样、五个主要终点与逐日同时区间。主评价按原有站点在 2022–2025 年的年内完整时域定义 |
+
+在具备开发缓存的本地副本上，依次生成对照、参考资料、预报与核验记录。大文件路径见 [daily.py](daily.py) 与 [products.py](products.py)。站点代码 CSTL、RICH 在部分年份指向其他地点，按预设 100 m 坐标门限过滤。研究以产品的名义观测时刻回放，实际发布需要额外时间。
+
+```powershell
+python "$h/extra.py" --profiles
+python "$h/acquire.py"
+python "$h/acquire.py" --extra
+python "$h/recent2026.py" download prepare
+python "$h/products.py" prior references
+python "$h/soundings.py"
+python "$h/partial.py"
+python "$h/zenodo_check.py"
+python "$h/station_doi.py"
+python "$h/relief.py"
+python "$h/terrain_cycle.py"
+python "$h/memory_response.py"
+python "$h/tree.py"
+python "$h/attention.py"
+python "$h/bridge.py"
+python "$h/forecast.py" --regions original additional balloon
+python "$h/recent2026.py" predict
+python "$h/replica.py" build train predict
+python "$h/competitors.py"
+python "$h/refined.py"
+python "$h/quarters.py" issue
+python "$h/local_pair.py" issue
+python "$h/dependence.py"
+python "$h/receipts.py"
+python "$h/cutoff_audit.py"
+python -m pytest -q "$h"
+```
+
+上述步骤用于独立重建。原评估的 `freeze.py create` 保存预测与评分代码的 SHA-256 清单。原始输入、权重、逐次预测和未投稿论文留在本机。新训练或归档更新所生成的文件另建清单，不覆盖已记录的结果。

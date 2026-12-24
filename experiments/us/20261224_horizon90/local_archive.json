@@ -1,0 +1,267 @@
+{
+  "code": "a24b6d02649778d8fbaf1f6ec39508af80cd12a7aad5472e40443d1bea8691cf",
+  "files": [
+    {
+      "file": "local_2014_20261210_0.2.npz",
+      "fit_through": 2013,
+      "layout": "20261210_0.2",
+      "models": [
+        "season",
+        "persistence",
+        "linear"
+      ],
+      "queries": 10,
+      "references": 163,
+      "sha256": "8f739ad255e3d202dec65730d77ab1df92c55c11f22e666d579c2a6494a79031",
+      "year": 2014
+    },
+    {
+      "file": "local_2014_20261211_0.2.npz",
+      "fit_through": 2013,
+      "layout": "20261211_0.2",
+      "models": [
+        "season",
+        "persistence",
+        "linear"
+      ],
+      "queries": 10,
+      "references": 155,
+      "sha256": "1445531c4f1443967688e388605ee4c9212418315cd422c94737e1b1b6b9e19d",
+      "year": 2014
+    },
+    {
+      "file": "local_2014_20261212_0.2.npz",
+      "fit_through": 2013,
+      "layout": "20261212_0.2",
+      "models": [
+        "season",
+        "persistence",
+        "linear"
+      ],
+      "queries": 10,
+      "references": 163,
+      "sha256": "7eb34a74be60d996b61fc32a9584a786b44fc93dbbe8c4ae64bfbc178fecae7a",
+      "year": 2014
+    },
+    {
+      "file": "local_2015_20261210_0.2.npz",
+      "fit_through": 2014,
+      "layout": "20261210_0.2",
+      "models": [
+        "season",
+        "persistence",
+        "linear"
+      ],
+      "queries": 10,
+      "references": 164,
+      "sha256": "1fafec5e7a9eb7ae07cd9e0bb1af53ab7bef3bbba0e815316c1ef349a0c78c21",
+      "year": 2015
+    },
+    {
+      "file": "local_2015_20261211_0.2.npz",
+      "fit_through": 2014,
+      "layout": "20261211_0.2",
+      "models": [
+        "season",
+        "persistence",
+        "linear"
+      ],
+      "queries": 10,
+      "references": 162,
+      "sha256": "e48e3b16941c475c7794394e356f91b05962c2a833cd01383cd861671c995b77",
+      "year": 2015
+    },
+    {
+      "file": "local_2015_20261212_0.2.npz",
+      "fit_through": 2014,
+      "layout": "20261212_0.2",
+      "models": [
+        "season",
+        "persistence",
+        "linear"
+      ],
+      "queries": 10,
+      "references": 172,
+      "sha256": "2b4b9b94a1d80007a4490a9c46a07eadffed5469a422a0a0783898fb036d2d95",
+      "year": 2015
+    },
+    {
+      "file": "local_2016_20261210_0.2.npz",
+      "fit_through": 2015,
+      "layout": "20261210_0.2",
+      "models": [
+        "season",
+        "persistence",
+        "linear"
+      ],
+      "queries": 10,
+      "references": 168,
+      "sha256": "bed7944105f5c10360a23986f0490332b78c48cbfcbf4a9d0f0466576ff6ebe6",
+      "year": 2016
+    },
+    {
+      "file": "local_2016_20261211_0.2.npz",
+      "fit_through": 2015,
+      "layout": "20261211_0.2",
+      "models": [
+        "season",
+        "persistence",
+        "linear"
+      ],
+      "queries": 10,
+      "references": 168,
+      "sha256": "b528721390752e6f3fafdd47df8e92b6a2b485e7b6601de68e3251e708ea2d8f",
+      "year": 2016
+    },
+    {
+      "file": "local_2016_20261212_0.2.npz",
+      "fit_through": 2015,
+      "layout": "20261212_0.2",
+      "models": [
+        "season",
+        "persistence",
+        "linear"
+      ],
+      "queries": 10,
+      "references": 173,
+      "sha256": "d32c9f23cd1e92520a58cbe5da59723b03495210acc392a65da22052a1417d38",
+      "year": 2016
+    },
+    {
+      "file": "local_2017_20261210_0.2.npz",
+      "fit_through": 2016,
+      "layout": "20261210_0.2",
+      "models": [
+        "season",
+        "persistence",
+        "linear",
+        "split"
+      ],
+      "queries": 10,
+      "references": 170,
+      "sha256": "015800e3b9cbed63d320710aeb950d899cd04780aa64b99c13abbbc4009cfa2e",
+      "year": 2017
+    },
+    {
+      "file": "local_2017_20261211_0.2.npz",
+      "fit_through": 2016,
+      "layout": "20261211_0.2",
+      "models": [
+        "season",
+        "persistence",
+        "linear",
+        "split"
+      ],
+      "queries": 10,
+      "references": 173,
+      "sha256": "ecd12659995bfeab69d27dee19eec596d60d2a4898335049ab32fef0cef6be0a",
+      "year": 2017
+    },
+    {
+      "file": "local_2017_20261212_0.2.npz",
+      "fit_through": 2016,
+      "layout": "20261212_0.2",
+      "models": [
+        "season",
+        "persistence",
+        "linear",
+        "split"
+      ],
+      "queries": 10,
+      "references": 175,
+      "sha256": "4ccb465139e5f10911299d2b3b190a4ee53fa5f2179a5584ac04e918e185f774",
+      "year": 2017
+    },
+    {
+      "file": "local_2018_20261210_0.2.npz",
+      "fit_through": 2016,
+      "layout": "20261210_0.2",
+      "models": [
+        "season",
+        "persistence",
+        "linear",
+        "split"
+      ],
+      "queries": 10,
+      "references": 172,
+      "sha256": "285ea412164e4a0b08b9ac6b90ec59afa6520bfeafdb1978ec6f888ea8ae1c34",
+      "year": 2018
+    },
+    {
+      "file": "local_2018_20261211_0.2.npz",
+      "fit_through": 2016,
+      "layout": "20261211_0.2",
+      "models": [
+        "season",
+        "persistence",
+        "linear",
+        "split"
+      ],
+      "queries": 10,
+      "references": 174,
+      "sha256": "b4c42d36985cdb88125f4bec9e9c1d622d473f80528826890d9c9186e2c1b556",
+      "year": 2018
+    },
+    {
+      "file": "local_2018_20261212_0.2.npz",
+      "fit_through": 2016,
+      "layout": "20261212_0.2",
+      "models": [
+        "season",
+        "persistence",
+        "linear",
+        "split"
+      ],
+      "queries": 10,
+      "references": 177,
+      "sha256": "33a732f9f29170200fef06c9a1e94abf17417c37d82bf0158348f295f5e334e6",
+      "year": 2018
+    },
+    {
+      "file": "local_2019_20261210_0.2.npz",
+      "fit_through": 2016,
+      "layout": "20261210_0.2",
+      "models": [
+        "season",
+        "persistence",
+        "linear",
+        "split"
+      ],
+      "queries": 10,
+      "references": 173,
+      "sha256": "23f0482d02c2949d136acc07698ed79b036ec39062cf2805317e4514dc8ffe85",
+      "year": 2019
+    },
+    {
+      "file": "local_2019_20261211_0.2.npz",
+      "fit_through": 2016,
+      "layout": "20261211_0.2",
+      "models": [
+        "season",
+        "persistence",
+        "linear",
+        "split"
+      ],
+      "queries": 10,
+      "references": 177,
+      "sha256": "4d545eadaf50925694b48a86a2f373150bf6a08601039797ca868de7985324d5",
+      "year": 2019
+    },
+    {
+      "file": "local_2019_20261212_0.2.npz",
+      "fit_through": 2016,
+      "layout": "20261212_0.2",
+      "models": [
+        "season",
+        "persistence",
+        "linear",
+        "split"
+      ],
+      "queries": 10,
+      "references": 179,
+      "sha256": "e0f20f4e2a5f5376d504fd6e64c5000b49b7b62c6853e7a0f994593d8d5adc4a",
+      "year": 2019
+    }
+  ],
+  "plan": "d82b30105d689b1edeee486b35fe58b765601154d002dd12b816dea9ae427034"
+}

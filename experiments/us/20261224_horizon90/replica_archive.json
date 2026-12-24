@@ -1,0 +1,232 @@
+{
+  "files": [
+    {
+      "case": "original_2022_20261210_0.2",
+      "name": "ngl_ridge",
+      "sha256": "f231a03754df8ef301b26621ef49d9119192335487c0c111cb3775914d92664c"
+    },
+    {
+      "case": "original_2022_20261210_0.2",
+      "name": "ngl_linear",
+      "sha256": "e1ac3e2e433aa89720d05cb286679fad4b61f4ca71bcc318c3e5e97ae9eb76ca"
+    },
+    {
+      "case": "original_2022_20261210_0.2",
+      "name": "ngl_split",
+      "sha256": "0d912180481ea15ee10fced6b89e7a3fb463673e4917655ba1f1f313f75ac654"
+    },
+    {
+      "case": "original_2023_20261210_0.2",
+      "name": "ngl_ridge",
+      "sha256": "0c5e954ce32f59263796a8cba996ccba34919aa67e5756ad2ba1d93587bae32d"
+    },
+    {
+      "case": "original_2023_20261210_0.2",
+      "name": "ngl_linear",
+      "sha256": "9dbf51236c8b09d507009804dca098453e13b29b71336420a19ecf1c8449e49d"
+    },
+    {
+      "case": "original_2023_20261210_0.2",
+      "name": "ngl_split",
+      "sha256": "31385169210e7b00ce806380a44709d64e94bd416591e2c865fa878095bc5b48"
+    },
+    {
+      "case": "original_2024_20261210_0.2",
+      "name": "ngl_ridge",
+      "sha256": "35e4dcf81796733b05eb988db694d571d24cfebeed3250db78366a3f092a6841"
+    },
+    {
+      "case": "original_2024_20261210_0.2",
+      "name": "ngl_linear",
+      "sha256": "e7434cdd1e685e80af96d134e19e7fbbbd179065efd9b91039499e85df5e41ea"
+    },
+    {
+      "case": "original_2024_20261210_0.2",
+      "name": "ngl_split",
+      "sha256": "ace9b362553fddd75111eef2b4e7929181dc2f1db355301e7747835933354f3e"
+    },
+    {
+      "case": "original_2025_20261210_0.2",
+      "name": "ngl_ridge",
+      "sha256": "0e6e9519bc3939f5555b757848254d0f89f1f99c1187b5c2432d10c64c3fcaca"
+    },
+    {
+      "case": "original_2025_20261210_0.2",
+      "name": "ngl_linear",
+      "sha256": "6f9f50059121f12f76b1f21116dbcb003252b433f69f48dc9f4f1534b3499876"
+    },
+    {
+      "case": "original_2025_20261210_0.2",
+      "name": "ngl_split",
+      "sha256": "cf8125bfe426d3867db3009e60a9cf5f411bfcfc3f893f8df0147be6e4739a86"
+    },
+    {
+      "case": "additional_2022_20261210_0.2",
+      "name": "ngl_ridge",
+      "sha256": "0245ef22043400e7efb1a00c0282e8f8a7f186006d70a6e726be4221dae0ca6b"
+    },
+    {
+      "case": "additional_2022_20261210_0.2",
+      "name": "ngl_linear",
+      "sha256": "fb193afbecda8d8ce6f5f0fd6db4dc74105a5aafcaa95972ec09fa61049b0425"
+    },
+    {
+      "case": "additional_2022_20261210_0.2",
+      "name": "ngl_split",
+      "sha256": "f0484593b48c6e26681c2d5e5845c76575212dfabc431cfc75af6e6f2d7edea4"
+    },
+    {
+      "case": "additional_2023_20261210_0.2",
+      "name": "ngl_ridge",
+      "sha256": "620772b614023f197bda755bb48dcf96e6dc2eff46db573802abcec422747803"
+    },
+    {
+      "case": "additional_2023_20261210_0.2",
+      "name": "ngl_linear",
+      "sha256": "392281a6ed0e1cb2eda887e9f7bae7e275f300480675a1a995b7b7161c63a8d5"
+    },
+    {
+      "case": "additional_2023_20261210_0.2",
+      "name": "ngl_split",
+      "sha256": "bc2e8cdad08b124d5896677453dc64572e522e859a2685c16199a27599b52d80"
+    },
+    {
+      "case": "additional_2024_20261210_0.2",
+      "name": "ngl_ridge",
+      "sha256": "505bbdf73b387eb355703e06e0ab88c76dffbe819081d76805d5136820963a3e"
+    },
+    {
+      "case": "additional_2024_20261210_0.2",
+      "name": "ngl_linear",
+      "sha256": "ebf1fa27b0b54ee60ec1d6660168710b7f7ab61db6369a91438089255e903aa7"
+    },
+    {
+      "case": "additional_2024_20261210_0.2",
+      "name": "ngl_split",
+      "sha256": "4d257710c4154fbb64edcd29c7be691e89207b1fad1649e7639685464d9b5465"
+    },
+    {
+      "case": "additional_2025_20261210_0.2",
+      "name": "ngl_ridge",
+      "sha256": "75c9ab2c0676488cdbd68477eed1ebe9238c19107b03786db98c00d8849c89ed"
+    },
+    {
+      "case": "additional_2025_20261210_0.2",
+      "name": "ngl_linear",
+      "sha256": "e57f2c398101d18bf5dcb6358da9859a8103905d188345c8ad1c23eb7a078737"
+    },
+    {
+      "case": "additional_2025_20261210_0.2",
+      "name": "ngl_split",
+      "sha256": "d27fd3f746e3bccc867b533d64c99d23824a6f12c311201ed455974cd5c1a75a"
+    }
+  ],
+  "slow": [
+    -0.03389056621617084,
+    0.008115134457321099
+  ],
+  "weights": [
+    {
+      "device": "cuda",
+      "n": 334506,
+      "seed": 17,
+      "sha256": "c983ad4ef02ae09b88412ee1be32e0db2291372b412565a706b6d3e199c7dfeb",
+      "steps": 10000,
+      "training": [
+        [
+          1,
+          2.1805577278137207,
+          0.55
+        ],
+        [
+          1250,
+          2.28023624420166,
+          7.23
+        ],
+        [
+          2500,
+          2.0126094818115234,
+          13.06
+        ],
+        [
+          5000,
+          1.8153270483016968,
+          27.64
+        ],
+        [
+          10000,
+          1.896478295326233,
+          54.77
+        ]
+      ]
+    },
+    {
+      "device": "cuda",
+      "n": 334506,
+      "seed": 42,
+      "sha256": "604ed88c8fedd55152a83ff72b6756867d371a69558ce94f5bfb63784c9032b9",
+      "steps": 10000,
+      "training": [
+        [
+          1,
+          1.9948477745056152,
+          0.02
+        ],
+        [
+          1250,
+          2.1267852783203125,
+          7.0
+        ],
+        [
+          2500,
+          2.1541340351104736,
+          13.06
+        ],
+        [
+          5000,
+          1.9361945390701294,
+          26.0
+        ],
+        [
+          10000,
+          2.109549045562744,
+          52.92
+        ]
+      ]
+    },
+    {
+      "device": "cuda",
+      "n": 334506,
+      "seed": 73,
+      "sha256": "94eab41ac7dcf49827f75b1d8efed220a58ecb361f659c23b9f52c31ac997b0c",
+      "steps": 10000,
+      "training": [
+        [
+          1,
+          2.2919938564300537,
+          0.0
+        ],
+        [
+          1250,
+          2.012430191040039,
+          6.02
+        ],
+        [
+          2500,
+          2.099687337875366,
+          12.62
+        ],
+        [
+          5000,
+          2.0612330436706543,
+          26.64
+        ],
+        [
+          10000,
+          2.025240659713745,
+          48.16
+        ]
+      ]
+    }
+  ]
+}
