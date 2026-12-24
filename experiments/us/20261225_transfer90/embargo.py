@@ -145,13 +145,24 @@ def outputs(check=True):
     from originals import code as core
     from second_paths import code as response
     from radius import version as radius
+    from adjusted import versions as timing
+    from memory_estimate import path as location_path
+    from time_response import decision
     from temporal_law import load
     from refit import selection
     from fit_responses import NETWORK
 
     law, ranks = load()
     assert len(law) == 2 and len(ranks) == 13
-    plans = {"core": core(), "response": response(), "radius": radius()}
+    plans = {
+        "core": core(),
+        "response": response(),
+        "radius": radius(),
+        "timing": timing(),
+    }
+    for row in pd.read_csv(HERE / "memory_transfer.csv").itertuples():
+        assert sha(location_path(row.region, row.year, row.panel)) == row.sha256
+    decision()
     summaries = {k: verify_stage(k, v, check) for k, v in plans.items()}
     weights = pd.read_csv(HERE / "fit_runs.csv")
     assert len(weights) == 76 and (weights.last_year <= 2016).all()
