@@ -1,0 +1,44 @@
+{
+  "australia": {
+    "archives": 1078,
+    "days": 349795,
+    "first": 0,
+    "qc": "4ee7bc2ab643c88d40789f17aa3da8c64dd5dc65c15493aa1c6a3c861142e6e2",
+    "region": "australia",
+    "role": "reference",
+    "series": "4acdbd455c2a58ef15d79fdfa582deb7cf03d310fd63ea05635b5b1469359c44",
+    "shape": [
+      9497,
+      64
+    ],
+    "stop": 9497
+  },
+  "remote": {
+    "archives": 351,
+    "days": 105082,
+    "first": 0,
+    "qc": "1f51b9acbb22727d3b80d99ba465d54b48016b5aadbb7146110635401a8b5a53",
+    "region": "remote",
+    "role": "reference",
+    "series": "c5333349cb7ef8bf464e54c2fbde2c551dd95df1b19fa6f09efab2e51dc1f8a9",
+    "shape": [
+      9497,
+      15
+    ],
+    "stop": 9497
+  },
+  "zealand": {
+    "archives": 1308,
+    "days": 457564,
+    "first": 0,
+    "qc": "21d7ce4a3ce09f30a65b5867e324bddfb30b0739fbd43534a9b51497eb35bf6a",
+    "region": "zealand",
+    "role": "reference",
+    "series": "2edb50001e2b65df5034930a687e3e911ce150bb2f4d817fbfb241417148af5d",
+    "shape": [
+      9497,
+      64
+    ],
+    "stop": 9497
+  }
+}
