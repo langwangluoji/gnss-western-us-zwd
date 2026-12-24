@@ -1,0 +1,11 @@
+model,length,last_start,later_positive,contrasts
+gru,1,2,,534
+gru,7,0,,534
+gru,30,0,,534
+gru,60,0,,534
+gru,90,0,,534
+split,1,3,,534
+split,7,2,,534
+split,30,3,,534
+split,60,0,,534
+split,90,0,,534
