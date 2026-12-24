@@ -1,0 +1,56 @@
+{
+  "binding": "bb6c6da9686fc26ed712ea29f1f0e935983575e9245df73a7411c7ec50b656d4",
+  "check": {
+    "D1-30": {
+      "minimum_lower": 0.15762457147110903,
+      "passed": true,
+      "positive_in_both": 4
+    },
+    "D1-90": {
+      "minimum_lower": 0.0010613912597097694,
+      "passed": true,
+      "positive_in_both": 4
+    }
+  },
+  "device": "cuda",
+  "files": {
+    "annual": "c3ee33ac6dbb1285943ea080f0ae0c0bfd9a832051109acb4dcd98193b27ae4e",
+    "daily": "cecb8b855bbf82739d54695f58e1fdcfcbe90d3c481dd2575e2753bc401e499f",
+    "decomposition": "fd642df9288ae539ac3a6a8667d717e66655118e04c2fd783a4c1ffd8ceaace5",
+    "draws": "e5bb268c09c5b9b800bb44c82177a381d93952256ef33281400a9ef89e3dfe3e",
+    "horizons": "1161702b14d4df5460b40872031d01c35a6dcba3022a45e4acc8620588cecb00",
+    "intervals": "9a42cc19b5356338e94b84762e22078c9aeb12b4d87ec58dac071b530030142a",
+    "panels": "53fb8a501e3077f17e77edbc255e479e23f394a59104eef1fbcbcbdab1df15a9",
+    "sensitivity": "d444cd9a575af3674c184aad8f84a1dd08dd87ed0be277727b6b66085d507e87",
+    "windows": "c5d46b668fafd9897f27f8827fe97ccc16a0580e14decc6990ee294f0be61780"
+  },
+  "max_difference": 4.9999187012872426e-09,
+  "regions": [
+    "west",
+    "east",
+    "japan",
+    "plains",
+    "france",
+    "iberia",
+    "nordic",
+    "zealand",
+    "australia"
+  ],
+  "releases": {
+    "calendar": "f38e87155362ca4b1766d1701b29ca5d5b3d539c",
+    "pacific": "6abc8425387abd4bdef5783f731c5963b39efc57",
+    "transfer": "77af9845e15e9dfb0edbd1a865197af2f2df73aa"
+  },
+  "repeated": 4221,
+  "years": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+  ]
+}

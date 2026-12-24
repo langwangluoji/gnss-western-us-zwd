@@ -1,0 +1,14 @@
+{
+  "daily": {
+    "rows": 42120,
+    "sha256": "60e43d5fe0a6b7607bed0186300bf6a3c43bcaeb92214c5fc862c5c4de2334ed"
+  },
+  "weekly": {
+    "rows": 6084,
+    "sha256": "c08ef61bc785e949ca7b6332f1fa5f53691735a2f9b3d474e2b6228850d9a624"
+  },
+  "windows": {
+    "rows": 26208,
+    "sha256": "fe1f6933f85c6464cdfa6be92d7d2ceb7b1976b7e154fa3a2db84c7d5d7995d1"
+  }
+}

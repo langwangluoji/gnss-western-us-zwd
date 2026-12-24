@@ -1,0 +1,40 @@
+{
+  "annual_rows": 3276,
+  "files": {
+    "checker": "b11ce808d58c8d1e295eae0a067f4f676aaf3baf87591e74dae89987b66e9647",
+    "primary": "5467d914831d42e82f323c99939d72bee7d24f4dfce6d523aaa4573fe5c05424",
+    "scores": "af4438f0aae56907b67ab16135fddabf0ddeb89395b6a41b9a1c74dea2847491"
+  },
+  "max_abs_diff": {
+    "bias": 4.998760405605651e-09,
+    "mae": 4.998579328230335e-09,
+    "mse": 4.999151315132622e-09,
+    "pooled_bias": 4.999312963605007e-09,
+    "pooled_mae": 4.997106728410472e-09,
+    "pooled_rmse": 4.996925540012853e-09,
+    "records": 0.0,
+    "rmse": 4.998753411200596e-09,
+    "sites": 0.0,
+    "target": 4.999250791115628e-09
+  },
+  "primary": {
+    "baselines": [
+      "regional",
+      "calendar"
+    ],
+    "gains": [
+      -0.1752411910336599,
+      -0.10509293864464575
+    ],
+    "maximum_p": [
+      0.0546875,
+      0.52734375
+    ],
+    "models": [
+      "extended",
+      "extended"
+    ],
+    "pairs": 512
+  },
+  "study": "pacific"
+}

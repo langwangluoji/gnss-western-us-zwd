@@ -1,0 +1,112 @@
+{
+  "archives": [
+    {
+      "binding": "fa1e7911b839958201766519c7167b9dfc73bce26f68f398f9f24f5ddd227683",
+      "digest": "490a2d249face3ff9fc32c5c3752ba95bd5618d0fa370ce65d68eb66648b7936",
+      "missing": 0,
+      "region": "west",
+      "rows": 11520,
+      "study": "transfer"
+    },
+    {
+      "binding": "fa1e7911b839958201766519c7167b9dfc73bce26f68f398f9f24f5ddd227683",
+      "digest": "471b03349a83c52ee76ab5779ddc4f5c9573f6b208c96e0ac62152e1d9772341",
+      "missing": 0,
+      "region": "east",
+      "rows": 11520,
+      "study": "transfer"
+    },
+    {
+      "binding": "fa1e7911b839958201766519c7167b9dfc73bce26f68f398f9f24f5ddd227683",
+      "digest": "33def29361cdfbfbee038ee69c51601eea588a982cefd48316ed7a1d246d7035",
+      "missing": 0,
+      "region": "japan",
+      "rows": 11520,
+      "study": "transfer"
+    },
+    {
+      "binding": "fa1e7911b839958201766519c7167b9dfc73bce26f68f398f9f24f5ddd227683",
+      "digest": "8ceb6d8fe157831c2e6f22d0ccca2cdd614e8e0192dfa766d7aa95f92d084a7d",
+      "missing": 0,
+      "region": "plains",
+      "rows": 11520,
+      "study": "calendar"
+    },
+    {
+      "binding": "fa1e7911b839958201766519c7167b9dfc73bce26f68f398f9f24f5ddd227683",
+      "digest": "f3333461675d15e1da13afad352cc2e6c0f6e7c33b01b35942965ab6bba99cf2",
+      "missing": 10,
+      "region": "france",
+      "rows": 11520,
+      "study": "calendar"
+    },
+    {
+      "binding": "fa1e7911b839958201766519c7167b9dfc73bce26f68f398f9f24f5ddd227683",
+      "digest": "963795b05653a9a191eaa86146b700616c22b17ce351cf16924a581668c98a1d",
+      "missing": 15,
+      "region": "iberia",
+      "rows": 11520,
+      "study": "calendar"
+    },
+    {
+      "binding": "fa1e7911b839958201766519c7167b9dfc73bce26f68f398f9f24f5ddd227683",
+      "digest": "56618baf2076a4e2a714510475c3984c6eb19b74bd089b1bb7981e75c4d134d5",
+      "missing": 440,
+      "region": "nordic",
+      "rows": 11520,
+      "study": "calendar"
+    },
+    {
+      "binding": "fa1e7911b839958201766519c7167b9dfc73bce26f68f398f9f24f5ddd227683",
+      "digest": "65c9bb460101d8d8607bf1b8c17cd9a4c486e7f2d8c8611dc5e78930b24e02c9",
+      "missing": 10,
+      "region": "west",
+      "rows": 11520,
+      "study": "pacific"
+    },
+    {
+      "binding": "fa1e7911b839958201766519c7167b9dfc73bce26f68f398f9f24f5ddd227683",
+      "digest": "e7b2478e1100812693d4a6d704f674ff1c00e0ffacf3c1ec5aff0bf3c845c9fc",
+      "missing": 0,
+      "region": "japan",
+      "rows": 11520,
+      "study": "pacific"
+    },
+    {
+      "binding": "fa1e7911b839958201766519c7167b9dfc73bce26f68f398f9f24f5ddd227683",
+      "digest": "1d79b3e47e7703d0ec3c3ace2d6e8257fb45fb73fd18c6fc31c48d511de63efd",
+      "missing": 5,
+      "region": "zealand",
+      "rows": 11520,
+      "study": "pacific"
+    },
+    {
+      "binding": "fa1e7911b839958201766519c7167b9dfc73bce26f68f398f9f24f5ddd227683",
+      "digest": "29f420db9db1048559de84d5ee5584cb1da30461cd56e3fe2a2dc6eadd28198c",
+      "missing": 235,
+      "region": "australia",
+      "rows": 11520,
+      "study": "pacific"
+    }
+  ],
+  "inputs": "fa1e7911b839958201766519c7167b9dfc73bce26f68f398f9f24f5ddd227683",
+  "summaries": {
+    "annual_pairs_nine_regions.csv.gz": "72c39edd6f2bf7b086c1505315d4c80ca27f8374dbbf376876086cbbff81d236",
+    "annual_pairs_pacific.csv.gz": "e66b34c55399af840c05b6245d23270c35454465b30e4a9dd94338abc22ab357",
+    "leave_nine_regions.csv.gz": "ce7fe4e8549092b56c552828305fd1466a966be419fb3398200a2bd952ac7841",
+    "leave_pacific.csv.gz": "ef692f25a8789ff1e32e591f27a4deccd45a9e80f9b5ef739630b07555a5a5cf",
+    "pairs_calendar_france.csv.gz": "f3333461675d15e1da13afad352cc2e6c0f6e7c33b01b35942965ab6bba99cf2",
+    "pairs_calendar_iberia.csv.gz": "963795b05653a9a191eaa86146b700616c22b17ce351cf16924a581668c98a1d",
+    "pairs_calendar_nordic.csv.gz": "56618baf2076a4e2a714510475c3984c6eb19b74bd089b1bb7981e75c4d134d5",
+    "pairs_calendar_plains.csv.gz": "8ceb6d8fe157831c2e6f22d0ccca2cdd614e8e0192dfa766d7aa95f92d084a7d",
+    "pairs_pacific_australia.csv.gz": "29f420db9db1048559de84d5ee5584cb1da30461cd56e3fe2a2dc6eadd28198c",
+    "pairs_pacific_japan.csv.gz": "e7b2478e1100812693d4a6d704f674ff1c00e0ffacf3c1ec5aff0bf3c845c9fc",
+    "pairs_pacific_west.csv.gz": "65c9bb460101d8d8607bf1b8c17cd9a4c486e7f2d8c8611dc5e78930b24e02c9",
+    "pairs_pacific_zealand.csv.gz": "1d79b3e47e7703d0ec3c3ace2d6e8257fb45fb73fd18c6fc31c48d511de63efd",
+    "pairs_transfer_east.csv.gz": "471b03349a83c52ee76ab5779ddc4f5c9573f6b208c96e0ac62152e1d9772341",
+    "pairs_transfer_japan.csv.gz": "33def29361cdfbfbee038ee69c51601eea588a982cefd48316ed7a1d246d7035",
+    "pairs_transfer_west.csv.gz": "490a2d249face3ff9fc32c5c3752ba95bd5618d0fa370ce65d68eb66648b7936",
+    "regions.csv": "b9245ad232091dc131ea0bf824468eb464d210f92d5f7e2db12139c24fce0ae2",
+    "summary.csv": "befe9b1e010fb4102282a84519fc48c3adcc711516f35423edb3b1f452c91db6"
+  }
+}

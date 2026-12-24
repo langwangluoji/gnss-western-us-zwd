@@ -1,0 +1,14 @@
+{
+  "counts": "8df0be643171eb98a99bb9e46288f9ffed91b0d4730aebfcf77884b91d029ba2",
+  "files": {
+    "east": "fc2186f3c865decd77c7fe15be2cc04786063d7302f23434206fbdfc4c5db68c",
+    "local_east": "f5813e6c94137dcafe49ab46cb411d209fd42711b622dec931060af3ee5e8475",
+    "local_west": "c2424b6fdc26b4de83396cf62fc74477e40a8ba0aae8f087df943b60a9591603",
+    "west": "6ea3cafa116759befbbd2f5dd9db86e1b79946cb2988e37c8340f023176f9c57"
+  },
+  "matched": 45125,
+  "method": "47a108ccc87aa7ccb5cdc0cfa216e43f62cb6bd9d92310eadf6c455bfc46b721",
+  "raw": "2b0590dbb0312d2a0cbb85095e4fdda566c9f5f6693fda1cb58d99f7b862f7fd",
+  "receiver": "1842fe07ee7cee5eafa00e9daf286191db5766850122685feace1670670996ac",
+  "sample": "2b27cc26b75a5e045a2ef760e6857289b813bd599bccb082862072c11b53c3ce"
+}

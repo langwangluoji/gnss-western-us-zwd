@@ -1,0 +1,21 @@
+{
+  "annual": "db2eada5ab7e5d203a4f11860c6aa98010c4489f831cc2da9f6d56efae7b5580",
+  "comparisons_with_repetition": 864,
+  "max_abs_rmse_mm": 4.9965009907282365e-09,
+  "release": {
+    "arrays": 540,
+    "branch": "codex/data-compaction-20261127",
+    "commit": "6abc8425387abd4bdef5783f731c5963b39efc57",
+    "files": 200,
+    "seal": "060c65232a671682adc052fa6524d97c3f55c980f35bb67a671ed175a3bc1124",
+    "utc": "2026-12-24T23:08:31.333380+00:00"
+  },
+  "scores": "af4438f0aae56907b67ab16135fddabf0ddeb89395b6a41b9a1c74dea2847491",
+  "sources": {
+    "assess_windows.py": "b7bb926885ac36b36fe9d3597b89ba0846b362f30ccdda510f51ac629f0f4cbf",
+    "design.json": "81122e1a5cf244a2cd6b15f6383f56b6992c494d0ddef2e464ca50974e12b28f",
+    "rooted.py": "dc3fc816683d1fa7d3f7de00ed1dfe5a65ca4de90fad5c402438b129fc495583"
+  },
+  "stage": "pacific",
+  "summary": "31f8e7a5abcf3913971e5aadf25f06b905bae5d9e83a5f03d7c1a862fbda1043"
+}

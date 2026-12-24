@@ -1,0 +1,58 @@
+{
+  "australia": {
+    "archives": 400,
+    "days": 125931,
+    "first": 6210,
+    "qc": "7b097c7a41e3f1bed52c14c8f6a8d598ff3b76998340dc918047c79ebdd09149",
+    "region": "australia",
+    "role": "target",
+    "series": "4aecec9c3fcc103b235fd812feae2234c561c90218ca3a811fc85d69bf727713",
+    "shape": [
+      3377,
+      40
+    ],
+    "stop": 9587
+  },
+  "japan": {
+    "archives": 398,
+    "days": 132888,
+    "first": 6210,
+    "qc": "6a9ec02758c27288f10731a29625665586ebf724f2185aecf88af22957858bc0",
+    "region": "japan",
+    "role": "target",
+    "series": "fa6ced036ec03f1d1c7558cacfd3d73da7d32e1991e6ed78e5b74b0eac051a82",
+    "shape": [
+      3377,
+      40
+    ],
+    "stop": 9587
+  },
+  "west": {
+    "archives": 355,
+    "days": 97225,
+    "first": 6210,
+    "qc": "997f6002e4da059ecb7519d86a9b9e966de373839ae1becb05f5aaf3ce58b0e2",
+    "region": "west",
+    "role": "target",
+    "series": "88f3cb18d8989df2c16381f973ef45ca67ffc6e320f5e882d13f49311e33dcee",
+    "shape": [
+      3377,
+      40
+    ],
+    "stop": 9587
+  },
+  "zealand": {
+    "archives": 400,
+    "days": 129709,
+    "first": 6210,
+    "qc": "1d10496fe26c423e8f40ea62a88f7341dd65968a8bef21bcd4668e96ee8eb371",
+    "region": "zealand",
+    "role": "target",
+    "series": "7456fc47f82f19b9cf339dd8b19a5aa920c8723991755c97a59a82c350237619",
+    "shape": [
+      3377,
+      40
+    ],
+    "stop": 9587
+  }
+}

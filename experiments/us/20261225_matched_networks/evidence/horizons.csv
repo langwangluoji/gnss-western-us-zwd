@@ -1,0 +1,13 @@
+mode,model,horizon,later
+combined,gru,1,
+combined,short,3,
+combined,split,2,
+combined,week_west,2,
+within,gru,1,
+within,short,4,
+within,split,2,
+within,week_west,2,
+years,gru,1,
+years,short,4,
+years,split,2,
+years,week_west,2,
