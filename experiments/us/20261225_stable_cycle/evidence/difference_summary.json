@@ -1,0 +1,13 @@
+{
+  "convention": "2026 minus earlier year scaled by sqrt(2). Second contrasts use a further sqrt(2).",
+  "empty": 0,
+  "entries": 8640,
+  "files": {
+    "change_average": "4efd039c5dfa941cd5a72d1efb0b4835b30ee237ace06b9578d72ebfbb698e9d",
+    "change_pair": "b467f1f7aba5364827345d550f0a6e82ea99c5b7e604414ccadbca71ee8c79a6",
+    "change_region": "62f21a3dc95289d82c902528877cc6dc46eefea290223a7b0475d2bb4e3ffa35"
+  },
+  "local": "309aa14b2c896238b5bda14b34a8cf289b7c9defd1601a1694354f82fded56b5",
+  "retrospective": "For all earlier years B uses reference-only coefficients fitted to 2017–25.",
+  "revision": "67cc5d0edcbf8fe54366e5bca489691d1c33629b"
+}

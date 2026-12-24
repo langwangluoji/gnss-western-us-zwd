@@ -1,0 +1,19 @@
+{
+  "cells": {
+    "east": 44,
+    "japan": 38,
+    "west": 58
+  },
+  "hashes": {
+    "bands": "e802b6d68e7136c8ba1532254b7424f65ff83d42de1c110872fe5cd960295aee",
+    "daily": "4212e13ef607564b7023fbbd0524ef9959c061173f9689f06ac94e06ccac6052",
+    "decision": "9348b8a720ea53c642d07800296459fc366ed3baf8457a2f52a798c1f0d3faf9",
+    "mean": "3dc460342142a8026403511c3919920663099bca3cbc0166fd70d2d059b110f9",
+    "ranges": "c8bdb13bde6c344c5f58ff9950df9016152076ef66ca218a11f35859de65483a",
+    "weeks": "22875c4441cf3f4d20b128f775ae1c51fd6494dc3533cd472af642c397e1f966"
+  },
+  "inference": "conditional on this single partial year",
+  "region_weight": "equal",
+  "replicates": 3999,
+  "seed": 20261225
+}

@@ -1,0 +1,6 @@
+family,endpoint,contrasts,passed,joint
+stability,D31-90,4,1,False
+changes,D31-90,2,0,False
+changes,D8-30,2,0,False
+early,D1-30,2,1,False
+early,D1-90,2,1,False
