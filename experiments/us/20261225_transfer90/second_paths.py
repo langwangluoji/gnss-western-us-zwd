@@ -12,7 +12,7 @@ from refit import names, selection, SEEDS, DECISION
 from responses import EDGE, SHORT, GRUS, edge_tensors, gather
 from fit_responses import END, load, path, fingerprint, configure
 from forward_test import single
-from carry import ARMS, RAW, calendar, directions, trajectory
+from carry import ARMS, RAW, directions, trajectory
 from learn_data import local
 from neural import features
 from compare import windows
