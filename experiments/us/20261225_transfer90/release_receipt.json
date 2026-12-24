@@ -1,0 +1,8 @@
+{
+  "branch": "codex/data-compaction-20261127",
+  "commit": "77af9845e15e9dfb0edbd1a865197af2f2df73aa",
+  "prechecked_sources": 178,
+  "seal_sha256": "f3dcdadae9bfde830a8328ac1ad3e47b6ddfc47ac5d33e75be9324dc969f47f6",
+  "sealed_arrays": 4032,
+  "utc": "2026-12-24T20:13:56.086653+00:00"
+}

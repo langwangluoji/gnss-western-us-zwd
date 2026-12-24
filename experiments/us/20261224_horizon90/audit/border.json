@@ -1,0 +1,6 @@
+{
+  "original_rows_checked": 96,
+  "scope": "Post hoc. Restrict scoring only. Same reference history and frozen predictions. The US mask uses the Natural Earth 1:10m country outline. The fixed cohort requires eligibility for the first 90-day average in all four years. An unmatched coastline point is left unclassified.",
+  "sha256": "239eec57ac17f100a11e2536cffc56752c318b50ae765b0918ff7aab4ce8f255",
+  "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_10m_admin_0_countries.geojson"
+}
