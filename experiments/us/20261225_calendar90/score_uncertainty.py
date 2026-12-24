@@ -7,7 +7,7 @@ from archive_design import YEARS, DOMAINS, EXTRA
 from score_calendar import Evaluation, EVIDENCE
 from issue_set import Trial, PROJECT
 from regional_law import get, WINDOWS, LAWS, target_class, complete
-from paired_calendar import describe
+from support_calendar import paired as matched
 from intervals import blocks, REPS
 from resampling import station_stat
 from compare import windows
@@ -46,7 +46,22 @@ def site_mean(values, mask):
 
 def calculate(p, grids, reps=REPS):
     ok = complete(p.y)
-    assert ok.any()
+    if not ok.any():
+        fields = {name: np.nan for name in METRICS}
+        missing = [
+            dict(
+                year=p.year,
+                panel=p.case.region,
+                sites=0,
+                paths=0,
+                law=k,
+                endpoint=t,
+                **fields,
+            )
+            for k in LAWS
+            for t in WINDOWS
+        ]
+        return missing, np.full(len(ENDS), np.nan), np.full((reps, len(ENDS)), np.nan)
     codes = target_class(p.f)[np.nonzero(ok)[1]]
     truth = p.yday[ok]
     forecasts = p.pred(PROJECT)[ok]
@@ -124,23 +139,18 @@ def main():
     a = g[list(METRICS)].mean()
     a["sites"] = g.sites.sum()
     a["paths"] = g.paths.sum()
-    a["years"] = g.year.nunique()
-    assert (a.years == len(YEARS)).all()
+    a["years"] = g.crps.count()
     v = a.reset_index().groupby(["law", "endpoint"])
     mean = v[list(METRICS)].mean().assign(panel="equal", years=len(YEARS))
     mean["sites"] = v.sites.sum()
     mean["paths"] = v.paths.sum()
+    mean.loc[v.years.min() < len(YEARS), list(METRICS)] = np.nan
+    mean.loc[v.years.min() < len(YEARS), "years"] = 0
     summary = pd.concat([a.reset_index(), mean.reset_index()], ignore_index=True)
     save_table(summary.rename(columns={"sites": "site_years"}), "law_scores", EVIDENCE)
-    paired = describe(
-        np.mean(obs, axis=0),
-        np.mean(within, axis=0),
-        [("equal", A, B, k) for k in ENDS],
-        90,
-        "crps",
-        ("combined", "years"),
-        True,
-    )
+    paired = matched(obs, within, [(A, B, k) for k in ENDS], EVIDENCE, "law", "crps")
+    if paired is None:
+        return
     save_table(paired, "law_intervals", EVIDENCE)
     print(
         paired[

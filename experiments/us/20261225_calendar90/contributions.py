@@ -67,7 +67,9 @@ def corrections(p):
         for name in ("D1-7", "D8-30", *SPANS):
             for mode in ("standard", "complete"):
                 keep = p.keep(mode=mode)[..., ENDPOINTS.index(name)]
-                assert keep.any()
+                if not keep.any():
+                    assert mode == "complete"
+                    continue
                 values = decompose(
                     p.yday,
                     p.pred(base),
@@ -246,6 +248,10 @@ def run():
         .mean()
         .assign(panel="equal")
     )
+    years = pd.DataFrame(effects).groupby(keys).year.nunique()
+    g["years"] = years
+    a["years"] = years.groupby(level=keys[1:]).min()
+    a = a[a.years == len(YEARS)]
     save_table(
         pd.concat([g.reset_index(), a.reset_index()], ignore_index=True),
         "contributions",

@@ -15,7 +15,7 @@ from probability import rectified_gaussian
 from diagnostics import weighted
 from resampling import station_stat
 from intervals import blocks, REPS
-from paired_calendar import describe
+from support_calendar import paired as matched
 
 END = "D31-90"
 CONTRASTS = (
@@ -44,7 +44,7 @@ def score(p, d, reps=REPS):
     j = ENDPOINTS.index(END)
     keep = p.keep(mode="complete")[..., j]
     full = p.keep()[..., j]
-    assert keep.any() and (keep <= full).all()
+    assert full.any() and (keep <= full).all()
     cycle = p.pred("calendar")[..., 30:]
     sd = windows(p.scale)[..., 30:]
     y = p.yband[..., j]
@@ -102,6 +102,13 @@ def score(p, d, reps=REPS):
                 **{name: weighted(v, keep) for name, v in m.items()},
             )
         )
+    if not keep.any():
+        return (
+            point,
+            prob,
+            np.full(len(CONTRASTS), np.nan),
+            np.full((reps, len(CONTRASTS)), np.nan),
+        )
     values = []
     sims = []
     weights = blocks(p.year, p.n, 90, reps)
@@ -139,26 +146,11 @@ def main():
         print("alternate responses", reg, flush=True)
     save_table(pd.DataFrame(pts), "contrast_records", EVIDENCE)
     save_table(pd.DataFrame(prob), "contrast_laws", EVIDENCE)
-    keys = [("equal", a, b, END) for a, b, m in CONTRASTS]
-    out = describe(
-        np.mean(obs, axis=0),
-        np.mean(ds, axis=0),
-        keys,
-        90,
-        "supplement",
-        ("combined", "years"),
-        True,
-    )
-    separate = describe(
-        np.concatenate(obs, axis=1),
-        np.concatenate(ds, axis=2),
-        [(r, a, b, END) for r in DOMAINS for a, b, m in CONTRASTS],
-        90,
-        "supplement_regions",
-        ("combined",),
-        True,
-    )
-    df = pd.concat([out, separate], ignore_index=True)
+    keys = [(a, b, END) for a, b, m in CONTRASTS]
+    df = matched(obs, ds, keys, EVIDENCE, "contrast", "supplement", regional=True)
+    if df is None:
+        return
+    out = df[df.panel == "equal"]
     df["metric"] = df.model.map({b: m for a, b, m in CONTRASTS})
     save_table(df, "contrast_intervals", EVIDENCE)
     print(

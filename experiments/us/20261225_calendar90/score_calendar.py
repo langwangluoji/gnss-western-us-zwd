@@ -63,7 +63,10 @@ def summarize_periods(d, fields):
     metrics = ["rmse", "mae", "bias", "mse", "target"]
     t = avg[metrics].mean().assign(panel="equal", years=len(YEARS))
     assert (avg.size() == len(DOMAINS)).all()
-    assert (z.years == len(YEARS)).all()
+    assert (z[z["mode"] != "complete"].years == len(YEARS)).all()
+    short = avg.years.min() < len(YEARS)
+    t.loc[short, metrics] = np.nan
+    t.loc[short, "years"] = 0
     t["site_years"] = avg.site_years.sum()
     t["records"] = avg.records.sum()
     return pd.concat([z, t.reset_index()], ignore_index=True).drop(columns="sample")
@@ -148,6 +151,23 @@ def run(workers):
         summary = summarize_periods(data, fields)
         if name == "windows":
             save_table(summary, name, EVIDENCE)
+            save_table(
+                data.query("mode=='complete'")[
+                    [
+                        "panel",
+                        "year",
+                        "model",
+                        "endpoint",
+                        "sites",
+                        "records",
+                        "rmse",
+                        "mae",
+                        "bias",
+                    ]
+                ],
+                "complete_annual",
+                EVIDENCE,
+            )
             main = (data["mode"] == "standard") & data.endpoint.isin(
                 ["D1", "D1-7", *PRIMARY]
             )
