@@ -1,0 +1,9 @@
+{
+  "action": "profiles",
+  "adapter": "4d8a7c0631f6e866dbe1d562b7ce435e583f49d26502f2b0e0e8187f91768021",
+  "notice": "64ad2ca231cba9e6ee50d3f8fcbe7b4b53e99a9a4e25419eebef8b5654387eb9",
+  "output": "profile_receipt.json",
+  "release": "77af9845e15e9dfb0edbd1a865197af2f2df73aa",
+  "sha256": "d39b99a645408f80758a0f956d662c6026d9a2acb3baa5e529e374062883e4c2",
+  "started_utc": "2026-12-24T20:18:07.387568+00:00"
+}

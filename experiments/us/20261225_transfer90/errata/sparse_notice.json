@@ -1,0 +1,8 @@
+{
+  "action": "Use sparse.py for the combined scores. Check at runtime that the only difference in the collector is appending an empty DataFrame in place of an empty list concatenation. Retain all existing endpoint rows, masks and sample counts. compatibility.py profiles remains the layer-count remedy. No scores added for absent comparisons.",
+  "adapter": "844ca2384adf1341b2f30fe41a4c02073a0d69d7bc33ab115a492924c32a27e2",
+  "base": "77af9845e15e9dfb0edbd1a865197af2f2df73aa",
+  "previous": "64ad2ca231cba9e6ee50d3f8fcbe7b4b53e99a9a4e25419eebef8b5654387eb9",
+  "symptom": "The first guard stopped the run on the 2023 Japanese sounding frame. It had an any-support endpoint sensitivity, but no eligible daily or weekly tables. No combined point summary was written.",
+  "time": "2026-12-24T20:23:50.638714+00:00"
+}
