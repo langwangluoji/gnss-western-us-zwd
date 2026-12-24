@@ -1,0 +1,25 @@
+{
+  "cases": 192209,
+  "direction_rms_mm": {
+    "original": 0.00914305348501537,
+    "scaled": 0.13912986026750843,
+    "within": 0.06145263391766826
+  },
+  "epochs": [
+    2013,
+    2014,
+    2015,
+    2016
+  ],
+  "inputs": {
+    "contrast_fit.py": "15f34d49b58fb8577d4e1f39eee212322101ee68fbf42233aab1a052ea971b3b",
+    "contrast_plan.json": "374aa901f7ea49282a6b961746387228d3d7f671b6ac316d8d8a78eb4d2bdd1e",
+    "contrast_state.py": "a82721930d94a550bc7721a86d7917d1e6657e5a5201d20ebe04c101ceec491e",
+    "decision.json": "af3b17088411a9d16cb56904533fa15cfb8b5699a3546c0fbc844b389207da0a",
+    "development_arrays.json": "bea3908a6b5392de09bcacdd4feee9f86ac01ad16f6ec27b527023d2c4605268"
+  },
+  "paired": 192019,
+  "parameters": "93b3b94ab3abead23a1d272ce7a5c723b02aeac7c2bb290df11d4e4e526d33cf",
+  "support": "8a32a231da60ce8d3ccd17ad45f47d95246aecbba3b29794912dce7a042d4c36",
+  "through": 2016
+}

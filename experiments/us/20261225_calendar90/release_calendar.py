@@ -72,6 +72,7 @@ def inputs():
 
 
 def outputs():
+    from contrast_issue import confirm
     from make_issues import code
     from choose_calendar import read as decision
     from calibration_folds import checked, HISTORY
@@ -112,6 +113,7 @@ def outputs():
         assert sha(sample_path(row.region, row.year)) == row.sha256
     return dict(
         point_files=len(forecast),
+        supplementary=confirm(),
         point_bytes=int(forecast.bytes.sum()),
         regional_laws=len(laws),
         law_banks=len(earlier_forecasts),
@@ -129,6 +131,12 @@ def sources():
         "uncertainty_plan.json",
         "evaluation.json",
         "decision.json",
+        "contrast_plan.json",
+        "contrast_score.py",
+        "contrast_state.py",
+        "contrast_fit.json",
+        "contrast_arrays.csv",
+        "contrast_prefix.csv",
         "score_calendar.py",
         "paired_calendar.py",
         "contributions.py",
