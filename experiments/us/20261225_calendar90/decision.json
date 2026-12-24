@@ -1,0 +1,30 @@
+{
+  "adaptive_late_log_ratio": 0.0013490435898197233,
+  "contributors": [
+    "twelve",
+    "fixed_range",
+    "adaptive_range",
+    "no_lapse",
+    "equal_years",
+    "trend"
+  ],
+  "development_recommendation": "calendar",
+  "late_candidate": "dynamic",
+  "parameters": "9752db87b16db084ecf56db50e48c8e632d6bd10debc882b10df9eece92f82eb",
+  "penalty": 1.0,
+  "sources": {
+    "assignments.csv": "3f96a3b91bf8900bf1ed09070bd055830f694367f044e014f50b1fab889d43f1",
+    "choose_calendar.py": "d12dfb041caed354efd04ff395fc16ff1c73fc00a6724c3258c2a0acefdec162",
+    "development.json": "547154cd5f8859d583da003fb024c9c028752fc3d6cdac85703616e0cf03c898",
+    "development_arrays.json": "bea3908a6b5392de09bcacdd4feee9f86ac01ad16f6ec27b527023d2c4605268",
+    "forward_summary.csv": "1048ebcd4c7bcc8dffee11128231e704ccca1ade40606b36ed926766c376044d"
+  },
+  "through": 2016,
+  "years": [
+    2012,
+    2013,
+    2014,
+    2015,
+    2016
+  ]
+}
