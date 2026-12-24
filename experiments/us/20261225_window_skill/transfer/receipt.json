@@ -1,0 +1,21 @@
+{
+  "annual": "ad7d39954eecb3acb91a49efad2e1610d12976164e819313371c7b60b71293b4",
+  "comparisons_with_repetition": 864,
+  "max_abs_rmse_mm": 4.985373891486233e-09,
+  "release": {
+    "branch": "codex/data-compaction-20261127",
+    "commit": "77af9845e15e9dfb0edbd1a865197af2f2df73aa",
+    "prechecked_sources": 178,
+    "seal_sha256": "f3dcdadae9bfde830a8328ac1ad3e47b6ddfc47ac5d33e75be9324dc969f47f6",
+    "sealed_arrays": 4032,
+    "utc": "2026-12-24T20:13:56.086653+00:00"
+  },
+  "scores": "00ffb1333dd5e205db86d2cced2c8873a0d37894e60d79ad442e5ee91c8e7a8f",
+  "sources": {
+    "assess_windows.py": "b7bb926885ac36b36fe9d3597b89ba0846b362f30ccdda510f51ac629f0f4cbf",
+    "design.json": "81122e1a5cf244a2cd6b15f6383f56b6992c494d0ddef2e464ca50974e12b28f",
+    "rooted.py": "dc3fc816683d1fa7d3f7de00ed1dfe5a65ca4de90fad5c402438b129fc495583"
+  },
+  "stage": "transfer",
+  "summary": "afc41a39adaa55ba0e8d0f3b7d22828545b863c7d4f7dcf3db27614d5b7257bd"
+}

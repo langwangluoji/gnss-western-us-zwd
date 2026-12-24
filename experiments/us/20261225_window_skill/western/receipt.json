@@ -1,0 +1,19 @@
+{
+  "annual": "6c76707d7e415c10dbd62347bc2053e0c9e0b0902f095a3762aef851f30db88a",
+  "comparisons_with_repetition": 224,
+  "max_abs_rmse_mm": 4.951925092200327e-09,
+  "release": {
+    "checked": 1028,
+    "commit": "86172a593d645dd602c25290e03c9a650fd76d10",
+    "seal_sha256": "a0005a4f9c02cd6e065477f4d3bccd15d47babaf264b296f77b595b883c8de18",
+    "utc": "2026-12-24T17:55:52.710541+00:00"
+  },
+  "scores": "423b53ea86b91637911c03c0249d4f0de276ce82991eaf2b43110f6af81d9b1e",
+  "sources": {
+    "assess_windows.py": "b7bb926885ac36b36fe9d3597b89ba0846b362f30ccdda510f51ac629f0f4cbf",
+    "design.json": "81122e1a5cf244a2cd6b15f6383f56b6992c494d0ddef2e464ca50974e12b28f",
+    "rooted.py": "dc3fc816683d1fa7d3f7de00ed1dfe5a65ca4de90fad5c402438b129fc495583"
+  },
+  "stage": "western",
+  "summary": "4c1497f44fc983ab45765d77d660f8e1c84e396f8f82c3b88e205ea92395b693"
+}
