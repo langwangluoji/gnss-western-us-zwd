@@ -1,0 +1,41 @@
+{
+  "borders": "3e458fc036ad0a66411f2c1e6cac49c5d7bfb81cb1123bc513b22511a2b7fdeb",
+  "country_source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_50m_admin_0_countries.geojson",
+  "counts": {
+    "east_reference": {
+      "max_km": 0.0,
+      "median_km": 0.0,
+      "min_km": 0.0,
+      "n": 88
+    },
+    "east_target": {
+      "max_km": 70.10489230893536,
+      "median_km": 43.79914959855006,
+      "min_km": 16.211963758498737,
+      "n": 64
+    },
+    "japan_reference": {
+      "max_km": 0.0,
+      "median_km": 0.0,
+      "min_km": 0.0,
+      "n": 88
+    },
+    "japan_target": {
+      "max_km": 53.28181669106886,
+      "median_km": 32.44043109557331,
+      "min_km": 12.300270442630403,
+      "n": 64
+    },
+    "west_target": {
+      "max_km": 223.87904007335206,
+      "median_km": 53.81292826494584,
+      "min_km": 6.143194012816184,
+      "n": 96
+    }
+  },
+  "exclusion_list": "066b28d630dc9701cc37ae6717f48c78a4da106a15528dcee4763fb682508e0a",
+  "holdings": "b97d367e4ed6aea5ea6835ac695ad76381cf35901d5e046cdba335ae90a02512",
+  "llh": "7614b7372117cc0c5930158a909ea7e634f15ae7301ca490646945c7d9340d60",
+  "seed": 20261225,
+  "stations": "5109d83ef9657f8aad034d75575e4ee8d20d8c714673424e3328b654c1acd044"
+}
