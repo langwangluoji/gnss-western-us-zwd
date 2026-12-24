@@ -1,0 +1,27 @@
+{
+  "code": "ed00463e09e015449d1a3e77ab035e44b416acd11cbd6d45d4c51236d12ef629",
+  "cut": 9497,
+  "east": {
+    "days": 244,
+    "file": "edf99c4c4caf05017ecd6aaa343660a3e64d19939f21d6b8f9c3f7a8425bd7c8",
+    "nominal": 88,
+    "valid": 19483
+  },
+  "japan": {
+    "days": 244,
+    "file": "b8797a433f055e964e89f284e76e369e02ed3c06a6db0417e7a2653e8e9d4cfb",
+    "nominal": 88,
+    "valid": 21460
+  },
+  "product": "e6bf1b0e3b6511d73b07e0747563f2981c60ffbe61efad73698f0fa669757f0d",
+  "qc": "d36984edde66a10777e845315f54c719205c14bf30c180fb448f4dd5932e046d",
+  "source": "887b644f69aec904af9175a719534bfeba9b6fa39d0da3b18dd147512f5e683c",
+  "stop": 9741,
+  "west": {
+    "days": 244,
+    "file": "f8108375b957f8bb9c92d354cd9c1a34a88ff0b9d34951f3cc89ffc5bc146590",
+    "nominal": 182,
+    "valid": 34642
+  },
+  "western_source": "460483abb586fd1db03fec13fbbd3477323336ccdd22822b753a13621bdf2a84"
+}

@@ -1,0 +1,33 @@
+{
+  "compressed_bytes": 51276738801,
+  "distinct_station_dois": 355,
+  "distinct_versions": 23391,
+  "multiple_versions": 0,
+  "original": {
+    "experiments/us/20261224_horizon90/input_ngl.csv": "b59c670fa9f75f0cf791740f1782b9e015ceab75f936d9ea9ab1881ecf57ac77",
+    "experiments/us/20261225_calendar90/before_sources.csv": "ef55783e8793325b1611908e9c905c0bd839c8848abe2e01f22fa1108541be05",
+    "experiments/us/20261225_calendar90/issues_sources.csv": "1fcc1c37bedbee968fec600892e741865639d20af60de580bafb70d5acacf04d",
+    "experiments/us/20261225_calendar90/targets_sources.csv": "4c6a7b0eabb1f50f89beb667f244d5b9e0b321bb5690ea76a5594a36091ca4b6",
+    "experiments/us/20261225_pacific90/reference_sources.csv": "78dbc51a13ef677f70ba955631af68501e7e74778bf2f3a668511be5557b7c57",
+    "experiments/us/20261225_pacific90/target_sources.csv": "6c5e2ee808eb360ed3e814e0c487f61bda06aada217ee9f90fa519029b8af2d8",
+    "experiments/us/20261225_sonde_matching/receiver_sources.csv": "c89917e36d6977d6cf668e2e77a251c560ad5e3b835e088cea0e274fa394ee07",
+    "experiments/us/20261225_transfer90/history_sources.csv": "ee7c5da3359749f4305afeba32444d2b11516c749cdaec2d0d8797fc78a2d431",
+    "experiments/us/20261225_transfer90/stream_sources.csv": "d5e579b4a1f18c518cc96834031a9e7401d093cd20643f394df25dc8781ce8f6",
+    "experiments/us/20261225_transfer90/target_sources.csv": "7f87b340d3a0b68e527a4e998f33d594af97cc4ef02541531c022b361885409f"
+  },
+  "pages": "055183037405af239c212518b8e5750c3da664784dca630b0ace81db94163589",
+  "products": "89d8ad158c6ac5018ef2270ebb9c667c12b376d17b656460b2ad72234c4d6200",
+  "requests_including_reuse": 24197,
+  "retrieved_including_reuse": 23412,
+  "retrieved_pages": 1763,
+  "scripts": {
+    "attribution.py": "9bcf8444d4feb7edd9c294665971b3a8a4356dda80bc0fbebcfdc3d1d375442b",
+    "attributions.py": "f9e1736d7e93124f70ec76bcfd7121f63a4f76ebe695bc25b67663cd6e853c83",
+    "catalog.py": "d75d3828e49df6d0c1fcace76b1875d5292bb89051dfd41abff479527454a3ba"
+  },
+  "sites_with_doi": 402,
+  "station_ids": 1769,
+  "substituted_measurements": false,
+  "successful_distinct_station_years": 23391,
+  "successful_sites": 1747
+}
