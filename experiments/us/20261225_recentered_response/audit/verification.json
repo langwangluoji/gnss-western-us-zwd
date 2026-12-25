@@ -1,0 +1,17 @@
+{
+  "identity": "83d93018e8573e9825dd3444c13d14aaf6d9c1d5f70c7080147d1917049cdf8a",
+  "max_abs": {
+    "bias": 4.999733960175945e-11,
+    "mae": 4.987015245205839e-10,
+    "mse": 4.986031854059547e-08,
+    "pooled_rmse": 4.999520797355217e-10,
+    "rmse": 4.998526037525153e-10,
+    "target": 4.99625230077072e-10
+  },
+  "products": "6da1ed9817b365d7aac756a4373bd74e418f6c3e6bee0d10489b8efe787a4ed6",
+  "published": "ad4a4f35d84a529f3071f8e1390a0a8767ca38a60ad35758b21b496e139e4a12",
+  "revision": "1b1f66ee62b590af016c3e0f874d68513173c0b5",
+  "scores": 48384,
+  "script": "6f0dec58c92b80bc9c98742c91e43d8116145fc8399f94e09de38e7e3b6a758f",
+  "sign_flip_checks": 50
+}

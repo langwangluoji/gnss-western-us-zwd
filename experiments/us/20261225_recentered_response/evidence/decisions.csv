@@ -1,0 +1,9 @@
+family,endpoint,contrasts,passed,joint
+near,D1-30,3,1,False
+near,D1-90,3,1,False
+far,D8-30,3,1,False
+far,D31-90,3,0,False
+fitted,D1-30,2,1,False
+fitted,D1-90,2,1,False
+fitted,D8-30,2,1,False
+fitted,D31-90,2,0,False

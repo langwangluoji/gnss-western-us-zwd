@@ -1,0 +1,153 @@
+{
+  "files": {
+    "east_2019.npz": {
+      "days": 365,
+      "hash": "8a4b65e7a3ace2e9b4931a98a61dd7bc53c705d18d792ec266fed9925302ef50",
+      "sites": 64,
+      "valid": 21171
+    },
+    "east_2020.npz": {
+      "days": 366,
+      "hash": "64e324e8879a273d19e749e0e7559525b66cc36ea19944eee65a45162e7046c7",
+      "sites": 64,
+      "valid": 21685
+    },
+    "east_2021.npz": {
+      "days": 365,
+      "hash": "7d188b5176bb191c708f6d89bd47a8c5caa5978fe4fc673b71f8f1b7707bf6e3",
+      "sites": 64,
+      "valid": 21893
+    },
+    "east_2022.npz": {
+      "days": 365,
+      "hash": "ba74557a844be9e7011a970b5c5f9645894a7d126bb427c3a0d97b13ff153c99",
+      "sites": 64,
+      "valid": 21308
+    },
+    "east_2023.npz": {
+      "days": 365,
+      "hash": "cc68087431e999d680311ce811c8733b94d0d2b36a68f414f584602401e9d836",
+      "sites": 64,
+      "valid": 21379
+    },
+    "east_2024.npz": {
+      "days": 366,
+      "hash": "eaf30b83dd2ca9795a2016ef25f5282468be080e9c2274dc73539823301554eb",
+      "sites": 64,
+      "valid": 21457
+    },
+    "east_2025.npz": {
+      "days": 365,
+      "hash": "403aa43016696653a14d87104f410f58a67976c01386f749bfe2c9070ca830ab",
+      "sites": 64,
+      "valid": 19587
+    },
+    "east_2026.npz": {
+      "days": 334,
+      "hash": "e844c43805e67b7add4e6c08a744d63379ca0371da0d8781e19d4608c8fd45cd",
+      "sites": 64,
+      "valid": 20440
+    },
+    "japan_2019.npz": {
+      "days": 365,
+      "hash": "379a45ff236963cf396db5f744eb16e44278bd9f9c623d9eb6623e25fd151e07",
+      "sites": 64,
+      "valid": 23203
+    },
+    "japan_2020.npz": {
+      "days": 366,
+      "hash": "c376a94aa50a9fce0a1f0178111736ec7ebde961d7294f2a94e52cbba789d92e",
+      "sites": 64,
+      "valid": 21799
+    },
+    "japan_2021.npz": {
+      "days": 365,
+      "hash": "9b93af7ae25cf12a80dddfe17853ea1b0441a256d4f5fe4715715e05ea271c25",
+      "sites": 64,
+      "valid": 23047
+    },
+    "japan_2022.npz": {
+      "days": 365,
+      "hash": "bf5ad2f7d36c4230569048022f0b6c75d011e319c1059b1fcf17eb3c242ff5e7",
+      "sites": 64,
+      "valid": 23303
+    },
+    "japan_2023.npz": {
+      "days": 365,
+      "hash": "93e7ec179a96097da0f2584ccb3e7d5a0474ba80e09525189695e239aa78954b",
+      "sites": 64,
+      "valid": 23329
+    },
+    "japan_2024.npz": {
+      "days": 366,
+      "hash": "62a3658991d40d9552cd277d0612afd177b9bac685a0ea993f04f118b6fd2171",
+      "sites": 64,
+      "valid": 23401
+    },
+    "japan_2025.npz": {
+      "days": 365,
+      "hash": "144da18a9c22167a55bdd72dbfaa6c586b3718b49dec51357a6aa0d9591c1210",
+      "sites": 64,
+      "valid": 23356
+    },
+    "japan_2026.npz": {
+      "days": 334,
+      "hash": "1c88b7c2467e864fcfd65836b7121449aebd3f872ecf57333d1acaac7a71a7bb",
+      "sites": 64,
+      "valid": 19190
+    },
+    "west_2019.npz": {
+      "days": 365,
+      "hash": "0ccbdbd9c8ce661aec3d30fe4e5d5e69878fb66a1796b33e1ee0e69e11ada997",
+      "sites": 24,
+      "valid": 7881
+    },
+    "west_2020.npz": {
+      "days": 366,
+      "hash": "3dcea62151bedc364ba80ed4f68c6e8facdd02fe97e71c28d8fa81dc367ade39",
+      "sites": 24,
+      "valid": 7772
+    },
+    "west_2021.npz": {
+      "days": 365,
+      "hash": "890013496cad1389b34e6ff0893c6cc79cf3a347bd6b0d5b5403d92b0cb675f7",
+      "sites": 24,
+      "valid": 7945
+    },
+    "west_2022.npz": {
+      "days": 365,
+      "hash": "f3d43aec43df606fb72be6b3163d79cb1d58f64e6cb022670fff5ac8b845115a",
+      "sites": 24,
+      "valid": 7416
+    },
+    "west_2023.npz": {
+      "days": 365,
+      "hash": "704cb733ef5068be726d0d31b933b1f06ad6003eb2d853282207c9a6c204ceb5",
+      "sites": 24,
+      "valid": 6670
+    },
+    "west_2024.npz": {
+      "days": 366,
+      "hash": "ed74fdfea3940c5f8b926282157051502df7a1ee1d85bb67a41dc0f2c5143615",
+      "sites": 24,
+      "valid": 6315
+    },
+    "west_2025.npz": {
+      "days": 365,
+      "hash": "b570cd05cd3b4a29537d11542189ac56e795b63fae4b4433bdbc4d84faff0a97",
+      "sites": 24,
+      "valid": 6806
+    },
+    "west_2026.npz": {
+      "days": 334,
+      "hash": "d5fa1578e6b1cf614c17f539de718b1af44d9339656647eaf1a9c117c98d1d62",
+      "sites": 24,
+      "valid": 7797
+    }
+  },
+  "parser": "e6bf1b0e3b6511d73b07e0747563f2981c60ffbe61efad73698f0fa669757f0d",
+  "qc": "6432e15067afeacabd5fb5d14d273ff7794d9c4204a7b1269eb5af6931c16b8a",
+  "revision": "1b1f66ee62b590af016c3e0f874d68513173c0b5",
+  "script": "9276f90e363c87dd3af467ecd6ce6202e9e5d927b678576431150b3598be662f",
+  "source": "aaef8cf6f8edde748c6b8160176ad3e3bc3e28bf8260adf2aa2a5f94f231ee25"
+}

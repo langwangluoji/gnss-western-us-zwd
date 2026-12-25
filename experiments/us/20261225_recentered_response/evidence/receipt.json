@@ -1,0 +1,21 @@
+{
+  "draws": "7fbdc1073fd0f6d32dc6af99c2d827e2995752f16a8924023cb572074503aa15",
+  "observations": "038cd9c45ddc17a3e20931f66bac64e5b1612d65022fe4273c5cdaa53fe9dcd8",
+  "resamples": 3999,
+  "revision": "1b1f66ee62b590af016c3e0f874d68513173c0b5",
+  "seal": "7caefe8026ca35c90c5873f0a80f46299a3a231304d3c3058205ac4219502ecd",
+  "seed": 2026122504,
+  "spans": [
+    90,
+    30,
+    120
+  ],
+  "tables": {
+    "annual": "caf2805287509e8b594b79c00d65001965d3f8cd4a71aa29c32c6d5330257a1a",
+    "daily": "d3af5c612044d461cd0c725fb04fd7ce4743888f99e6075478275526ea127a4f",
+    "decisions": "70c5f21481de2655ea732558bed224413fd4f2041c27e92c1520ad0850d3f40b",
+    "intervals": "b87656b8480a89461b527727abcaac17accf5d8905761e8b4cdecbad7ce657bd",
+    "summary": "1ad85ed17ec46590cb1a6ba37a2738823c637b1522adc14befc05d6ae86c4f2a",
+    "weekly": "71c3c5cb1838fd1c9cedc0ef77fa1b7abf64baf2192b469d48396d25e00b042f"
+  }
+}
