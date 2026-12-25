@@ -1,0 +1,228 @@
+{
+  "allocation": {
+    "assigned": [
+      13,
+      11
+    ],
+    "capacity": [
+      13,
+      11
+    ],
+    "count": 24,
+    "seconds_per_fit": 2057,
+    "seconds_per_thousand": 75.83500000000001
+  },
+  "architectures": [
+    "111",
+    "110",
+    "101",
+    "011",
+    "001",
+    "000",
+    "attention"
+  ],
+  "initial": [
+    17,
+    42
+  ],
+  "jobs": [
+    [
+      [
+        "111",
+        42,
+        17
+      ],
+      [
+        "110",
+        42,
+        17
+      ],
+      [
+        "101",
+        42,
+        17
+      ],
+      [
+        "011",
+        42,
+        17
+      ],
+      [
+        "001",
+        42,
+        17
+      ],
+      [
+        "000",
+        42,
+        17
+      ],
+      [
+        "attention",
+        42,
+        17
+      ],
+      [
+        "no_increment",
+        17,
+        17
+      ],
+      [
+        "no_composite",
+        17,
+        17
+      ],
+      [
+        "no_both",
+        17,
+        17
+      ],
+      [
+        "no_auxiliary",
+        17,
+        17
+      ],
+      [
+        "point_only",
+        17,
+        17
+      ],
+      [
+        "111",
+        17,
+        42
+      ]
+    ],
+    [
+      [
+        "110",
+        17,
+        42
+      ],
+      [
+        "101",
+        17,
+        42
+      ],
+      [
+        "011",
+        17,
+        42
+      ],
+      [
+        "001",
+        17,
+        42
+      ],
+      [
+        "000",
+        17,
+        42
+      ],
+      [
+        "attention",
+        17,
+        42
+      ],
+      [
+        "no_increment",
+        42,
+        42
+      ],
+      [
+        "no_composite",
+        42,
+        42
+      ],
+      [
+        "no_both",
+        42,
+        42
+      ],
+      [
+        "no_auxiliary",
+        42,
+        42
+      ],
+      [
+        "point_only",
+        42,
+        42
+      ]
+    ]
+  ],
+  "order": [
+    17,
+    42
+  ],
+  "original": "3b2254a11abd6924cd04e2d9c858439d41e52bf199562bf81a311fd73ab93128",
+  "overhead": 85,
+  "remaining_seconds": 35386.0,
+  "reserve": 900,
+  "rule": "4a02c61186f1497ab657c0127b247ec5369fe713035b0851d6c86c1d7e901a81",
+  "source": {
+    "replicate.py": "d17d9cfa0ef465ae544270d82c0bc9ac48586c07e73e3b02e7801f078532f8b2",
+    "replicate_capacity.py": "84095a3fda9b692dac1ef39799973fa3662123587338ba0bceebba0f41160f1d",
+    "replicate_check.json": "5704beda6558e2d970a011c2621d6b996d621985d9164b46e5a0fbeba8d8cf54",
+    "replicate_subset.py": "88fdc911ac3cac1487de5e9532d7ddf21eb20b9c74613f853a3622ebce8267e1",
+    "replicate_train.py": "5d292d8fe349bafb6fb2f2dee88d70bf6686b76ebe625c081926a51117267f68"
+  },
+  "target": "2026-12-26T08:50:00+00:00",
+  "trainer_inputs": [
+    {
+      "completed_thousands": 177,
+      "outstanding_thousands": 83,
+      "queue": "pathway",
+      "seconds_per_thousand": [
+        78.28,
+        75.94,
+        76.41,
+        70.78,
+        54.11,
+        75.98,
+        76.08,
+        76.26,
+        73.67,
+        73.86,
+        75.11,
+        76.23,
+        76.24,
+        74.58,
+        76.64,
+        77.55,
+        74.92,
+        75.8,
+        75.42,
+        77.36
+      ]
+    },
+    {
+      "completed_thousands": 67,
+      "outstanding_thousands": 141,
+      "queue": "route_fit",
+      "seconds_per_thousand": [
+        73.42,
+        78.3,
+        76.19,
+        75.48,
+        76.89,
+        76.02,
+        75.8,
+        75.59,
+        73.25,
+        74.56,
+        74.42,
+        75.84,
+        75.83,
+        74.95,
+        76.31,
+        77.24,
+        75.5,
+        75.2,
+        76.14,
+        77.11
+      ]
+    }
+  ],
+  "utc": "2026-12-25T23:00:14+00:00"
+}
