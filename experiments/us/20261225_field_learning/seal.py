@@ -267,6 +267,7 @@ def assemble(audit=False):
     import spectral_fit
     import replicate_scores
     import sector_scores
+    import velocity_age
     import reflection_support
 
     summary["regional"] = evidence(inventory=audit)
@@ -288,6 +289,7 @@ def assemble(audit=False):
     summary["spectral"] = spectral_fit.evidence(inventory=audit)
     summary["replication"] = replicate_scores.evidence(inventory=audit)
     summary["sector_transfer"] = sector_scores.evidence(inventory=audit)
+    summary["velocity_age"] = velocity_age.evidence(inventory=audit)
     summary["reflection"] = reflection_support.evidence(inventory=audit)
     log = []
     waiting = []
