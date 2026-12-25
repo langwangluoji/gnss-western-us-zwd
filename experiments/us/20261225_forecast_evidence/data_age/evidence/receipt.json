@@ -1,0 +1,23 @@
+{
+  "checks": {
+    "max_mm": 4.978052636772645e-09,
+    "original_scores": 297,
+    "original_trajectories": 135
+  },
+  "files": {
+    "annual_grouped": "02f5c2575e89417c98bb83659a310b4335f933b583afeffe2fe1505eb0b323c7",
+    "annual_mean": "ca9bc4e043964f193459747c7ed6e1fadb156e5838c356bfe0d3a165a9e3216a",
+    "annual_regions": "0094f15b21ed3067412b43961bfa649136bd52b6e7184cb12b7b56a6d8474e3b",
+    "contrasts_grouped": "9d39a6ce5ba4518f0ccc8219db6e1c3f116b8826c5b9ea16b1eed18390d0641d",
+    "contrasts_mean": "d5dd2783f4e3549a2bf9a3e2719da3c361d5ef265a264fa3c801bd59833ac2b9",
+    "contrasts_regions": "deba43b02e87f7f9be0296738528f80b0941ca02561caa99b09b7bdf245685fc",
+    "earlier_grouped": "9710d41eaf67683118ee2063e1ac854760c8f9407050bcc023b634ee7f269b4f",
+    "earlier_mean": "b2184693f82aa8fd6c96319283efe18e29dea2f402d6f8fe78918467c3221f71",
+    "earlier_regions": "f4519ce0d1dfaf5c388cde08c7eb154e1fed084dc2541e733fcabf1b4b99e77a",
+    "intervals": "557e4dc0c2c0cd6f51b1a291c48b53a1284551fa712040f7bf60213db84e744b",
+    "yearly_effects": "f2829756218cd091f2b6895ab8c32e40fa87b8b21d9f47c1204a458ccf51ece4"
+  },
+  "script": "47c682f05ad43c28700ca81a886c67907533a861555c244c4821f0efb9a87aa3",
+  "seed": 2026122505,
+  "source": "5a3f87eff1cc56ece4ec8296900928d50ea46bf7841ce717bfc8ae23954e939d"
+}

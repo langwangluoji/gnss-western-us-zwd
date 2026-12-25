@@ -1,0 +1,391 @@
+{
+  "records": {
+    "calendar_france": {
+      "files": {
+        "annual.csv.gz": "5a8a7e3c9000e29e9b59a49aa395ee4cd901e7fb0503c0abfc5309c3a7021cc3",
+        "contrasts.csv.gz": "00846ec833d0d576bde44b48acbd50cc835b31a973bf805c1e9b611f5061fcb7",
+        "draws.npy": "1ffeab8c74d315326bed63189dad136b62a33e42f149e0c9ac00cf29c936a969",
+        "earlier.csv.gz": "de38f75593adb3f65f0bfc46987300dd163690ebb409791cbbc9d369395ec328",
+        "paths.csv.gz": "2d2ea976ccb051c81e1c52b77c9ebc7fe12c1951a3735d259450e551328cf167",
+        "support.csv.gz": "a7972086d380d79b2d36a0cddbe36a182f04cc9524e273d8560ba7c3ad9e65af"
+      },
+      "region": "france",
+      "scores": [],
+      "shape": [
+        9,
+        3999,
+        2,
+        4,
+        9
+      ],
+      "study": "calendar"
+    },
+    "calendar_iberia": {
+      "files": {
+        "annual.csv.gz": "31412438a6cabd07e4f8f7c5068c698796e800d2171538423f80f029e35dbb38",
+        "contrasts.csv.gz": "9e2a1e78be57ea84e0e3a18be8c2cfc87779df2cb19664acc10752326c0daee0",
+        "draws.npy": "81364678ed221e04eac7ab53d810256e04f75467d9eed4264e862aa73636346b",
+        "earlier.csv.gz": "eca1e28fb4d39cacc23a8acdbdf3902b235c04286ef7e573d62df4902f9952d9",
+        "paths.csv.gz": "663e1e4fcb283a4c8e4b7092a30162b5faadf0d65f691daa76ab9494e503b263",
+        "support.csv.gz": "2d6fe1e4dfeda50408cce2c5ff73f907537f095cda55d6ccb7843b41d8fc7f6c"
+      },
+      "region": "iberia",
+      "scores": [],
+      "shape": [
+        9,
+        3999,
+        2,
+        4,
+        9
+      ],
+      "study": "calendar"
+    },
+    "calendar_nordic": {
+      "files": {
+        "annual.csv.gz": "0a84762bef07e1cc8dd300a1f5e8d6c106b533b765510e40dce8ed7f990b9517",
+        "contrasts.csv.gz": "94268ac1548bbdbb7516d874f086c57656d408666bfe080e63a8a1a8fe4ba90a",
+        "draws.npy": "bda15a90d7dff82990409057329d8f8553f4899d833b5a733fc3e7e473d2df7c",
+        "earlier.csv.gz": "bd0ccf3c46a20fcc61024c9842a889a0776bddc1da159d3ba87d5822a81f6ab7",
+        "paths.csv.gz": "fb1d9ee7637c488190ca3df5bdc7f665d7b2da707d04c72e56eabda21f318cd7",
+        "support.csv.gz": "ae2b545a0b02e8e27ad8cac4c91adf3ae80167cd1816c1e15a26e05dd8689dc1"
+      },
+      "region": "nordic",
+      "scores": [],
+      "shape": [
+        9,
+        3999,
+        2,
+        4,
+        9
+      ],
+      "study": "calendar"
+    },
+    "calendar_plains": {
+      "files": {
+        "annual.csv.gz": "b6170b50d8372303b7f1c3ce7515d7fda3c0ee78f3fa8331685a74640c99b4d7",
+        "contrasts.csv.gz": "52c23ee9280f2a133470b2faca15bccf7b62a0db515736e8af17620c30f9e66d",
+        "draws.npy": "5941c2c12ecd63dda3abaabc9b05b0dc7fbd175932eff4c5c0e05282e657d0b7",
+        "earlier.csv.gz": "d0868a9ffb3949daa12071898a71d76abcadc056a85c6c10499ef264c894e049",
+        "paths.csv.gz": "2e1b8965cc3b611ff6ea562f49baddf63524f55b1f6e22d20cdf33349ab08cba",
+        "support.csv.gz": "4689b6a31dca05a16e49dc13970e2902b6f89d6bc64004d48fef59b4fd156c97"
+      },
+      "region": "plains",
+      "scores": [],
+      "shape": [
+        9,
+        3999,
+        2,
+        4,
+        9
+      ],
+      "study": "calendar"
+    },
+    "pacific_australia": {
+      "files": {
+        "annual.csv.gz": "0c6b85593e9b74ee0184de1c7ab269324597c9d62c6737ff2dff9ae69e0e1302",
+        "contrasts.csv.gz": "725ab2ab6a3067310a88dee82750972a199f1cc79968fd0976bee8f963eba347",
+        "draws.npy": "354f7b4ad1fff9bdb8c2dfadbc55eed818b6a80ee6f31e848c1856094cc93569",
+        "earlier.csv.gz": "e5007d678caf0e43c9131a0178d82969b03e8780f56dec09228740b983c08b44",
+        "paths.csv.gz": "4132194e8b85661eb8c00075576632512aaa6725fe54588afcedcd9a4ac42830",
+        "support.csv.gz": "8a2b2a5b32a4a8516cfb06257096a8ec4aa6c6dcb6d6feba819399e13d5346d4"
+      },
+      "region": "australia",
+      "scores": [],
+      "shape": [
+        9,
+        3999,
+        2,
+        4,
+        9
+      ],
+      "study": "pacific"
+    },
+    "pacific_japan": {
+      "files": {
+        "annual.csv.gz": "771dab864f35fa34f9e94d1157698405d4bec715bf3658edce311698e94620c9",
+        "contrasts.csv.gz": "2bdafd2ec84f89e577d8891ae1568fcf754f4c8ab0a2858a1c71f964c0a6e80f",
+        "draws.npy": "5013f0812e8b256990c1e5b1c7650867c9d0f2896671176d48eb1278c021ca55",
+        "earlier.csv.gz": "4e1206685e1e973b16cd88cb3bcef63fdd2cd8fa54906a5690fcbb6c90d2bf1c",
+        "paths.csv.gz": "62fc769ce8cc5bb3e1e830acf4c55c8b49de920a68f5ecbcd8c57a93012f2286",
+        "support.csv.gz": "30e431b54d40ce2a3379b00867287cb04691eba2759e325bef46e11b149f9a46"
+      },
+      "region": "japan",
+      "scores": [],
+      "shape": [
+        9,
+        3999,
+        2,
+        4,
+        9
+      ],
+      "study": "pacific"
+    },
+    "pacific_west": {
+      "files": {
+        "annual.csv.gz": "dfcd223b6c2548b75262dfa64d9d9aab34b072d16b2439b8bbbfd8238670e9df",
+        "contrasts.csv.gz": "01ac4734ae6772efe9f6c94a16ac7710babcdfe028db770c3c164d8746964c50",
+        "draws.npy": "812ae4a46fa11f6656fe70b7acbd71b5d9cc6997de064f4aee45c08c231f189c",
+        "earlier.csv.gz": "2929382c8c0f2c953df5b041b9bd54f4dec55e4284fc1872a4c24a532ad38043",
+        "paths.csv.gz": "4a7c460e2de2f217dc830a73424e7a0286307bba4dbf02828504e56c534b3290",
+        "support.csv.gz": "bd4fd234d226bed3e346323c4bb3d1a91903c121def3a82a951ac3e0c623ee69"
+      },
+      "region": "west",
+      "scores": [],
+      "shape": [
+        9,
+        3999,
+        2,
+        4,
+        9
+      ],
+      "study": "pacific"
+    },
+    "pacific_zealand": {
+      "files": {
+        "annual.csv.gz": "69e1aca0d2fefa5da9424fb4c52eef1ee9be3cff832d4a51e3fdaec96c94abe3",
+        "contrasts.csv.gz": "133ccf0344eca13d814608effbe9043fe223364edfe604a53a3cd1624bab9235",
+        "draws.npy": "fca3bafbdf86499767fe5c93fe5dc91cce1da0bd43e78814e0783de923b8d439",
+        "earlier.csv.gz": "42218fcb213a94272fb9d30fe0cf80b4e8693a0f87b5c73ecba54c853d0121bd",
+        "paths.csv.gz": "4e448dd0dac7398470313f8ad010faea574f5c014e02597e56753ac332b6807f",
+        "support.csv.gz": "143d20f83e7abeb77bcf8759b8945379ae91d2e1c45ae227146bba3c1b4f585b"
+      },
+      "region": "zealand",
+      "scores": [],
+      "shape": [
+        9,
+        3999,
+        2,
+        4,
+        9
+      ],
+      "study": "pacific"
+    },
+    "transfer_east": {
+      "files": {
+        "annual.csv.gz": "9b9a342cb127a28d71a700125765ff284ffae40a465355a66174124d7bc61f5a",
+        "contrasts.csv.gz": "1c2c053b870d341cf00a971fea07d63af089c0eca8e3505bdd9bc37a7c6ec811",
+        "draws.npy": "33bd18c4b3afbc61af47bce16ebd9a4a7901792fe9bcd42c1d0e02e2c8bd1f7b",
+        "earlier.csv.gz": "3151e6cc54db7d9ec8fa39de7d2a2c740b55544188d0fdc9796ca0acfe95e4df",
+        "paths.csv.gz": "a9d49bfc086a347592a7845a76f484e6c2747bc375bb1eabcbcc2bbe5edeb6c4",
+        "support.csv.gz": "c63b41de534868aef0ae08e5ff84e57d79ef79e91c23903070b2c5aa317576b8"
+      },
+      "region": "east",
+      "scores": [
+        {
+          "max_mm": 4.87997198206358e-09,
+          "scores": 11,
+          "trajectories": 5
+        },
+        {
+          "max_mm": 4.707430889538955e-09,
+          "scores": 11,
+          "trajectories": 5
+        },
+        {
+          "max_mm": 4.978052636772645e-09,
+          "scores": 11,
+          "trajectories": 5
+        },
+        {
+          "max_mm": 4.953054855150185e-09,
+          "scores": 11,
+          "trajectories": 5
+        },
+        {
+          "max_mm": 4.935621689128311e-09,
+          "scores": 11,
+          "trajectories": 5
+        },
+        {
+          "max_mm": 4.688454069423642e-09,
+          "scores": 11,
+          "trajectories": 5
+        },
+        {
+          "max_mm": 4.813138332337985e-09,
+          "scores": 11,
+          "trajectories": 5
+        },
+        {
+          "max_mm": 3.993271491253836e-09,
+          "scores": 11,
+          "trajectories": 5
+        },
+        {
+          "max_mm": 4.586173218967815e-09,
+          "scores": 11,
+          "trajectories": 5
+        }
+      ],
+      "shape": [
+        9,
+        3999,
+        2,
+        4,
+        9
+      ],
+      "study": "transfer"
+    },
+    "transfer_japan": {
+      "files": {
+        "annual.csv.gz": "1f209c5ddbf28c7dab17b79cd8a97a2651b7dae0179c908c44e0cbeb90db3ffc",
+        "contrasts.csv.gz": "a83cf05255efb173215ce55be84fc1007f3b9d5b132b795c342edbdf0b9fd425",
+        "draws.npy": "44671f047412487e964e102c7165d5b3f6839529c80fabaacc1cc3dcf90fc4a0",
+        "earlier.csv.gz": "62ee78ee4ed958e7d3e1be7248cea84fc643290c79cb6d915d796b885a60d46a",
+        "paths.csv.gz": "8bd378f035adb28e36d0c76130529ca0c6e27c1524dbe2d10f6fbee9e607ea30",
+        "support.csv.gz": "90aeb10560845275b242f565d6cb33eaf7439462f760a3fc3ebacbdafbbb2d19"
+      },
+      "region": "japan",
+      "scores": [
+        {
+          "max_mm": 4.917353635391919e-09,
+          "scores": 11,
+          "trajectories": 5
+        },
+        {
+          "max_mm": 4.484405735638575e-09,
+          "scores": 11,
+          "trajectories": 5
+        },
+        {
+          "max_mm": 4.140929377172142e-09,
+          "scores": 11,
+          "trajectories": 5
+        },
+        {
+          "max_mm": 4.66894078954283e-09,
+          "scores": 11,
+          "trajectories": 5
+        },
+        {
+          "max_mm": 3.0896387670509284e-09,
+          "scores": 11,
+          "trajectories": 5
+        },
+        {
+          "max_mm": 4.756362415037074e-09,
+          "scores": 11,
+          "trajectories": 5
+        },
+        {
+          "max_mm": 4.947573017943796e-09,
+          "scores": 11,
+          "trajectories": 5
+        },
+        {
+          "max_mm": 4.678540221902949e-09,
+          "scores": 11,
+          "trajectories": 5
+        },
+        {
+          "max_mm": 4.3793590975838015e-09,
+          "scores": 11,
+          "trajectories": 5
+        }
+      ],
+      "shape": [
+        9,
+        3999,
+        2,
+        4,
+        9
+      ],
+      "study": "transfer"
+    },
+    "transfer_west": {
+      "files": {
+        "annual.csv.gz": "691296ea1e5c7d5d338ac94f0262c0a682a4ac22cfcf1e67efdf3ff272f274f9",
+        "contrasts.csv.gz": "322afda43556c967aa419565d72558be050db1b139c13edc0f0cf72dbb52fa49",
+        "draws.npy": "45ce23a39db6032d9053d4b85cedc5be5c14e601a03918925a0ad29fd4e62965",
+        "earlier.csv.gz": "bf4b047526f910cf358947b06bab8d0d5d08cb4ed44e8a126145dfb12efe1835",
+        "paths.csv.gz": "9ecb0ac82cf649feaa4646243e43ea9696b8229d5139c2e60d66bacd313c3a80",
+        "support.csv.gz": "230de0aa3b53e23aa518d82bd2b716ada48ceca8f3bc6d4e5d15aafdedb27783"
+      },
+      "region": "west",
+      "scores": [
+        {
+          "max_mm": 4.709734824359657e-09,
+          "scores": 11,
+          "trajectories": 5
+        },
+        {
+          "max_mm": 4.882782178583511e-09,
+          "scores": 11,
+          "trajectories": 5
+        },
+        {
+          "max_mm": 4.695337452176318e-09,
+          "scores": 11,
+          "trajectories": 5
+        },
+        {
+          "max_mm": 4.975527545525438e-09,
+          "scores": 11,
+          "trajectories": 5
+        },
+        {
+          "max_mm": 4.010939136378511e-09,
+          "scores": 11,
+          "trajectories": 5
+        },
+        {
+          "max_mm": 4.919169072081786e-09,
+          "scores": 11,
+          "trajectories": 5
+        },
+        {
+          "max_mm": 4.561785615919689e-09,
+          "scores": 11,
+          "trajectories": 5
+        },
+        {
+          "max_mm": 4.895614580391339e-09,
+          "scores": 11,
+          "trajectories": 5
+        },
+        {
+          "max_mm": 4.289894661724247e-09,
+          "scores": 11,
+          "trajectories": 5
+        }
+      ],
+      "shape": [
+        9,
+        3999,
+        2,
+        4,
+        9
+      ],
+      "study": "transfer"
+    }
+  },
+  "sources": {
+    "20261224_horizon90/resampling.py": "91c8e55728a382b594aa9ca8ede601378c1319408f1d7864217c83ed478da6a6",
+    "20261225_forecast_evidence/calendar_changes/change_terms.py": "4b0ae9c275a62c6066dacb795b84f704071e9ac840f20ff7e819cd888faa4c7e",
+    "20261225_forecast_evidence/calendar_changes/design.json": "1fef42102de931cf493cb484d5a509d2063ed78a8e7d075e253d7023f7c1f553",
+    "20261225_forecast_evidence/calendar_changes/evidence/ledger.json": "0e842c0aac405d63f3e40087d0c60718b558f2380fd84cc3e9a08c64aacc31c2",
+    "20261225_forecast_evidence/calendar_changes/reconcile.py": "464a3677a58d9d996d3844da400da4fefc83b76b4001a00c801830e17414c921",
+    "20261225_forecast_evidence/data_age/age_replay.py": "cefa0878d8fa50545d2b62cdeeac4ef428514d1f3da3fe04ad1d1fcbc59dd7a0",
+    "20261225_forecast_evidence/data_age/ages.py": "f9cc66cf6cd8f85131cc399541f65fcf7e28d16aaf7f8b22c939e84ee6f01a61",
+    "20261225_forecast_evidence/data_age/design.json": "3c72756493655660be14d11fc1d613835d448c07531c92c1f0dbfbda06bcdad8",
+    "20261225_matched_networks/anomalies/check_pairs.py": "a61e1e06ea5a9b43cd738aabc4f1712b5fc7f7986f69394473246cb3bc77e195",
+    "20261225_matched_networks/anomalies/difference.py": "c6134c2c5199e569e5a18daf755d9c7da4720d8f8d4d8caea1ac1a6e34fdf25b",
+    "20261225_matched_networks/anomalies/evidence/receipt.json": "21a387fe609b0823467e80d7afe3e3b322b52b86f19ace5668712c0d18061116",
+    "20261225_matched_networks/anomalies/inputs.json": "fa1e7911b839958201766519c7167b9dfc73bce26f68f398f9f24f5ddd227683",
+    "20261225_matched_networks/binding.json": "bb6c6da9686fc26ed712ea29f1f0e935983575e9245df73a7411c7ec50b656d4",
+    "20261225_matched_networks/evidence/annual.csv": "c3ee33ac6dbb1285943ea080f0ae0c0bfd9a832051109acb4dcd98193b27ae4e",
+    "20261225_matched_networks/evidence/receipt.json": "83c49b42562f9e3c5a92fdb8bba9b05e4ae8acd46e118be9d864989f678fc797",
+    "20261225_matched_networks/networks.py": "1f231e9f8dd407d844bd7639132264198c85b63037c7aff034d04ab2ee70322e",
+    "20261225_matched_networks/synthesis.py": "3605fecea23d17eb640813c537830fde83e5c65d26e867d0033b09f84f0b08b7",
+    "20261225_transfer90/age_inputs.csv": "d4e4e2a25ceb75ace70ba2c5b8c812698921a664799b19c9497b6db3a68f24a7",
+    "20261225_transfer90/evidence/age_years.csv": "48157586bc2497f990ce00f9281058dccb82939732f0ce47023f3d4dc0f7b040",
+    "20261225_transfer90/intervals.py": "cb1462868bb6814e4e0198895cba4331d495fcef017a63c9f1da4118eb6ae4ff"
+  },
+  "tables": {
+    "annual.csv": "1714b91a62b03cb99ff78a0420178f538b2c42d6b29688f539d55f87b40164ed",
+    "contrasts.csv.gz": "14258e0cc96eb9a8527dfba02c039738789a12060e939df24a85b73cd33f82de",
+    "earlier.csv": "9e07013686754186e33df1d92f51906276f234fed677683cfed5eda711a6cf6e",
+    "paths.csv": "cd43ef2c5fab5f4c2649a3583c425e5fc77443cb9da4771efa77ebad37a1c389",
+    "support.csv": "15c7636d93d49e9b9a4b118d950e5cf68c8b6dcf8d425730b72ac70eb1ea38ab"
+  }
+}
