@@ -47,6 +47,9 @@ def run(stage):
         point_analysis.run(*args)
         strata.run(*args)
         persistence.run(*args)
+        import regional_port
+
+        regional_port.run(args[0], args[1], EVIDENCE, read(SEAL)["content"])
     elif stage == "increments":
         increments.run(*args)
         moment_intervals.run(*args)

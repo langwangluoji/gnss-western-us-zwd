@@ -248,6 +248,9 @@ def assemble(audit=False):
     assert len(set(ALL)) == len(ALL) == 56 and len(MAIN) == 44
     assert len(COMBINED) == 4 and len(FIXED) == 8
     summary = fixed(core, reference)
+    from regional_port import evidence
+
+    summary["regional"] = evidence(inventory=audit)
     log = []
     waiting = []
     for tag in MAIN:
