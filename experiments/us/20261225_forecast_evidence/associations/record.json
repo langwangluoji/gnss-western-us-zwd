@@ -1,0 +1,19 @@
+{
+  "inputs": {
+    "experiments/us/20261225_forecast_evidence/associations/orthogonal.py": "83d93018e8573e9825dd3444c13d14aaf6d9c1d5f70c7080147d1917049cdf8a",
+    "experiments/us/20261225_forecast_evidence/associations/reversal.py": "f04e6680393ad7380b3ef454d7433ef8315aab7c78645c96872f254c180d3262",
+    "experiments/us/20261225_forecast_evidence/associations/test_orthogonal.py": "8af1c10bd257c0adb92471367538c572552f01daff203bddbbf1c66be47ae7e3",
+    "experiments/us/20261225_matched_networks/binding.json": "bb6c6da9686fc26ed712ea29f1f0e935983575e9245df73a7411c7ec50b656d4",
+    "experiments/us/20261225_matched_networks/evidence/decomposition.csv": "fd642df9288ae539ac3a6a8667d717e66655118e04c2fd783a4c1ffd8ceaace5",
+    "experiments/us/20261225_stable_cycle/evidence/bands.csv": "e802b6d68e7136c8ba1532254b7424f65ff83d42de1c110872fe5cd960295aee",
+    "experiments/us/20261225_stable_cycle/seal.json": "135f88a77de069d66fcb8ec36a9a9d94cf2704bac3e9a3786c8e8852399131ac",
+    "experiments/us/20261225_window_skill/western/years.csv": "6c76707d7e415c10dbd62347bc2053e0c9e0b0902f095a3762aef851f30db88a"
+  },
+  "recomputed_rows": 435,
+  "summaries": {
+    "annual": "362f92b4a81471096299197418c7b7a475c595cb3579d66f02d63fb9202b149e",
+    "mean": "accb1ff0f3d22b66c79d388f68cd8161cddd39c86d1847bcd1647e476ef6789e"
+  },
+  "timing": "Post hoc, including the 2026 reversal in Japan.",
+  "unavailable": 1
+}
