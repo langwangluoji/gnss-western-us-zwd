@@ -1,0 +1,23 @@
+{
+  "stage": "Secondary sensitivity to the coefficient constraint in lag_plan.json. The 24 fitted 2019 vectors all had Euclidean length 0.49 and the earlier adjacent-time scores, keys and contrasts are retained. This plan precedes the new fits and new-site observations. Original mean and covariance families unchanged.",
+  "question": "Does the apparent lag dependence reflect a conservative bound? Does it extend beyond adjacent innovations, or depend on the issue-specific direction of reference increments?",
+  "units": "The same 40k fitted trajectories, 2019 scales and spatial innovation blocks S_k as lag_fit. The seven-hour single-site law and all univariate predictions are invariant. No dynamic input besides the available reference histories. Limit all samples to the original western coordinate window.",
+  "construction": "For every allowed k<l, use the same real radial and two signed displacement derivatives of each static exponential as in lag_law.py. Coefficients A_kl, X_kl, Y_kl are shared across the five static atoms, multiplying the square root of the two atom weights. A is symmetric and X, Y skew-symmetric. All diagonals are zero. S_k are fixed. With I the 7x7 identity, require the 21x21 symmetric block matrix [[I+A,X,Y],[-X,I-A/2,0],[-Y,0,I-A/2]] >= 0.01 I. This sufficient global constraint is independent of the number and arrangement of geographic queries. Evaluating its quadratic form on [v, +-i t_x v, +-i t_y v] gives the normalized cross spectrum after division by 1+|t|^2 with t=length*angular_frequency. Vertical kernels multiply as in lag_law.",
+  "fits": {
+    "adjacent": "Only the six first off-diagonals of the three blocks may be nonzero.",
+    "even": "All 21 radial contrasts, X=Y=0.",
+    "full": "All 21 pairs, unconstrained directions subject to the matrix inequality.",
+    "state": "All pairs with A_kl and skew matrix G. In the fixed frame set X=G, Y=0. Rotate (G,0) to (u_x G,u_y G) for the observed unit direction u in lag_fit, zero when unsupported. This rotation and its convex contraction preserve feasibility."
+  },
+  "controls": "Include the original field_ml (parent), previous adjacent lag full (ball), reversed state directions and a diagnostic state direction from an issue chosen by the original calendar-matched rotation in assess_law.permutation. The last is retrospective only and is not a deployable method. Retain every fit and do not choose weights or cases by held-site scores.",
+  "objective": "Sum the objectives of lag_plan across all allowed pairs. For each pair, average the spatially whitened quadratic over all 540 development panels and both seeds and add 1e-6 times the squared coefficient norm. Force positive slack with a log-determinant barrier, ending at multiplier 1e-8. Require a computable primal-dual gap below 5e-7 in summed objective units and verify the Hessian against finite differences. Coefficients, direction packet and permutation digest fixed before release.",
+  "evaluation": "Use the same full-trajectory mask, time weights, seed average and 4096 paired 14-day block draws as lag_plan. Compare exact joint log scores per scalar and factor contributions. Verify factor and density against both overlapping base cases, explicit small matrices and submatrices. Inspect 90% interval coverage, width and Gaussian CRPS for the equal-site mean at lead 6, and for the same spatial mean averaged over leads 1 through 6. These are forecasts of a finite site network. The score at zero cannot change.",
+  "simultaneous_NLL_only": [
+    "adjacent-ball",
+    "full-adjacent",
+    "full-even",
+    "state-full",
+    "state-shuffled"
+  ],
+  "validation": "Check spectral positivity over frequencies, analytic gradients and curvature, dual bound, preservation of marginal trajectories, agreement of adjacent basis, permutation and restriction, direct aggregate variance, seed-level estimates and block scores. Publish the negative as well as positive differences."
+}

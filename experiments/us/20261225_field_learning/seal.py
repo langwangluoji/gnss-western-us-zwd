@@ -257,6 +257,7 @@ def assemble(audit=False):
     import thin_scores
     import margin_cal
     import lag_fit
+    import spectral_fit
 
     summary["regional"] = evidence(inventory=audit)
     summary["inductive"] = inductive_port.evidence(inventory=audit)
@@ -267,6 +268,7 @@ def assemble(audit=False):
     summary["thinning"] = thin_scores.evidence(inventory=audit)
     summary["margins"] = margin_cal.evidence(inventory=audit)
     summary["lag"] = lag_fit.evidence(inventory=audit)
+    summary["spectral"] = spectral_fit.evidence(inventory=audit)
     log = []
     waiting = []
     for tag in MAIN:
