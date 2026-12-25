@@ -1,0 +1,7 @@
+model,version,parameters,flop
+111,original,471883,1977021664
+111,reduced,461191,1752402272
+continued,original,471883,1977021664
+continued,reduced,461191,1752402272
+attention,original,472317,1998808064
+attention,reduced,465787,1207838976

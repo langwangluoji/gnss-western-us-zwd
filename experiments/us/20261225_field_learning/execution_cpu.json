@@ -1,0 +1,101 @@
+{
+  "controls": {
+    "111": {
+      "gradient_max": 2.384185791015625e-07,
+      "output_max": [
+        1.52587890625e-05,
+        3.814697265625e-06,
+        8.940696716308594e-08,
+        1.7881393432617188e-07
+      ]
+    },
+    "attention": {
+      "gradient_max": 0.0,
+      "output_max": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "core": "1519f2706159750282bf4a0ff28dfe3666c832ea9e78333dac109418958ae916",
+  "implementation": "1c38f80ceff803bcef3acf9b1d0878d4a73bd07b6ef55820aa4226c418f123ad",
+  "platform": "AMD64",
+  "program": "0ee1ab4d55e6c2874987e0a12f2acf36fce6fc5a3cce6c1553d6b48d3cb791ff",
+  "reference": "0df9e8109e27edddfbeef07924a2923f260bfcbafec86c711d9a1f56394f7d47",
+  "schedule": "One origin in every 40 for equivalence. Eager timing at fixed issue indices 7,110,213,316, truncated to the batch size. Alternate order with five warmups then thirty evaluations per version. Milliseconds per issue.",
+  "scope": "Excludes storage access, input assembly, copying and covariance postprocessing. Full network versus reduced inference for the same trained checkpoint. CPU single-thread timing was collected on a computer with GPU training in progress. Treat as illustrative and hardware-specific.",
+  "tf32": false,
+  "threads": 1,
+  "torch": "2.8.0+cu129",
+  "unit": "AMD64 Family 25 Model 117 Stepping 2, AuthenticAMD",
+  "verification": [
+    {
+      "device": "cpu",
+      "factor": 4.3585896492004395e-07,
+      "mean_mm": 6.103515625e-05,
+      "memory": 1.7881393432617188e-07,
+      "model": "111",
+      "n": 67,
+      "sd_mm": 9.5367431640625e-06,
+      "seed": 17,
+      "weights": "1a0e3573c88e550753a3819e7b726ceb3ad6a4fa14bc07cfc165fd96d78be1c8"
+    },
+    {
+      "device": "cpu",
+      "factor": 2.682209014892578e-07,
+      "mean_mm": 6.103515625e-05,
+      "memory": 1.7881393432617188e-07,
+      "model": "111",
+      "n": 67,
+      "sd_mm": 9.5367431640625e-06,
+      "seed": 42,
+      "weights": "3cdfa724e095d47a8596839415a13019fe997806d5b9d5500ad07fb21362c8ac"
+    },
+    {
+      "device": "cpu",
+      "factor": 3.129243850708008e-07,
+      "mean_mm": 6.103515625e-05,
+      "memory": 2.384185791015625e-07,
+      "model": "continued",
+      "n": 67,
+      "sd_mm": 1.1444091796875e-05,
+      "seed": 17,
+      "weights": "8a9a79a43933db25dff351ab6d30a9883f16747837687b6221ce9a92b49830cb"
+    },
+    {
+      "device": "cpu",
+      "factor": 2.384185791015625e-07,
+      "mean_mm": 6.103515625e-05,
+      "memory": 1.7881393432617188e-07,
+      "model": "continued",
+      "n": 67,
+      "sd_mm": 7.62939453125e-06,
+      "seed": 42,
+      "weights": "701a20f771c6e61e9454e2c6074ff61b215ee4cebc39035ded7b233badaa1aad"
+    },
+    {
+      "device": "cpu",
+      "factor": 0.0,
+      "mean_mm": 0.0,
+      "memory": 0.0,
+      "model": "attention",
+      "n": 67,
+      "sd_mm": 0.0,
+      "seed": 17,
+      "weights": "0fe4894e783ce743fcded0b0a9749707527ff50538189b2ecd69b8aec207ca1f"
+    },
+    {
+      "device": "cpu",
+      "factor": 0.0,
+      "mean_mm": 0.0,
+      "memory": 0.0,
+      "model": "attention",
+      "n": 67,
+      "sd_mm": 0.0,
+      "seed": 42,
+      "weights": "686dc539d510475be93a6f2a360d0dbf36fc9584ea516c7c9fe730a94fc38c3c"
+    }
+  ]
+}
