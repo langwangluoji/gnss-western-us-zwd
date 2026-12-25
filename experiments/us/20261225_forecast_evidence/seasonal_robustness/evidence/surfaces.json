@@ -1,0 +1,454 @@
+{
+  "calendar": {
+    "adaptive_range": 0.07542999160114201,
+    "common": 1.6757721440378104e-16,
+    "equal_years": 0.48044816451056294,
+    "fixed_range": 0.04786843095496371,
+    "harmonic": 0.0,
+    "no_lapse": 0.07383242685350776,
+    "recent_years": 6.119990964438765e-16,
+    "season": 0.0,
+    "trend": 0.08925996178729743,
+    "twelve": 0.23316102429252492,
+    "unfilled": 4.668266935873093e-16
+  },
+  "max_abs_mm": 0.0,
+  "native": 345,
+  "proof": {
+    "experiments/us/20261224_horizon90/background.py": "4fcd2d966e3c32907856f2dea4b3881f934198ffa548024e672a12620b01e73c",
+    "experiments/us/20261224_horizon90/cycle_control.py": "992fdf844e90ebae60f07c019f537c616fe0ba494db2a869ae6dace30bfbe6bd",
+    "experiments/us/20261224_horizon90/frozen_outputs.csv": "2181f81af4ad95a080927078fc39f926eb5322751c911fe9d7d0278ea9ca1192",
+    "experiments/us/20261224_horizon90/release_receipt.json": "7372e41ed3bf7d0e84195378750274ecd91d1661c2363e445b0e17880801068e",
+    "experiments/us/20261224_horizon90/seal.json": "a0005a4f9c02cd6e065477f4d3bccd15d47babaf264b296f77b595b883c8de18",
+    "experiments/us/20261224_horizon90/separation.py": "a099cebecfaa0a3ce4eb008e6aeda3145364668ee906d0773f7892c85f162766",
+    "experiments/us/20261224_horizon90/spec.py": "e19236fd4a5109c6929e1f95323f7f423856583063f8b8189f2e36538c9499bb",
+    "experiments/us/20261224_horizon90/state.py": "3d91b5ab919dc84c2ee8a7aef258786ba00997dc3c2582283b2f742cc05d89e2",
+    "experiments/us/20261225_calendar90/annual_surface.py": "2a2f0f63f64bbfbeea4f9db9bf0f4767a5759fe43a3005d93d0f07678037cdf4",
+    "experiments/us/20261225_calendar90/calendar_inputs.py": "6caa12ef0b9b9b1d7c6f557a7411d0e498201e0ffcefb33d4daa5598861d4bbb",
+    "experiments/us/20261225_calendar90/choose_calendar.py": "d12dfb041caed354efd04ff395fc16ff1c73fc00a6724c3258c2a0acefdec162",
+    "experiments/us/20261225_calendar90/decision.json": "af3b17088411a9d16cb56904533fa15cfb8b5699a3546c0fbc844b389207da0a",
+    "experiments/us/20261225_calendar90/reference_update.py": "1c0e5d1c20a301c2f3ba80656a7e610023e12bd0a8d79fc5b247cd0fcace2975",
+    "experiments/us/20261225_forecast_evidence/seasonal_robustness/design.json": "5fa8c8fc7c9e54acf27895ba49dca7d8e6615139fbe55b7e94b35735c296ae77",
+    "experiments/us/20261225_forecast_evidence/seasonal_robustness/surface_replay.py": "34c76ca80e5cb0da711a0783dc04ff005cd0ce2b8a2271a0c5c57dec45bff6ee",
+    "experiments/us/20261225_matched_networks/binding.json": "bb6c6da9686fc26ed712ea29f1f0e935983575e9245df73a7411c7ec50b656d4",
+    "experiments/us/20261225_matched_networks/networks.py": "1f231e9f8dd407d844bd7639132264198c85b63037c7aff034d04ab2ee70322e",
+    "experiments/us/20261225_pacific90/pacific_inputs.py": "35e793105f9138b8f8f5a8eb26467bffc19419a842eede06ead6ccb54201fe06",
+    "experiments/us/20261225_transfer90/observations.py": "e39f221ccf382219780a690b2b6272d43db26f3040cf8dac514d0fa388073b88"
+  },
+  "sources": {
+    "calendar_france_2017": [
+      "088598f5036e143cb20b86f500f5e308a9a3f8da9f9e4954d67e65792cd5fa03",
+      "9ca13230bf20c70ab9b9fefb17f0ebac346b4cd75085880b8766f2aa84bb60d6"
+    ],
+    "calendar_france_2018": [
+      "6eb9fca338c63ff72d250da775b850bf3205c0d03efb80cb3971db0e61b75b16",
+      "62fc3c5d949c9e498d8659ede10dc77c1e0b6d34e6e13a608cae838ecd10a50d"
+    ],
+    "calendar_france_2019": [
+      "e697b5abd2d5c52a1d651fd1a179d4c0928c8810bee70cb185c58d57db51ffb4",
+      "533da9c4cff9e84962dc2d9e005e0c6364a6bacc9f8ff1fb3c9f1cabbe4b249d"
+    ],
+    "calendar_france_2020": [
+      "1b5acaa9f148a99c3152ad00e522ebbc4e0a9804dcdaff7336160993ccb910eb",
+      "c6fcf429c0c22d14d200c9e1b153cea94f83e40479a0f3a1c791bb31882133f3"
+    ],
+    "calendar_france_2021": [
+      "937731d4b1f55fe3377f097535d0afe402ed6e916f433fdab8587b81f3e37fca",
+      "048214923a318365b9629493b4553e3f4a4e5e5c1ffb6181c144a5e8c3b1b8db"
+    ],
+    "calendar_france_2022": [
+      "e975d383a67216bf64448dcec451ea4e99070d7990aee9e5a55e3b0b6b6109ff",
+      "43683cd8616d9722da030ca68b390885234f52b7c14d56139045a5526c094615"
+    ],
+    "calendar_france_2023": [
+      "0254d3d4ac2a9c70338012153acb4a79da50ee23595e97db7427724911fa7735",
+      "56fea9b66cd49a962903c67fb8a030ed19ee594ead8d31033b56112edcf77999"
+    ],
+    "calendar_france_2024": [
+      "ca65e5244f52628a85a7f768bc4d7669b08b4570dc87b375e603a7ac94d74afb",
+      "41fe9e0d175085d37d97231b979f13dcb793a405f10216dfa345cc74b4ea22a6"
+    ],
+    "calendar_france_2025": [
+      "cd3c44b79c05f631898172c53a81604e6b5a6ddbf1af6530e3564f46863b0de6",
+      "7d908942e97d57490f2c48c9aa7cb6c25a4b909aa401dfb67ce6823a2920306e"
+    ],
+    "calendar_iberia_2017": [
+      "49d1e913752545bec2379e9abe3dbf2e84d39cdc4d6e6df8a94adedd90613396",
+      "25b52ac94ac866c154ab03b87539fc979de0619fc0bb9de9327b51d0816cbb57"
+    ],
+    "calendar_iberia_2018": [
+      "9c4e29bfeeb83e243af0415ec9a182cbba0e6e4803c82d364bf2d6dae63555f8",
+      "4a6e57b8ace9e42e68856c4a253f3470c5c3bc3b8498ed2ef6a881968d6c936f"
+    ],
+    "calendar_iberia_2019": [
+      "a96fa8e09128cdfa3517aac6f472cb52f4a7613ca09fe2126f7a4db79becfcdb",
+      "f0acf61d6d931198e6946b123509414db5ccedc182480e662de3780425b1c1c0"
+    ],
+    "calendar_iberia_2020": [
+      "dc224c946b29edeea9d1bf352a183f04d8f2588809dbffebfbd4e2f285fb41fd",
+      "21ee991a8f8a1c5d725740222d239b7cda835a87d859329be80d9d7f4c71f559"
+    ],
+    "calendar_iberia_2021": [
+      "16bf17c730b8d2bd252570cf6d5e46bb3df4e3378d7997ac68a8b55131e3f2d5",
+      "b9030f9c50d8c39d7e8251ba696ea4b88c93ad6856ef2e6b54d655db5875e0b0"
+    ],
+    "calendar_iberia_2022": [
+      "663db25dd4d05ad2460d74c121fd48801f17936d5abdf11d8bcc1acdab866dea",
+      "ad80bae17885c1dd9215296b12bf8caf098abcda6b5c1d3db0a05a5634fad667"
+    ],
+    "calendar_iberia_2023": [
+      "e9371fb576ce0180c2cf98f6476dfa1a1db3d84dd94809a2bcd41a224712a9e9",
+      "132886cbe89a6cd4a9cff0f9e24eb235183773b12d51d7b6fcd63c2c8d4b3c02"
+    ],
+    "calendar_iberia_2024": [
+      "b6080e36de69dc9d663c4117228823401d6beefc4000012398bc15fb2aa637bf",
+      "f11df566e15afe57551f7b9d1c4f1ac8f952a599a4b70a579f2021a8d5f50f56"
+    ],
+    "calendar_iberia_2025": [
+      "e956211a33fbaa48ea5b79940bfefa245664e8c34cf2fd76546964b6b888352c",
+      "86a3b8c881d634b7957f34d28986317bf2ad7fc3c2aa0f3f415aa70055472414"
+    ],
+    "calendar_nordic_2017": [
+      "120f5d5195069d881bb1fef9642b4cbc315902125351b172555d431f74590a51",
+      "b368b6498a91eed57420563a770362352b086293ae69dc5944d995cd366e3b9b"
+    ],
+    "calendar_nordic_2018": [
+      "fdcd1bcefd88b6d4701fe58ff2df4ddf0541a0898c03ba55ad350097e20e841b",
+      "e69e03e48c5674d5e9492aee214b48c19b27f27e7f5ddcd0dac4b82277cbd0ca"
+    ],
+    "calendar_nordic_2019": [
+      "717ac864e21176705923a5b45eb49b770defdb8a7dce06878a1d4b858a258f8d",
+      "4831b67242c34e2a720f83f2b6b7dc85137a4be3deca3029f475c0aaaf491050"
+    ],
+    "calendar_nordic_2020": [
+      "c5965ef540abfcdd269128f8f663f0aca9f27e4bb2e3f5ad45a02461d78240d0",
+      "b74c0b318eb325de1db3a61319d336d05000631f1df0a6d8564d8f6540daee5d"
+    ],
+    "calendar_nordic_2021": [
+      "421cfd0fb45a56323c18b9647fdd36e65c7b22873dcfeef98e6bfd970a7ca830",
+      "dbaa6a68d082bfee20160e91bc34e58fd7bb1b200d19efc726f9e8b5537b58cb"
+    ],
+    "calendar_nordic_2022": [
+      "4d189bef869b47063f5db7c29631fd524366168e17bcb740cf96601af91a9d34",
+      "62182d41435a4f5a55017aa2a8c28e6b6450a1fedaa9bd779ca7f7cd703bb321"
+    ],
+    "calendar_nordic_2023": [
+      "46c8deee1bd30d99a7b053484ea5b04ee6351634fac7a3c54076e84c5d2bd613",
+      "b404ff6e782849ec1df7b88195e36a1e10ae5f2c49def5100580f8cf5f567b44"
+    ],
+    "calendar_nordic_2024": [
+      "17910e649d51f996e3d062c6070252462114357ac170899f204bfc035e324311",
+      "0ed403a6c8b97782a9f55ecd406e188db806fc9cecac703f4ff152d9cb5e5f12"
+    ],
+    "calendar_nordic_2025": [
+      "d5fccd8f56cf5bda3b0ceb885ebbe8e0306f1e51721c96e2e84a08bc2117daff",
+      "ff2afac27a3cc7f048370b4672891627e579256b73b8a2308d18473bfe375967"
+    ],
+    "calendar_plains_2017": [
+      "31ffd4549c4eb6d483f2f793d57d2809dd638819087d7d04e90fa811eaf0de54",
+      "c6d62acc875a3a29d0a1209fc4412c3ef6321e396dc2b2a7bd19835e73bb92de"
+    ],
+    "calendar_plains_2018": [
+      "9a5c3489892870600899923bf9d8936351b47df94b1f2a4f5612cabf187ac0e6",
+      "b3d4898f080d2e78591f7ea538f26a10b4f00389fce87ce7815313823df50931"
+    ],
+    "calendar_plains_2019": [
+      "c32e39780555b65a97dc72dc6e0b65efcc1694fa1fbf416f64e86fd83b5891df",
+      "2a1704fcae13f1fa2858fe730791441517aee07169bb215e26d2446f6e57e7e2"
+    ],
+    "calendar_plains_2020": [
+      "9395bbac22a34bfbf3f972a952fd5b0da962bfe4da2ec0efa1afd876273e7e50",
+      "50fe4288be250abdb02f9c06a55de1f779882fa77165426f50903c2478afcb2a"
+    ],
+    "calendar_plains_2021": [
+      "bac0c430a0e7a3cd3d7d34db671954f581c8dbc6e070fa58c8cd3a0bd3bec39c",
+      "edca0832cb97fc21613624997654443ea0c9fca32c580b162f9edf44340b087b"
+    ],
+    "calendar_plains_2022": [
+      "053732bac0b65cc62435872f57365b2d86ce18956b63d821f907fef32efa389a",
+      "c677a25111b184855510eed006e71c29d299934850aabdd88f6226f537765b55"
+    ],
+    "calendar_plains_2023": [
+      "7959763b162ce6f9725b1f2df5b15dc06d97ff791e17e37799559a84405d1996",
+      "4008222441a23d10f09bcd942f61e7a0703f8da31f319af10ef992c81eedba9a"
+    ],
+    "calendar_plains_2024": [
+      "d2801a410ee7ec3dae202d576b3d9ef51d3ff1ee603ba8ff24288242ea7f1b24",
+      "e84cfc2941e36c5b563ad060dc9e808aa2229aa2baea8eb60014c093604bd1f3"
+    ],
+    "calendar_plains_2025": [
+      "5563c0bd904b7a67a88ae8f47782a8c3e1a15c65ea964419d827dc0fc2809b6d",
+      "758d37a7611624b821a204f599981274bfd393fb4fd28f0917a55a9a5579daf3"
+    ],
+    "pacific_australia_2017": [
+      "43a79bf4e31577257c7d4bf0b255749c44cb2360e7c74da33b710eacf3d1f7ba",
+      "87061c8486f4adc35380c8e051520c8b60869a495c433419c48ede465243f877"
+    ],
+    "pacific_australia_2018": [
+      "cd2f0bda541203ff6cdb2c7ffac395e65b430755ae53845fa1fb5558f7492941",
+      "b05c41a820bf282262bfcb1512973a7c0f7964ff92ed6da1bdc307dc7c785501"
+    ],
+    "pacific_australia_2019": [
+      "a2ad4bde62160c5b7160ba9d8c081c795cb4b9bb248c9387d91264949ac4e9ce",
+      "f05cb8da754d089343165e40f9bd51c725cd0d5d3a6e88f35db08e6e18c35221"
+    ],
+    "pacific_australia_2020": [
+      "dfbe9d50dae6c847b8906ca05374e09054817e0d77f4045ab62e5a629cfab979",
+      "b6e6133222f52485d87308b2799d84c02e19eb4279528d7acaf3a5b257437799"
+    ],
+    "pacific_australia_2021": [
+      "cfcfa6326a431521f0aaca1cdd89f0d4aa00a3aecf00e8d15cf4e306c4a60260",
+      "f41df6bcef3b0f988fac5717385667568260b1be5cc808abcbf82e74ed2e5c7a"
+    ],
+    "pacific_australia_2022": [
+      "62c62ea74cb41b169857330ee4c9c447b86e6e2538ea45d288084ce10c0d8916",
+      "859aef578f8704d2e9aeffa4b4ee1eea220efac97100c115ab14bc7bac74cef2"
+    ],
+    "pacific_australia_2023": [
+      "2f54070bb8fd3334f8d361c1a70269fb6367f738a656399f066358e989d0404c",
+      "5df3aa7e9ba3fa5f6434dee9fb90f9435985ed70f1e3516e20449f5bb438f471"
+    ],
+    "pacific_australia_2024": [
+      "9b1f098427659ead1fda6c522c88e8b4c1e8f9e1f21c318988731084ce738edc",
+      "3e15f764aaf565fc0aa2cd542eeb1d3ceeb6a7cd1f527af1106bc7ac863dfe5d"
+    ],
+    "pacific_australia_2025": [
+      "ed35f0df49f13184b301dd16cb4c4dbe1e24707b72acec19fc9de6542c2f27b2",
+      "17f4c4787f4e436b1b3ac5e957aaf82a240de21f0a3495561812c31a8906e536"
+    ],
+    "pacific_japan_2017": [
+      "996259557e7bcebb5c0a11ba8ea2de14eab0e9e6b2d35344d89e76d225d3989f",
+      "e60e74d053d3c6a07a153a72e6df5a97bc854c791fc57230afcb864835db1bff"
+    ],
+    "pacific_japan_2018": [
+      "0023e03ed7a56c32e54f9fc655081f5dc21b338b0e6d7cecd32f3fda4dabc2c7",
+      "a801140fd7e2738a39311a18e29e518d7d34589a9f87d6d9b9775b1c74a9c518"
+    ],
+    "pacific_japan_2019": [
+      "fdb991f307d943e59ec34b4b4b52b4150dbee1b4d20d07d918463bec291010d3",
+      "df5361e51f70eefc9137c5ee4f0a03dfce9ee0f5479ba39832b5727353bb63e0"
+    ],
+    "pacific_japan_2020": [
+      "14613967d6448d205bb1cfaeb6ccb7510625719955e1b05ddb52c37bee6be3b4",
+      "9e96cd1d133723e288c3c82755db2093129851a947e11632f52d424849b7cf0e"
+    ],
+    "pacific_japan_2021": [
+      "247af82a847c91dcf54b02975158e86bbdc954963c9779d557f9a4d9dbaccb8b",
+      "d981be0bccdcb84e9ddfaf32ec3f9b9d980f2616c80c8112952e921f42be3d4e"
+    ],
+    "pacific_japan_2022": [
+      "938331d79ed059be32ac504a5da00dc8b2ec433172ccf6143652d83930173239",
+      "5c14f616f2c68958053a29dda9e25744ebfbceb61e8ec5f57e5843d7523c6352"
+    ],
+    "pacific_japan_2023": [
+      "6b87fc46594667b8d4827e210f8316448d63ee49041ee3507360f6baa3f716a7",
+      "954c4dc3d4298945761cef95cd6a37da7d8aeb96b19ea237b27798b56888c632"
+    ],
+    "pacific_japan_2024": [
+      "80e77c3b208117c2714b9e54c3e0b003d5b16ac62242c89c956e5b573b901533",
+      "8e7712375354e5b8bee8a791b1b2b00210480c7bedcb6a173799eeae25c83d87"
+    ],
+    "pacific_japan_2025": [
+      "022c1098bb1e7d9605fbbadc83acfc2945997518f6dd6bf060b90c8ed57338e9",
+      "f4f32ca27a30eb639fd12378f8f8391522197481497de65466957f74c7f90a99"
+    ],
+    "pacific_west_2017": [
+      "884c3477d5a1c2cacfabcadff2299d8d85938b53e7e15ddd74fc32a7ece23c73",
+      "c89c9f78e6e9776d5a36bd77d5c3833d56ed99f0cc358066040434ce9301b0f5"
+    ],
+    "pacific_west_2018": [
+      "4218780d84c784a5fe45b41303fd555b5215a90a9a8f9ecf88cdb7ad5a4944ca",
+      "fb28c01db676385ce7265f47aa7373de2776cafaf1dde93779cc15f2ed3ab914"
+    ],
+    "pacific_west_2019": [
+      "0f7d367e86909c479d42c52562ad7703023dad8f2d2b9c624b1f1391b846c54b",
+      "05ad6ee54e4671f14a32d4672db1c1594b4b89d8eec26a2a0cbd03facc73f73f"
+    ],
+    "pacific_west_2020": [
+      "6f6f4134c81a3eb6d3b36998962603b4bec1def5715c058e658966217f5cfda6",
+      "c43a588847c440ed5f05d75e06f38cb3986826217176a4640ec51c2581266ff5"
+    ],
+    "pacific_west_2021": [
+      "4512057081fc27072d4de4c3e5c795bee2edf6f5b7fa01c4e8c0929b9094484e",
+      "b4b6710773b56952df7dfc9352088aeadb6663c27828aeb88b83279cbd87c5b2"
+    ],
+    "pacific_west_2022": [
+      "4cafc80c6f5f854895e7fd5e755155932c08e61f0995bcfd884ac10efe2df542",
+      "b97a256c31900e7cf453f42650adc3a29f7592420886232849d940fbe95d7951"
+    ],
+    "pacific_west_2023": [
+      "8aff99ebfbacb2dca65a8c463980e070103bada5d54ae513f7b64a2900d105b5",
+      "34e3ba11b50586ba61432e039111354268743ae43c5d5e4720cde494c77922c8"
+    ],
+    "pacific_west_2024": [
+      "102f2cf3a06f8e2899d5d03eb562669675501d8525497964f9c049702c3dd3b1",
+      "2c6b8949e4c35e61d4d67793f75ef2940f1119a0dc97ed8e70607334fcb834dd"
+    ],
+    "pacific_west_2025": [
+      "27196c5d479c171811e23ac58634ea02cbff6239393568085abda9fda86952fd",
+      "ccb59a96b379fd0b95df6471b8e9d5894c27fa6644b8b0535381205d3e65afe1"
+    ],
+    "pacific_zealand_2017": [
+      "e838160000e0f5c12ae928e6c32f487747c6b3156253c4bdecaafaff29e10aa4",
+      "6e48f1a795f2024a05213ea2e8bd9be552df9f0966bd63fa7a6ff79cb7266285"
+    ],
+    "pacific_zealand_2018": [
+      "76755002168021d77c4097e7e8c3e812718ff460f0400ac46676053347b41fd8",
+      "b9d3eccc8c92f9d1348b5fc183bb49dca1c6ebe602b6ced90898c22a63108dbf"
+    ],
+    "pacific_zealand_2019": [
+      "5698da0308b531e253a4647e3c2c5720c82b0830cc9306851d1c5c0cf8a7fb61",
+      "db0985a6eab001c1fae6df046d28ed7444083cb6c77121c5f4aa80394002d9b0"
+    ],
+    "pacific_zealand_2020": [
+      "d6dea1f375e2b4d79211a3f4a5c21713088e8d53db2b8c9602d7f031678ceaa9",
+      "b7f25bfb86d8655a24ac0d525a8a4ac3d69f793da93f71a97e2b504532974e93"
+    ],
+    "pacific_zealand_2021": [
+      "1fe89a5d5279a6917f57915b9c3a4042eccc8a89f18adadb5ef7dc4c4291f823",
+      "572d7ef5291cc1a25d215d171f84f7d2815af09b1fe9fa56a20f11aeca59a2e1"
+    ],
+    "pacific_zealand_2022": [
+      "d42680c447af450513b1fe7cbad493befb3e496e9ba212daab49681955472f14",
+      "de03ae99be4c9443b36c5e960ca2a0ea87534615ebdbf2fc3adee20e58930e11"
+    ],
+    "pacific_zealand_2023": [
+      "54b4d52a053d47472cf3b928c9781429a84e386625c0388b3e6a134493c58fc1",
+      "39a8ff8565f823a687941d7ad3ee1f35c1b791ec2cae81d5c0c9202339519a26"
+    ],
+    "pacific_zealand_2024": [
+      "8973dbdf4743353ba10ea6131b03d3f1bb26f617ecdafae9516309471456260d",
+      "29b42ede435a813ae2039b9babc2a625a2ad2c1c845c23028429ec8deeb7f77d"
+    ],
+    "pacific_zealand_2025": [
+      "18d28eb47666bfa8a1055cbd7a6ab5fc750967fa5119be4da489742c70f3c88d",
+      "103d756c1bbc5f733db8dc54e1a17f6532a9283ba2ac7755e8070fa8e7d94a0b"
+    ],
+    "transfer_east_2017": [
+      "f7114d1b1c5156620759b910cfe3efc746272f28f0a3a6052e213b94052cbf6c",
+      "75cc8c0906e9cc904ec6b30509b4985beb4b7944b46b4a5a58cb5d558e37ce27"
+    ],
+    "transfer_east_2018": [
+      "0f2cbf86325bd66c1624679d7da143cdf418b42021357ae93b8c7d84c3cbbcdf",
+      "cfbb126740b0a13fc994ff2d3ce9e88ff29e478d185eee16328984167155da4d"
+    ],
+    "transfer_east_2019": [
+      "a9ea6dd4a5687b5947b0c9be5e29cd3f6dee4d72c8724ad1545d78e00a9db04c",
+      "76b63f6de17e7cb63aad6f34a47149c87f5afee810bc165bad6f47b798bf8a35"
+    ],
+    "transfer_east_2020": [
+      "eb175ff225d4364b5d9d9532b8594c9cbd9b832bcb4b2241b070f55166446378",
+      "51d9c1b021b38178986d688fe2942bf5ce450f14f37c43a96ce365f288a2ce36"
+    ],
+    "transfer_east_2021": [
+      "9217a099c3eba615633671ccea50bfb643baebc60d5ba633184275630c89de07",
+      "3d3213dfd7d140d8b2a7df0a220363af7664116bef4d24c4bf130b7bf9f24bcd"
+    ],
+    "transfer_east_2022": [
+      "1177c2041f802fd5ef93bdfdfe8617c035aba1c41257a350d2b6ba754ad5fd57",
+      "60ef12a59720856bae30f7b7b623bda657b905c2353dbb620f3aee6eb0128614"
+    ],
+    "transfer_east_2023": [
+      "16762e93425bd328b7f33ff8eea58ef8ce9637b15eb0968c030a68a96d12e9f1",
+      "569bafd1a42203b897a86658b17aecde2c3dde280b26c839828a6bdf9ae28218"
+    ],
+    "transfer_east_2024": [
+      "a791b1fa4f7905edbeeb83de53f9f0cbc824d99da1417424fc50540788d3e01b",
+      "d5bb560e3ba181e9baf2a48134f03f8ee1f8f567363c2f1755ee66ba9f5067df"
+    ],
+    "transfer_east_2025": [
+      "728927bee93d5eae96d8342bbbf2b480a5579552ff3acbb6b3acac37754bb693",
+      "77db5f9889959aa53dd9e330b06e98e240cc794f8f005835f0d4d904e9e0c425"
+    ],
+    "transfer_japan_2017": [
+      "996259557e7bcebb5c0a11ba8ea2de14eab0e9e6b2d35344d89e76d225d3989f",
+      "7802264fb4389461bd7ff9be56900edeb57b1d16d25b5a163a2c2a916ae3578d"
+    ],
+    "transfer_japan_2018": [
+      "0023e03ed7a56c32e54f9fc655081f5dc21b338b0e6d7cecd32f3fda4dabc2c7",
+      "3024d497987227d548d80feb5a2cd94083c452f976bd4f98ae5e55771e24469a"
+    ],
+    "transfer_japan_2019": [
+      "fdb991f307d943e59ec34b4b4b52b4150dbee1b4d20d07d918463bec291010d3",
+      "fff5da8681e1d446a1a64b367375b4facca5b29b7d9416a757ac27fedf9088ff"
+    ],
+    "transfer_japan_2020": [
+      "14613967d6448d205bb1cfaeb6ccb7510625719955e1b05ddb52c37bee6be3b4",
+      "691b8ae1c2b381d0806ac5e0d4f140e211f1894b143b6031b8ae60986d5d28c4"
+    ],
+    "transfer_japan_2021": [
+      "247af82a847c91dcf54b02975158e86bbdc954963c9779d557f9a4d9dbaccb8b",
+      "5bf408554c5c2e97c192c566d51b9ed762fe05af913c5b0e85f4512a9183f6ad"
+    ],
+    "transfer_japan_2022": [
+      "938331d79ed059be32ac504a5da00dc8b2ec433172ccf6143652d83930173239",
+      "bd0b0c6e3f559498d0c452fcc260fa8fec530b53c103c4c9d9cea05cb0f19712"
+    ],
+    "transfer_japan_2023": [
+      "6b87fc46594667b8d4827e210f8316448d63ee49041ee3507360f6baa3f716a7",
+      "4a2664dcf0045020f3acde2c7764cf827588885b6715d847352f7f0156a7e271"
+    ],
+    "transfer_japan_2024": [
+      "80e77c3b208117c2714b9e54c3e0b003d5b16ac62242c89c956e5b573b901533",
+      "78bf3222c66cea1d822d54c98b5fde89ccd5d093f1f17022c55b28b7a661fe2b"
+    ],
+    "transfer_japan_2025": [
+      "022c1098bb1e7d9605fbbadc83acfc2945997518f6dd6bf060b90c8ed57338e9",
+      "a2c0befe593085af244fbe5952a24c016735349707fa7eb66946c1517c4a085e"
+    ],
+    "transfer_west_2017": [
+      "884c3477d5a1c2cacfabcadff2299d8d85938b53e7e15ddd74fc32a7ece23c73",
+      "1250fa2eff6e7d32ef7970ed9a5998abbb9337a9e6f43a0915daf41a3efb7839"
+    ],
+    "transfer_west_2018": [
+      "4218780d84c784a5fe45b41303fd555b5215a90a9a8f9ecf88cdb7ad5a4944ca",
+      "aeb46dff50222d8b0a46724726435d41009cd8e9bb576b74cec8c99302791041"
+    ],
+    "transfer_west_2019": [
+      "0f7d367e86909c479d42c52562ad7703023dad8f2d2b9c624b1f1391b846c54b",
+      "3cc19552eac161ff29f3c7b4e043d27c443c4fdb70169517ceaef92289159924"
+    ],
+    "transfer_west_2020": [
+      "6f6f4134c81a3eb6d3b36998962603b4bec1def5715c058e658966217f5cfda6",
+      "50afbce33acdad1164852c0ac2eaaf5d494fb5bd7ac3ad673beaa9bd1790696b"
+    ],
+    "transfer_west_2021": [
+      "4512057081fc27072d4de4c3e5c795bee2edf6f5b7fa01c4e8c0929b9094484e",
+      "870addfc66ea80d8918f60cef81a3e075cfa5591a01abbc69152de5f67a30b7d"
+    ],
+    "transfer_west_2022": [
+      "4cafc80c6f5f854895e7fd5e755155932c08e61f0995bcfd884ac10efe2df542",
+      "c44c5b8a662cad27bceaabf382d2fd6ad077d680db7dba26809e3aefff416630"
+    ],
+    "transfer_west_2023": [
+      "8aff99ebfbacb2dca65a8c463980e070103bada5d54ae513f7b64a2900d105b5",
+      "141c0be1039024d91e32b9aa386275d04257d09d01b3e488ea7cd9c5c1073b95"
+    ],
+    "transfer_west_2024": [
+      "102f2cf3a06f8e2899d5d03eb562669675501d8525497964f9c049702c3dd3b1",
+      "f778ccca8092cbf81ec0dc57d2bab0837de215a5f9bc303d69158bcbfed40004"
+    ],
+    "transfer_west_2025": [
+      "27196c5d479c171811e23ac58634ea02cbff6239393568085abda9fda86952fd",
+      "ec6f6659b544cfc6dfcd2d42b8fed4231f7f38d93e0d6015c9ab475744833228"
+    ],
+    "western_west_2022": [
+      "4cafc80c6f5f854895e7fd5e755155932c08e61f0995bcfd884ac10efe2df542",
+      "b146322e4021d7bebbf955cf3564f473fea655a70a5a142fd71a0989fba6ad27"
+    ],
+    "western_west_2023": [
+      "8aff99ebfbacb2dca65a8c463980e070103bada5d54ae513f7b64a2900d105b5",
+      "4313a5cad463b0ce687cbdda6d51d5c608f8100550f187fe0a19dc53f2f10c9a"
+    ],
+    "western_west_2024": [
+      "102f2cf3a06f8e2899d5d03eb562669675501d8525497964f9c049702c3dd3b1",
+      "9c69cf47cb37a69f2a51a2c244e9058918d0d6506b22c8caf7a0d5cc92955e1c"
+    ],
+    "western_west_2025": [
+      "27196c5d479c171811e23ac58634ea02cbff6239393568085abda9fda86952fd",
+      "c75b4e97242e4ba160fbdec44e5c702eb2cc7ade4ad85c8e7bb8c135b6fa0eb4"
+    ]
+  },
+  "table": "380834d08e129aeb1262e8f081ff50903d90c78f5b7aee85019b6f21f955e902",
+  "total": 412
+}

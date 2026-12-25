@@ -1,0 +1,40 @@
+{
+  "inputs": {
+    "20261224_horizon90/evidence/windows_original_years.csv": "42f609049b772dc9c80295d561d3e8228181b78d9959a224357d7b2d6b804968",
+    "20261224_horizon90/resampling.py": "91c8e55728a382b594aa9ca8ede601378c1319408f1d7864217c83ed478da6a6",
+    "20261225_forecast_evidence/calendar_changes/change_terms.py": "4b0ae9c275a62c6066dacb795b84f704071e9ac840f20ff7e819cd888faa4c7e",
+    "20261225_forecast_evidence/calendar_changes/design.json": "1fef42102de931cf493cb484d5a509d2063ed78a8e7d075e253d7023f7c1f553",
+    "20261225_forecast_evidence/calendar_changes/reconcile.py": "464a3677a58d9d996d3844da400da4fefc83b76b4001a00c801830e17414c921",
+    "20261225_forecast_evidence/seasonal_robustness/evidence/surfaces.json": "b4cf4919ba9a0ad6201b426bef79775d5473fd1385a83dfafbc2fc864441d67d",
+    "20261225_forecast_evidence/seasonal_robustness/paired_means.py": "dd0dd6be183aa7bc650eceb0582dc8df3b12b78482aa7e60cba7331542b0151f",
+    "20261225_forecast_evidence/seasonal_robustness/score_replay.py": "abf86c163365bd6b64c16bea1dea8d241785c43f1687f56b37e300d13c0b8bb4",
+    "20261225_matched_networks/anomalies/check_pairs.py": "a61e1e06ea5a9b43cd738aabc4f1712b5fc7f7986f69394473246cb3bc77e195",
+    "20261225_matched_networks/anomalies/difference.py": "c6134c2c5199e569e5a18daf755d9c7da4720d8f8d4d8caea1ac1a6e34fdf25b",
+    "20261225_matched_networks/anomalies/evidence/receipt.json": "21a387fe609b0823467e80d7afe3e3b322b52b86f19ace5668712c0d18061116",
+    "20261225_matched_networks/anomalies/inputs.json": "fa1e7911b839958201766519c7167b9dfc73bce26f68f398f9f24f5ddd227683",
+    "20261225_matched_networks/binding.json": "bb6c6da9686fc26ed712ea29f1f0e935983575e9245df73a7411c7ec50b656d4",
+    "20261225_matched_networks/evidence/annual.csv": "c3ee33ac6dbb1285943ea080f0ae0c0bfd9a832051109acb4dcd98193b27ae4e",
+    "20261225_matched_networks/evidence/receipt.json": "83c49b42562f9e3c5a92fdb8bba9b05e4ae8acd46e118be9d864989f678fc797",
+    "20261225_matched_networks/networks.py": "1f231e9f8dd407d844bd7639132264198c85b63037c7aff034d04ab2ee70322e",
+    "20261225_matched_networks/synthesis.py": "3605fecea23d17eb640813c537830fde83e5c65d26e867d0033b09f84f0b08b7",
+    "20261225_transfer90/intervals.py": "cb1462868bb6814e4e0198895cba4331d495fcef017a63c9f1da4118eb6ae4ff"
+  },
+  "maximum_mm": 4.989821000833672e-09,
+  "receipts": {
+    "scores_calendar_france": "f7bb054532ad96f7bc964a28db0cc749b95a243a45590cb0bb8773cdf35348d0",
+    "scores_calendar_iberia": "fb82fd1e0ce6bba91ac1effc732054497dcffdf0fc44613328c493147cc2cf2a",
+    "scores_calendar_nordic": "8033924531549842092cb7a2140594a1094f051e23db1a00eb52262ce8fe0d3f",
+    "scores_calendar_plains": "1f3012467f72277bb33ee17005e747ea99dba1d229b7366f3e647f9d89874779",
+    "scores_pacific_australia": "2165a7ea9c70785fb1e49629f86d3bb2ded8e08f66006d98fec15a07103ba41b",
+    "scores_pacific_japan": "315ade721ae7805cb263e87cf49f98dd052b4f879e1301779a01b974b07fcd7e",
+    "scores_pacific_west": "ce9e78968f84f326d7caddf20bbb2f29583104cb9a91fc3a13265d43a7fe4976",
+    "scores_pacific_zealand": "7baab928fc14b34b6a87f706ea1bcb9ccacfbc2f62a5465b1a352734089d6320",
+    "scores_transfer_east": "604951a3c404ee8b675ab13986e8744bdbc8ad9e134da5a0d1eab3a5bb668c23",
+    "scores_transfer_japan": "aa70eb246c36fd2f24030400852952e0b42c12e3f8ed48840134dd878dbbcaff",
+    "scores_transfer_west": "c31bec009f41333252f6fce12e5214241d461b5532e8a15e28447f27124f8b3a",
+    "scores_western_west": "ae1a32b33d404d3cf8b632ac7762713303a99321ee9c3bf91d46884e07a01422"
+  },
+  "repeated": 626,
+  "replicates": 3999,
+  "trace": "170c2943ff86c9b0badb4ffdebfd78dee7fd2878fec0081a34f22a02ad5cc6cb"
+}

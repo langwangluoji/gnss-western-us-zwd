@@ -1,0 +1,47 @@
+{
+  "checks": {
+    "maximum": {
+      "combined_mse": 5.254321422398789e-10,
+      "correction_mse": 5.100559974380303e-10,
+      "observed_mse": 5.551612503040815e-10,
+      "pairing": 5.859313034761726e-12,
+      "records": 0.0,
+      "season_mse": 5.452704954223009e-10,
+      "sites": 0.0
+    },
+    "repeated": 72
+  },
+  "ledger": "96f9876bdb88164ab0cdf01bbe46e18d86c36979cde5be26b985caa14132a223",
+  "previous": "1a5873fd27ec224dd4830470b36e11288e758819447e9fe7d0ac685a2fd118c5",
+  "script": "92452eabadacc4edfb31e51c36496363c4558a006cbbe39d2069093e9f72e805",
+  "seed": 2026122508,
+  "signature": {
+    "20261224_horizon90/evidence/windows_original_years.csv": "42f609049b772dc9c80295d561d3e8228181b78d9959a224357d7b2d6b804968",
+    "20261224_horizon90/resampling.py": "91c8e55728a382b594aa9ca8ede601378c1319408f1d7864217c83ed478da6a6",
+    "20261225_forecast_evidence/calendar_changes/change_terms.py": "4b0ae9c275a62c6066dacb795b84f704071e9ac840f20ff7e819cd888faa4c7e",
+    "20261225_forecast_evidence/calendar_changes/design.json": "1fef42102de931cf493cb484d5a509d2063ed78a8e7d075e253d7023f7c1f553",
+    "20261225_forecast_evidence/calendar_changes/reconcile.py": "464a3677a58d9d996d3844da400da4fefc83b76b4001a00c801830e17414c921",
+    "20261225_forecast_evidence/seasonal_robustness/evidence/surfaces.json": "b4cf4919ba9a0ad6201b426bef79775d5473fd1385a83dfafbc2fc864441d67d",
+    "20261225_forecast_evidence/seasonal_robustness/paired_means.py": "dd0dd6be183aa7bc650eceb0582dc8df3b12b78482aa7e60cba7331542b0151f",
+    "20261225_forecast_evidence/seasonal_robustness/score_replay.py": "abf86c163365bd6b64c16bea1dea8d241785c43f1687f56b37e300d13c0b8bb4",
+    "20261225_matched_networks/anomalies/check_pairs.py": "a61e1e06ea5a9b43cd738aabc4f1712b5fc7f7986f69394473246cb3bc77e195",
+    "20261225_matched_networks/anomalies/difference.py": "c6134c2c5199e569e5a18daf755d9c7da4720d8f8d4d8caea1ac1a6e34fdf25b",
+    "20261225_matched_networks/anomalies/evidence/receipt.json": "21a387fe609b0823467e80d7afe3e3b322b52b86f19ace5668712c0d18061116",
+    "20261225_matched_networks/anomalies/inputs.json": "fa1e7911b839958201766519c7167b9dfc73bce26f68f398f9f24f5ddd227683",
+    "20261225_matched_networks/binding.json": "bb6c6da9686fc26ed712ea29f1f0e935983575e9245df73a7411c7ec50b656d4",
+    "20261225_matched_networks/evidence/annual.csv": "c3ee33ac6dbb1285943ea080f0ae0c0bfd9a832051109acb4dcd98193b27ae4e",
+    "20261225_matched_networks/evidence/receipt.json": "83c49b42562f9e3c5a92fdb8bba9b05e4ae8acd46e118be9d864989f678fc797",
+    "20261225_matched_networks/networks.py": "1f231e9f8dd407d844bd7639132264198c85b63037c7aff034d04ab2ee70322e",
+    "20261225_matched_networks/synthesis.py": "3605fecea23d17eb640813c537830fde83e5c65d26e867d0033b09f84f0b08b7",
+    "20261225_transfer90/intervals.py": "cb1462868bb6814e4e0198895cba4331d495fcef017a63c9f1da4118eb6ae4ff"
+  },
+  "summary": {
+    "annual": "45b912a3c46ca7b062b6830fa8a89f6ed7bc9a17910636d13a0c378a035b8f7b",
+    "annual_gains": "51082a40acc8a93d95dc9f82a713b4718563ad1ba1295bc3ed8590f2ec555fd0",
+    "by_list": "47884e0c82357e69ef100853cba29a2ac16cae36a1c71facc83eb4f5f519485c",
+    "calendar_pairs": "286484ba275307375b361958953aff7a974f57f1ccbd540187cd6ab0876f6d54",
+    "changes": "9af6e2de9147aa55011bd787ee49ce62c63bd6a78083496abe709949cb60b861",
+    "intervals": "b4aff6850111820424db53b7aa099ece236be1ed3d1434bf3d184053c51f4653",
+    "levels": "1022326e6dabc77fd7de400ad67426c4da4e36149d74d90d6fe3b15292e78db5"
+  }
+}
