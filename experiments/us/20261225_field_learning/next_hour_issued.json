@@ -1,0 +1,112 @@
+{
+  "comparisons": [
+    "now:fresh-prior",
+    "now:fresh-clock",
+    "now:field-prior",
+    "now:field-fresh",
+    "now:spectral-field",
+    "now:spectral-reverse",
+    "h5:fresh-prior",
+    "h5:fresh-clock",
+    "h5:field-prior",
+    "h5:field-fresh",
+    "h5:spectral-field",
+    "h5:spectral-reverse"
+  ],
+  "evaluation": "8fc11bc4a03b092d656fafe1d71fc4d399054ae37bf85f5cc9135bc19fcb9ed8",
+  "files": [
+    {
+      "backend": "cpu",
+      "batch": 4,
+      "core": "1519f2706159750282bf4a0ff28dfe3666c832ea9e78333dac109418958ae916",
+      "diagnostics": {
+        "min_sd": 2.0707864969987178,
+        "replay_max_mean": 0.0,
+        "replay_max_sd": 0.0
+      },
+      "file": "5f72ef4b0b6f1bec9603f05c43c26ef356715fe12089c715a4dafaa7e4dff393",
+      "model": "continued",
+      "network": "f48f2d2de6c51f7540628093f8ca9739185363fe2beda57aff7d80a446837b5d",
+      "receipt": "53e0c41d7a380905f600b38ea3ef4cc766d45fc432c1f6d28d73792a847c133d",
+      "reference": "0df9e8109e27edddfbeef07924a2923f260bfcbafec86c711d9a1f56394f7d47",
+      "rule": "045d11329e8bc5b2e6876494398d27ea0d95f18de5e1d58b6ca1f89d152df236",
+      "seed": 17,
+      "sources": {
+        "assess_law.py": "c37c79a6fc5ba328ec1953cd530f2400deaaf5a3ac85789286e6530055594727",
+        "conditioning.py": "e50e67175d50135e384cd5c6d361c605e3142d16c9a40f2c31979372e270d031",
+        "dependence.py": "533fa3abbbe30335de17aa1f282ab5ab8873c6b712be7ca4509b93d93f872a51",
+        "dependence_fit.json": "4135d6adb787c5951ad94b2307b31f33be4cbbceb3d192b774096904abe4d17f",
+        "innovations.py": "57e84282666dade5f1a271bcc36cdd4ca3616f466f2342ecc296daf39865d0dc",
+        "lag_law.py": "229d4a0a11ec59c943cefe6279f8fc7daf37fe9916734a933ea5d898c76a6152",
+        "likelihood.py": "d976cca37c6192028c27a9cde5fb509c3a2c18693029398da5c3a50bb9d6e9d1",
+        "likelihood_fit.json": "13c54a904435f1d0a733908720196dddc91d87aa5763e4c3acc19aabba73650b",
+        "next_hour.py": "73fdbc63157475a95652a72fe672789ab71aeb99d69eeccac89b1682d397ec6d",
+        "next_hour_issue.py": "c8f75150a1ab46bad0c1f0ac11e2e5536939fc1ac653521523c80d953a2d101e",
+        "predict.py": "abe036866b914bde0a18c59bb42d5a1758afcbc9368e0839b30c6247cca9ffcb",
+        "spectral.py": "8a6cc961e292a1352daa097420524e6898098b4cf14cbeff822f65506b22aa83",
+        "spectral_fit.json": "023c35fd61db8387534e6dba86beb343c1794b3071173c673745b4fb4ab4399e",
+        "spectral_fit.py": "db9d3d1c4c7f0da2e34bd436a1931268fb6d6d13262fcaa9d050be4f0584ccd0",
+        "thinning.py": "7cd146c67190579e5f9c8407099155cccd5fe4ddd4843e7cf97555c702383c44"
+      },
+      "torch": "2.8.0+cu129",
+      "weights": "8a9a79a43933db25dff351ab6d30a9883f16747837687b6221ce9a92b49830cb"
+    },
+    {
+      "backend": "cpu",
+      "batch": 4,
+      "core": "1519f2706159750282bf4a0ff28dfe3666c832ea9e78333dac109418958ae916",
+      "diagnostics": {
+        "min_sd": 2.026282359746054,
+        "replay_max_mean": 0.0,
+        "replay_max_sd": 0.0
+      },
+      "file": "57dda95e4763882a486813cca966d860e85ba6b61af7b7488583aa386813d3b2",
+      "model": "continued",
+      "network": "f390ee7e4fcbbca85dda8b37b9eab27d042c8ec6e07090ffac3995fb08605364",
+      "receipt": "4d92b3f47eef8e52bfb4ee9dec843e13343b3e370557af14df6728c246146d8e",
+      "reference": "0df9e8109e27edddfbeef07924a2923f260bfcbafec86c711d9a1f56394f7d47",
+      "rule": "045d11329e8bc5b2e6876494398d27ea0d95f18de5e1d58b6ca1f89d152df236",
+      "seed": 42,
+      "sources": {
+        "assess_law.py": "c37c79a6fc5ba328ec1953cd530f2400deaaf5a3ac85789286e6530055594727",
+        "conditioning.py": "e50e67175d50135e384cd5c6d361c605e3142d16c9a40f2c31979372e270d031",
+        "dependence.py": "533fa3abbbe30335de17aa1f282ab5ab8873c6b712be7ca4509b93d93f872a51",
+        "dependence_fit.json": "4135d6adb787c5951ad94b2307b31f33be4cbbceb3d192b774096904abe4d17f",
+        "innovations.py": "57e84282666dade5f1a271bcc36cdd4ca3616f466f2342ecc296daf39865d0dc",
+        "lag_law.py": "229d4a0a11ec59c943cefe6279f8fc7daf37fe9916734a933ea5d898c76a6152",
+        "likelihood.py": "d976cca37c6192028c27a9cde5fb509c3a2c18693029398da5c3a50bb9d6e9d1",
+        "likelihood_fit.json": "13c54a904435f1d0a733908720196dddc91d87aa5763e4c3acc19aabba73650b",
+        "next_hour.py": "73fdbc63157475a95652a72fe672789ab71aeb99d69eeccac89b1682d397ec6d",
+        "next_hour_issue.py": "c8f75150a1ab46bad0c1f0ac11e2e5536939fc1ac653521523c80d953a2d101e",
+        "predict.py": "abe036866b914bde0a18c59bb42d5a1758afcbc9368e0839b30c6247cca9ffcb",
+        "spectral.py": "8a6cc961e292a1352daa097420524e6898098b4cf14cbeff822f65506b22aa83",
+        "spectral_fit.json": "023c35fd61db8387534e6dba86beb343c1794b3071173c673745b4fb4ab4399e",
+        "spectral_fit.py": "db9d3d1c4c7f0da2e34bd436a1931268fb6d6d13262fcaa9d050be4f0584ccd0",
+        "thinning.py": "7cd146c67190579e5f9c8407099155cccd5fe4ddd4843e7cf97555c702383c44"
+      },
+      "torch": "2.8.0+cu129",
+      "weights": "701a20f771c6e61e9454e2c6074ff61b215ee4cebc39035ded7b233badaa1aad"
+    }
+  ],
+  "models": [
+    "prior",
+    "neural",
+    "broad",
+    "field",
+    "spectral",
+    "reverse",
+    "clock",
+    "fresh"
+  ],
+  "reference": "e0dd6a05a4964a9fae069479f917d5a39cefc6ed9af6b82e21b1b0652f23ba47",
+  "rule": "045d11329e8bc5b2e6876494398d27ea0d95f18de5e1d58b6ca1f89d152df236",
+  "times": [
+    "now",
+    "h1",
+    "h2",
+    "h3",
+    "h4",
+    "h5",
+    "future5"
+  ]
+}
