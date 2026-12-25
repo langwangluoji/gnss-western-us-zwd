@@ -1,0 +1,16 @@
+{
+  "fit": "aaa5e74966ce1c9bd6008e0e5ed23ef1fd2696d5a231768bb12fc72a05a16f33",
+  "members": {
+    "17": {
+      "data": "24a29ccf7c478f1777ca02b3d2315268421bbff54e214e7521a445825f5b2778",
+      "original": "7bfa2a29f1e3a205933fc2103537d8b434f4ae02e69c6dd8897c9abfa42e9065",
+      "restriction": 2.842170943040401e-14
+    },
+    "42": {
+      "data": "db730977205ec03190bc2814c4cb9aaf78b9d2e5687b50ed53d524de503b1007",
+      "original": "0df9ef53959bca097b5869623dc47c8f01bf84dffa429c6ac16178d25f4800e0",
+      "restriction": 2.842170943040401e-14
+    }
+  },
+  "reference": "0df9e8109e27edddfbeef07924a2923f260bfcbafec86c711d9a1f56394f7d47"
+}
