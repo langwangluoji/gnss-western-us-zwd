@@ -1,0 +1,50 @@
+{
+  "before_reserved": 1028,
+  "catalogue": 1694,
+  "checked_headers": 908,
+  "counts": {
+    "dev": 223,
+    "test": 222,
+    "train": 1028
+  },
+  "fit": 908,
+  "fit_groups": 891,
+  "hashes": {
+    "contract.json": "9ab79862ce51ebf9049e3a81bf46720b2ad58a8b7c656caa8aeeb9080d028577",
+    "coverage.csv": "ba6cb5c1e7b1fde4b5e51f1ddffab7890aece78629a2894537cc78da97983dfb",
+    "geometry.npz": "5772639c1492ac35d8cbae0ae17f4421f4ce630b82195155a146498a949e1f9d",
+    "geostatistics.npz": "ddb452513cb47db439cfbde1ce1bf9a6c9a353b48da83c08eafa303f19ed0011",
+    "queries.csv": "8f00131914d9c4cb9c6d0b5adf9a39a6add1a0e342823c16781d1f7b59bf0b08",
+    "references.npz": "0df9e8109e27edddfbeef07924a2923f260bfcbafec86c711d9a1f56394f7d47",
+    "source_audit.json": "6314bfaf4bcbc5df85de223ec0d16e1b9928b471941e05fba8b3c7456628b7f7",
+    "sources.json": "abaa6562ca325b04cd3b7f8b24d1825d39c26f2c3aeca1b34d98c40abe092db8",
+    "split.csv": "806afd735864e5ad4a660dda40e4ea6680c0f4736dde21c8ca7cf8998d43dfd8",
+    "static.csv": "113d66aedf1388023d99621560e2406fcd3b4cca536e40a6ff59b2e414a2f4e3",
+    "support_audit.py": "4795e4d314a5ec2fc1ae48531ffbd47cbf456495b81fa31ebcd66f9ef16c9973"
+  },
+  "header_fields": [
+    "SOFTWARE           Bernese GNSS Software Version 5.2",
+    "INPUT              CAS_AIR ZTD Solution and ERA5",
+    "SAMPLING TROP                                   3600"
+  ],
+  "included": 1473,
+  "inside_always": 122,
+  "members": 182,
+  "nominal_km": {
+    "max": 353.2211551679653,
+    "median": 54.12135522528118,
+    "min": 6.2419900773018115,
+    "p10": 19.20457634831736,
+    "p90": 173.82065487205696,
+    "q1": 31.722961101046582,
+    "q3": 125.85103886991678
+  },
+  "northern_groups": 401,
+  "northern_queries": 110,
+  "outside_always": 11,
+  "queries": 150,
+  "reference_groups": 177,
+  "reserved": 120,
+  "southern_groups": 385,
+  "southern_queries": 40
+}
