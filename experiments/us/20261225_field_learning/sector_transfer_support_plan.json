@@ -1,0 +1,10 @@
+{
+  "partial_hashes": {
+    "coefficients_north_17.npz": "599ffe3140d3debb7a1d1f9ad9c7c7aa52713021cb2499c26f5c0ae5306b75a7",
+    "coefficients_north_42.npz": "c5a630b311eae9ee0b447dd42c489ebcfc2b314372c7e98f657ddfaa2365f639"
+  },
+  "scope": "Pre-verification correction to the temporal support of the harmonic controls in sector_transfer_plan.json. The 150 series remain sealed. All neural models, regions, target lists, spatial and temporal masks, reported families, reference networks and control equations remain fixed.",
+  "problem": "During numerical verification, the initial full-rank plus 168 total hours rule admitted an annual fit with only 453 observed hours in June and no other calendar month (RAYN, in the original western rectangle). Its design condition number was 321121.30. The least-squares fit produced coefficients of several million mm. A check against the normal equations failed by up to 183.14 mm in a coefficient, before any control forecasts were saved or compared. The two completed partial coefficient archives for the northern pools remain private. No series from outside the study window was used.",
+  "change": "For harmonic prediction alone, require at least 168 valid hours in each of the twelve calendar months pooled over 2016–18 and full numerical rank. No imputation. Retain each original 360-group fitting pool and report harmonic site counts, design condition numbers and omissions separately. Computation uses rank-revealing least squares and normal equations as a numerical check. This mask was determined using the support of training data. It reduces exposure to large numerical extrapolation of a single short series. Retain the remaining models and analyses as designed.",
+  "counts": "For the two northern fits the initial criterion permits 354 and 353 receivers. The revised one permits 329 and 325. For both southern fits the corresponding counts are 360 and 350. The largest design condition number among retained receivers is 2.278. The paired-mask controls condition on reporting patterns. The natural-mask controls remain the comparison with an entire reference sector absent."
+}
