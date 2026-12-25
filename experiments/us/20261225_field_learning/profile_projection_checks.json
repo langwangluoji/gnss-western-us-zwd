@@ -1,0 +1,28 @@
+{
+  "checks": [
+    {
+      "maximum_mm": 6.082276274810283e-05,
+      "period": "2019",
+      "tag": "column_fixed"
+    },
+    {
+      "maximum_mm": 6.409222146430693e-05,
+      "period": "2019",
+      "tag": "column_adaptive"
+    },
+    {
+      "maximum_mm": 7.40716849918499e-05,
+      "period": "2022-25",
+      "tag": "column_fixed"
+    },
+    {
+      "maximum_mm": 6.914353667752948e-05,
+      "period": "2022-25",
+      "tag": "column_adaptive"
+    }
+  ],
+  "code": "d2bd14dcd9fcea20982489509fbba0bc8f4dbeef5adac17f117519d88672ddac",
+  "columns": "89a6d500527d72bf66d6ba442f6f866eca96ea0496670e6a4d5c705fc26d8237",
+  "layers": "6a90f51a7a884c3e5f104c593a30b006127158e3e81f0e01523409b73c1049c8",
+  "plan": "b123a182346115ea8e5aa662df79c0ba8003fcab04034afb8e1510eba826cb52"
+}
