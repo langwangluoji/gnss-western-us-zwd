@@ -1,0 +1,19 @@
+{
+  "alternatives": "e7f6ed0d51ba12f4bc233dae81d5419663f37ceb4b2f08de4e4888997786af88",
+  "baseline": "ddb452513cb47db439cfbde1ce1bf9a6c9a353b48da83c08eafa303f19ed0011",
+  "both": 2640,
+  "choice_sha": "14fc9565e169a1e1b46e52977620e68ee596514c56e2db8c028d41309695a3e4",
+  "delta_height_m": 0.0057220458984375,
+  "max_change": 0.8834322270715802,
+  "max_replay": 2.8421709430404007e-13,
+  "mean_abs": 0.00024307136096947486,
+  "n": 401400,
+  "packed": "0df9e8109e27edddfbeef07924a2923f260bfcbafec86c711d9a1f56394f7d47",
+  "pair": [
+    "GOL2",
+    "GOLD"
+  ],
+  "prefer_second": 1293,
+  "source": "6544fe804ab3f108ddaccca6bc32cc062c49c6d5d1314ee66056659c34f6cc89",
+  "tied": 7606
+}
