@@ -1,0 +1,14 @@
+{
+  "cells": 19,
+  "code": "b084bca989120adffe07d0fb28c377b5f767e910510e981eef5363d429c18582",
+  "draws": 4096,
+  "grid": "154dd1fa730fdbe0131667bbcc20497933ac78ccc8853b47f9e4ad61366d19b7",
+  "grid_km": 200,
+  "minimum_launches": [
+    1,
+    30,
+    120,
+    365
+  ],
+  "reference": "23e764417aa47731579968d5c3cc13f6b3f62d6397f7614c08719d7b6c91bdee"
+}
