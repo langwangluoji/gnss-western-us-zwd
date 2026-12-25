@@ -48,8 +48,10 @@ def run(stage):
         strata.run(*args)
         persistence.run(*args)
         import regional_port
+        import gate_moments
 
         regional_port.run(args[0], args[1], EVIDENCE, read(SEAL)["content"])
+        gate_moments.western(args[0], args[1], EVIDENCE)
     elif stage == "increments":
         increments.run(*args)
         moment_intervals.run(*args)
