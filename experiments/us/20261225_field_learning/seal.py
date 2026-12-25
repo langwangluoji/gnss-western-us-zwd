@@ -254,6 +254,7 @@ def assemble(audit=False):
     import coherence_issue
     import query_scores
     import map_record
+    import thin_scores
 
     summary["regional"] = evidence(inventory=audit)
     summary["inductive"] = inductive_port.evidence(inventory=audit)
@@ -261,6 +262,7 @@ def assemble(audit=False):
     summary["coherence"] = coherence_issue.evidence(inventory=audit)
     summary["query_graph"] = query_scores.evidence(inventory=audit)
     summary["illustrations"] = map_record.evidence(inventory=audit)
+    summary["thinning"] = thin_scores.evidence(inventory=audit)
     log = []
     waiting = []
     for tag in MAIN:
