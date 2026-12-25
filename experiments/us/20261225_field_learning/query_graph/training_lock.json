@@ -1,0 +1,50 @@
+{
+  "bandwidths": [
+    200
+  ],
+  "device": "cpu",
+  "inputs": {
+    "artifacts/ground_field_v2/data_v1/dev.npy": "33c5bf7559daeb88f5a0ef37ba3cf6b5dae882d61bd676ca0c690e747665b463",
+    "artifacts/ground_field_v2/data_v1/geometry.npz": "5772639c1492ac35d8cbae0ae17f4421f4ce630b82195155a146498a949e1f9d",
+    "artifacts/ground_field_v2/data_v1/hours.npy": "dd7d76661e734848ed961e8256f5c126d576f591aa6945f7a1ae8f40326a6d29",
+    "artifacts/ground_field_v2/data_v1/split.csv": "806afd735864e5ad4a660dda40e4ea6680c0f4736dde21c8ca7cf8998d43dfd8",
+    "artifacts/ground_field_v2/data_v1/train.npy": "209da70c05e25887f1432f94c9fa6938d9a74b52b881f4e6cf354c30a1b49784",
+    "artifacts/ground_field_v2/refinement_v4_backbone/samples_17.npz": "a2b91ef36dc6ef3c290a4ae6c1e1ff93e93cad95259f21fdb303eef64d938cd7",
+    "artifacts/ground_field_v2/refinement_v4_backbone/samples_42.npz": "59faf35f49db23580cb33ec279caadfee87d4948a95462368f55a953b755e7c0",
+    "artifacts/ground_field_v2/tongji_v3/formal_01/contract.json": "9ab79862ce51ebf9049e3a81bf46720b2ad58a8b7c656caa8aeeb9080d028577",
+    "experiments/us/20261215_v37_dynamics/run.py": "8169112efdda7b4cc40927bbf443d98c05a6c62efd395d6f0def5611fa0f556e",
+    "experiments/us/20261225_field_learning/inductive_kriging/diffusion_model.py": "199c2686b4ab9a79db66da24608861e033ef62614de003e46cc9b95b9751d646",
+    "experiments/us/20261225_field_learning/inductive_kriging/protocol.json": "915786c3e8145ff31bb15517616b69b612e0982db0a0928bb4797c89715f67f8",
+    "experiments/us/20261225_field_learning/inductive_kriging/schedule_ig.py": "d59dd705b90947ebef9d48a4824603b2f7fa61dad536743f13c9196cd515f79e",
+    "experiments/us/20261225_field_learning/inductive_kriging/train_ig.py": "3fc82e10d5985b5a6add0740928f5b4051a1b3e0f66a6b012ba81f38eaab52a5",
+    "experiments/us/20261225_field_learning/query_graph/directed.py": "3c06ef89bc9d50cd5e7f3698876abc82664b61e33b067488a747e5922f2e6919",
+    "experiments/us/20261225_field_learning/query_graph/plan.json": "5c633a76be97fccb97e9a5a6782b1893dea22d5bb5f1ca1b00ded16ce43be2b0",
+    "experiments/us/20261225_field_learning/query_graph/train.py": "d7b899f37972ef69462110438926e2d969b0f3c6d033078aad052fe0d8434d11"
+  },
+  "methods": [
+    "raw",
+    "lift"
+  ],
+  "modes": {
+    "no_cross": [
+      true,
+      false
+    ],
+    "no_feedback": [
+      false,
+      true
+    ],
+    "separate": [
+      true,
+      true
+    ]
+  },
+  "seeds": [
+    17,
+    42
+  ],
+  "selection": "56df3777d6f15395c4fd0b59cc8ac1403b60c5fa462681c6ad630ab527a56ecd",
+  "steps": 26000,
+  "threads": 2,
+  "torch": "2.8.0+cu129"
+}
