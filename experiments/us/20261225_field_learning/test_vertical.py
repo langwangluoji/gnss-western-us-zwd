@@ -1,9 +1,9 @@
 """Analytic integrals and independently computed paired station scores."""
 
 import numpy as np
-from layers import integrate_to
 from vertical_issue import queries
 from vertical_score import ByStation
+from layers import integrate_to
 from domain import utc
 
 
