@@ -255,6 +255,7 @@ def assemble(audit=False):
     import query_scores
     import map_record
     import thin_scores
+    import margin_cal
 
     summary["regional"] = evidence(inventory=audit)
     summary["inductive"] = inductive_port.evidence(inventory=audit)
@@ -263,6 +264,7 @@ def assemble(audit=False):
     summary["query_graph"] = query_scores.evidence(inventory=audit)
     summary["illustrations"] = map_record.evidence(inventory=audit)
     summary["thinning"] = thin_scores.evidence(inventory=audit)
+    summary["margins"] = margin_cal.evidence(inventory=audit)
     log = []
     waiting = []
     for tag in MAIN:

@@ -1,0 +1,52 @@
+{
+  "backend": "cpu",
+  "batch": 4,
+  "core": "1519f2706159750282bf4a0ff28dfe3666c832ea9e78333dac109418958ae916",
+  "folds": [
+    23,
+    22,
+    23,
+    23,
+    23,
+    24,
+    23,
+    21
+  ],
+  "inputs": {
+    "dependence_fit.json": "4135d6adb787c5951ad94b2307b31f33be4cbbceb3d192b774096904abe4d17f",
+    "domain.py": "856ea8dad8c6dd0ed165ce92e5433a92cc6f7eca5ff6526ef3c94763ece861bd",
+    "margin_folds.py": "fb6311ed58abbf3fde6098aa874cff91decfbffcf9d2e591dc1e40634a2b5f58",
+    "margin_plan.json": "4e4479c0c8f2e97d194c344c8612b684023a3faf3d5a3fd26ee3e250482e29c6",
+    "predict.py": "abe036866b914bde0a18c59bb42d5a1758afcbc9368e0839b30c6247cca9ffcb",
+    "regional/frames.py": "4c297b612fd3ce53eca2bea14a063b416ca559b1d8006af8ea40f0c0da8121c0",
+    "regional/western_inputs.py": "7b05e76d569f047711c2d87c47252a493b562350977f5fdd82672565415ec698",
+    "regional/western_reference_folds.csv": "add3296b0557b10c853b71ce2833fcddee5e3c2825376a13d33e0f59bfeeec53",
+    "regional/wide.py": "d8d598184761f4c9c3d40a81ea3b6b5fb7fb791cef8db44d1e1092ab8795f99c",
+    "thinning.py": "7cd146c67190579e5f9c8407099155cccd5fe4ddd4843e7cf97555c702383c44"
+  },
+  "origins": 366,
+  "output": "056e169568d8be8d87f531715251926f3797a381791c0e70adb0f52ba912e3c8",
+  "records": [
+    53099,
+    53112,
+    53096,
+    53092,
+    53098,
+    53089,
+    53076
+  ],
+  "series": "be28439abd7b5960005efefd6b59933984d56015bbf3b556414242d6e8cfaea6",
+  "sites": [
+    155,
+    155,
+    155,
+    155,
+    155,
+    155,
+    155
+  ],
+  "weights": {
+    "17": "8a9a79a43933db25dff351ab6d30a9883f16747837687b6221ce9a92b49830cb",
+    "42": "701a20f771c6e61e9454e2c6074ff61b215ee4cebc39035ded7b233badaa1aad"
+  }
+}

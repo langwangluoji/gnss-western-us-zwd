@@ -67,8 +67,10 @@ def run(stage):
         joint_validation.run(*args)
         distribution.run(*args)
         import coherence_score
+        import margin_scores
 
         coherence_score.run(*args)
+        margin_scores.run(args[0], args[1], EVIDENCE, read(SEAL)["content"])
     elif stage == "checks":
         import numerical_audit
 
