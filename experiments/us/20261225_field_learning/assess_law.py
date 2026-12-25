@@ -163,7 +163,7 @@ def pair_sets(q):
     )
 
 
-def pairs(y, mu, s, f, r, spatial, perm, ix):
+def pairs(y, mu, s, f, r, spatial, perm, ix, observer=None):
     reps = laws(f, r, spatial, BASE["temporal_1"], perm)
     out = []
     for name, (a, h, b, k) in ix.items():
@@ -187,6 +187,8 @@ def pairs(y, mu, s, f, r, spatial, perm, ix):
         for method, (chol, S, F) in reps.items():
             rho = pair(chol, a, h, b, k, S, F)
             stats = summary_score(ua, ub, rho, sa, sb, dy, dm)
+            if observer is not None:
+                observer(name, method, eligible, stats, dy, dm)
             out.append(
                 dict(model=method, **shared, **{z: v.mean() for z, v in stats.items()})
             )
@@ -210,7 +212,15 @@ def summarize(df, keys, weight=None):
 
 
 def score(
-    sample, Y, forecasts, layout, folder, latitude=None, extra=False, fitted=None
+    sample,
+    Y,
+    forecasts,
+    layout,
+    folder,
+    latitude=None,
+    extra=False,
+    fitted=None,
+    observer=None,
 ):
     """Write issue summaries. Inputs have identical site order and issue bins."""
     folder = Path(folder)
@@ -227,7 +237,7 @@ def score(
         label = f"{layout}_{seed}"
         file = folder / f"{label}_field.csv"
         pfile = folder / f"{label}_pairs.csv"
-        if file.exists() and pfile.exists():
+        if file.exists() and pfile.exists() and observer is None:
             continue
         with np.load(forecast) as v:
             means, sigma, F, R = [v[k].astype(float) for k in ("p", "s", "f", "r")]
@@ -252,7 +262,8 @@ def score(
                 }.items():
                     sub.extend(full(*args, complete & inside, key, FOCUS))
             field.extend([{**meta, **line} for line in sub])
-            duos.extend([{**meta, **line} for line in pairs(*args, ix)])
+            watch = None if observer is None else observer(i, seed)
+            duos.extend([{**meta, **line} for line in pairs(*args, ix, watch)])
             if i == 0 and complete.sum() >= 8:
                 subset = np.zeros_like(complete)
                 subset[np.flatnonzero(complete)[:10]] = True

@@ -1,0 +1,100 @@
+{
+  "core": "1519f2706159750282bf4a0ff28dfe3666c832ea9e78333dac109418958ae916",
+  "origins": 134,
+  "packed": "0df9e8109e27edddfbeef07924a2923f260bfcbafec86c711d9a1f56394f7d47",
+  "plan": "293dbc82e2fad413294ee017dac06e8e986b393a07d544fddfce8692d594580d",
+  "program": "43ab07ee1d2accbde76e1912b2ca387a74c16946c04939f0bded0c00bfd47d2f",
+  "query_variables": [
+    "d50",
+    "d90",
+    "mean_km",
+    "n_eff",
+    "within100",
+    "nearest",
+    "H_km",
+    "speed",
+    "shift_x",
+    "shift_y",
+    "att_x",
+    "att_y",
+    "correction",
+    "carry",
+    "nonlinear",
+    "local",
+    "gain",
+    "var_reduction",
+    "delta",
+    "gate"
+  ],
+  "reference_variables": [
+    "source_h",
+    "recent_present",
+    "history_fraction",
+    "height_km",
+    "cap24",
+    "cap72",
+    "cap168",
+    "cap336",
+    "patch7_23",
+    "patch24_71",
+    "patch72_167",
+    "patch168_335",
+    "patch_mean_bin_age"
+  ],
+  "results": {
+    "17": {
+      "data": "787bfe986f8c21aa9aacdb06ef1c9381359e108fdbe2eb626060224ebd59f6a5",
+      "derivative_differences": [
+        8.782744407653809e-05,
+        0.00020531192421913147,
+        0.0003234446048736572
+      ],
+      "frozen_mm": [
+        0.0013885498046875,
+        0.0057525634765625,
+        0.017857376098632916,
+        0.044281005859375
+      ],
+      "inverse_error_max": 1.1444091796875e-05,
+      "n_checked": 36,
+      "n_differentiated": 1608,
+      "single_query_max_mm": 0.00011444091796875,
+      "weights": "8a9a79a43933db25dff351ab6d30a9883f16747837687b6221ce9a92b49830cb"
+    },
+    "42": {
+      "data": "62d3e98ebff7ad769fc9f39522e4dc3d6b50b8f7e3c1df0b26f146b2fd64a270",
+      "derivative_differences": [
+        0.0001347661018371582,
+        0.0004249662160873413,
+        0.0017703771591186523
+      ],
+      "frozen_mm": [
+        0.00138092041015625,
+        0.00562286376953125,
+        0.015924842834472708,
+        0.0306243896484375
+      ],
+      "inverse_error_max": 1.33514404296875e-05,
+      "n_checked": 36,
+      "n_differentiated": 1608,
+      "single_query_max_mm": 0.000244140625,
+      "weights": "701a20f771c6e61e9454e2c6074ff61b215ee4cebc39035ded7b233badaa1aad"
+    }
+  },
+  "sensitivity_variables": [
+    "abs_total",
+    "signed",
+    "d50",
+    "d90",
+    "lag50",
+    "lag90",
+    "near",
+    "within100",
+    "age0",
+    "age1_6",
+    "age7_23",
+    "age24_71",
+    "age72_167",
+    "age168_336"
+  ]
+}

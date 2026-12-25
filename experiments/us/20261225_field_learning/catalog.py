@@ -17,7 +17,8 @@ GEO = ("full_raw", "full_relative") + DIRECTIONAL
 LADDER = ("base", "temporal", "aux", "graph")
 ADAPTERS = ("cnn", "patch", "stgcn", "wave")
 TRAINED = FACTORIAL + SECOND + ("attention",) + GEO + PATHS + COLUMNS
-MAIN = ADAPTERS + LADDER + ("continued",) + TRAINED + ("trees", "merged")
+MOTION = ("motion_zero", "motion_flip", "motion_rotate")
+MAIN = ADAPTERS + LADDER + ("continued",) + TRAINED + ("trees", "merged") + MOTION
 FIXED = MODELS + ("kriging_stable", "kriging_merge", "idw_merge")
 COMBINED = tuple(f"{loc}_{r}" for loc in ("same", "opposite") for r in RULES)
 PRED = STORE / "predicted"
@@ -53,6 +54,7 @@ def contrasts():
         )
     ]
     pairs += simple_effects() + [("111", k) for k in (*SECOND, *PATHS, "full_raw")]
+    pairs += [("continued", k) for k in MOTION]
     pairs += [
         ("column_fixed", "111"),
         ("column_adaptive", "111"),
