@@ -1,0 +1,36 @@
+{
+  "backend": "cpu",
+  "batch": 4,
+  "files": {
+    "distill_references.py": "73dfa9bc503d4fceb6333a7ef1fc6a6b36be73d54213fc9f3eee53e109527495",
+    "distillation_plan.json": "4cdaad1e628133ddfbcb5f87fb729cd0c8783e1d7748e37e305769ea429e63ba",
+    "domain.py": "856ea8dad8c6dd0ed165ce92e5433a92cc6f7eca5ff6526ef3c94763ece861bd",
+    "margin_folds.py": "fb6311ed58abbf3fde6098aa874cff91decfbffcf9d2e591dc1e40634a2b5f58",
+    "margin_references.json": "6ecc054e4ea01566e32127fa4f3b873e2ceb5ca451dbd193e352c9e8aa85726a",
+    "predict.py": "abe036866b914bde0a18c59bb42d5a1758afcbc9368e0839b30c6247cca9ffcb",
+    "thinning.py": "7cd146c67190579e5f9c8407099155cccd5fe4ddd4843e7cf97555c702383c44"
+  },
+  "members": {
+    "fold0_17.json": "6f23f6da9bc4d7752805e11eeb35e26be2c85f565c5e5279f7d9f2f58f953be7",
+    "fold0_42.json": "c4a73796dde98b3506d08aa84e04ae4d891fdd1fccbc6136f48184c7a4c0ebd4",
+    "fold1_17.json": "1de942b222b972067fed80abe60757f806149b922374f49e582162ddd0db8b69",
+    "fold1_42.json": "b3c8a9623f61fa3ae2152b721811661d451964937794bb4a54c6a480b7a3c287",
+    "fold2_17.json": "032b9e0eb72c5bfdd437c6ea25ec52c6bbaea6d7729e00e3530f41b4c33e6c38",
+    "fold2_42.json": "872ebb289dac73c146cee46b4158ac351ff6e98f758b76419ddae9da3baad3d7",
+    "fold3_17.json": "5f6466f8efba758ee50491aab97ea57dc5d2a3167eec2655ca3a38801e402ffb",
+    "fold3_42.json": "680590afe56e3a98f519305a0d7d177ef933546f426da5cea0ebc4214f27d7d7",
+    "fold4_17.json": "a5b6c6c3084a7a839f881ab872b7f1bbd86ed2fd89fb64bd9ec8d6da16f3a474",
+    "fold4_42.json": "b1d7a6c47bcff29d33c8814a5d3647f0afb8c841ac487bf009550295d0927d31",
+    "fold5_17.json": "48af40709e8bfb46fd67f2f62a59e29ba157e017e0e95ca370b89b7d63ced42a",
+    "fold5_42.json": "193faf70a711b89d86acf6b8883fb62d3d497575ec4c66f524081e7e71ae3ee0",
+    "fold6_17.json": "62ac0b21f8bfb390775d0c48dd14d7e427b8da304fcb779ecabf41dad538c1ba",
+    "fold6_42.json": "d3dc1a31570cf389b68d47e4db3127434b0ef9cdae28a0650ffa8e0323cc5a42",
+    "fold7_17.json": "642ad42b39e4530f5a067da2f7c07162e3f23952ffbd7c5688f2b9c778d4323b",
+    "fold7_42.json": "620a6197ab1573139f0ad19b06455d48359902ca1ac239a8f93f1d645d87dd66"
+  },
+  "summary": "f094900b6137f6403a1ff9f931a1c2ff49753460dc1e3b12eb385e0366bcc227",
+  "weights": {
+    "17": "8a9a79a43933db25dff351ab6d30a9883f16747837687b6221ce9a92b49830cb",
+    "42": "701a20f771c6e61e9454e2c6074ff61b215ee4cebc39035ded7b233badaa1aad"
+  }
+}
