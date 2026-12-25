@@ -1,3 +1,9 @@
+## 2026 年 12 月 25 日 · 无本站观测的长期湿延迟预报
+
+[英文复算说明与数据来源](../experiments/us/20261225_forecast_evidence/) · [西部长期预报协议](../experiments/us/20261224_horizon90/) · [探空积分与逐年核对](../experiments/us/20261225_forecast_evidence/launch_check/) · [已留存的 90 天预报](../experiments/us/20261224_prospective/)
+
+北美西部 2022–2025 年，分时效模型将前 30 天均值的站点平均 RMSE 从 14.332 降至 13.798 mm。只改动首周便能重现这项收益。第 30 天、第 90 天和第 31–90 天均值的增益区间均包含零。前 90 天均值的结论受季节基准和重抽样设置影响。每次起报后不再接收新观测，原有空间重建与小时滚动结果沿用各自的评价条件。
+
 > [当前模型与结果](../experiments/us/README.md) · [已完成的 v2 2020 年滚动评价](../experiments/us/20261211_ground_field_v2_final_e5_rolling/REPORT_2020_ROLLING.md)
 
 ## 历史研究记录（数据隔离状态以当时协议为准）

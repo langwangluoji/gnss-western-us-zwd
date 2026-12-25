@@ -1,6 +1,6 @@
 # A dated forecast with a twelve-day product gap
 
-The [original issue](issue.json) of 24 December 2026 UTC contains 90 daily values for each of 341 western US locations, beginning on 25 December 2026 and ending on 24 March 2027. The evaluation is pending. The [data inventory](daily_support.csv) records 133 valid GNSS reference stations on 12 December and none for the following 12 days in this snapshot. Exactly 18 of the last 30 days contained reference observations.
+The [original issue](issue.json) of 24 December 2026 UTC contains 90 daily values for each of 341 locations in western North America, beginning on 25 December 2026 and ending on 24 March 2027. The 322 GNSS targets and 19 radiosonde locations will be assessed separately. The evaluation is pending. The [data inventory](daily_support.csv) records 133 valid GNSS reference stations on 12 December and none for the following 12 days in this snapshot. Exactly 18 of the last 30 days contained reference observations.
 
 | Record | Role |
 | --- | --- |

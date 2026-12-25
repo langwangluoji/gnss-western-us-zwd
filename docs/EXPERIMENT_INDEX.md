@@ -1,5 +1,8 @@
 # 实验索引
 
+- 2026-12-25　[长期预报复算、六轮冻结记录与资料来源](../experiments/us/20261225_forecast_evidence/) · [前七天对长期均值的贡献](../experiments/us/20261225_window_skill/) · [九区域同条件检验](../experiments/us/20261225_matched_networks/) · [探空与近邻接收机对照](../experiments/us/20261225_sonde_matching/)。
+- 2026-12-24　[北美西部 1–90 天封闭预报](../experiments/us/20261224_horizon90/) · [2026 年 12 月 25 日至 2027 年 3 月 24 日的留存预报](../experiments/us/20261224_prospective/)。
+
 [当前模型、结果与代码](../experiments/us/README.md) · [2026 年 11 月美国实验归档](../experiments/archive-2026-11/)
 
 - 2026-12-11：[Ground Field v2.5 气象旁路与条件时空队列](../experiments/us/20261210_ground_field_v25_plan/README.md)。
