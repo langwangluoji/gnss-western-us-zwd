@@ -1,0 +1,12 @@
+{
+  "anchors": {
+    "profile_deviations.csv": "a5be5fad12eb747662ea4e7e75aa012403f455f38a898879bde2bea73b348b1c",
+    "profile_estimators.csv": "b3c35ca8755a79cbe3c81b5213a525760c2e229f17f47b6fb046e489f1ecc09e",
+    "profile_influence.csv": "77ef7dcb00a94e5d2d348fb0a38727236e618f870432ce09891706b7527090c2",
+    "profile_influence.py": "b29231c22a65ed2c782b3308262f0270dc803b4f6983bd5a17d9803b8f92a314",
+    "profile_rows.json": "15cd21edde9acf5a24856cea183a329aeb8bf42d35656b68713e024f2d6b0fc6",
+    "vertical_predictions.json": "89a6d500527d72bf66d6ba442f6f866eca96ea0496670e6a4d5c705fc26d8237"
+  },
+  "exploratory": true,
+  "protocol": "After seeing 2019 processing discrepancies and the sparse count in one station. No target records or model changes."
+}
