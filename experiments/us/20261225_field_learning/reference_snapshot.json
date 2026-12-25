@@ -1,0 +1,21 @@
+{
+  "count_quantiles": [
+    130.0,
+    138.0,
+    142.0,
+    145.0,
+    148.0
+  ],
+  "eligible": 2676,
+  "first_product": "be28439abd7b5960005efefd6b59933984d56015bbf3b556414242d6e8cfaea6",
+  "n_2025": 1460,
+  "n_2026": 1216,
+  "n_reference": 182,
+  "n_sites": 150,
+  "packed": "0df9e8109e27edddfbeef07924a2923f260bfcbafec86c711d9a1f56394f7d47",
+  "plan": "ade0b3f1f619990a80c40288603a6de4bbfd48427ca3e6a626c123769fad80d6",
+  "proposed": 2676,
+  "queries": "8f00131914d9c4cb9c6d0b5adf9a39a6add1a0e342823c16781d1f7b59bf0b08",
+  "refit": false,
+  "sources": "b59c670fa9f75f0cf791740f1782b9e015ceab75f936d9ea9ab1881ecf57ac77"
+}
