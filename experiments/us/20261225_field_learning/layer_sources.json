@@ -1,0 +1,25 @@
+{
+  "periods": {
+    "2019": {
+      "file": "5305557c5029e5be488d5f3018ecd1b9fe2b929d38da0543fcd0f4ec32607586",
+      "max_integral_error_mm": 8.526512829121202e-14,
+      "rows": 5481
+    },
+    "2022-25": {
+      "file": "5fe28959db025608ccc9bbd9952bd4441cf09ff52782790d30ec2a268c3d11a4",
+      "max_integral_error_mm": 1.1368683772161603e-13,
+      "rows": 39480
+    }
+  },
+  "sources": {
+    "artifacts/ground_field_v2/horizon90/soundings/igra_profiles.csv": "64fc2232614f5fc6645de35ea9f7d7e10b314ed59458a828cbeeb180e8c02e24",
+    "experiments/us/20261224_horizon90/audit/reintegrate.py": "af4b3e4d04845210ebec79c70901364896d0674f813c2cff9559af88d1b7e70d",
+    "experiments/us/20261224_horizon90/input_igra.csv": "a358944432d3a0b6f9b55c9346e665012fe5bcbe5dcfab6f8bc9403bd1c915ce",
+    "experiments/us/20261224_horizon90/sonde_sites.csv": "154dd1fa730fdbe0131667bbcc20497933ac78ccc8853b47f9e4ad61366d19b7",
+    "experiments/us/20261224_horizon90/soundings.py": "aa66eac8f0de918c76ded5a66c46652f24b64d691ee13203f78f38525b722438",
+    "experiments/us/20261224_sonde19/profiles19.py": "31e7745c981d7e0d7c6c96c54adc7547cbc315d892c491c05ea5048da341e250",
+    "experiments/us/20261224_sonde19/provenance.json": "6cc914544795ddb3b9751198eda6b6f3b852cc7cb06c762218114e0aee0b9473",
+    "experiments/us/20261225_field_learning/layers.py": "42e78eb6911b23384a1901784c44f640f46bb75de65e21b8011b64a0584ce205",
+    "experiments/us/20261225_field_learning/vertical_plan.json": "e3c6ed6e01256b4c1e0cfe97ddecc43cc61437b05484f424e5c02ec420cb8e7b"
+  }
+}

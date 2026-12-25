@@ -9,13 +9,14 @@ from ties import BASE as ALTERNATIVES
 SEEDS = (17, 42)
 SECOND = ("still", "terrain", "short", "delta", "inject", "marginal")
 PATHS = ("delta_off", "local_off", "cap168", "cap336", "shared_gate")
+COLUMNS = ("column_fixed", "column_adaptive")
 REGIONS = ("mixed", "south", "north")
 RULES = ("absolute", "relative")
 DIRECTIONAL = tuple(f"{k}_{r}" for k in REGIONS for r in RULES)
 GEO = ("full_raw", "full_relative") + DIRECTIONAL
 LADDER = ("base", "temporal", "aux", "graph")
 ADAPTERS = ("cnn", "patch", "stgcn", "wave")
-TRAINED = FACTORIAL + SECOND + ("attention",) + GEO + PATHS
+TRAINED = FACTORIAL + SECOND + ("attention",) + GEO + PATHS + COLUMNS
 MAIN = ADAPTERS + LADDER + ("continued",) + TRAINED + ("trees", "merged")
 FIXED = MODELS + ("kriging_stable", "kriging_merge", "idw_merge")
 COMBINED = tuple(f"{loc}_{r}" for loc in ("same", "opposite") for r in RULES)
@@ -53,6 +54,11 @@ def contrasts():
     ]
     pairs += simple_effects() + [("111", k) for k in (*SECOND, *PATHS, "full_raw")]
     pairs += [
+        ("column_fixed", "111"),
+        ("column_adaptive", "111"),
+        ("column_adaptive", "column_fixed"),
+        ("column_fixed", "110"),
+        ("column_adaptive", "full_raw"),
         ("delta_off", "delta"),
         ("110", "full_raw"),
         ("111", "graph"),
@@ -100,6 +106,8 @@ def fit_directory(name, seed):
         group = "fit"
     elif name in PATHS:
         group = "pathway"
+    elif name in COLUMNS:
+        group = "column"
     elif name in GEO:
         group = "geography"
     elif name == "attention":
