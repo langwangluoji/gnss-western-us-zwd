@@ -8,7 +8,8 @@ import numpy as np
 import pandas as pd
 import torch as t
 from domain import HERE, STORE, read, table, inputs, digest, immutable, dump
-from replicate import PLAN, LOCK, LOSS, ARCH, INDEX, group, issued, experiments
+from replicate import PLAN, LOCK, LOSS, ARCH, INDEX, group, issued
+from replicate_capacity import FILE, active
 from replicate_train import fingerprint, initialized
 from predict import net, infer
 
@@ -65,6 +66,7 @@ def one(sample, tag, init, sampler, meta, small=False):
         values=digest(path),
         lock=digest(LOCK),
         design=digest(PLAN),
+        allocation=digest(FILE),
         issuance=digest(__file__),
         input=digest(STORE / "references.npz"),
         predict=digest(HERE / "predict.py"),
@@ -79,7 +81,8 @@ def issue(only_ready=False):
     sample = inputs()
     meta = read(LOCK)
     rows = []
-    for tag, init, sampler in experiments():
+    panel = active()
+    for tag, init, sampler in panel.jobs:
         if only_ready and not (group(tag, init, sampler) / "receipt.json").is_file():
             continue
         tic = monotonic()
@@ -88,7 +91,7 @@ def issue(only_ready=False):
         rows.append(rec)
         t.cuda.empty_cache()
     if not only_ready:
-        assert len(rows) == 46
+        assert len(rows) == panel.count
         table(INDEX, pd.DataFrame(rows))
 
 

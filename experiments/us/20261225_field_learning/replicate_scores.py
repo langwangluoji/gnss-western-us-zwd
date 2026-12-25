@@ -10,8 +10,6 @@ from domain import HERE, STORE, ROOT, WORK, read, table, digest, inputs
 from replicate import (
     INITIAL,
     ORDER,
-    CELLS,
-    ARCH,
     LOSS,
     LOSS_MODELS,
     LOCK,
@@ -20,8 +18,8 @@ from replicate import (
     group,
     issued,
     uses_archive,
-    experiments,
 )
+from replicate_capacity import active, FILE, COMPLETE
 from resampling import (
     Blocks,
     Macro,
@@ -44,11 +42,14 @@ END = (0, 6)
 
 
 def evidence(inventory=False):
+    if inventory and not FILE.is_file():
+        return dict(pending=[FILE.name, INDEX.name], trained=0)
+    panel = active()
     if inventory and not INDEX.is_file():
         return dict(
             pending=[INDEX.name],
             trained=sum(
-                (group(*member) / "receipt.json").exists() for member in experiments()
+                (group(*member) / "receipt.json").exists() for member in panel.jobs
             ),
         )
     meta = read(LOCK)
@@ -61,8 +62,11 @@ def evidence(inventory=False):
         assert digest(src) == sha
     data = inputs()
     frame = pd.read_csv(INDEX, dtype={"model": str})
-    keys = list(experiments())
-    assert list(zip(frame.model, frame.init, frame.order)) == keys and len(keys) == 46
+    keys = list(panel.jobs)
+    assert (
+        list(zip(frame.model, frame.init, frame.order)) == keys
+        and len(keys) == panel.count
+    )
     for item, member in zip(frame.to_dict(orient="records"), keys):
         tag, ini, order = member
         path = issued(*member)
@@ -81,6 +85,7 @@ def evidence(inventory=False):
             HERE / "replicate_issue.py"
         )
         assert item["predict"] == digest(HERE / "predict.py")
+        assert item["allocation"] == digest(FILE)
         assert item["input"] == digest(STORE / "references.npz")
         assert item["receipt"] == digest(folder / "receipt.json")
         assert item["weights"] == rec["weights"] == digest(folder / "final.pt")
@@ -93,6 +98,7 @@ def evidence(inventory=False):
             assert d["p"].shape == (2676, 150, 7) and np.isfinite(d["p"]).all()
     return dict(
         plan=digest(PLAN),
+        allocation=digest(FILE),
         index=digest(INDEX),
         lock=digest(LOCK),
         members=len(keys),
@@ -101,12 +107,17 @@ def evidence(inventory=False):
 
 
 def augment(v):
-    return {
+    out = {
         **v,
         **differences(
             v, [("111", name) for name in ("attention", "110", "101", "011")]
         ),
     }
+    if "GQH" not in out and {"111", "101", "011", "001"} <= set(v):
+        out["GQ_given_H"] = (v["111"] - v["101"]) - (v["011"] - v["001"])
+        if "000" in v:
+            out["111-000"] = v["111"] - v["000"]
+    return out
 
 
 def objective_differences(v):
@@ -125,14 +136,14 @@ def objective_differences(v):
 def split(x):
     """Finite two-way sum-of-squares identity on initialization x schedule."""
     x = np.asarray(x, float)
-    assert x.shape == (3, 2) and np.isfinite(x).all()
+    assert x.shape in ((2, 2), (3, 2)) and np.isfinite(x).all()
     mean = x.mean()
     a = x.mean(1, keepdims=True) - mean
     b = x.mean(0, keepdims=True) - mean
     residual = x - mean - a - b
     st = np.square(x - mean).sum()
     si = 2 * np.square(a).sum()
-    so = 3 * np.square(b).sum()
+    so = x.shape[0] * np.square(b).sum()
     sr = np.square(residual).sum()
     np.testing.assert_allclose(si + so + sr, st, atol=1e-12, rtol=1e-11)
     return dict(
@@ -148,8 +159,11 @@ def split(x):
     )
 
 
-def crossings(bank):
-    per = {key: augment({tag: bank[tag, *key] for tag in ARCH}) for key in CELLS}
+def crossings(bank, panel=COMPLETE):
+    per = {
+        key: augment({tag: bank[tag, *key] for tag in panel.arch})
+        for key in panel.cells
+    }
     rows = []
     for (ini, order), d in per.items():
         rows.extend(
@@ -157,9 +171,9 @@ def crossings(bank):
             for tag, x in d.items()
         )
     terms = []
-    for key in per[CELLS[0]]:
-        a = np.array([per[c][key] for c in CELLS]).reshape(
-            len(INITIAL), len(ORDER), len(ENDPOINTS)
+    for key in per[panel.cells[0]]:
+        a = np.array([per[c][key] for c in panel.cells]).reshape(
+            len(panel.initial), len(ORDER), len(ENDPOINTS)
         )
         for m, ep in enumerate(ENDPOINTS):
             terms.append(dict(model=key, endpoint=ep, **split(a[:, :, m])))
@@ -169,11 +183,13 @@ def crossings(bank):
 def development():
     from dev_statistics import dev_data, direct
 
+    panel = active()
     ts, q, y, labels = dev_data()
     dens = np.array([int(round(100 * float(k.split("_")[-1]))) for k in labels])
     data = {}
     for tag, init, order in [
-        *((k, *cell) for k, cell in product(ARCH, CELLS)),
+        *((k, *cell) for k, cell in product(panel.arch, panel.cells)),
+        *(("111", s, s) for s in ORDER if "111" not in panel.arch),
         *((k, s, s) for k, s in product(LOSS_MODELS[1:], ORDER)),
     ]:
         folder = group(tag, init, order)
@@ -192,17 +208,21 @@ def development():
         use = dens == d
         assert use.sum() == 3
         b = {key: x[use].mean(0) for key, x in data.items()}
-        fits, summary = crossings(b)
-        rows.append(fits.assign(density=d))
-        variations.append(summary.assign(density=d))
+        if panel.arch:
+            fits, summary = crossings(b, panel)
+            rows.append(fits.assign(density=d))
+            variations.append(summary.assign(density=d))
         for order in ORDER:
             a = objective_differences({t: b[t, order, order] for t in LOSS_MODELS})
             for key, f in a.items():
                 losses.append(
                     dict(density=d, model=key, seed=order, **dict(zip(ENDPOINTS, f)))
                 )
-    table(HERE / "replicate_dev.csv", pd.concat(rows, ignore_index=True))
-    table(HERE / "replicate_variation.csv", pd.concat(variations, ignore_index=True))
+    if rows:
+        table(HERE / "replicate_dev.csv", pd.concat(rows, ignore_index=True))
+        table(
+            HERE / "replicate_variation.csv", pd.concat(variations, ignore_index=True)
+        )
     table(HERE / "replicate_loss.csv", pd.DataFrame(losses))
 
 
@@ -214,18 +234,18 @@ def prediction(tag, ini, order):
         return d["p"].astype(float)
 
 
-def factorial_scores(ts, q, y, loader, minimum=120, draws=DRAWS):
+def factorial_scores(ts, q, y, loader, minimum=120, draws=DRAWS, panel=COMPLETE):
     macro = Macro(Blocks(ts, q, draws=draws), np.isfinite(y), minimum)
     raw = {}
     bank = {}
-    for tag in ARCH:
+    for tag in panel.arch:
         cells = []
-        for init, order in CELLS:
+        for init, order in panel.cells:
             est = macro.evaluate(loader(tag, init, order) - y)[:, 0, 0]
             raw[tag, init, order] = est[0]
             cells.append(est)
         bank[tag] = np.mean(cells, axis=0)
-    df, ss = crossings(raw)
+    df, ss = crossings(raw, panel)
     avg = augment(bank)
     paired = pd.concat(
         [
@@ -334,7 +354,9 @@ def loss_scores(ts, q, y, loader, minimum=120, draws=DRAWS):
 def run(sample, y, folder, seal, draws=DRAWS):
     assert evidence() == seal["fixed"]["replication"]
     args = sample["ts"], sample["q"], y.astype(float), prediction
-    members, ss, estimates = factorial_scores(*args, draws=draws)
+    panel = active()
+    if panel.arch:
+        members, ss, estimates = factorial_scores(*args, draws=draws, panel=panel)
     detail, loss = loss_scores(*args, draws=draws)
     original = pd.read_csv(folder / "mean_seed.csv", dtype={"model": str})
     delta = pd.read_csv(folder / "difference_seed.csv", dtype={"name": str})
@@ -344,12 +366,24 @@ def run(sample, y, folder, seal, draws=DRAWS):
         )
         right = delta[delta.seed == s].set_index("name")
         expected = pd.concat([left[ENDPOINTS], right[ENDPOINTS]])
-        actual = members[(members.init == s) & (members.order == s)].set_index("model")[
-            ENDPOINTS
-        ]
-        np.testing.assert_allclose(
-            actual, expected.loc[actual.index], atol=2e-9, rtol=1e-9
-        )
+        if panel.arch:
+            actual = members[(members.init == s) & (members.order == s)].set_index(
+                "model"
+            )[ENDPOINTS]
+            if "GQ_given_H" in actual.index:
+                expected.loc["GQ_given_H"] = (
+                    left.loc["111", ENDPOINTS]
+                    - left.loc["011", ENDPOINTS]
+                    - left.loc["101", ENDPOINTS]
+                    + left.loc["001", ENDPOINTS]
+                )
+            if "111-000" in actual.index:
+                expected.loc["111-000"] = (
+                    left.loc["111", ENDPOINTS] - left.loc["000", ENDPOINTS]
+                )
+            np.testing.assert_allclose(
+                actual, expected.loc[actual.index].to_numpy(float), atol=2e-9, rtol=1e-9
+            )
         for label in ("111", "marginal"):
             row = detail[
                 (detail.model == label)
@@ -362,13 +396,16 @@ def run(sample, y, folder, seal, draws=DRAWS):
                 atol=2e-9,
                 rtol=1e-9,
             )
-    for name, data in (
-        ("replicate_members", members),
-        ("replicate_variation", ss),
-        ("replicate_scores", estimates),
-        ("loss_members", detail),
-        ("loss_scores", loss),
-    ):
+    parts = [("loss_members", detail), ("loss_scores", loss)]
+    if panel.arch:
+        parts.extend(
+            [
+                ("replicate_members", members),
+                ("replicate_variation", ss),
+                ("replicate_scores", estimates),
+            ]
+        )
+    for name, data in parts:
         table(folder / (name + ".csv"), data)
 
 
