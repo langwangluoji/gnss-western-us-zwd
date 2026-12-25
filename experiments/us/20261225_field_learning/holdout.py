@@ -53,6 +53,7 @@ def run(stage):
         import route_scores
         import query_scores
         import thin_scores
+        import information
         import replicate_scores
 
         regional_port.run(args[0], args[1], EVIDENCE, read(SEAL)["content"])
@@ -61,6 +62,7 @@ def run(stage):
         route_scores.western(args[0], args[1], EVIDENCE, read(SEAL)["content"])
         query_scores.run(args[0], args[1], EVIDENCE, read(SEAL)["content"])
         thin_scores.run(args[0], args[1], EVIDENCE, read(SEAL)["content"])
+        information.run(args[0], args[1], EVIDENCE, read(SEAL)["content"])
         replicate_scores.run(args[0], args[1], EVIDENCE, read(SEAL)["content"])
     elif stage == "increments":
         increments.run(*args)

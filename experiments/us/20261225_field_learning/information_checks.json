@@ -1,0 +1,11 @@
+{
+  "code": "ab2564b67351340278090f8f81a51a7d8d68c0bbf76b09bac07d0783059aee5f",
+  "design": "e590df89a20cf375a22c37fe92eb3af53fa6c715b1bba658b618a3bb84ca0c45",
+  "rows": 288,
+  "variances": {
+    "index": "ad6fcd9a53855136408083c57c1fa665b2d60f9a50cabdb8a6ef2e8d0a017ff6",
+    "issues": 669,
+    "packets": 17,
+    "pairs": 625
+  }
+}
