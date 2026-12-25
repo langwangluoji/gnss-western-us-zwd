@@ -10,6 +10,7 @@ from release import EVIDENCE, RECEIPT, QUALITY, released
 from seal import SEAL
 from catalog import ALL
 import point_analysis
+import persistence
 import strata
 import increments
 import moment_intervals
@@ -45,6 +46,7 @@ def run(stage):
     elif stage == "means":
         point_analysis.run(*args)
         strata.run(*args)
+        persistence.run(*args)
     elif stage == "increments":
         increments.run(*args)
         moment_intervals.run(*args)

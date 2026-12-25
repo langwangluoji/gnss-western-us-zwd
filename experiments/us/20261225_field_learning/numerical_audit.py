@@ -69,6 +69,12 @@ def run(sample, y, lat, folder):
             if row.region == "all":
                 values[tag] = independent
     assert len(values) == 56
+    persistence = load("persistence")
+    for row in persistence.itertuples():
+        np.testing.assert_allclose(
+            row.forecast, values[row.model][row.lead], rtol=1.0e-9
+        )
+        np.testing.assert_allclose(row.estimate, row.forecast - row.hold, atol=1.0e-8)
     comparisons = load("mean_ci")
     current = comparisons[
         (comparisons.region == "all")
