@@ -1,0 +1,63 @@
+{
+  "alignment": "Reported release date in UTC with two accepted launches 8-16 hours apart. Only common full profiles and pressure joins in 2014-19. GNSS forecasts are at the sounding site. Unobserved days are excluded from both sides of every paired mean.",
+  "offline_exports": {
+    "annual": {
+      "hash": "9f0714e59525d302a27e34d39dfc7c21552121a9eea032b6a1bc6deae73844ff",
+      "rows": 1456
+    },
+    "issues": {
+      "hash": "8399ababd789376c6d9c17c218275d98abf403972b9ccb568efa97bea13194b2",
+      "rows": 575488
+    },
+    "launches": {
+      "hash": "8304ebe469c02f9ce20bacd7bcce1a9d5e69c082ad62f7e6bbe29ad2f8bfa6a9",
+      "rows": 34434
+    },
+    "paired_days": {
+      "hash": "8286c1a06debbd71fe0eb70b8044575df0b87d4ed336203b610078fb923710e7",
+      "rows": 32064
+    },
+    "site_scores": {
+      "hash": "9e2e469ac22b311832a254cdcf4d50882c49b44aa96ef66585634d5df36f24be",
+      "rows": 29536
+    }
+  },
+  "original": {
+    "artifacts/ground_field_v2/horizon90/column_checks/matched.csv": "c2424b6fdc26b4de83396cf62fc74477e40a8ba0aae8f087df943b60a9591603",
+    "artifacts/ground_field_v2/horizon90/soundings/igra_daily.csv": "6ea3cafa116759befbbd2f5dd9db86e1b79946cb2988e37c8340f023176f9c57",
+    "experiments/us/20261224_horizon90/audit/column_closure.csv": "13f88f0badcbe9133d6fb760cf511d729f8ce792563a0282a1be0eb25be2b517",
+    "experiments/us/20261224_horizon90/audit/column_scores.csv": "59ba4ec14d3da02f2acdb608c33695f910434214809892337db13941a9bebf74",
+    "experiments/us/20261224_horizon90/evidence/paired_years.csv": "c7ae10fc3065e7831af42197a56a3a8a87d35234c5e9ed9b27da4d0da817fb69",
+    "experiments/us/20261224_horizon90/local_input.csv": "a52b1bf42150ff0937d0b0b195b1adf22f4ff7044bfad30348b56dbf54ce76c5",
+    "experiments/us/20261224_horizon90/seal.json": "a0005a4f9c02cd6e065477f4d3bccd15d47babaf264b296f77b595b883c8de18"
+  },
+  "rechecked": {
+    "local": {
+      "cells": 1176,
+      "differences": {
+        "bias": 4.986600465883839e-09,
+        "mae": 4.992251945168391e-09,
+        "records": 0.0,
+        "rmse": 4.999265001970343e-09,
+        "sites": 0.0
+      }
+    },
+    "western": {
+      "cells": 224,
+      "differences": {
+        "bias": 4.991262514408845e-09,
+        "mae": 4.967438016478809e-09,
+        "records": 0.0,
+        "rmse": 4.9946322633331874e-09,
+        "sites": 0.0
+      }
+    }
+  },
+  "script": "f6f7d583ee4ce7a47b74718e3d0bd717ce36c5fc067c6e3e597377d0ed434510",
+  "summary": {
+    "annual": "91a623666a56203befdf5f0c300dfc46590ee5b5f1cac132d004e52a073fa358",
+    "calendar": "5ec6326fdb8e7783310b355626087a322ebb7844eee75e875ea7ea916d5e037b",
+    "counts": "c80bd4562fd43cbc152722024d8c474a1e02ce12153ac2eeba32bd48b31385f0",
+    "layers": "50cd5d7ab906a33e0c4b65dd6e6d695c661847041c13c675e1003806adaa3e51"
+  }
+}
