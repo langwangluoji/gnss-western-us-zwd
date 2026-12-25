@@ -257,6 +257,7 @@ def assemble(audit=False):
     import thin_scores
     import condition_scores
     import next_hour_scores
+    import update_scale
     import acquisition_scores
     import snapshot_scores
     import information
@@ -277,6 +278,7 @@ def assemble(audit=False):
     summary["thinning"] = thin_scores.evidence(inventory=audit)
     summary["conditioning"] = condition_scores.evidence(inventory=audit)
     summary["next_hour"] = next_hour_scores.evidence(inventory=audit)
+    summary["update_scale"] = update_scale.evidence(inventory=audit)
     summary["acquisition"] = acquisition_scores.evidence(inventory=audit)
     summary["snapshot"] = snapshot_scores.evidence(inventory=audit)
     summary["information"] = information.evidence(inventory=audit)

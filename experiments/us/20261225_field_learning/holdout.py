@@ -55,6 +55,7 @@ def run(stage):
         import thin_scores
         import condition_scores
         import next_hour_scores
+        import update_scale_scores
         import acquisition_scores
         import snapshot_scores
         import information
@@ -72,6 +73,7 @@ def run(stage):
         sector_scores.run(*args, read(SEAL)["content"])
         condition_scores.run(args[0], args[1], EVIDENCE, read(SEAL)["content"])
         next_hour_scores.run(args[0], args[1], EVIDENCE, read(SEAL)["content"])
+        update_scale_scores.run(args[0], args[1], EVIDENCE, read(SEAL)["content"])
         acquisition_scores.run(args[0], args[1], EVIDENCE, read(SEAL)["content"])
         snapshot_scores.run(args[0], args[1], EVIDENCE, read(SEAL)["content"])
         reflection_support.run(args[0], args[1], EVIDENCE, read(SEAL)["content"])
