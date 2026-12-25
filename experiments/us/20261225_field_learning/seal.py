@@ -251,10 +251,12 @@ def assemble(audit=False):
     from regional_port import evidence
     import inductive_port
     import route_scores
+    import coherence_issue
 
     summary["regional"] = evidence(inventory=audit)
     summary["inductive"] = inductive_port.evidence(inventory=audit)
     summary["routing"] = route_scores.evidence(inventory=audit)
+    summary["coherence"] = coherence_issue.evidence(inventory=audit)
     log = []
     waiting = []
     for tag in MAIN:

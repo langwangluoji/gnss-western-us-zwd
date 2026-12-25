@@ -62,6 +62,9 @@ def run(stage):
     elif stage == "joint":
         joint_validation.run(*args)
         distribution.run(*args)
+        import coherence_score
+
+        coherence_score.run(*args)
     elif stage == "checks":
         import numerical_audit
 

@@ -1,0 +1,16 @@
+{
+  "fit": "05e9f1135fa31169659af4bc17cec9314c539431d6803287b474444eb593cf72",
+  "issuance": "dbf1610f4525d7342c3039622cba8545977a5e6b84a6f223fe62e1ed2420bd2e",
+  "sample": "0df9e8109e27edddfbeef07924a2923f260bfcbafec86c711d9a1f56394f7d47",
+  "seeds": {
+    "17": {
+      "forecast": "7bfa2a29f1e3a205933fc2103537d8b434f4ae02e69c6dd8897c9abfa42e9065",
+      "shares": "7a1a86c4fefa5d1fb652130b85e9eeee24bfe39818b2448539220009eb121849"
+    },
+    "42": {
+      "forecast": "0df9ef53959bca097b5869623dc47c8f01bf84dffa429c6ac16178d25f4800e0",
+      "shares": "f5ea9ee88efe8304f0decf4e22eea09678e43b30815461a6ff9cfefcb0f4012d"
+    }
+  },
+  "table": "2b75d2fc83cb6e3c5ba4603aa2c2ec91d78d337da9bc7fa22af00b40f4a90644"
+}

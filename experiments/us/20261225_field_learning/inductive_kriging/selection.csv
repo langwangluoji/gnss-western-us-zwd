@@ -1,0 +1,7 @@
+method,scale,rmse,selected
+lift,50,17.6043550224,False
+lift,100,15.4676260443,False
+lift,200,15.3057241935,True
+raw,50,23.9071805155,False
+raw,100,21.6356801082,False
+raw,200,21.2156305431,True
