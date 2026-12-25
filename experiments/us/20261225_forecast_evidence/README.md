@@ -4,6 +4,8 @@ A forecast starts after nominal UTC day 0 and predicts the 90 following daily me
 
 ## Reproduce the numerical summaries
 
+The [NGL-only training and prediction replay](ngl_replay/) reconstructs 334,506 examples from public reference archives and independently scores four forecasts on the two western site lists.
+
 Use a checkout containing the adjacent experiment folders. From the repository root run the following with Python 3.10 or later. The default checks need only the tracked files and the standard library. The optional history check uses a recent Git with `--no-lazy-fetch` and the six local commits listed below.
 
 ```powershell

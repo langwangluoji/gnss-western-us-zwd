@@ -1,0 +1,90 @@
+{
+  "annual_sha256": "6cbe2301a9c51ad676c529d5f70819e452fbee11f0f97aed9c211cc303be364e",
+  "equal_to_printed_precision": true,
+  "examples_equal": true,
+  "identical_forecasts": 32,
+  "max_by_metric": {
+    "bias": 4.978975010061504e-09,
+    "mae": 4.97430718837677e-09,
+    "mse": 4.982439349987544e-09,
+    "pooled_bias": 4.929675778697629e-09,
+    "pooled_mae": 4.967905198327571e-09,
+    "pooled_rmse": 4.978183199000341e-09,
+    "rmse": 4.909225026494823e-09
+  },
+  "max_difference": 4.982439349987544e-09,
+  "means_sha256": "7a10e55e356c5d8df228725af2bfaec2477230cf10481cb2ae14966bfbfc1ef4",
+  "metrics": [
+    "rmse",
+    "mae",
+    "bias",
+    "mse",
+    "pooled_rmse",
+    "pooled_mae",
+    "pooled_bias"
+  ],
+  "statistics_identical": false,
+  "table_rows": 112,
+  "year_rows": 448,
+  "max_auxiliary_matrix_difference": 1.6653345369377348e-16,
+  "weights": {
+    "17": "c983ad4ef02ae09b88412ee1be32e0db2291372b412565a706b6d3e199c7dfeb",
+    "42": "604ed88c8fedd55152a83ff72b6756867d371a69558ce94f5bfb63784c9032b9",
+    "73": "94eab41ac7dcf49827f75b1d8efed220a58ecb361f659c23b9f52c31ac997b0c"
+  },
+  "weights_equal": true,
+  "fit": {
+    "device": "cuda",
+    "numpy": "2.3.5",
+    "python": "3.11.13",
+    "samples": 334506,
+    "sources": "c31c329606210aa3c941ec1a6429917583bd1c712d0e0b0e436e923ce2a5ac5c",
+    "torch": "2.8.0+cu129"
+  },
+  "inputs": [
+    {
+      "archives": 2183,
+      "bytes": 4792916168,
+      "digest": "f9605c673413bdcb6ca0e0817c2be28620ce078595589d69fd494cf90bf18547",
+      "format_exclusions": 0,
+      "missing": 183,
+      "published_match": true,
+      "role": "prior",
+      "sites": 182,
+      "valid_days": 739079
+    },
+    {
+      "archives": 780,
+      "bytes": 1672917479,
+      "digest": "be28439abd7b5960005efefd6b59933984d56015bbf3b556414242d6e8cfaea6",
+      "format_exclusions": 0,
+      "missing": 130,
+      "published_match": true,
+      "role": "references",
+      "sites": 182,
+      "valid_days": 260092
+    },
+    {
+      "archives": 783,
+      "bytes": 1706923212,
+      "digest": "b971b5c23c7c556e990a73aac28a8d25c84145e5ea9442c9161f4c1ea24bc1e0",
+      "format_exclusions": 0,
+      "missing": 105,
+      "published_match": null,
+      "role": "sealed",
+      "sites": 222,
+      "valid_days": 265955
+    },
+    {
+      "archives": 370,
+      "bytes": 700616072,
+      "digest": "d7ffa4ffef7390fbab5f9c5a8f1171f31be5ecc26a15f2090d79454ace4abae6",
+      "format_exclusions": 0,
+      "missing": 30,
+      "published_match": null,
+      "role": "transfer",
+      "sites": 100,
+      "valid_days": 108105
+    }
+  ]
+}
