@@ -1,0 +1,33 @@
+{
+  "code": "a9fe8b45165d03784f20f1917c75a655ab482047f05285ce1578adeb8606dd45",
+  "issued": [
+    {
+      "seed": 17,
+      "sha": "eebd74a5e5d4d2bb3f01330c0748363d74c2e2892cdcefe5fbd8fa3cf3076991",
+      "source": "5f72ef4b0b6f1bec9603f05c43c26ef356715fe12089c715a4dafaa7e4dff393"
+    },
+    {
+      "seed": 42,
+      "sha": "1c2e6cca95836a722ae1af33e8e23167bb03017e76b6929d1d649bc4a0cc0879",
+      "source": "57dda95e4763882a486813cca966d860e85ba6b61af7b7488583aa386813d3b2"
+    }
+  ],
+  "methods": [
+    "ref_neural",
+    "ref_field",
+    "ref_spectral",
+    "fit_neural",
+    "fit_field",
+    "fit_spectral",
+    "fit_fresh",
+    "combined"
+  ],
+  "origin": {
+    "count": 2,
+    "issued": "bbe2ef3205a7516eb47becba25704eb1c7b862dc3da6d5e1259c93198e517446",
+    "issues": 669,
+    "reports": 94831
+  },
+  "plan": "c4d0a0fb84b22016e5e919f8071c40e09637aeb3de58bd703bcace554f88a3ed",
+  "training": "0776db10582b2f6d1540efe351b430b61cf961be79ceeee1e2857a213cb7fdcd"
+}
