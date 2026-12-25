@@ -1,0 +1,50 @@
+{
+  "clipping": [
+    {
+      "early_values": 10542112,
+      "kind": "rebase",
+      "minimum": -5.71570587158,
+      "model": "short",
+      "negative": 148
+    },
+    {
+      "early_values": 10542112,
+      "kind": "rebase",
+      "minimum": -8.05735778809,
+      "model": "week_west",
+      "negative": 231
+    },
+    {
+      "early_values": 10542112,
+      "kind": "replace",
+      "minimum": 0.0,
+      "model": "short",
+      "negative": 0
+    },
+    {
+      "early_values": 10542112,
+      "kind": "replace",
+      "minimum": 0.0,
+      "model": "week_west",
+      "negative": 0
+    }
+  ],
+  "rechecked": {
+    "absolute": 48,
+    "contrasts": 128
+  },
+  "sources": {
+    "ledger.json": "0e842c0aac405d63f3e40087d0c60718b558f2380fd84cc3e9a08c64aacc31c2",
+    "summarize_changes.py": "bb58c4944a7de90ea9295e50c33678065a0eca55bc8f74b9aa65c1a0bdd42719",
+    "summary.csv": "befe9b1e010fb4102282a84519fc48c3adcc711516f35423edb3b1f452c91db6",
+    "windows.csv": "c5d46b668fafd9897f27f8827fe97ccc16a0580e14decc6990ee294f0be61780"
+  },
+  "tables": {
+    "differences": "20988727a6d2cf19d0541bd3d034cf91d2e3359c2c6de9d826457373265b2588",
+    "differences_geography": "696fd54973fc4c7fa672f3dcdebe68f710beeec3d5b1058b4df33ce0cab52757",
+    "differences_years": "1a5873fd27ec224dd4830470b36e11288e758819447e9fe7d0ac685a2fd118c5",
+    "levels": "4dcd6ecfc17eca0bf19045890d0784fdf748d4b76fe7f630bde5b6318551e707",
+    "levels_geography": "95332c7809084aec9ef66d8ec6544fcb9942797c92bdb31532c4f9d2613bc208",
+    "levels_years": "0d793092cbfd5ac3e15dde3d92c9e2f5b0e6d4d495dab45791c9f6a828e0b74f"
+  }
+}

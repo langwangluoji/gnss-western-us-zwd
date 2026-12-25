@@ -1,0 +1,409 @@
+{
+  "sources": {
+    "20261225_forecast_evidence/calendar_changes/change_terms.py": "4b0ae9c275a62c6066dacb795b84f704071e9ac840f20ff7e819cd888faa4c7e",
+    "20261225_forecast_evidence/calendar_changes/design.json": "1fef42102de931cf493cb484d5a509d2063ed78a8e7d075e253d7023f7c1f553",
+    "20261225_forecast_evidence/calendar_changes/reconcile.py": "464a3677a58d9d996d3844da400da4fefc83b76b4001a00c801830e17414c921",
+    "20261225_matched_networks/anomalies/check_pairs.py": "a61e1e06ea5a9b43cd738aabc4f1712b5fc7f7986f69394473246cb3bc77e195",
+    "20261225_matched_networks/anomalies/difference.py": "c6134c2c5199e569e5a18daf755d9c7da4720d8f8d4d8caea1ac1a6e34fdf25b",
+    "20261225_matched_networks/anomalies/evidence/receipt.json": "21a387fe609b0823467e80d7afe3e3b322b52b86f19ace5668712c0d18061116",
+    "20261225_matched_networks/anomalies/inputs.json": "fa1e7911b839958201766519c7167b9dfc73bce26f68f398f9f24f5ddd227683",
+    "20261225_matched_networks/binding.json": "bb6c6da9686fc26ed712ea29f1f0e935983575e9245df73a7411c7ec50b656d4",
+    "20261225_matched_networks/evidence/annual.csv": "c3ee33ac6dbb1285943ea080f0ae0c0bfd9a832051109acb4dcd98193b27ae4e",
+    "20261225_matched_networks/evidence/receipt.json": "83c49b42562f9e3c5a92fdb8bba9b05e4ae8acd46e118be9d864989f678fc797",
+    "20261225_matched_networks/networks.py": "1f231e9f8dd407d844bd7639132264198c85b63037c7aff034d04ab2ee70322e",
+    "20261225_matched_networks/synthesis.py": "3605fecea23d17eb640813c537830fde83e5c65d26e867d0033b09f84f0b08b7"
+  },
+  "tables": {
+    "absolute.csv.gz": "2bd1f96b82df4a70fde91d5f8d7502603503012832a19d0a59bdd224540d2fda",
+    "changes.csv.gz": "329b83a67295e67bef088e14531ab8dfdbf604c9d3e67f766bc72a53085d50e6",
+    "clipping.csv": "9326b93af32a4e92ae98345577e350f1efe34dae7c477422205e3444d4e8890a",
+    "paths.csv": "4c2cc8e7b9adc702b686546721820fe1dbeffa6a7ac4f676738828abd4331ba1"
+  },
+  "verification": [
+    {
+      "checks": {
+        "annual": 216,
+        "diff_changes": {
+          "cases": 0.0,
+          "model_rms": 4.998312874704425e-11,
+          "model_sq": 4.994262781110592e-09,
+          "net": 2.1537971406360157e-09,
+          "season_rms": 4.998312874704425e-11,
+          "season_sq": 4.994262781110592e-09,
+          "sites": 0.0,
+          "target_sq": 4.9974460125667974e-09
+        },
+        "diff_levels": {
+          "bias": 4.973923495299459e-09,
+          "cases": 0.0,
+          "mae": 4.983176538075895e-09,
+          "mse": 4.920053697787807e-09,
+          "rmse": 4.986787871530396e-09,
+          "sites": 0.0
+        },
+        "pairs": 1152
+      },
+      "hashes": {
+        "absolute.csv.gz": "5489d71d3d9d6c41b50e181c95d34bf76f65ceaa0f99598a083dbb1325b304de",
+        "changes.csv.gz": "dfe73d402dfb2e16f574cbbaa4efa0abc468a64f547fd95182c33ed6495b27c3",
+        "clipping.csv": "4a97487286e5ccca0440c8872d21313b72fc0983f85557cd9abd78d9416516ad",
+        "paths.csv": "8efa88e330752d51b9bd36a6a892056c8a6ab7fa67345b789539d6ff77d3c678"
+      },
+      "missing_changes": 0,
+      "missing_levels": 0,
+      "region": "west",
+      "study": "transfer",
+      "valid_curves": 96
+    },
+    {
+      "checks": {
+        "annual": 216,
+        "diff_changes": {
+          "cases": 0.0,
+          "model_rms": 4.999911595859885e-11,
+          "model_sq": 4.997673386242241e-09,
+          "net": 4.996309144189581e-09,
+          "season_rms": 4.999911595859885e-11,
+          "season_sq": 4.997673386242241e-09,
+          "sites": 0.0,
+          "target_sq": 4.984485713066533e-09
+        },
+        "diff_levels": {
+          "bias": 4.998879477025042e-09,
+          "cases": 0.0,
+          "mae": 4.9596025064602145e-09,
+          "mse": 4.992855906493787e-09,
+          "rmse": 4.989072266425865e-09,
+          "sites": 0.0
+        },
+        "pairs": 1152
+      },
+      "hashes": {
+        "absolute.csv.gz": "d927857b4d52a78bd18e89b26d54de3e9bec3356936cbe9152712f5998fe1ddf",
+        "changes.csv.gz": "38a118692854acdba48ca0b979e9eefcffbd1b6f46824a50be2202bdc3c061ca",
+        "clipping.csv": "45477d9e635859da61937977baf26a167a6c65d6c08288d02492b74ee3b62d75",
+        "paths.csv": "a83cde7f3525ff12e202472392f894e9246ffe412459674ec368dbb5394aaee5"
+      },
+      "missing_changes": 0,
+      "missing_levels": 0,
+      "region": "east",
+      "study": "transfer",
+      "valid_curves": 64
+    },
+    {
+      "checks": {
+        "annual": 216,
+        "diff_changes": {
+          "cases": 0.0,
+          "model_rms": 4.9890758191395435e-11,
+          "model_sq": 4.960384103469551e-09,
+          "net": 4.792354957317002e-09,
+          "season_rms": 4.9972470606007846e-11,
+          "season_sq": 4.960384103469551e-09,
+          "sites": 0.0,
+          "target_sq": 4.98357621836476e-09
+        },
+        "diff_levels": {
+          "bias": 4.984823220866019e-09,
+          "cases": 0.0,
+          "mae": 4.986603130419098e-09,
+          "mse": 4.931308694722247e-09,
+          "rmse": 4.996742575258395e-09,
+          "sites": 0.0
+        },
+        "pairs": 1152
+      },
+      "hashes": {
+        "absolute.csv.gz": "11932874bbd5a869b12f867d985f9a13e0755beb23af858c3941156c91701f1c",
+        "changes.csv.gz": "304ef436299765a62bb93bb9d6dbab7dac1cb6cecdc682d7cab45eee36e660ca",
+        "clipping.csv": "3ea7a88c95487e4fdf9f8fb848582e6a8029f4a827ae282e04e0f334171f7107",
+        "paths.csv": "059f2ed1ad02bc157ba8cd35b715f611f8b78b0399cf97697cd4b2010665f6d4"
+      },
+      "missing_changes": 0,
+      "missing_levels": 0,
+      "region": "japan",
+      "study": "transfer",
+      "valid_curves": 64
+    },
+    {
+      "checks": {
+        "annual": 216,
+        "diff_changes": {
+          "cases": 0.0,
+          "model_rms": 4.9748649644243415e-11,
+          "model_sq": 4.916500984109007e-09,
+          "net": 4.966977940057404e-09,
+          "season_rms": 4.998668146072305e-11,
+          "season_sq": 4.963794708601199e-09,
+          "sites": 0.0,
+          "target_sq": 4.973571776645258e-09
+        },
+        "diff_levels": {
+          "bias": 4.969351596884053e-09,
+          "cases": 0.0,
+          "mae": 4.983318646623047e-09,
+          "mse": 4.963126798429585e-09,
+          "rmse": 4.943991882555565e-09,
+          "sites": 0.0
+        },
+        "pairs": 1152
+      },
+      "hashes": {
+        "absolute.csv.gz": "a449117548e6d4e166bf23f00f70e87b9bcaca2e9358ae02ca15eed56f9b8d5b",
+        "changes.csv.gz": "43e52718da7b0f40f8903d88c61b9607e078f70466b838c41a27138c6a232cb4",
+        "clipping.csv": "8fd4e05a617a05ed7d523483d20c287421950ed8301f327cb6c6f38eca1ce597",
+        "paths.csv": "6c0c27c46bc621d5a3b74f26772b9e8c388b2c07c3ad2cbf7857f5bd64a4fbae"
+      },
+      "missing_changes": 0,
+      "missing_levels": 0,
+      "region": "plains",
+      "study": "calendar",
+      "valid_curves": 56
+    },
+    {
+      "checks": {
+        "annual": 216,
+        "diff_changes": {
+          "cases": 0.0,
+          "model_rms": 4.998668146072305e-11,
+          "model_sq": 4.99971974932123e-09,
+          "net": 4.989715307601728e-10,
+          "season_rms": 4.9961812464971445e-11,
+          "season_sq": 4.99971974932123e-09,
+          "sites": 0.0,
+          "target_sq": 4.932417141390033e-09
+        },
+        "diff_levels": {
+          "bias": 4.9827342252228846e-09,
+          "cases": 0.0,
+          "mae": 4.9012216507549056e-09,
+          "mse": 4.955751364832395e-09,
+          "rmse": 4.964991973110955e-09,
+          "sites": 0.0
+        },
+        "pairs": 1152
+      },
+      "hashes": {
+        "absolute.csv.gz": "3aa33501c4f9972bce7a752df9805d451727b5f48f3263b2a67590dad772abdd",
+        "changes.csv.gz": "019f2492929c9876b686bf78f1241c5bd18f324dede639d5b91c26a2c7b5e6e2",
+        "clipping.csv": "49b2605f24b3a78cfc7995da195a55a7027c726c1195fa5133ca60798734f502",
+        "paths.csv": "ae1ce3c9c3a37acf9f3d44a73303a7816f6e2b1857f63e3ec84360dcc59e63ba"
+      },
+      "missing_changes": 4,
+      "missing_levels": 0,
+      "region": "france",
+      "study": "calendar",
+      "valid_curves": 56
+    },
+    {
+      "checks": {
+        "annual": 216,
+        "diff_changes": {
+          "cases": 0.0,
+          "model_rms": 4.979838763574662e-11,
+          "model_sq": 4.912180884275585e-09,
+          "net": 4.931735020363703e-10,
+          "season_rms": 4.979838763574662e-11,
+          "season_sq": 4.912180884275585e-09,
+          "sites": 0.0,
+          "target_sq": 4.805315256817266e-09
+        },
+        "diff_levels": {
+          "bias": 4.9831089254936956e-09,
+          "cases": 0.0,
+          "mae": 4.969249900454997e-09,
+          "mse": 4.9290065362583846e-09,
+          "rmse": 4.9967674442541465e-09,
+          "sites": 0.0
+        },
+        "pairs": 1152
+      },
+      "hashes": {
+        "absolute.csv.gz": "487d07d0a5c7f6f92695f3354535616b5abbcfba8c0ba64d146839915a09cf32",
+        "changes.csv.gz": "901fd0933bd6dda1046ca565e5adb8a16a3b9cf39c10e0c5c499f5e7875d7ab3",
+        "clipping.csv": "ef7076afa001dc6c5f0de473de806137b8749f027839fc6e75edb7939af64530",
+        "paths.csv": "d7a3252ee69684952c1bb7b6ff6fbd17eff5936ebb874e4ca5e6b4acb2cf0a8a"
+      },
+      "missing_changes": 6,
+      "missing_levels": 0,
+      "region": "iberia",
+      "study": "calendar",
+      "valid_curves": 56
+    },
+    {
+      "checks": {
+        "annual": 216,
+        "diff_changes": {
+          "cases": 0.0,
+          "model_rms": 4.9668713586470403e-11,
+          "model_sq": 4.998810254619457e-10,
+          "net": 4.896492100670002e-10,
+          "season_rms": 4.985523105460743e-11,
+          "season_sq": 4.998810254619457e-10,
+          "sites": 0.0,
+          "target_sq": 4.983746748621343e-10
+        },
+        "diff_levels": {
+          "bias": 4.998117475452091e-09,
+          "cases": 0.0,
+          "mae": 4.946279830164713e-09,
+          "mse": 4.943331077811308e-09,
+          "rmse": 4.99219510174953e-09,
+          "sites": 0.0
+        },
+        "pairs": 1152
+      },
+      "hashes": {
+        "absolute.csv.gz": "af7b4cbcb2812ab14d8ddbe860f600963e567c1eb77560b5df6c58928645c180",
+        "changes.csv.gz": "b1550794f9d8d146dbf314f51e0d2d106660c8b89914dead60deeb3d77dd7dcf",
+        "clipping.csv": "b825a37f9095a2f66d25568f7926088f901399f6223342dd79fbd7895fe24780",
+        "paths.csv": "2628490709c13f856d646a06b30d80e061fc845c9d1a68667f798e02f4f5db9e"
+      },
+      "missing_changes": 80,
+      "missing_levels": 16,
+      "region": "nordic",
+      "study": "calendar",
+      "valid_curves": 56
+    },
+    {
+      "checks": {
+        "annual": 216,
+        "diff_changes": {
+          "cases": 0.0,
+          "model_rms": 4.994404889657744e-11,
+          "model_sq": 4.989260560250841e-09,
+          "net": 4.863409230893012e-09,
+          "season_rms": 4.9976023319686647e-11,
+          "season_sq": 4.989260560250841e-09,
+          "sites": 0.0,
+          "target_sq": 4.989260560250841e-09
+        },
+        "diff_levels": {
+          "bias": 4.944483586455384e-09,
+          "cases": 0.0,
+          "mae": 4.98603647258733e-09,
+          "mse": 4.99619545735186e-09,
+          "rmse": 4.966631550473721e-09,
+          "sites": 0.0
+        },
+        "pairs": 1152
+      },
+      "hashes": {
+        "absolute.csv.gz": "d74aa4009dfa0a301f817c0655f861d9d67d1faf6f8f23dd86bc3eeff149c219",
+        "changes.csv.gz": "901561dcd8a142c56c5d211769e8ac06a97a1f41a16f4a74addc4872374ee134",
+        "clipping.csv": "b56d1de5ab1852dee2511560fdf597f000c26122583909c776bcf38cd289c12c",
+        "paths.csv": "51e1f1ea202db3322a885f514e9e6b91b82dd260341cea31a3a7f669dcd16f51"
+      },
+      "missing_changes": 4,
+      "missing_levels": 0,
+      "region": "west",
+      "study": "pacific",
+      "valid_curves": 40
+    },
+    {
+      "checks": {
+        "annual": 216,
+        "diff_changes": {
+          "cases": 0.0,
+          "model_rms": 4.994404889657744e-11,
+          "model_sq": 4.917637852486223e-09,
+          "net": 4.9990376282949e-09,
+          "season_rms": 4.994582525341684e-11,
+          "season_sq": 4.960384103469551e-09,
+          "sites": 0.0,
+          "target_sq": 4.98494046041742e-09
+        },
+        "diff_levels": {
+          "bias": 4.963826603227028e-09,
+          "cases": 0.0,
+          "mae": 4.9978545746398595e-09,
+          "mse": 4.857042767980602e-09,
+          "rmse": 4.973072620373387e-09,
+          "sites": 0.0
+        },
+        "pairs": 1152
+      },
+      "hashes": {
+        "absolute.csv.gz": "01a83e7239817738af63321832b9003bd2d8bdb92d15937735e830a7ce9ea1f3",
+        "changes.csv.gz": "ea92cb57c131128c17c39f33cbe24e82ab776dcf3c59d4154ec6674c762b7ec1",
+        "clipping.csv": "ddfbfd5c39223d5fc9a6a642868f108da6482811ef785dceeb0c8546aee970e0",
+        "paths.csv": "82f3776912af3a2740452c3594b35ac90f2b47542024cd247847ed699483445a"
+      },
+      "missing_changes": 0,
+      "missing_levels": 0,
+      "region": "japan",
+      "study": "pacific",
+      "valid_curves": 40
+    },
+    {
+      "checks": {
+        "annual": 216,
+        "diff_changes": {
+          "cases": 0.0,
+          "model_rms": 4.993339075554104e-11,
+          "model_sq": 4.978346623829566e-09,
+          "net": 4.685489329858683e-09,
+          "season_rms": 4.998668146072305e-11,
+          "season_sq": 4.978346623829566e-09,
+          "sites": 0.0,
+          "target_sq": 4.983007784176152e-09
+        },
+        "diff_levels": {
+          "bias": 4.965521771538306e-09,
+          "cases": 0.0,
+          "mae": 4.977330547717429e-09,
+          "mse": 4.994376467948314e-09,
+          "rmse": 4.988251589566062e-09,
+          "sites": 0.0
+        },
+        "pairs": 1152
+      },
+      "hashes": {
+        "absolute.csv.gz": "baa0154c4c20fc9b8f12691ab66c31fbb3e0ee2a74c2e11de1d06a4ece21b947",
+        "changes.csv.gz": "c2bb12cc760748e8a22047fdbc9d1385d8dc2663addab1f7d3747d49da5ababe",
+        "clipping.csv": "a75b7c11620aa99c46cb24e8ca1358f32f3f6d322031c587aa6435fd578e786e",
+        "paths.csv": "31a0893c94ff7f4413e45082c1787e103fc5f51d46b3501cafbd332ab8b9269e"
+      },
+      "missing_changes": 2,
+      "missing_levels": 0,
+      "region": "zealand",
+      "study": "pacific",
+      "valid_curves": 40
+    },
+    {
+      "checks": {
+        "annual": 216,
+        "diff_changes": {
+          "cases": 0.0,
+          "model_rms": 4.9965365178650245e-11,
+          "model_sq": 4.96106622449588e-09,
+          "net": 4.733237801701762e-09,
+          "season_rms": 4.9960036108132044e-11,
+          "season_sq": 4.96106622449588e-09,
+          "sites": 0.0,
+          "target_sq": 4.927187546854839e-09
+        },
+        "diff_levels": {
+          "bias": 4.977175227516284e-09,
+          "cases": 0.0,
+          "mae": 4.934111785814821e-09,
+          "mse": 4.9457469231128925e-09,
+          "rmse": 4.988658375282284e-09,
+          "sites": 0.0
+        },
+        "pairs": 1152
+      },
+      "hashes": {
+        "absolute.csv.gz": "ba1debeb6a78ffdd1a68cd48a5e411e28e2ec4961c1117dd38b8a27ea47adc21",
+        "changes.csv.gz": "7c2f35ecbb68fe059435e8599274bf598ce5bab698439f9a72cf4435b7a8ac92",
+        "clipping.csv": "c9f7c6a67eecc3863e61d49539ae0b5a7eb7c850237aec9a6d018f0b50d52317",
+        "paths.csv": "48d34c61dd6d881a19c149bf1cef211e9e3e9b7a8d5772a7f502a5722656de92"
+      },
+      "missing_changes": 74,
+      "missing_levels": 0,
+      "region": "australia",
+      "study": "pacific",
+      "valid_curves": 40
+    }
+  ]
+}
