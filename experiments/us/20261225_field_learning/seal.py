@@ -256,6 +256,7 @@ def assemble(audit=False):
     import map_record
     import thin_scores
     import margin_cal
+    import lag_fit
 
     summary["regional"] = evidence(inventory=audit)
     summary["inductive"] = inductive_port.evidence(inventory=audit)
@@ -265,6 +266,7 @@ def assemble(audit=False):
     summary["illustrations"] = map_record.evidence(inventory=audit)
     summary["thinning"] = thin_scores.evidence(inventory=audit)
     summary["margins"] = margin_cal.evidence(inventory=audit)
+    summary["lag"] = lag_fit.evidence(inventory=audit)
     log = []
     waiting = []
     for tag in MAIN:

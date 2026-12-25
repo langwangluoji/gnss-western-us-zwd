@@ -1,0 +1,26 @@
+{
+  "scope": "Supplementary western test of cross-site lag dependence after temporal whitening at each query. The primary predictors, primary family and prior scoring plans are unchanged.",
+  "lock": "After seeing the 2019 covariance results and before fitting any cross-lag coefficients or reading the new spatial observations. No new training of the base neural network.",
+  "fixed": "Both continued seeds, original 2019 scalar scales and temporal factors. Keep all seven field_ml spatial innovation blocks and the complete single-site seven-lead law fixed. In physical units, concurrent cross-site covariances at positive leads may change.",
+  "basis": "Between innovations k and k+1 sum stationary atoms a in s30, s75, s150, h75, s1500 times sqrt(w_ka w_(k+1)a). Multiply each by eta_k r/(2 ell_a) + (2/3) beta_k dot (x_j-x_i)/ell_a, with projected kilometres, horizontal distance r and length ell_a. Other off-time blocks are zero. Identity, constant and conditioned atoms retain their original blocks.",
+  "bound": "The 2D exponential spectrum gives a real radial multiplier of magnitude <=1 and an imaginary odd vector multiplier of norm <=1. The joint coefficient norm is <=0.49 at each transition, hence positive definiteness by spectral diagonal dominance, congruence and the vertical Schur product.",
+  "models": {
+    "parent": "field_ml, zero off-time blocks",
+    "even": "eta only",
+    "odd": "two fixed projected components of beta only",
+    "full": "eta and both fixed components of beta",
+    "state": "eta and beta=gamma u determined at issue time",
+    "reverse": "same state coefficients with u reversed, no refitting"
+  },
+  "direction": "Use reference sites with finite values at t-6, t-3, t. Let a,b be successive three-hour ZWD increments scaled by exp(clip(height_km/2.2,-1,1)). Normalize sum over i<j exp(-r/100)(a_i b_j-b_i a_j)(x_j-x_i)/(10+r) to a unit vector or zero for zero sum or fewer than two sites. This is a lead-lag proxy, not a wind observation.",
+  "fit": "2019 only, 180 times x three original reference layouts, two seeds shared for all four fits. At each transition use sites complete over 0..6 h. Minimize Frobenius loss between the modeled lag block and the observed outer product after whitening both with their own spatial Cholesky factors, divided by number of sites. Average over times, layouts and seeds. Add 1e-6 times squared coefficient norm and solve the constrained convex quadratic. No fitting on later years. Freeze and hash all parameters and new reference-only directions before release.",
+  "verification": "Same complete-network population as field.csv, at least 120 valid measurements per site and lead, complete seven-hour panels of at least eight sites. Average normalized exact Gaussian negative log scores by issue and seed. Reconcile zero off-time blocks with field_ml. Report component and conditional-density contributions for each transition.",
+  "family": [
+    "full-parent",
+    "full-even",
+    "state-even",
+    "even-parent"
+  ],
+  "uncertainty": "4096 paired 14-day time block draws, fixed network, 95% simultaneous max-standardized intervals over the four supplementary overall NLL differences. Other differences and term-wise summaries are descriptive with pointwise intervals. Conditional terms are a factorization of a single issued density, not sequential forecasts updated with target data.",
+  "tests": "Small dense Gaussian reference, temporal marginal invariance, restriction and permutation, SPD and Schur complement, sign reversal, directional and height units, KKT and numerical derivative, synthetic panel scoring."
+}
