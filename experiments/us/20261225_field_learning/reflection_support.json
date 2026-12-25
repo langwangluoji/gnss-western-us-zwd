@@ -1,0 +1,28 @@
+{
+  "counts": [
+    {
+      "affected": 522,
+      "invalid": 603,
+      "maximum": 362.8218688964844,
+      "minimum": -63.89833068847656,
+      "policy": "random",
+      "reports": 206088
+    },
+    {
+      "affected": 286,
+      "invalid": 310,
+      "maximum": 352.4267272949219,
+      "minimum": -58.98676300048828,
+      "policy": "spread",
+      "reports": 208518
+    }
+  ],
+  "diagnostic": "6500d2593160309d773be678443395e6c8e6e8f668c82379d65cd6e3b3856017",
+  "implementation": "730c6557b3f352ec2b603b2dc29d8f16cf480e463266243377550507a201ce9c",
+  "inputs": "0df9e8109e27edddfbeef07924a2923f260bfcbafec86c711d9a1f56394f7d47",
+  "mask": "45358b7a68ad6b01e98500332c08308d993d6f1171233c7e08a46ab06b078a25",
+  "months": "72688ab03d4d85384c122c644bd54b6380096443fdab8029a8747959a4860333",
+  "plan": "b9972778465b1e8dec47771caa4d749556f31d4e8be5c831f1229daec21e3883",
+  "source": "6a574b958245b347f1136bdf5578d325bcffd6c792730f404c5da97310bbd1bd",
+  "valid": 427
+}
