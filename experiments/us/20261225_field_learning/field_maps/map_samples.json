@@ -1,0 +1,43 @@
+{
+  "cases": [
+    {
+      "index": 0,
+      "restriction": 7.216449660063518e-16,
+      "rng": 2026122550,
+      "sha": "5d56ac4f577aef153bfe74a97fc0ef6303a00157a1930533db6ecda71b3edac9",
+      "ts": 498082
+    },
+    {
+      "index": 1,
+      "restriction": 7.216449660063518e-16,
+      "rng": 2026122551,
+      "sha": "8ed86a559170e7c951849796ca5977756e4ff960bf1acf3ea36f756acbca8539",
+      "ts": 485886
+    },
+    {
+      "index": 2,
+      "restriction": 4.440892098500626e-16,
+      "rng": 2026122552,
+      "sha": "f3917e4ab9508320626a6810bb65e85563696e1d992b86a0716a033cb48d056b",
+      "ts": 496304
+    },
+    {
+      "index": 3,
+      "restriction": 9.159339953157541e-16,
+      "rng": 2026122553,
+      "sha": "429c8ac62aca24ce79e301e0352d1a7366cc5e60097e5491d5c106ece0a10da8",
+      "ts": 492028
+    }
+  ],
+  "inputs": {
+    "coherence.py": "f2bbc918568ef46d337b9ef2486c40bfff897bb6b9a640fa7e75c573e1c372e7",
+    "coherence_fit.json": "05e9f1135fa31169659af4bc17cec9314c539431d6803287b474444eb593cf72",
+    "coherence_issue.py": "dbf1610f4525d7342c3039622cba8545977a5e6b84a6f223fe62e1ed2420bd2e",
+    "dependence_fit.json": "4135d6adb787c5951ad94b2307b31f33be4cbbceb3d192b774096904abe4d17f",
+    "field_draws.py": "910ea5f4cd61cf250ba15f2a8f1d7027881fcdf959600e5f2ce821fa8e517acd",
+    "innovations.py": "57e84282666dade5f1a271bcc36cdd4ca3616f466f2342ecc296daf39865d0dc",
+    "likelihood.py": "d976cca37c6192028c27a9cde5fb509c3a2c18693029398da5c3a50bb9d6e9d1"
+  },
+  "program": "f80e35d84b8d4163fc479fa5d4c9b1452f0b456f3831db7e56686ea650fce76c",
+  "summary": "f16a87d46ab6d1ca0d2ec4f2c3eff39621039cb5860ecf31d57ff4fd4b7174df"
+}

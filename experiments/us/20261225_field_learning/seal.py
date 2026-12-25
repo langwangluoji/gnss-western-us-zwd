@@ -253,12 +253,14 @@ def assemble(audit=False):
     import route_scores
     import coherence_issue
     import query_scores
+    import map_record
 
     summary["regional"] = evidence(inventory=audit)
     summary["inductive"] = inductive_port.evidence(inventory=audit)
     summary["routing"] = route_scores.evidence(inventory=audit)
     summary["coherence"] = coherence_issue.evidence(inventory=audit)
     summary["query_graph"] = query_scores.evidence(inventory=audit)
+    summary["illustrations"] = map_record.evidence(inventory=audit)
     log = []
     waiting = []
     for tag in MAIN:

@@ -1,0 +1,15 @@
+{
+  "crs": "+proj=lcc +lat_0=37.5 +lon_0=-117.5 +lat_1=30 +lat_2=45 +datum=WGS84 +units=m",
+  "grid": "cedf6885f7d3327529b259574df594888c1bcb91e99d5c3bf928b6ebc0f248ee",
+  "inputs": {
+    "artifacts/legacy_layout/research_pipeline/studies/us_dense_zwd_20261105_v1/02_data/processed/gnss_field_server_v1/geometry.npz": "a824bd4d6f61c686c1c8a717075f4d8498a95903bb4664c4a0e6f4f8419b7e5b",
+    "artifacts/legacy_layout/research_pipeline/studies/us_dense_zwd_20261105_v1/03_code/gnss_field_server/results/20261125_temporal_continuous_data/coast_source/ne_50m_coastline.geojson": "271f1c4c1908312bac6b29d158ea1356544beafc129f260005300913aa5ea283",
+    "experiments/us/20261224_sonde19/geometry19.py": "88ac49aa65e2103234b30f43c84860487d0bf24273bb90c74a17693a56a9d056",
+    "experiments/us/20261225_field_learning/field_maps/cases.csv": "8c628149aa96c985e0709a9a7ca4a5d4350208a85bf8a073568be2783ff090e2",
+    "experiments/us/20261225_field_learning/field_maps/plan.json": "bb9ca7e285b9793f20845b78766f166f52e9ed81db376649fb487062fce0811e",
+    "experiments/us/20261225_field_learning/field_maps/positions.py": "46a9e862fa8ca714a46c36537ca5640d2037501f7aba295ce0b53586335e2602",
+    "research/engine/tools/terrain_diffusion/coast_features.py": "175dc73382f6fbe8e8a96f6e3c65a2a94ce66268f58b8644ed49393aa79c89c2"
+  },
+  "reference": "0df9e8109e27edddfbeef07924a2923f260bfcbafec86c711d9a1f56394f7d47",
+  "size": 3155
+}
