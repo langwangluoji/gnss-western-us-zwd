@@ -1,0 +1,32 @@
+{
+  "doi": 188,
+  "provenance": "NGL station-page citations. All data identifiers explicitly tagged by NGL are retained. A missing DOI does not imply an absence of attribution requirements. The station links are separate from citations to the processing centre.",
+  "roles": {
+    "daily_query": {
+      "links": 16,
+      "listed": 16,
+      "pages": 100
+    },
+    "hourly_query": {
+      "links": 50,
+      "listed": 50,
+      "pages": 150
+    },
+    "reference": {
+      "links": 122,
+      "listed": 112,
+      "pages": 182
+    }
+  },
+  "sources": {
+    "citations.csv": "cc7821817f05254893d3c9e2f228fe05d1c34648f3d15639d5689fa16a20824b",
+    "queries.csv": "8f00131914d9c4cb9c6d0b5adf9a39a6add1a0e342823c16781d1f7b59bf0b08",
+    "query_credits.csv": "13f36b4204ed489e78a4675922108219f08c042d47229015cf2ee723d9092f5f",
+    "spatial_sites.csv": "6845f7c16768ec57d0c8cd29d4958853dd4ec0e93d3ad12928f63975082e525e",
+    "station_sources.csv": "055183037405af239c212518b8e5750c3da664784dca630b0ace81db94163589",
+    "stations.csv": "43ab8d31779212fe5e21b86da97f891c9cdc55feb1e081fa149e65efa7367f93"
+  },
+  "status404": [
+    "BCIT"
+  ]
+}
