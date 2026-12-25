@@ -35,6 +35,10 @@ def contrasts():
             "stationary",
         ),
         "field_ml": (
+            "pooled_time",
+            "ar_time",
+            "pooled_refit",
+            "permuted_time",
             "neural",
             "local_ml",
             "support_ml",
@@ -46,6 +50,7 @@ def contrasts():
             "independent",
             "mixture",
         ),
+        "pooled_refit": ("pooled_time",),
         "stationary_innovation": ("neural", "sites"),
         "support_ml": ("local_ml",),
         "broad_ml": ("local_ml",),

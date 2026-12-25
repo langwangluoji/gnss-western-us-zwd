@@ -15,6 +15,7 @@ from scipy.spatial.distance import cdist
 from dependence import kernel, conditional, DATA
 from domain import HERE, STORE, GF, read, digest, table
 from likelihood import PANEL, BASIS, matrices, combine, atoms
+from innovations import trajectory
 from field_law import (
     geometry_laws,
     laws,
@@ -40,8 +41,20 @@ METHODS = (
     "innovation",
     *PANEL,
     "permuted",
+    "ar_time",
+    "pooled_time",
+    "pooled_refit",
+    "permuted_time",
 )
-FOCUS = ("neural", "sites", "stationary", "innovation", "stationary_innovation", *PANEL)
+FOCUS = (
+    "neural",
+    "sites",
+    "stationary",
+    "innovation",
+    "stationary_innovation",
+    *PANEL,
+    *METHODS[-4:],
+)
 EDGES = np.array([0, 25, 50, 100, 150, 300, 600, 1e5], float)
 
 
@@ -58,11 +71,38 @@ def permutation(ts):
     return perm
 
 
-def fitted_ml():
+@lru_cache(maxsize=1)
+def time_control():
+    from trajectory_fit import fitted
+
+    return fitted()
+
+
+def representations(f, r, spatial, perm=None):
+    base = laws(f, r, spatial, BASE["temporal_1"], perm)
+    if "pooled_refit" in spatial:
+        pooled = np.broadcast_to(
+            np.linalg.cholesky(time_control()[0]), base["sites"][0].shape
+        )
+        base["ar_time"] = (base["common_ar"][0], spatial["field_ml"], None)
+        base["pooled_time"] = (pooled, spatial["field_ml"], None)
+        base["pooled_refit"] = (pooled, spatial["pooled_refit"], None)
+        if perm is not None:
+            base["permuted_time"] = (
+                np.linalg.cholesky(trajectory(*perm)),
+                spatial["field_ml"],
+                None,
+            )
+    return base
+
+
+def fitted_ml(time_controls=False):
     record = read(HERE / "likelihood_fit.json")
     assert tuple(record["basis"]) == BASIS
     for k, v in record["inputs"].items():
         assert v == digest(HERE / k)
+    if time_controls:
+        record["models"]["pooled_refit"] = time_control()[1]
     return record["models"]
 
 
@@ -89,7 +129,16 @@ def build(g, q, mask, fitted=None):
             out[spec] = (q0, conditional(q0, c, r, active[k]))
         result = geometry_laws(out, base, fit)
         if fitted is not None:
-            result.update(combine(atoms(dictionary, active[k]), fitted))
+            basis = atoms(dictionary, active[k])
+            result.update(combine(basis, fitted))
+            if "pooled_refit" in fitted:
+                weights = fitted["pooled_refit"]
+                assert weights.min() >= 0 and weights.sum(1).max() <= 0.99 + 1e-9
+                mix = (weights @ basis.reshape(len(BASIS), -1)).reshape(
+                    7, len(q), len(q)
+                )
+                mix[:, np.arange(len(q)), np.arange(len(q))] = 1.0
+                result["pooled_refit"] = mix
         return result
 
     index = idx.ravel()
@@ -106,7 +155,7 @@ def full(y, mu, s, f, r, spatial, perm, mask, tag, focus=None, check=False):
     if m < 8:
         return []
     other = (perm[0][mask], perm[1][mask]) if perm is not None else None
-    reps = laws(f[mask], r[mask], restrict(spatial, mask), BASE["temporal_1"], other)
+    reps = representations(f[mask], r[mask], restrict(spatial, mask), other)
     y, mu, s = y[mask], mu[mask], s[mask]
     error = (mu - y).mean(0)
     output = []
@@ -164,7 +213,7 @@ def pair_sets(q):
 
 
 def pairs(y, mu, s, f, r, spatial, perm, ix, observer=None):
-    reps = laws(f, r, spatial, BASE["temporal_1"], perm)
+    reps = representations(f, r, spatial, perm)
     out = []
     for name, (a, h, b, k) in ix.items():
         eligible = np.isfinite(y[a, h]) & np.isfinite(y[b, k])
@@ -317,6 +366,10 @@ def dev(folder, fitted=None):
     b = summarize(duos, ["group", "model"], "pairs")
     if fitted is not None:
         for frame, key in [(a, "field"), (b, "pairs")]:
+            temporal = frame.model.isin(METHODS[-4:])
+            if temporal.any():
+                table(HERE / f"development_time_{key}.csv", frame[temporal])
+                frame = frame[~temporal]
             mask = frame.model.isin(PANEL)
             assert set(frame.model[mask]) == set(PANEL)
             table(HERE / f"development_{key}.csv", frame[~mask])
@@ -336,7 +389,11 @@ if __name__ == "__main__":
 
     parser = argparse.ArgumentParser()
     parser.add_argument("--ml", action="store_true")
-    if parser.parse_args().ml:
+    parser.add_argument("--time", action="store_true")
+    opts = parser.parse_args()
+    if opts.time:
+        dev(STORE / "development_scores_time", fitted_ml(time_controls=True))
+    elif opts.ml:
         dev(STORE / "development_scores_ml", fitted_ml())
     else:
         dev(STORE / "development_scores")

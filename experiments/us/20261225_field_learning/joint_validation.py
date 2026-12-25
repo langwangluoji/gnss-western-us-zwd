@@ -69,7 +69,7 @@ def evaluate(sample, y, latitude, forecasts, cache, draws=DRAWS):
         cache,
         latitude=latitude,
         extra=True,
-        fitted=fitted_ml(),
+        fitted=fitted_ml(time_controls=True),
         observer=observer,
     )
     field, duo = combined(cache, [f"west_{s}" for s in forecasts])
