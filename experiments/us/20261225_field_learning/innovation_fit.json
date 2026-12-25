@@ -1,0 +1,184 @@
+{
+  "inputs": {
+    "dependence.py": "533fa3abbbe30335de17aa1f282ab5ab8873c6b712be7ca4509b93d93f872a51",
+    "dependence_fit.json": "4135d6adb787c5951ad94b2307b31f33be4cbbceb3d192b774096904abe4d17f",
+    "development_replay.json": "d7143f87dcb7a20ec9472e01c8794dcf94f0b56d62d52347e724a0d3fc5c4707",
+    "innovation_grid.csv": "d5a9ddf24dabd60cf75b5bc3b50a8614d9630707d2e98d8c8c3172fd66b0c424",
+    "innovation_plan.json": "cc22c20eb05afd1154a05703fa0e31ac1f509ab08a699b501fc8fbf67ad47022",
+    "innovations.py": "57e84282666dade5f1a271bcc36cdd4ca3616f466f2342ecc296daf39865d0dc"
+  },
+  "models": {
+    "both": [
+      {
+        "conditioned": 0.9107039795390428,
+        "family": "both",
+        "gain": 0.13348308193154287,
+        "height": 2.5,
+        "km": 150,
+        "lead": 0,
+        "local": 0.010000000000000009,
+        "loss": 1.5072472718977679,
+        "pairs": 1981350,
+        "stationary": 0.07929602046095713
+      },
+      {
+        "conditioned": 0.23689952949143334,
+        "family": "both",
+        "gain": 0.08279012074826148,
+        "height": null,
+        "km": 150,
+        "lead": 1,
+        "local": 0.46851344022770147,
+        "loss": 1.032006624943729,
+        "pairs": 1963248,
+        "stationary": 0.2945870302808652
+      },
+      {
+        "conditioned": 0.030650185796013456,
+        "family": "both",
+        "gain": 0.0926765598641788,
+        "height": null,
+        "km": 75,
+        "lead": 2,
+        "local": 0.3845510105094131,
+        "loss": 1.1885928178349086,
+        "pairs": 1944522,
+        "stationary": 0.5847988036945735
+      },
+      {
+        "conditioned": 0.37151854037386967,
+        "family": "both",
+        "gain": 0.06751538289764433,
+        "height": null,
+        "km": 150,
+        "lead": 3,
+        "local": 0.45316197779968515,
+        "loss": 1.1875245650492892,
+        "pairs": 1926528,
+        "stationary": 0.17531948182644524
+      },
+      {
+        "conditioned": 0.011123633370172204,
+        "family": "both",
+        "gain": 0.10379617000953809,
+        "height": null,
+        "km": 75,
+        "lead": 4,
+        "local": 0.35610105280440396,
+        "loss": 1.478917847734186,
+        "pairs": 1904640,
+        "stationary": 0.6327753138254238
+      },
+      {
+        "conditioned": 0.0,
+        "family": "both",
+        "gain": 0.1625694032161995,
+        "height": null,
+        "km": 75,
+        "lead": 5,
+        "local": 0.19913835733895124,
+        "loss": 2.695270870910889,
+        "pairs": 1886742,
+        "stationary": 0.8008616426610488
+      },
+      {
+        "conditioned": 0.26946222211531745,
+        "family": "both",
+        "gain": 0.14158336271720381,
+        "height": null,
+        "km": 150,
+        "lead": 6,
+        "local": 0.3232604559044093,
+        "loss": 2.086717237584691,
+        "pairs": 1872300,
+        "stationary": 0.4072773219802732
+      }
+    ],
+    "stationary": [
+      {
+        "conditioned": 0.0,
+        "family": "stationary",
+        "gain": 0.12203509185216985,
+        "height": 2.5,
+        "km": 75,
+        "lead": 0,
+        "local": 0.17923958763246184,
+        "loss": 1.518695261977141,
+        "pairs": 1981350,
+        "stationary": 0.8207604123675382
+      },
+      {
+        "conditioned": 0.0,
+        "family": "stationary",
+        "gain": 0.0820356274665025,
+        "height": null,
+        "km": 75,
+        "lead": 1,
+        "local": 0.43023837610331805,
+        "loss": 1.0327611182254879,
+        "pairs": 1963248,
+        "stationary": 0.569761623896682
+      },
+      {
+        "conditioned": 0.0,
+        "family": "stationary",
+        "gain": 0.09266504937876455,
+        "height": null,
+        "km": 75,
+        "lead": 2,
+        "local": 0.3946004222485968,
+        "loss": 1.1886043283203227,
+        "pairs": 1944522,
+        "stationary": 0.6053995777514032
+      },
+      {
+        "conditioned": 0.0,
+        "family": "stationary",
+        "gain": 0.06680457339603661,
+        "height": null,
+        "km": 75,
+        "lead": 3,
+        "local": 0.48610026344148727,
+        "loss": 1.188235374550897,
+        "pairs": 1926528,
+        "stationary": 0.5138997365585127
+      },
+      {
+        "conditioned": 0.0,
+        "family": "stationary",
+        "gain": 0.10379465286973219,
+        "height": null,
+        "km": 75,
+        "lead": 4,
+        "local": 0.3597493046710739,
+        "loss": 1.4789193648739918,
+        "pairs": 1904640,
+        "stationary": 0.6402506953289261
+      },
+      {
+        "conditioned": 0.0,
+        "family": "stationary",
+        "gain": 0.1625694032161995,
+        "height": null,
+        "km": 75,
+        "lead": 5,
+        "local": 0.19913835733895124,
+        "loss": 2.695270870910889,
+        "pairs": 1886742,
+        "stationary": 0.8008616426610488
+      },
+      {
+        "conditioned": 0.0,
+        "family": "stationary",
+        "gain": 0.1407822865528747,
+        "height": null,
+        "km": 75,
+        "lead": 6,
+        "local": 0.25499196483653996,
+        "loss": 2.0875183137490203,
+        "pairs": 1872300,
+        "stationary": 0.74500803516346
+      }
+    ]
+  }
+}

@@ -19,7 +19,8 @@ WORK = GF / "field_learning"
 STORE = Path(os.environ.get("ZWD_FIELD_CACHE", WORK / "external"))
 HIST = GF / "horizon90"
 GEO = "sx sy sz slope_e slope_n rough500 dheight coast500".split()
-sys.path.insert(0, str(H))
+# Keep the field study's own modules ahead of the daily forecast utilities.
+sys.path.append(str(H))
 
 
 def digest(p):
