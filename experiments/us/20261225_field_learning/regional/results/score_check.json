@@ -1,0 +1,79 @@
+{
+  "forecast": "c72554eefd66be8f3f4828ed6f91e6516c11f8c4",
+  "program": "36708e9be81eeb1a1ae837f2fe5dac346fce23a7769d0c4fe081c5914415971f",
+  "results": {
+    "by_seed.csv": "2925d2113e25583f331af4a29a24012e04b0dec9f503348a0a3b5f5335178eff",
+    "coverage.csv": "c805467d837f3d03232227a5f152deea05c3f56c11f2983926b4195deeb1048c",
+    "effects.csv": "5f017a7e135e046b75eeeef7caaf3d361c2971094764f40749dfae8b73691409",
+    "region_stability.csv": "602123ef021037c9bf0f42ec3196a4e47da1f0511234f1ce71c92a1e45d1cb3f",
+    "scores.csv": "6f1008b8f06689e560db05bce49663840d52a320e579941d21caf70ec25cae5e",
+    "target_index.csv": "d6079dad4f110c3bfba5e6b01cb3c66c8fde0704a2b5df1d3415dd0f63f3d638",
+    "target_qc.csv": "6aa56dc621be1aa73bcc623c2596d7aa868ae90d188b8901534cc8b73ea8a3a3"
+  },
+  "rows": [
+    {
+      "current_records": 87010,
+      "forecasts": 42,
+      "max_gate_error_mm": 7.23758830645238e-11,
+      "models": 24,
+      "region": "east",
+      "sites": 64
+    },
+    {
+      "current_records": 73224,
+      "forecasts": 42,
+      "max_gate_error_mm": 6.927791673660977e-11,
+      "models": 24,
+      "region": "plains",
+      "sites": 56
+    },
+    {
+      "current_records": 93404,
+      "forecasts": 42,
+      "max_gate_error_mm": 9.973177839128766e-11,
+      "models": 24,
+      "region": "japan",
+      "sites": 64
+    },
+    {
+      "current_records": 64782,
+      "forecasts": 42,
+      "max_gate_error_mm": 5.921663159824675e-11,
+      "models": 24,
+      "region": "france",
+      "sites": 56
+    },
+    {
+      "current_records": 75395,
+      "forecasts": 42,
+      "max_gate_error_mm": 4.283151611161884e-11,
+      "models": 24,
+      "region": "iberia",
+      "sites": 56
+    },
+    {
+      "current_records": 80880,
+      "forecasts": 42,
+      "max_gate_error_mm": 3.3452351999585517e-11,
+      "models": 24,
+      "region": "nordic",
+      "sites": 56
+    },
+    {
+      "current_records": 56759,
+      "forecasts": 50,
+      "max_gate_error_mm": 4.885691851086449e-11,
+      "models": 28,
+      "region": "australia",
+      "sites": 40
+    },
+    {
+      "current_records": 55908,
+      "forecasts": 50,
+      "max_gate_error_mm": 3.893774191965349e-11,
+      "models": 28,
+      "region": "zealand",
+      "sites": 40
+    }
+  ]
+}
