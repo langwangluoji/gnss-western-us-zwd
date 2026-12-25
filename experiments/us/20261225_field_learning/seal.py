@@ -249,8 +249,12 @@ def assemble(audit=False):
     assert len(COMBINED) == 4 and len(FIXED) == 8
     summary = fixed(core, reference)
     from regional_port import evidence
+    import inductive_port
+    import route_scores
 
     summary["regional"] = evidence(inventory=audit)
+    summary["inductive"] = inductive_port.evidence(inventory=audit)
+    summary["routing"] = route_scores.evidence(inventory=audit)
     log = []
     waiting = []
     for tag in MAIN:

@@ -49,9 +49,13 @@ def run(stage):
         persistence.run(*args)
         import regional_port
         import gate_moments
+        import inductive_port
+        import route_scores
 
         regional_port.run(args[0], args[1], EVIDENCE, read(SEAL)["content"])
         gate_moments.western(args[0], args[1], EVIDENCE)
+        inductive_port.run(args[0], args[1], EVIDENCE, read(SEAL)["content"])
+        route_scores.western(args[0], args[1], EVIDENCE, read(SEAL)["content"])
     elif stage == "increments":
         increments.run(*args)
         moment_intervals.run(*args)
