@@ -1,0 +1,12 @@
+{
+  "empty": 0,
+  "fit": "d973815df46ca7fae5e4e90a2d5a262cdd7ba8f9a75b479321cae2c90bd739ee",
+  "inputs": "0df9e8109e27edddfbeef07924a2923f260bfcbafec86c711d9a1f56394f7d47",
+  "lower": 128,
+  "packet": "5c3ada00444edcc8743e77d8a94d120cf8e973c034755bffe55fb348e54cef05",
+  "seeds": {
+    "17": "7bfa2a29f1e3a205933fc2103537d8b434f4ae02e69c6dd8897c9abfa42e9065",
+    "42": "0df9ef53959bca097b5869623dc47c8f01bf84dffa429c6ac16178d25f4800e0"
+  },
+  "upper": 147
+}
