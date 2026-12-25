@@ -119,6 +119,9 @@ def laws(f, r, spatial, temporal_1, perm=None):
         common_ar=(common, spatial["innovation"], None),
         innovation=(learned, spatial["innovation"], None),
     )
+    for name, corr in spatial.items():
+        if name.endswith("_ml"):
+            result[name] = (learned, corr, None)
     if perm is not None:
         fp, rp = perm
         result["permuted"] = (

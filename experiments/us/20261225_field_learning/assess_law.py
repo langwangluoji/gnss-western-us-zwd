@@ -14,6 +14,7 @@ from scipy.spatial.distance import cdist
 
 from dependence import kernel, conditional, DATA
 from domain import HERE, STORE, GF, read, digest, table
+from likelihood import PANEL, BASIS, matrices, combine, atoms
 from field_law import (
     geometry_laws,
     laws,
@@ -37,9 +38,10 @@ METHODS = (
     "stationary_innovation",
     "common_ar",
     "innovation",
+    *PANEL,
     "permuted",
 )
-FOCUS = ("neural", "sites", "stationary", "innovation")
+FOCUS = ("neural", "sites", "stationary", "innovation", "stationary_innovation", *PANEL)
 EDGES = np.array([0, 25, 50, 100, 150, 300, 600, 1e5], float)
 
 
@@ -56,7 +58,15 @@ def permutation(ts):
     return perm
 
 
-def build(g, q, mask):
+def fitted_ml():
+    record = read(HERE / "likelihood_fit.json")
+    assert tuple(record["basis"]) == BASIS
+    for k, v in record["inputs"].items():
+        assert v == digest(HERE / k)
+    return record["models"]
+
+
+def build(g, q, mask, fitted=None):
     base = BASE["models"]
     fit = OPT["models"]
     specs = {
@@ -69,13 +79,18 @@ def build(g, q, mask):
         for spec in specs
     }
     active, idx = np.unique(mask, axis=0, return_inverse=True)
+    if fitted is not None:
+        dictionary = matrices(g, q)
 
     @lru_cache(maxsize=24)
     def compute(k):
         out = {}
         for spec, (q0, c, r) in mats.items():
             out[spec] = (q0, conditional(q0, c, r, active[k]))
-        return geometry_laws(out, base, fit)
+        result = geometry_laws(out, base, fit)
+        if fitted is not None:
+            result.update(combine(atoms(dictionary, active[k]), fitted))
+        return result
 
     index = idx.ravel()
     return lambda i: compute(int(index[i]))
@@ -194,14 +209,16 @@ def summarize(df, keys, weight=None):
     return v.reset_index()
 
 
-def score(sample, Y, forecasts, layout, folder, latitude=None, extra=False):
+def score(
+    sample, Y, forecasts, layout, folder, latitude=None, extra=False, fitted=None
+):
     """Write issue summaries. Inputs have identical site order and issue bins."""
     folder = Path(folder)
     folder.mkdir(exist_ok=True, parents=True)
     g, q, z, t0 = [sample[x] for x in ("g", "q", "z", "ts")]
     g, q = g.astype(float), q.astype(float)
     mask = np.isfinite(z[t0 - int(sample["start"])])
-    retrieve = build(g, q, mask)
+    retrieve = build(g, q, mask, fitted)
     ix = pair_sets(q)
     shuffle = permutation(t0) if extra else None
     calib = np.asarray(BASE["scale"])
@@ -261,7 +278,7 @@ def combined(folder, paths):
     return items
 
 
-def dev(folder):
+def dev(folder, fitted=None):
     c = read(GF / "tongji_v3/formal_01/contract.json")
     geo = np.load(DATA / "geometry.npz")
     ts = np.array(c["origins"])
@@ -283,12 +300,19 @@ def dev(folder):
             )
             paths.append(f"{layout}_{seed}")
         obs = dict(g=geo["train"][idx], q=geo["dev"], z=z[:, idx], ts=ts, start=start)
-        score(obs, y, files, layout, folder)
+        score(obs, y, files, layout, folder, fitted=fitted)
     field, duos = combined(folder, paths)
     a = summarize(field, ["group", "model"])
     b = summarize(duos, ["group", "model"], "pairs")
-    table(HERE / "development_field.csv", a)
-    table(HERE / "development_pairs.csv", b)
+    if fitted is not None:
+        for frame, key in [(a, "field"), (b, "pairs")]:
+            mask = frame.model.isin(PANEL)
+            assert set(frame.model[mask]) == set(PANEL)
+            table(HERE / f"development_{key}.csv", frame[~mask])
+            table(HERE / f"development_ml_{key}.csv", frame[mask])
+    else:
+        table(HERE / "development_field.csv", a)
+        table(HERE / "development_pairs.csv", b)
     print(
         a[
             ["model", "nll", "log_scale", "quadratic", "mean_cover0", "mean_cover6"]
@@ -297,4 +321,11 @@ def dev(folder):
 
 
 if __name__ == "__main__":
-    dev(STORE / "development_scores")
+    import argparse
+
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--ml", action="store_true")
+    if parser.parse_args().ml:
+        dev(STORE / "development_scores_ml", fitted_ml())
+    else:
+        dev(STORE / "development_scores")

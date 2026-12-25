@@ -6,6 +6,7 @@ from scipy.stats import multivariate_normal
 from dependence import kernel, conditional, simplex
 from field_law import dense, pair, score_parts, mean_variance, laws, summary_score
 from innovations import trajectory, standardized
+from likelihood import matrices, atoms, combine, PANEL, check
 
 
 def random_panel(n=8, h=7):
@@ -89,6 +90,60 @@ def verify():
 
 def test_woodbury_whitening_and_permutation():
     assert len(verify()) == 12
+
+
+def test_likelihood_derivative_and_preserved_trajectories():
+    gen = np.random.default_rng(431)
+    data = []
+    for n in (10, 14, 27):
+        inputs = gen.normal(size=(n + 17, 8)) * 0.16
+        ks = atoms(matrices(inputs[n:], inputs[:n]), gen.uniform(size=17) > 0.2)
+        coeff = {k: np.zeros((7, 8)) for k in PANEL}
+        for k, ix in PANEL.items():
+            coeff[k][:, list(ix)] = gen.dirichlet(np.ones(len(ix)), 7) * 0.99
+        corr = combine(ks, coeff)
+        y, mu, s, f, r, reps = random_panel(n)
+        complete = laws(
+            f,
+            r,
+            dict(
+                **corr,
+                **{
+                    k: reps[k][1]
+                    for k in (
+                        "stationary",
+                        "conditioned",
+                        "mixture",
+                        "innovation",
+                        "stationary_innovation",
+                    )
+                },
+            ),
+            0.7,
+        )
+        for k in PANEL:
+            ref = trajectory(f, r)
+            np.testing.assert_allclose(
+                corr[k].diagonal(axis1=1, axis2=2), 1, atol=1e-13
+            )
+            assert np.linalg.eigvalsh(corr[k]).min() > 0.00999999
+            full = dense(*complete[k])
+            for i in range(n):
+                np.testing.assert_allclose(
+                    full[7 * i : 7 * i + 7, 7 * i : 7 * i + 7], ref[i], atol=1e-12
+                )
+            exact = (
+                -multivariate_normal.logpdf(
+                    (y - mu).ravel(), cov=full * np.outer(s.ravel(), s.ravel())
+                )
+                / y.size
+            )
+            np.testing.assert_allclose(
+                score_parts(y, mu, s, *complete[k])[0], exact, atol=1e-11
+            )
+        ks[:, np.arange(n), np.arange(n)] = 0
+        data.append((ks.reshape(8, -1), gen.normal(size=(n, 7, 2))))
+    assert check(data) < 1e-7
 
 
 def test_chronological_block():
