@@ -74,3 +74,45 @@ def test_affine_limits():
             np.testing.assert_allclose(p["curve"], 0, atol=1.0e-13)
     with pytest.raises(ValueError):
         split(m, m.T, m, m)
+
+
+def test_record_and_site_contrasts(monkeypatch):
+    import snapshot_scores as s
+
+    rng = np.random.default_rng(8407)
+    raw = dict(ts=np.arange(420) * 12, q=rng.normal(size=(12, 8)))
+    ix = np.arange(0, 420, 3)
+    y = rng.normal(87, 20, (420, 12, 7))
+    y[:320, 1] = np.nan  # less than 120 on full schedule
+    y[ix[28:], 5] = np.nan  # less than 30 in this experiment
+    y[:85, 7] = np.nan
+    y[::2, 9] = np.nan
+    monkeypatch.setattr(s.thinning, "sample", lambda raw: (ix, None, None))
+    a = rng.normal(98, 8, size=(5, *y[ix].shape))
+
+    def load(name, seed):
+        mu, c = assemble(*a)
+        return mu, c, {}
+
+    fits, station, pooled = s.analyse(raw, y, load, draws=97)
+    assert len(fits) == 80 and station.sim_hi.notna().sum() == 8
+    truth = y[ix][:, [0, 2, 3, 4, 6, 7, 8, 9, 10, 11]]
+    odd = a[0] + (a[1] - a[4]) / 2
+    for tag, pr in (("odd", odd), ("current", a[1]), ("centred", a[0] + a[1] - a[3])):
+        v = (truth - pr[:, [0, 2, 3, 4, 6, 7, 8, 9, 10, 11]]) ** 2
+        macro = np.sqrt(np.nanmean(v, 0)).mean(0)
+        for k in (0, 6):
+            m = (pooled.name == tag) & (pooled.lead == k)
+            np.testing.assert_allclose(pooled[m].estimate, np.nanmean(v[..., k]))
+        np.testing.assert_allclose(fits[fits.model == tag].future, macro[1:].mean())
+        m = (station.name == "random:" + tag) & (station.lead == "now")
+        np.testing.assert_allclose(station[m].estimate.item(), macro[0])
+    q = pooled[pooled.lead.eq(0) & pooled.policy.eq("spread")].set_index("name")
+    assert (
+        abs(
+            q.loc["gain", "estimate"]
+            - sum(q.loc["share_" + k, "estimate"] for k in s.PARTS)
+        )
+        < 1.0e-9
+    )
+    np.testing.assert_array_equal(q.loc["prior", "n"], np.isfinite(truth[..., 0]).sum())
