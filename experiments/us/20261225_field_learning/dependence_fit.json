@@ -1,0 +1,87 @@
+{
+  "grid": "309cfccb6a3b3600baa48d3d54ebb5a0f14bf7249b75b8f19eb94bafbe58b755",
+  "inputs": {
+    "artifacts\\ground_field_v2\\data_v1\\dev.npy": "33c5bf7559daeb88f5a0ef37ba3cf6b5dae882d61bd676ca0c690e747665b463",
+    "artifacts\\ground_field_v2\\data_v1\\geometry.npz": "5772639c1492ac35d8cbae0ae17f4421f4ce630b82195155a146498a949e1f9d",
+    "artifacts\\ground_field_v2\\data_v1\\hours.npy": "dd7d76661e734848ed961e8256f5c126d576f591aa6945f7a1ae8f40326a6d29",
+    "artifacts\\ground_field_v2\\data_v1\\train.npy": "209da70c05e25887f1432f94c9fa6938d9a74b52b881f4e6cf354c30a1b49784",
+    "artifacts\\ground_field_v2\\tongji_v3\\formal_01\\contract.json": "9ab79862ce51ebf9049e3a81bf46720b2ad58a8b7c656caa8aeeb9080d028577",
+    "artifacts\\ground_field_v2\\v56_transport\\control_17_20261210_0.2.npz": "7f9ae5847ba53c96f0c7c7f8f3dcb08c0ab8fe2cb04ad328dc34b90e4d9ec45b",
+    "artifacts\\ground_field_v2\\v56_transport\\control_17_20261211_0.2.npz": "d25a3e3e2d743079f2f7932cab56acc128ee4643223b256c196f2d4e0f11d4ec",
+    "artifacts\\ground_field_v2\\v56_transport\\control_17_20261212_0.2.npz": "d7e90ae0e65c4f77004b14131cea490ad04ef65228f8eca02429cfbda1182478",
+    "artifacts\\ground_field_v2\\v56_transport\\control_42_20261210_0.2.npz": "47ab3cf84067eadfc1c024f991499cbae6ee9d1379502c6ae6c814cabbf4cea1",
+    "artifacts\\ground_field_v2\\v56_transport\\control_42_20261211_0.2.npz": "3903588391038116ee6461a3e5f321503c75404a6c0e75e504accd7c0278d9c1",
+    "artifacts\\ground_field_v2\\v56_transport\\control_42_20261212_0.2.npz": "1354c84adc78168e6ae54c69c5e41b48e3d1458c9600a664db4fde081213922a",
+    "artifacts\\ground_field_v2\\v56_transport\\e_control_17_20261210_0.2.npy": "73b97636b962ce933180d1ca9b4b4feb61ee338be9b694007a0e3bcef78b39bb",
+    "artifacts\\ground_field_v2\\v56_transport\\e_control_17_20261211_0.2.npy": "39b20b83e663c48e9d51fc765e9072accca35065df4a7a04c654fe229ee97ece",
+    "artifacts\\ground_field_v2\\v56_transport\\e_control_17_20261212_0.2.npy": "2a2d35bf499d2640f0b58d27431ecfbff11ba64514c2b807cb73584921fce8b9",
+    "artifacts\\ground_field_v2\\v56_transport\\e_control_42_20261210_0.2.npy": "a8693f3d8b5965a2ceb3f7bcc26e140088d0979d3d52e1daecd3017cd3b0eab4",
+    "artifacts\\ground_field_v2\\v56_transport\\e_control_42_20261211_0.2.npy": "1e54c379a68e4d0f49050c506a51fdc34abfd3c3bc7ed532cb8bcb0acf4e600e",
+    "artifacts\\ground_field_v2\\v56_transport\\e_control_42_20261212_0.2.npy": "f6ee8e687e8d2d7f290c991b987e4d381935cdfe1f4b43c321a8f9b65415dfe3",
+    "experiments\\us\\20261225_field_learning\\dependence.py": "533fa3abbbe30335de17aa1f282ab5ab8873c6b712be7ca4509b93d93f872a51",
+    "experiments\\us\\20261225_field_learning\\dependence_plan.json": "1be938e6158acfe4b0d0a7fd678210b3878981271d3fe261fb6f4ea89ea70822"
+  },
+  "models": {
+    "conditioned": {
+      "conditioned": 0.99,
+      "family": "conditioned",
+      "gain": 0.132961070667185,
+      "height": 2.5,
+      "km": 150,
+      "local": 0.010000000000000009,
+      "loss": 1.5077692831621654,
+      "neural": 0.0,
+      "pairs": 1981350,
+      "stationary": 0.0
+    },
+    "mixture": {
+      "conditioned": 0.9107039795390711,
+      "family": "mixture",
+      "gain": 0.1334830819315454,
+      "height": 2.5,
+      "km": 150,
+      "local": 0.009999999999999898,
+      "loss": 1.5072472718978052,
+      "neural": 0.0,
+      "pairs": 1981350,
+      "stationary": 0.079296020460929
+    },
+    "shrink": {
+      "conditioned": 0.0,
+      "family": "shrink",
+      "gain": 0.07765699391661071,
+      "height": null,
+      "km": null,
+      "local": 0.010000000000000009,
+      "loss": 1.5630733599127398,
+      "neural": 0.99,
+      "pairs": 1981350,
+      "stationary": 0.0
+    },
+    "stationary": {
+      "conditioned": 0.0,
+      "family": "stationary",
+      "gain": 0.12203509185216893,
+      "height": 2.5,
+      "km": 75,
+      "local": 0.17923958763246473,
+      "loss": 1.5186952619771816,
+      "neural": 0.0,
+      "pairs": 1981350,
+      "stationary": 0.8207604123675353
+    }
+  },
+  "n_pairs": 2773,
+  "n_valid_sites": 211,
+  "scale": [
+    1.064930122534779,
+    1.0227104765908608,
+    1.0205327829199584,
+    1.0123357065765706,
+    1.027473184763119,
+    1.03268661332464,
+    1.038772976365191
+  ],
+  "temporal_1": 0.8276457103972554,
+  "temporal_6": 0.32141549594160856
+}
