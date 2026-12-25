@@ -1,0 +1,69 @@
+"""Locked additional-site analysis. Does not train networks or calibrate a model."""
+
+import argparse
+from time import monotonic
+
+import pandas as pd
+
+from domain import ROOT, digest, dump, read, table
+from release import EVIDENCE, RECEIPT, QUALITY, released
+from seal import SEAL
+from catalog import ALL
+import point_analysis
+import strata
+import increments
+import moment_intervals
+import joint_validation
+import distribution
+from audit_record import verify_target
+
+
+def prepare():
+    sealed = read(SEAL)["content"]
+    assert __debug__ and tuple(sealed["models"]) == ALL
+    for name, sha in sealed["programs"].items():
+        if digest(ROOT / name) != sha:
+            raise RuntimeError("Source mismatch " + name)
+    inputs = released()
+    EVIDENCE.mkdir(exist_ok=True, parents=True)
+    report = read(RECEIPT)
+    dump(EVIDENCE / "release.json", report)
+    checks = pd.read_csv(QUALITY, dtype={"station": str})
+    # Quality summaries only, no per-epoch delays or individual model outputs.
+    checks = checks.drop(columns=["first_error", "sha256"]).sort_values(
+        ["station", "year"]
+    )
+    table(EVIDENCE / "archive_quality.csv", checks)
+    return (*inputs, EVIDENCE)
+
+
+def run(stage):
+    t = monotonic()
+    args = prepare()
+    if stage == "records":
+        verify_target()
+    elif stage == "means":
+        point_analysis.run(*args)
+        strata.run(*args)
+    elif stage == "increments":
+        increments.run(*args)
+        moment_intervals.run(*args)
+    elif stage == "joint":
+        joint_validation.run(*args)
+        distribution.run(*args)
+    elif stage == "checks":
+        import numerical_audit
+
+        numerical_audit.run(*args)
+    else:
+        raise ValueError(stage)
+    print(stage, "complete", round(monotonic() - t, 1), flush=True)
+
+
+if __name__ == "__main__":
+    choices = ["records", "means", "increments", "joint", "checks"]
+    p = argparse.ArgumentParser()
+    p.add_argument("stage", choices=choices + ["all"])
+    opt = p.parse_args()
+    for item in choices if opt.stage == "all" else [opt.stage]:
+        run(item)
