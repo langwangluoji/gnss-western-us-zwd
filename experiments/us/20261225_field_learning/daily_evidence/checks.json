@@ -1,0 +1,57 @@
+{
+  "checked": {
+    "annual": {
+      "file": "391fbeb273a5d5c39984a2f62dc8a710d4dc9be6a97d09eaf38bd052256fcbe0",
+      "rows": 60
+    },
+    "daily_credits": {
+      "file": "eca3ef455b0c32c34237d5cc0ef396d75c6d51b7d690c092c68902460dceba03",
+      "rows": 222
+    },
+    "five_partial": {
+      "file": "45e7fb36b4151105fdd87ca60640ac4268631491114a564cefff47522f80c505",
+      "rows": 10
+    },
+    "gain_identity": {
+      "file": "ef83f613a8d9fe7d8bb854f22ad797b699993f59002d057fedb8aeb39ac1cb55",
+      "rows": 12
+    },
+    "windows": {
+      "file": "bd6eb0268258d22f48018b1991db13d82e2a319b8e8d6f27887fbcb8a17570c6",
+      "rows": 45
+    }
+  },
+  "code": "b5fd6617133afeba5ee175822641d5a959a6c44cab2a6dea3afb0f8cca60dc75",
+  "daily_protocol": "a0005a4f9c02cd6e065477f4d3bccd15d47babaf264b296f77b595b883c8de18",
+  "endpoints": [
+    "D30",
+    "D90",
+    "D1-30",
+    "D1-90",
+    "D31-90"
+  ],
+  "panels": [
+    "original",
+    "additional",
+    "balloon"
+  ],
+  "scope": "Western only. The previous forecast experiment, 2022\u201325. Five_partial uses January to November of 2022\u201326. Positive gain means improvement. Direct GRU intervals use a separate exploratory family. No new tests on these sites.",
+  "sources": {
+    "20261224_horizon90/audit/lead_by_duration.csv": "b5bf1fb090656b4a06f7cc94fc05ada804ca4b875be8910149b7fefb10f12e39",
+    "20261224_horizon90/evidence/block_windows.csv": "d3fbd131551ac79c851ff244041d308882dbc9a63736cf39c3657fedc631e278",
+    "20261224_horizon90/evidence/matched_five_years.csv": "3a1c447a5dbc24f18928f28b91e033866fb60f2353e23cbb7020cd34b1cb924e",
+    "20261224_horizon90/evidence/paired_years.csv": "c7ae10fc3065e7831af42197a56a3a8a87d35234c5e9ed9b27da4d0da817fb69",
+    "20261224_horizon90/evidence/through_november.csv": "66529500c83bffbff0cb09739a8051156ea04a7eac164ff9828ae4a6ca5b9217",
+    "20261224_horizon90/evidence/windows_summary.csv": "aa8333e9b157d405a223212f429bc384692f016457a3f8d6c03372d4f15ff1e8",
+    "20261224_horizon90/station_citations.csv": "c916c1792b7942b175a5194c48eda307869dd679c0d431626e6e19d8182a6a14",
+    "20261224_horizon90/station_geometry.csv": "10aa03c4a3fe72d6d90b513afe695ff6872dec66dc8bfc8d2de5afcae51bac24",
+    "20261225_field_learning/western_sources/stations.csv": "43ab8d31779212fe5e21b86da97f891c9cdc55feb1e081fa149e65efa7367f93",
+    "20261225_window_skill/western/summary.csv": "4c1497f44fc983ab45765d77d660f8e1c84e396f8f82c3b88e205ea92395b693"
+  },
+  "years": [
+    2022,
+    2023,
+    2024,
+    2025
+  ]
+}
