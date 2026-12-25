@@ -1,0 +1,16 @@
+{
+  "close_pairs": 10,
+  "distinct_sites": 150,
+  "inputs": {
+    "coherence_issued.json": "bcef64455e124f1b1ba12e4d99e643494a31119fdd903ea6b3a4298b2be2c9ce",
+    "conditioning.py": "e50e67175d50135e384cd5c6d361c605e3142d16c9a40f2c31979372e270d031",
+    "continuity.py": "ec4245e18ac49479fddb459203f23b0396faec2cb87b2ed67df742c14a022268",
+    "continuity_plan.json": "28d0bf4537c76a9e6d67e2aeb06ac768b648bc25d152096453cc8584a6689b43",
+    "dependence_fit.json": "4135d6adb787c5951ad94b2307b31f33be4cbbceb3d192b774096904abe4d17f",
+    "likelihood_fit.json": "13c54a904435f1d0a733908720196dddc91d87aa5763e4c3acc19aabba73650b",
+    "margin_references.json": "6ecc054e4ea01566e32127fa4f3b873e2ceb5ca451dbd193e352c9e8aa85726a"
+  },
+  "maximum_matrix_error": 3.3306690738754696e-16,
+  "origins": 2676,
+  "reference_year": 2024
+}
