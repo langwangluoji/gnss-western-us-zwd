@@ -54,6 +54,7 @@ def run(stage):
         import query_scores
         import thin_scores
         import condition_scores
+        import acquisition_scores
         import information
         import distill_scores
         import replicate_scores
@@ -65,6 +66,7 @@ def run(stage):
         query_scores.run(args[0], args[1], EVIDENCE, read(SEAL)["content"])
         thin_scores.run(args[0], args[1], EVIDENCE, read(SEAL)["content"])
         condition_scores.run(args[0], args[1], EVIDENCE, read(SEAL)["content"])
+        acquisition_scores.run(args[0], args[1], EVIDENCE, read(SEAL)["content"])
         information.run(args[0], args[1], EVIDENCE, read(SEAL)["content"])
         distill_scores.run(args[0], args[1], EVIDENCE, read(SEAL)["content"])
         replicate_scores.run(args[0], args[1], EVIDENCE, read(SEAL)["content"])
