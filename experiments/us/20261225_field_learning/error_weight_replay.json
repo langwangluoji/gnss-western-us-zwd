@@ -1,0 +1,21 @@
+{
+  "device": "cpu",
+  "draws": 128,
+  "gradient_max": 2.9805198656362997e-09,
+  "inputs": {
+    "artifacts/ground_field_v2/data_v1/geometry.npz": "5772639c1492ac35d8cbae0ae17f4421f4ce630b82195155a146498a949e1f9d",
+    "artifacts/ground_field_v2/data_v1/hours.npy": "dd7d76661e734848ed961e8256f5c126d576f591aa6945f7a1ae8f40326a6d29",
+    "artifacts/ground_field_v2/data_v1/train.npy": "209da70c05e25887f1432f94c9fa6938d9a74b52b881f4e6cf354c30a1b49784",
+    "artifacts/ground_field_v2/refinement_v4_backbone/samples_17.npz": "a2b91ef36dc6ef3c290a4ae6c1e1ff93e93cad95259f21fdb303eef64d938cd7",
+    "artifacts/ground_field_v2/refinement_v4_backbone/samples_42.npz": "59faf35f49db23580cb33ec279caadfee87d4948a95462368f55a953b755e7c0",
+    "experiments/us/20261215_v37_dynamics/model.py": "dc677834e405a2e5096e0f4d5d98295861036073fca194383f7083922f63a672",
+    "experiments/us/20261216_v40_evolution/train.py": "6f124f7b85ca80b050e0a5b4828200167a1a8ed6bd4b6eba4ed8630b5179cb34",
+    "experiments/us/20261225_field_learning/error_weight.py": "ef09cc7d307c54ef7b48fb0968808f240252a54072807bc39f16e014fa741f2a",
+    "experiments/us/20261225_field_learning/error_weight_plan.json": "98354a5b532a2387f22f8e472029757599699d26356f01589bd776de3057480e",
+    "experiments/us/20261225_field_learning/error_weight_train.py": "8ccd4d3455d47f2fe0bb4b338790678b799af2860e4df0db29c2658f58d18bce",
+    "experiments/us/20261225_field_learning/sampling_counts.csv": "b4cba2101cce52351bf0f26e7eb15d7bd1aab76d59158b204d8ff4af0f50b4d2"
+  },
+  "loss_max": 7.485095654402585e-08,
+  "pair_max": 0.0,
+  "torch": "2.8.0+cu129"
+}

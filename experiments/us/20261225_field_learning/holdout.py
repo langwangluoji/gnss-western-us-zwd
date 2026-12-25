@@ -83,11 +83,13 @@ def run(stage):
     elif stage == "increments":
         import projection_scores
         import positive_scores
+        import error_weight_score
 
         increments.run(*args)
         moment_intervals.run(*args)
         projection_scores.run(*args)
         positive_scores.run(*args)
+        error_weight_score.run(args[0], args[1], EVIDENCE, read(SEAL)["content"])
     elif stage == "joint":
         joint_validation.run(*args)
         distribution.run(*args)
