@@ -1,0 +1,26 @@
+{
+  "checks": [
+    {
+      "fixed_max_discrepancy_mm": 6.288177820579222e-05,
+      "minimum_start_mm": 7.311439514160156,
+      "period": "2019",
+      "profiles": 4190
+    },
+    {
+      "fixed_max_discrepancy_mm": 6.123567175109201e-05,
+      "minimum_start_mm": 1.8599090576171875,
+      "period": "2022-25",
+      "profiles": 33974
+    }
+  ],
+  "inputs": {
+    "column_cross.py": "20ba2c7963c3e884f6f1f37add3c1383e90483ab1545049a3757e6b396dcb057",
+    "column_cross_plan.json": "5fa25a3022e0fa2c923db341f603e97333888fb81cd80e91a5779073df62251a",
+    "layer_sources.json": "6a90f51a7a884c3e5f104c593a30b006127158e3e81f0e01523409b73c1049c8",
+    "profile_estimators.csv": "b3c35ca8755a79cbe3c81b5213a525760c2e229f17f47b6fb046e489f1ecc09e",
+    "scores.csv": "c29786e048f49717a5641fd0cb0dd742ed8a35ad507936cf308d718d2c999835",
+    "vertical_issue.py": "b50810dcdabebe251c76bfe66c96772477d1f996ca9366d322135de05f69c714",
+    "vertical_predictions.json": "89a6d500527d72bf66d6ba442f6f866eca96ea0496670e6a4d5c705fc26d8237",
+    "vertical_score.py": "bb61035a9d572bc376792cec79c7e3ea58d3199629eebf727feaa1ccf0175ff5"
+  }
+}
