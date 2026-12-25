@@ -1,0 +1,5 @@
+{
+  "reason": "In-flight resource scheduling correction before release. Sustained GPU contention in the auxiliary thinning loop slowed the fixed training queue. No additional-site observations were accessed.",
+  "scope": "Run the full thinning panel with CPU float32, batch 4. Rerun the 182-code predictions at the same indices on the CPU for within-panel comparisons. Preserve the original full predictions in the initial main comparison. Report full CPU versus GPU numerical differences, including 669 dates for each seed and architecture. All 16 thinned masks and slots and all original analyses stay fixed. Discard the incomplete GPU passes from scoring and keep them in the local history.",
+  "verification": "Compare paired CPU/GPU absolute differences over all outputs. Investigate any average difference above 0.02 mm before sealing. Recheck coordinate changes in unused slots."
+}

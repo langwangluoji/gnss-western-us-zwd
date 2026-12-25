@@ -26,7 +26,9 @@ def evidence(inventory=False):
     ix, sets, fail = plan.sample(raw)
     rows = pd.read_csv(ENTRY, dtype={"model": str})
     index = rows.set_index(["layout", "model", "seed"], verify_integrity=True)
-    assert len(index) == 128
+    assert len(index) == 136
+    assert rows.backend.eq("cpu").all() and rows.batch.eq(4).all()
+    repeat = {}
     assert len(ix) == src["common"]
     assert set(src["files"]) == {"full", *sets}
     for name, h in src["files"].items():
@@ -46,12 +48,10 @@ def evidence(inventory=False):
                 np.isfinite(raw["z"][raw["ts"][ix] - raw["start"]][:, keep]).sum(-1),
             )
             assert packet["count"].min() >= 24
-        if name == "full":
-            continue
         for tag in plan.FITS:
             for s in SEEDS:
                 rec = index.loc[(name, tag, s)]
-                path = base / f"{tag}_{s}.npz"
+                path = base / "cpu" / f"{tag}_{s}.npz"
                 d = read(path.with_suffix(".json"))
                 assert rec["values"] == digest(path) == d["values"]
                 assert rec["weights"] == digest(weight_path(tag, s)) == d["weights"]
@@ -80,12 +80,26 @@ def evidence(inventory=False):
                         )
                         if k == "s":
                             assert value.min() > 0
+                        if name == "full":
+                            original = PRED / path.name
+                            assert (
+                                digest(original)
+                                == read(original.with_suffix(".json"))["data"]
+                            )
+                            with np.load(original) as prev:
+                                delta = np.abs(value.astype(float) - prev[k][ix])
+                            repeat[f"{tag}_{s}_{k}"] = dict(
+                                mean=float(delta.mean()), maximum=float(delta.max())
+                            )
+                            if delta.mean() > 0.02:
+                                raise ValueError("Large CPU / GPU disagreement")
     return dict(
         reference=digest(plan.REG),
         issued=digest(ENTRY),
         networks=len(sets),
         issues=len(ix),
         packets=len(index),
+        full_replay=repeat,
         scale=digest(SCALE),
         inputs=digest(STORE / "references.npz"),
     )
@@ -102,13 +116,8 @@ def packets(name, ix):
     for tag in plan.FITS:
         for s in SEEDS:
             f = f"{tag}_{s}.npz"
-            if name == "full":
-                path = PRED / f
-                idx = ix
-                assert digest(path) == read(path.with_suffix(".json"))["data"]
-            else:
-                path = folder / f
-                idx = slice(None)
+            path = folder / "cpu" / f
+            idx = slice(None)
             with np.load(path) as g:
                 p = g["p"][idx].astype(float)
                 sd = g["s"][idx].astype(float) * cal if tag == "continued" else None

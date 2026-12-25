@@ -24,7 +24,7 @@ def inactive(model, tag, data, use):
     return err
 
 
-def run(smoke=False):
+def run(smoke=False, only=None):
     open_plan()
     check()
     data = inputs()
@@ -34,15 +34,17 @@ def run(smoke=False):
     rows = []
     for tag in FITS:
         for seed in SEEDS[:1] if smoke else SEEDS:
+            if only is not None and only != f"{tag}_{seed}":
+                continue
             model, weights = load(tag, seed, "cpu")
             errors = {}
             for n in (48, 96):
                 name = f"random_{n}_0"
                 m = layouts[name]
                 errors[n] = inactive(model, tag, filtered(data, ix, m), m)
-            model.to("cuda")
-            for name, m in layouts.items():
-                f = HOME / name / f"{tag}_{seed}.npz"
+            errors[len(data["g"])] = 0.0
+            for name, m in {"full": np.ones(len(data["g"]), bool), **layouts}.items():
+                f = HOME / name / "cpu" / f"{tag}_{seed}.npz"
                 meta = f.with_suffix(".json")
                 n = int(m.sum())
                 key = dict(
@@ -55,6 +57,8 @@ def run(smoke=False):
                     weights=weights,
                     layout=name,
                     issues=len(ix),
+                    backend="cpu",
+                    batch=4,
                     inactive_check=errors[n],
                 )
                 if not smoke and meta.exists():
@@ -65,7 +69,7 @@ def run(smoke=False):
                 tic = time.monotonic()
                 packet = filtered(data, ix, m)
                 law = tag == "continued"
-                y = infer(model, tag, packet, law=law, bsize=5)
+                y = infer(model, tag, packet, law=law, bsize=4, device="cpu")
                 obs = dict(p=y[0])
                 assert obs["p"].shape == (len(ix), 150, 7)
                 if law:
@@ -85,17 +89,46 @@ def run(smoke=False):
                     round(time.monotonic() - tic, 3),
                     flush=True,
                 )
-                if smoke:
+                if smoke and name != "full":
                     break
             del model
             gc.collect()
-            t.cuda.empty_cache()
-    if not smoke:
-        assert len(rows) == 128
+    if not smoke and only is None:
+        assert len(rows) == 136
         table(HERE / "thinning_issued.csv", pd.DataFrame(rows))
+    elif not smoke:
+        assert len(rows) == 17
+
+
+def collect_members():
+    open_plan()
+    check()
+    layouts = sample(inputs())[1]
+    rows = []
+    for tag in FITS:
+        for seed in SEEDS:
+            for name in ["full", *layouts]:
+                f = HOME / name / "cpu" / f"{tag}_{seed}.npz"
+                record = read(f.with_suffix(".json"))
+                assert record["values"] == digest(f) and record["code"] == digest(
+                    Path(__file__)
+                )
+                assert (
+                    record["layout"] == name
+                    and record["model"] == tag
+                    and record["seed"] == seed
+                )
+                rows.append(record)
+    assert len(rows) == 136
+    table(HERE / "thinning_issued.csv", pd.DataFrame(rows))
 
 
 if __name__ == "__main__":
     p = argparse.ArgumentParser()
-    p.add_argument("stage", choices=["smoke", "issue"])
-    run(p.parse_args().stage == "smoke")
+    p.add_argument("stage", choices=["smoke", "issue", "index"])
+    p.add_argument("--member", choices=[f"{k}_{s}" for k in FITS for s in SEEDS])
+    args = p.parse_args()
+    if args.stage == "index":
+        collect_members()
+    else:
+        run(args.stage == "smoke", args.member)

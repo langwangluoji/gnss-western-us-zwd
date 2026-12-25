@@ -1,0 +1,47 @@
+{
+  "cases": [
+    33214,
+    33215,
+    33230,
+    33197,
+    33175,
+    33159,
+    33176
+  ],
+  "counts": "b4cba2101cce52351bf0f26e7eb15d7bd1aab76d59158b204d8ff4af0f50b4d2",
+  "fully_observed": [
+    67,
+    181,
+    199
+  ],
+  "group_overlap": 0,
+  "inputs": {
+    "artifacts/ground_field_v2/data_v1/dev.npy": "33c5bf7559daeb88f5a0ef37ba3cf6b5dae882d61bd676ca0c690e747665b463",
+    "artifacts/ground_field_v2/data_v1/geometry.npz": "5772639c1492ac35d8cbae0ae17f4421f4ce630b82195155a146498a949e1f9d",
+    "artifacts/ground_field_v2/data_v1/hours.npy": "dd7d76661e734848ed961e8256f5c126d576f591aa6945f7a1ae8f40326a6d29",
+    "artifacts/ground_field_v2/data_v1/split.csv": "806afd735864e5ad4a660dda40e4ea6680c0f4736dde21c8ca7cf8998d43dfd8",
+    "artifacts/ground_field_v2/data_v1/train.npy": "209da70c05e25887f1432f94c9fa6938d9a74b52b881f4e6cf354c30a1b49784",
+    "artifacts/ground_field_v2/refinement_v4_backbone/samples_17.npz": "a2b91ef36dc6ef3c290a4ae6c1e1ff93e93cad95259f21fdb303eef64d938cd7",
+    "artifacts/ground_field_v2/refinement_v4_backbone/samples_42.npz": "59faf35f49db23580cb33ec279caadfee87d4948a95462368f55a953b755e7c0",
+    "artifacts/ground_field_v2/tongji_v3/formal_01/contract.json": "9ab79862ce51ebf9049e3a81bf46720b2ad58a8b7c656caa8aeeb9080d028577",
+    "experiments/us/20261215_v37_dynamics/run.py": "8169112efdda7b4cc40927bbf443d98c05a6c62efd395d6f0def5611fa0f556e",
+    "experiments/us/20261216_v40_evolution/observations.py": "72829017c009ee43ebd819adb23049f4db5127916cc59630c4ce04f7ba57bd3d",
+    "experiments/us/20261217_v48_joint/joint.py": "214aaeedd62f2e4cbc2ad32da66f773ed3d7d539479a72ab729de84278d40169",
+    "experiments/us/20261225_field_learning/training_census.py": "3ecf16201a44edeed5498a1090112bac469aab94b10107815e670d7f6bb8d0a2"
+  },
+  "label_period": [
+    403224,
+    438287
+  ],
+  "monitor": 48,
+  "sites": [
+    211,
+    211,
+    211,
+    211,
+    211,
+    211,
+    211
+  ],
+  "support": "63c9f4e88e90c93d22c1d047498c6463c1a60033f435ff084dcff43e588d8f51"
+}
