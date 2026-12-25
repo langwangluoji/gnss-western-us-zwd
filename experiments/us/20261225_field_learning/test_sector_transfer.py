@@ -101,3 +101,79 @@ def test_simple_kriging_with_height_and_masks():
             )
             np.testing.assert_allclose(actual[i, j], expected, atol=1e-11)
     assert np.max(abs(actual[:, -1])) < 1e-180
+
+
+def test_pair_routing_and_cells():
+    from sector_scores import tag_for, stitch, designs, related, FAMILY, MODES
+
+    assert len(set(designs())) == 30
+    # Opposite fit and opposite reference histories. No same-sector path.
+    assert tag_for("absolute:11", "north") == ("south", "south_absolute")
+    assert tag_for("relative:10", "south") == ("south", "north_relative")
+    assert tag_for("absolute:01", "south") == ("north", "south_absolute")
+    assert tag_for("residual:11", "north") == ("south", "residual_south")
+    assert tag_for("residual:10", "south") == ("south", "residual_north")
+    assert tag_for("111:01", "north") == ("south", "111")
+    a = np.array([False, True, True, False])
+    v = stitch(
+        "relative:01",
+        a,
+        lambda s, t: np.full(
+            (2, 4, 7), int(s == "north") * 10 + int(t == "north_relative")
+        ),
+    )
+    np.testing.assert_array_equal(v[0, :, 0], [10, 1, 1, 10])
+    values = {k: np.ones(3) for k in designs()}
+    for key, level in zip(("00", "01", "10", "11"), (10.0, 14.0, 11.0, 18.0)):
+        values["absolute:" + key] = np.full(3, level)
+    d = related({m: values for m in MODES})
+    assert len(set(FAMILY)) == 8
+    for k, x in zip(
+        ("training", "observation", "interaction", "joint"), (1.0, 4.0, 3.0, 8.0)
+    ):
+        np.testing.assert_array_equal(d["paired:absolute:" + k], x)
+
+
+def test_matched_scores():
+    from resampling import Blocks, Macro
+    from sector_scores import evaluate, stitch
+
+    ts = np.arange(200) * 24
+    rng = np.random.default_rng(821)
+    n = 60
+    north = np.arange(n) % 2 == 1
+    lat = np.where(north, 44.0, 35.0)
+    q = rng.uniform(-1, 1, (n, 8))
+    y = rng.normal(size=(len(ts), n, 7))
+    y[rng.random(size=y.shape) < 0.2] = np.nan
+    y[:, 3] = np.nan
+    y[:190, 4] = np.nan
+    macro = Macro(Blocks(ts, q, draws=125), np.isfinite(y), 30)
+
+    def loader(mode, seed):
+        def get(src, tag):
+            salt = sum(
+                (i + 1) * ord(v) for i, v in enumerate(mode + ":" + src + ":" + tag)
+            )
+            r = np.random.default_rng([salt, seed])
+            if tag == "km":
+                return r.uniform(150, 1200, size=y.shape[:2])
+            return r.normal(size=y.shape)
+
+        return get
+
+    d = evaluate(macro, y, lat, loader)
+    assert len(d["means"]) == 180 and len(d["fits"]) == 336
+    assert d["ci"].sim_lo.notna().sum() == 8
+    for m in ("natural", "paired"):
+        for key in ("absolute:11", "relative:00", "residual:11"):
+            for seed in (17, 42):
+                row = d["fits"].query(
+                    "mode==@m and seed==@seed and model==@key and region=='all'"
+                )
+                p = stitch(key, north, loader(m, seed))
+                loss = (p - y) ** 2
+                direct = np.sqrt(
+                    np.nanmean(loss[:, macro.eligible[:, 0], 0], axis=0)
+                ).mean()
+                np.testing.assert_allclose(row["now"].item(), direct, atol=1e-12)

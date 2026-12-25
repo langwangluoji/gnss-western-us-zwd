@@ -1,0 +1,84 @@
+{
+  "amendment": "256cb9abf87c848f3f543c4f0da85c2a143a6a2da7543f67d0f1eea1eae00f70",
+  "builder": "7e2203a868251dc1030290b81ac775b5c8d9fdacf2da9a8442c6c894a9456a55",
+  "design": "b4cabed26c3d7816d6f53dfec2da8b473634a65818623be488385994cf9b91c4",
+  "geometry": "ab03edf6fed2aeb864a3f27c164874f95ff3452285be6f00fc53cdd685343a1d",
+  "inputs": "0df9e8109e27edddfbeef07924a2923f260bfcbafec86c711d9a1f56394f7d47",
+  "packets": {
+    "natural_north": {
+      "data": "a5da519b3725908ffa0e5e07271f1b92ba91dedd88620fb5fa221b3705db6bdd",
+      "ordinary": 1.4210854715202004e-13,
+      "simple": 1.8648277366750676e-15
+    },
+    "natural_south": {
+      "data": "f08c0cd6236e31f99bf154a95a8d41c51757f3e29893ed29ad5c52e455c6f988",
+      "ordinary": 2.1316282072803006e-13,
+      "simple": 8.396061623727746e-16
+    },
+    "paired_north": {
+      "data": "6f8491ab95a79d586e6fe6a01e28e2e1f30e5eb7bb8be25ca4b33343ccbbcf50",
+      "ordinary": 9.947598300641403e-14,
+      "simple": 2.022687572988957e-15
+    },
+    "paired_south": {
+      "data": "a07929fbf216d12234e8fd6bf243ebccc33cbe0098a86e8cc4cbce768a11be0b",
+      "ordinary": 1.7053025658242404e-13,
+      "simple": 8.109832250191573e-16
+    }
+  },
+  "pairs": "a9b82765af6e629c5f7a67814036c5d113d4e7c752985907a9277da76f035410",
+  "seasons": {
+    "files": {
+      "geometry.npz": "5772639c1492ac35d8cbae0ae17f4421f4ce630b82195155a146498a949e1f9d",
+      "hours.npy": "dd7d76661e734848ed961e8256f5c126d576f591aa6945f7a1ae8f40326a6d29",
+      "split.csv": "806afd735864e5ad4a660dda40e4ea6680c0f4736dde21c8ca7cf8998d43dfd8",
+      "train.npy": "209da70c05e25887f1432f94c9fa6938d9a74b52b881f4e6cf354c30a1b49784"
+    },
+    "first": 403224,
+    "fits": {
+      "north_17": {
+        "check": 5.897504706808832e-13,
+        "coefficients": "d2192f301a16b8c41cf94e33f215deea4e1408707d0bf9b5161eac91e9a5c4a4",
+        "counts": 7850912,
+        "max_condition": 2.277768400348587,
+        "omitted": 31,
+        "pool": "b8a65989372d6757a4d7f1d2f723115c433e4fc64a7922978f263b2bdfcd6018",
+        "used": 329,
+        "weeks_only": 354
+      },
+      "north_42": {
+        "check": 5.897504706808832e-13,
+        "coefficients": "2f33b0da9bedfed7a9c0ffedd2bb4fdc29a0a61aea39650c87415e07d49912cb",
+        "counts": 7765179,
+        "max_condition": 2.277768400348587,
+        "omitted": 35,
+        "pool": "c3a7b0f986de8da0f4868b0e01d47c74f5d7d217b12872c8ada07f642bdf0cea",
+        "used": 325,
+        "weeks_only": 353
+      },
+      "south_17": {
+        "check": 9.805489753489383e-13,
+        "coefficients": "6cd4a587b3e9ee69eb7dcf905a984a0947e451daae159ef262df7612b307e0ec",
+        "counts": 8599418,
+        "max_condition": 2.219118879255415,
+        "omitted": 10,
+        "pool": "ff8202b1ecb0ee8f9a66c4207b03b97469bab803a2cd14d06bfc0d8ee4f042ce",
+        "used": 350,
+        "weeks_only": 360
+      },
+      "south_42": {
+        "check": 9.805489753489383e-13,
+        "coefficients": "78cb47c4b68073608dada92cbd99bcea4cfd843c4d57f7736f9af9307754334d",
+        "counts": 8599052,
+        "max_condition": 2.219118879255415,
+        "omitted": 10,
+        "pool": "7ff4a8d5a66e569f6538fc85a423ceef7854cd3c0f43febab166857a99d07cc4",
+        "used": 350,
+        "weeks_only": 360
+      }
+    },
+    "last": 429527,
+    "rows": 26304
+  },
+  "support": "247706e916ce761837c9e206647c0b727a830ebd15f8081f6c6dfa9defe10320"
+}

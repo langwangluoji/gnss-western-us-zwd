@@ -59,6 +59,7 @@ def run(stage):
         import information
         import distill_scores
         import replicate_scores
+        import sector_scores
 
         regional_port.run(args[0], args[1], EVIDENCE, read(SEAL)["content"])
         gate_moments.western(args[0], args[1], EVIDENCE)
@@ -66,6 +67,7 @@ def run(stage):
         route_scores.western(args[0], args[1], EVIDENCE, read(SEAL)["content"])
         query_scores.run(args[0], args[1], EVIDENCE, read(SEAL)["content"])
         thin_scores.run(args[0], args[1], EVIDENCE, read(SEAL)["content"])
+        sector_scores.run(*args, read(SEAL)["content"])
         condition_scores.run(args[0], args[1], EVIDENCE, read(SEAL)["content"])
         acquisition_scores.run(args[0], args[1], EVIDENCE, read(SEAL)["content"])
         snapshot_scores.run(args[0], args[1], EVIDENCE, read(SEAL)["content"])
