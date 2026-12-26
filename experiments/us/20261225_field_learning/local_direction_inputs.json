@@ -1,0 +1,65 @@
+{
+  "inputs": {
+    "contract.json": "9ab79862ce51ebf9049e3a81bf46720b2ad58a8b7c656caa8aeeb9080d028577",
+    "development_replay.json": "d7143f87dcb7a20ec9472e01c8794dcf94f0b56d62d52347e724a0d3fc5c4707",
+    "geometry.npz": "5772639c1492ac35d8cbae0ae17f4421f4ce630b82195155a146498a949e1f9d",
+    "hours.npy": "dd7d76661e734848ed961e8256f5c126d576f591aa6945f7a1ae8f40326a6d29",
+    "local_direction_input.py": "28c1cec9559865b7323b4e480d57c5edf840d3a362e4ec517861e9d999819ee9",
+    "local_direction_plan.json": "3b9ecbc269acbc16dd9dab51edc96725d457e067d09f8a6a600dcbf868598267",
+    "predict.py": "abe036866b914bde0a18c59bb42d5a1758afcbc9368e0839b30c6247cca9ffcb",
+    "train.npy": "209da70c05e25887f1432f94c9fa6938d9a74b52b881f4e6cf354c30a1b49784",
+    "velocity_age.py": "3c23ed59c8f196f33314c1d38633ba64d782928ac607db5ff1c64661997933c8",
+    "velocity_age_issue.py": "b048eaa631f6d7c5f9ba741210d194b60daf6540e885029affff47449e5002c6",
+    "wet_field.py": "1519f2706159750282bf4a0ff28dfe3666c832ea9e78333dac109418958ae916"
+  },
+  "rows": [
+    {
+      "error": 0.028228759765625,
+      "file": "ff2ce768f0f971ba0999a39fa5fff6015ac3cbf5d9601d55604729db4fa483a9",
+      "layout": "20261210_0.2",
+      "median": 0.0012054443359375,
+      "seed": 17,
+      "weights": "8a9a79a43933db25dff351ab6d30a9883f16747837687b6221ce9a92b49830cb"
+    },
+    {
+      "error": 0.02587890625,
+      "file": "3980412aef2c569adb986a0c835a55bb1fadd5bf7526210f8e4af8866d037be4",
+      "layout": "20261211_0.2",
+      "median": 0.00115203857421875,
+      "seed": 17,
+      "weights": "8a9a79a43933db25dff351ab6d30a9883f16747837687b6221ce9a92b49830cb"
+    },
+    {
+      "error": 0.0257415771484375,
+      "file": "fa03e5893d834790b5025d11839052040c06a5d0c8f6abbff69121dccd666ae9",
+      "layout": "20261212_0.2",
+      "median": 0.001178741455078125,
+      "seed": 17,
+      "weights": "8a9a79a43933db25dff351ab6d30a9883f16747837687b6221ce9a92b49830cb"
+    },
+    {
+      "error": 0.03046417236328125,
+      "file": "c720183251fa0cfddbce52985981b828d9e47b672e4a12846ea3fc5ea725d687",
+      "layout": "20261210_0.2",
+      "median": 0.00121307373046875,
+      "seed": 42,
+      "weights": "701a20f771c6e61e9454e2c6074ff61b215ee4cebc39035ded7b233badaa1aad"
+    },
+    {
+      "error": 0.03891754150390625,
+      "file": "29d1609e1a09cd499c88979caf3d9e1b55ec98f0d0f1d7e3ab818baf8abcaeba",
+      "layout": "20261211_0.2",
+      "median": 0.00116729736328125,
+      "seed": 42,
+      "weights": "701a20f771c6e61e9454e2c6074ff61b215ee4cebc39035ded7b233badaa1aad"
+    },
+    {
+      "error": 0.0349884033203125,
+      "file": "fa6d5948f4ce18b20367d1401a26fcb14a26795b71199d49fb3bcc459a833f9c",
+      "layout": "20261212_0.2",
+      "median": 0.0011749267578125,
+      "seed": 42,
+      "weights": "701a20f771c6e61e9454e2c6074ff61b215ee4cebc39035ded7b233badaa1aad"
+    }
+  ]
+}

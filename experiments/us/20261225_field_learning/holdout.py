@@ -99,12 +99,14 @@ def run(stage):
         import margin_scores
         import lag_scores
         import spectral_scores
+        import local_direction_scores
         import orientation
 
         coherence_score.run(*args)
         margin_scores.run(args[0], args[1], EVIDENCE, read(SEAL)["content"])
         lag_scores.run(args[0], args[1], EVIDENCE, read(SEAL)["content"])
         spectral_scores.run(args[0], args[1], EVIDENCE, read(SEAL)["content"])
+        local_direction_scores.run(args[0], args[1], EVIDENCE, read(SEAL)["content"])
         orientation.run(args[0], args[1], EVIDENCE, read(SEAL)["content"])
     elif stage == "checks":
         import numerical_audit

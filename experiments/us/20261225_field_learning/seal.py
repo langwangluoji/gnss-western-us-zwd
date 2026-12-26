@@ -265,6 +265,7 @@ def assemble(audit=False):
     import margin_cal
     import lag_fit
     import spectral_fit
+    import local_direction_fit
     import replicate_scores
     import sector_scores
     import velocity_age
@@ -287,6 +288,7 @@ def assemble(audit=False):
     summary["margins"] = margin_cal.evidence(inventory=audit)
     summary["lag"] = lag_fit.evidence(inventory=audit)
     summary["spectral"] = spectral_fit.evidence(inventory=audit)
+    summary["local_direction"] = local_direction_fit.evidence(inventory=audit)
     summary["replication"] = replicate_scores.evidence(inventory=audit)
     summary["sector_transfer"] = sector_scores.evidence(inventory=audit)
     summary["velocity_age"] = velocity_age.evidence(inventory=audit)
