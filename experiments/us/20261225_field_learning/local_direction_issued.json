@@ -1,0 +1,13 @@
+{
+  "delivery": "e2473d98c5d57693855c18d2ca9d38a71521b33cfba0df9d3bc68257dacda45b",
+  "fit": "5874f38130b05def2b1ab48bbc03d1e6a57b79029c40d83d067e1453710df60f",
+  "spectral": {
+    "fit": "023c35fd61db8387534e6dba86beb343c1794b3071173c673745b4fb4ab4399e",
+    "issue": "05f942f12cbcb91c2909a68076dff14f6b4720e1dd11ded76dd0173f14fbb12e"
+  },
+  "velocity": {
+    "index": "73ab6655d56c30870860e852f5e9616bec94bf8d5ec77ce67e5709ce60bcc1f1",
+    "inputs": 4,
+    "plan": "89439039bd509cc183c4bd2a5caa4e46488305c192df30ec93e2b2a00bbded33"
+  }
+}
