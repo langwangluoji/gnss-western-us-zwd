@@ -11,7 +11,6 @@ import gzip
 import io
 from pathlib import Path
 import zipfile
-from concurrent.futures import ProcessPoolExecutor
 
 import numpy as np
 import pandas as pd
@@ -163,13 +162,13 @@ def unpack():
         tasks.append((i, row.station, xyz(row.lat, row.lon, row.height), paths, cutoff))
     matrix = np.full((cutoff - start + 1, len(targets)), np.nan, dtype="f4")
     qc = []
-    with ProcessPoolExecutor(max_workers=4) as workers:
-        for i, series, flags in workers.map(station, tasks, chunksize=2):
-            assert len(series) == len(matrix)
-            matrix[:, i] = series
-            qc.extend(flags)
-            if (i + 1) % 25 == 0:
-                print("Verified station archives", i + 1, flush=True)
+    # Parse in input order on a single CPU, with one archive pair in flight.
+    for i, series, flags in map(station, tasks):
+        assert len(series) == len(matrix)
+        matrix[:, i] = series
+        qc.extend(flags)
+        if (i + 1) % 25 == 0:
+            print("Verified station archives", i + 1, flush=True)
     y = select(matrix, ts, start)
     body = io.BytesIO()
     np.savez(body, y=y, ts=ts, names=sample["names"])

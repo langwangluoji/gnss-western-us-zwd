@@ -1,7 +1,6 @@
 """Independent reparse of the verification bins. No model or target input pathway."""
 
 import argparse
-from concurrent.futures import ProcessPoolExecutor
 import gzip
 from pathlib import Path
 import re
@@ -133,16 +132,16 @@ def verify_target():
         path = ARCHIVES / f"{r.station}.{r.year}.trop.zip"
         rows.append((r.station, r.year, lookup[r.station], path, r.sha256, count))
     assert len(rows) == 296
-    with ProcessPoolExecutor(max_workers=3) as executor:
-        for i, (sta, yr, x) in enumerate(executor.map(reread, rows, chunksize=3)):
-            index = locations.index[locations.station == sta].item()
-            assert sample["names"][index] == sta
-            positions = dates - utc(f"{yr}-01-01")
-            sel = (positions >= 0) & (positions < len(x))
-            block = check[:, index, :]
-            block[sel] = x[positions[sel]]
-            if (i + 1) % 50 == 0:
-                print("independent reparse", i + 1, flush=True)
+    # Match the low CPU load of the primary parser while using independent code.
+    for i, (sta, yr, x) in enumerate(map(reread, rows)):
+        index = locations.index[locations.station == sta].item()
+        assert sample["names"][index] == sta
+        positions = dates - utc(f"{yr}-01-01")
+        sel = (positions >= 0) & (positions < len(x))
+        block = check[:, index, :]
+        block[sel] = x[positions[sel]]
+        if (i + 1) % 50 == 0:
+            print("independent reparse", i + 1, flush=True)
     valid = np.isfinite(check)
     np.testing.assert_array_equal(valid, np.isfinite(obs))
     diff = np.abs(obs[valid] - check[valid])
