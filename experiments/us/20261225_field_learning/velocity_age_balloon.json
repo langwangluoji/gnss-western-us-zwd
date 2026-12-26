@@ -1,0 +1,21 @@
+{
+  "code": "8c4a8b438bf1f2dd08e71f27aa2f1e5335c15e2b3d353230ddd384c8d227b7df",
+  "issued": {
+    "index": "73ab6655d56c30870860e852f5e9616bec94bf8d5ec77ce67e5709ce60bcc1f1",
+    "inputs": 4,
+    "plan": "89439039bd509cc183c4bd2a5caa4e46488305c192df30ec93e2b2a00bbded33"
+  },
+  "support": {
+    "changes": 33702,
+    "full": 39438,
+    "hour_gap": {
+      "23": 136,
+      "24": 33421,
+      "25": 145
+    },
+    "sites": 15,
+    "wind": 36180
+  },
+  "wind_code": "beeff0ae43dff2fbb0f439c45f14eb76ba926f7e86e35020df25ebeba123c76e",
+  "wind_file": "e7f707978afb21b1ba93ba1699987a7337e7b9696bae82dee214863e854080b3"
+}
