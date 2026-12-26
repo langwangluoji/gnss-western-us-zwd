@@ -1,0 +1,56 @@
+{
+  "axes": [
+    "current",
+    "older",
+    "permuted",
+    "normal",
+    "regional"
+  ],
+  "family": [
+    "current",
+    "current-older",
+    "current-permuted",
+    "loss_local-neutral"
+  ],
+  "inputs": {
+    "assess_law.py": "c37c79a6fc5ba328ec1953cd530f2400deaaf5a3ac85789286e6530055594727",
+    "continued_17.npz": "7bfa2a29f1e3a205933fc2103537d8b434f4ae02e69c6dd8897c9abfa42e9065",
+    "continued_42.npz": "0df9ef53959bca097b5869623dc47c8f01bf84dffa429c6ac16178d25f4800e0",
+    "dependence_fit.json": "4135d6adb787c5951ad94b2307b31f33be4cbbceb3d192b774096904abe4d17f",
+    "lead_order.py": "e46ab8f439b91dd19ac35f0cadfc3a50c784d6b276c9dba80b05bc520fc16de4",
+    "lead_order_issue.py": "d0abb4d0ca005222de35c13103e52b85bc3fef0a3ee2ed1ca270ad32506bc7e0",
+    "lead_order_plan.json": "edd037a47974c581fae15f5c0ef3d0371c25fcd826aa700ca698cb4375594237",
+    "lead_order_scores.py": "7d99a84ffd549fc5dba040d137e950e7f9f57a400dac831aa73514f8731266a0",
+    "local_direction_issued.json": "8f14fb5d002d717af0b8e0167e3d0d2d06eb281c8bc791674099873c3fa3dc08",
+    "motion_flip_17.npz": "a4e0d477c4b5aec4d599764fd85950f1c8ed31479e69b3030bb77ebcb662908d",
+    "motion_flip_42.npz": "baa5227fc6747d2a3d1b370c875756350d6e7ae65c1f11042ad3ed1405e927a9",
+    "motion_zero_17.npz": "a1f4eec5703aa540675c5694f9f36fb64c421878aba6061100379c94432d3f0a",
+    "motion_zero_42.npz": "bf9334707017ced0ab20c55105e413008d906190337b33edbe9f676605a88cad",
+    "orientation.py": "d9f087a95070e22c99cfb44c739c8dce41f7ba293686150cf23b82f1f18276a2",
+    "references.npz": "0df9e8109e27edddfbeef07924a2923f260bfcbafec86c711d9a1f56394f7d47"
+  },
+  "issued": {
+    "17": "d79d9f46474ec82fc2fcda9b7ed71b4a8b1faf70070fc0668641b37dacf46385",
+    "42": "444db228b1f81934df56d6687e750ac1b44b6fd3c154c123f48c6badb9ecd48f"
+  },
+  "predictions": [
+    "mean",
+    "stop",
+    "reverse",
+    "parent",
+    "state",
+    "local",
+    "neutral",
+    "opposite"
+  ],
+  "shape": [
+    2676,
+    625,
+    2,
+    8
+  ],
+  "windows": [
+    "touching",
+    "separate"
+  ]
+}
