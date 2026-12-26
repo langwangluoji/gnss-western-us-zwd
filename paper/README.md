@@ -1,5 +1,21 @@
 # 结果与论文材料入口
 
+## 当前论文的研究证据
+
+2026 年 12 月 26 日的研究考察美国西部稀疏站网的湿延迟场。输入为参考站现有和历史 ZWD 及其掩码、静态地形和时钟。未投稿正文、审稿意见与绘图源文件只留本地。
+
+| 研究问题 | 可复算的证据 |
+|---|---|
+| 哪些信息可以进入网络 | [输入、站点角色和网络调用](../experiments/us/20261225_field_learning/) |
+| 为什么保留完整图作主模型 | [各站网密度下的排序、差值及同时区间](../experiments/us/20261225_field_learning/SELECTION_2019.md) |
+| 注意力主要依赖哪些特征 | [相对几何、时龄、站点状态和查询向量](../experiments/us/20261225_field_learning/ROUTING_2019.md) |
+| 站间差异中有多少来自月内变化 | [同一批站点对，扣除月均差前后](../experiments/us/20261225_field_learning/ANOMALIES_2019.md) |
+| 空间误差相关怎样影响区域平均 | [时间分离的开发期复核](../experiments/us/20261225_field_learning/REVIEW_2019.md) |
+| 高程约束放在哪里 | [指数整柱解码器](../experiments/us/20261225_field_learning/column.py) · [五种高程处理的开发表](../experiments/us/20261225_field_learning/development_means.csv) |
+| 新位置的验证范围 | [评价方案](../experiments/us/20261225_field_learning/evaluation_plan.json) |
+
+## 2026 年 11 月的技术附录
+
 > **旧版技术附录（2026-12-07 前）**：主叙事与编号以[docs/research](../docs/research/README.md)为准；本页保留原文，用于追溯架构与模块证据。
 
 > 审稿人入口：[主张与证据](../docs/REVIEWER_GUIDE.md) · [模型命名](../docs/MODEL_NAMING.md) · [理论框架](../docs/THEORY.md) · [评价协议](../docs/EVALUATION.md) · [实验矩阵](../docs/EXPERIMENTS.md) · [研究进展](../docs/RESEARCH_PROGRESS.md)
