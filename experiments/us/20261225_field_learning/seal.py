@@ -266,6 +266,7 @@ def assemble(audit=False):
     import lag_fit
     import spectral_fit
     import local_direction_fit
+    import lead_order_issue
     import replicate_scores
     import sector_scores
     import velocity_age
@@ -289,6 +290,7 @@ def assemble(audit=False):
     summary["lag"] = lag_fit.evidence(inventory=audit)
     summary["spectral"] = spectral_fit.evidence(inventory=audit)
     summary["local_direction"] = local_direction_fit.evidence(inventory=audit)
+    summary["lead_order"] = lead_order_issue.evidence(inventory=audit)
     summary["replication"] = replicate_scores.evidence(inventory=audit)
     summary["sector_transfer"] = sector_scores.evidence(inventory=audit)
     summary["velocity_age"] = velocity_age.evidence(inventory=audit)
