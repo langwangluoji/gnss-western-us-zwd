@@ -1,0 +1,140 @@
+{
+  "calibration": "2019",
+  "coefficients": [
+    [
+      0.7834771318137119,
+      0.27217488022628195
+    ],
+    [
+      0.46091853649388326,
+      0.12173355841175831
+    ],
+    [
+      -0.015728792031419043,
+      0.003061523666111358
+    ],
+    [
+      -0.23067353003872426,
+      -0.03810896733349549
+    ],
+    [
+      -0.146119476981589,
+      -0.02634641729510415
+    ],
+    [
+      -0.24507382131272393,
+      0.0009052418089620079
+    ],
+    [
+      0.8034124265355992,
+      0.2724030888337872
+    ],
+    [
+      0.3732142952488184,
+      0.14856673522243924
+    ],
+    [
+      0.048963102776153664,
+      0.010616804556750051
+    ],
+    [
+      0.06356748092903379,
+      -0.11382506119383135
+    ],
+    [
+      -0.016557628467773745,
+      -0.10657357696009478
+    ],
+    [
+      0.7282800888482115,
+      0.2684521886055425
+    ],
+    [
+      0.2714952363430939,
+      0.12854231967791996
+    ],
+    [
+      0.04959889356462519,
+      -0.007767454311336861
+    ],
+    [
+      -0.1737710118858692,
+      -0.0640418667085115
+    ],
+    [
+      0.778140591602369,
+      0.27466012289581526
+    ],
+    [
+      0.4212122775935798,
+      0.08260707683046653
+    ],
+    [
+      0.17844392556407612,
+      3.29593278652569e-06
+    ],
+    [
+      0.6866146121128333,
+      0.29764159528306033
+    ],
+    [
+      0.466037074156755,
+      0.10058758549547621
+    ],
+    [
+      0.8140535759968663,
+      0.2559332115081174
+    ]
+  ],
+  "development": "a8c1aee356795eb4b21793e3c437115b86377ff742e994c9f948d8b79f8eb436",
+  "diagnostics": {
+    "gap": 2.1000080059365346e-07,
+    "gradient": 2.800214945089172e-07,
+    "min_eigenvalue": 0.010000117260612049,
+    "objective": -0.28480678895606565,
+    "steps": 75,
+    "transfer_objective": -0.28420741889343554
+  },
+  "inputs": {
+    "coherence_score.py": "352904720df80dfb52e07ae29dcbac43e969fcbf979635fc6ce170e1ff6a4f6f",
+    "dependence.py": "533fa3abbbe30335de17aa1f282ab5ab8873c6b712be7ca4509b93d93f872a51",
+    "dependence_fit.json": "4135d6adb787c5951ad94b2307b31f33be4cbbceb3d192b774096904abe4d17f",
+    "development_replay.json": "d7143f87dcb7a20ec9472e01c8794dcf94f0b56d62d52347e724a0d3fc5c4707",
+    "development_spectral.csv": "32a2206e09bb984cd0824aef7fee8a3d66e4d5b7f8c64a1e9b359369a17c1e83",
+    "innovations.py": "57e84282666dade5f1a271bcc36cdd4ca3616f466f2342ecc296daf39865d0dc",
+    "lag_fit.py": "9e69eba599e23eb7d25fcc19019d8d80cb7b3439bc9adccb14bbfae97cc4e61b",
+    "lag_law.py": "229d4a0a11ec59c943cefe6279f8fc7daf37fe9916734a933ea5d898c76a6152",
+    "likelihood_fit.json": "13c54a904435f1d0a733908720196dddc91d87aa5763e4c3acc19aabba73650b",
+    "local_direction.py": "7d167143c27d8604249d1ea7cc0c200e1d7f28ab42bde34f4f7875c8ab36d4f7",
+    "local_direction_fit.py": "367b204fe5cbe7ca3394f83ff5842056fd7ac4bbb3dd77319e812d21843c67a9",
+    "local_direction_input.py": "28c1cec9559865b7323b4e480d57c5edf840d3a362e4ec517861e9d999819ee9",
+    "local_direction_inputs.json": "a4b38d16d8795dff9af951eba7fc67ec0a3cb38a25e342504802c97c09953192",
+    "local_direction_plan.json": "3b9ecbc269acbc16dd9dab51edc96725d457e067d09f8a6a600dcbf868598267",
+    "local_direction_scores.py": "38356d081a2233235befa6043f4fd170c456ab8d07457677e1c422240ec2a393",
+    "spectral.py": "8a6cc961e292a1352daa097420524e6898098b4cf14cbeff822f65506b22aa83",
+    "spectral_fit.json": "023c35fd61db8387534e6dba86beb343c1794b3071173c673745b4fb4ab4399e",
+    "spectral_fit.py": "db9d3d1c4c7f0da2e34bd436a1931268fb6d6d13262fcaa9d050be4f0584ccd0",
+    "spectral_scores.py": "1d042c84e88fae6e68707a41cd15f41b5655dab05b08aae61008e37dcb8cae7a"
+  },
+  "members": 1080,
+  "models": [
+    "state",
+    "full",
+    "transfer",
+    "local",
+    "neutral",
+    "reverse",
+    "yesterday"
+  ],
+  "panels": 540,
+  "params": "a858bbc390add0f47de31bf0f11c2a518f19e402fad816722414f585a04b8a26",
+  "simultaneous": [
+    "local-state",
+    "local-full",
+    "local-transfer",
+    "local-neutral",
+    "local-reverse",
+    "local-yesterday"
+  ],
+  "speed": 5.0
+}
