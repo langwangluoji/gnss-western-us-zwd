@@ -1,0 +1,166 @@
+[
+  {
+    "abs_vs_CC": {
+      "CC": 0.0,
+      "CD": 0.44500643014907837,
+      "DC": 0.4991382360458374,
+      "DD": 0.7042206525802612,
+      "F": 0.007123008836060762
+    },
+    "file": "d18119635909c7c41737193097e4c0471b0f2f6c20547aa5a15eb9a84a4c8b6c",
+    "recipe": {
+      "backend": "cpu",
+      "batch": 8,
+      "code": {
+        "domain.py": "856ea8dad8c6dd0ed165ce92e5433a92cc6f7eca5ff6526ef3c94763ece861bd",
+        "predict.py": "abe036866b914bde0a18c59bb42d5a1758afcbc9368e0839b30c6247cca9ffcb",
+        "sonde_sites.csv": "154dd1fa730fdbe0131667bbcc20497933ac78ccc8853b47f9e4ad61366d19b7",
+        "velocity_age.py": "3c23ed59c8f196f33314c1d38633ba64d782928ac607db5ff1c64661997933c8",
+        "velocity_age_issue.py": "b048eaa631f6d7c5f9ba741210d194b60daf6540e885029affff47449e5002c6",
+        "velocity_age_plan.json": "89439039bd509cc183c4bd2a5caa4e46488305c192df30ec93e2b2a00bbded33",
+        "vertical_issue.py": "b50810dcdabebe251c76bfe66c96772477d1f996ca9366d322135de05f69c714",
+        "wet_field.py": "1519f2706159750282bf4a0ff28dfe3666c832ea9e78333dac109418958ae916",
+        "wind_issue.py": "ae651208204754222df56450ff63be52dc68102c0c63dddf160f6fe9dbb2e220",
+        "wind_issued.json": "37b219711bb2020fa5fd3dc5a876a9c4b049f43a7942cb12e2dbc4e7d381b147"
+      },
+      "input": "be28439abd7b5960005efefd6b59933984d56015bbf3b556414242d6e8cfaea6",
+      "original": "8808a538a2e5d19802f68622d7b73dc54afd08c560d68ec4960b6a24760157b6",
+      "panel": "balloon",
+      "seed": 17,
+      "weights": "8a9a79a43933db25dff351ab6d30a9883f16747837687b6221ce9a92b49830cb"
+    },
+    "replay": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "zero": {
+      "C": 0,
+      "D": 0
+    }
+  },
+  {
+    "abs_vs_CC": {
+      "CC": 0.0,
+      "CD": 0.3294198215007782,
+      "DC": 0.43438664078712463,
+      "DD": 0.5591640472412109,
+      "F": 0.0032150212209671736
+    },
+    "file": "1be27099e32911ee3a7309235e00438f30aa1a38d539a954531511082b20b051",
+    "recipe": {
+      "backend": "cpu",
+      "batch": 8,
+      "code": {
+        "domain.py": "856ea8dad8c6dd0ed165ce92e5433a92cc6f7eca5ff6526ef3c94763ece861bd",
+        "predict.py": "abe036866b914bde0a18c59bb42d5a1758afcbc9368e0839b30c6247cca9ffcb",
+        "sonde_sites.csv": "154dd1fa730fdbe0131667bbcc20497933ac78ccc8853b47f9e4ad61366d19b7",
+        "velocity_age.py": "3c23ed59c8f196f33314c1d38633ba64d782928ac607db5ff1c64661997933c8",
+        "velocity_age_issue.py": "b048eaa631f6d7c5f9ba741210d194b60daf6540e885029affff47449e5002c6",
+        "velocity_age_plan.json": "89439039bd509cc183c4bd2a5caa4e46488305c192df30ec93e2b2a00bbded33",
+        "vertical_issue.py": "b50810dcdabebe251c76bfe66c96772477d1f996ca9366d322135de05f69c714",
+        "wet_field.py": "1519f2706159750282bf4a0ff28dfe3666c832ea9e78333dac109418958ae916",
+        "wind_issue.py": "ae651208204754222df56450ff63be52dc68102c0c63dddf160f6fe9dbb2e220",
+        "wind_issued.json": "37b219711bb2020fa5fd3dc5a876a9c4b049f43a7942cb12e2dbc4e7d381b147"
+      },
+      "input": "be28439abd7b5960005efefd6b59933984d56015bbf3b556414242d6e8cfaea6",
+      "original": "b1f981f63788598ac6fc5aaaa50d1b80d7f5d55e104fe80d0e46319a73efb825",
+      "panel": "balloon",
+      "seed": 42,
+      "weights": "701a20f771c6e61e9454e2c6074ff61b215ee4cebc39035ded7b233badaa1aad"
+    },
+    "replay": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "zero": {
+      "C": 0,
+      "D": 0
+    }
+  },
+  {
+    "abs_vs_CC": {
+      "CC": 0.0,
+      "CD": 0.3948255181312561,
+      "DC": 0.43048813939094543,
+      "DD": 0.6184878945350647,
+      "F": 0.00592773174867034
+    },
+    "file": "09751863c4b7018e19472a54259a868bee465510e1c0646ddc63cbe25434ded9",
+    "recipe": {
+      "backend": "cpu",
+      "batch": 8,
+      "code": {
+        "domain.py": "856ea8dad8c6dd0ed165ce92e5433a92cc6f7eca5ff6526ef3c94763ece861bd",
+        "predict.py": "abe036866b914bde0a18c59bb42d5a1758afcbc9368e0839b30c6247cca9ffcb",
+        "queries.csv": "8f00131914d9c4cb9c6d0b5adf9a39a6add1a0e342823c16781d1f7b59bf0b08",
+        "reference_snapshot.json": "b6ce620bfaa849fcf9560df31432308c29b9f2e8bbaef73a5db44f14881a856b",
+        "velocity_age.py": "3c23ed59c8f196f33314c1d38633ba64d782928ac607db5ff1c64661997933c8",
+        "velocity_age_issue.py": "b048eaa631f6d7c5f9ba741210d194b60daf6540e885029affff47449e5002c6",
+        "velocity_age_plan.json": "89439039bd509cc183c4bd2a5caa4e46488305c192df30ec93e2b2a00bbded33",
+        "vertical_issue.py": "b50810dcdabebe251c76bfe66c96772477d1f996ca9366d322135de05f69c714",
+        "wet_field.py": "1519f2706159750282bf4a0ff28dfe3666c832ea9e78333dac109418958ae916",
+        "wind_issue.py": "ae651208204754222df56450ff63be52dc68102c0c63dddf160f6fe9dbb2e220"
+      },
+      "input": "0df9e8109e27edddfbeef07924a2923f260bfcbafec86c711d9a1f56394f7d47",
+      "original": "7bfa2a29f1e3a205933fc2103537d8b434f4ae02e69c6dd8897c9abfa42e9065",
+      "panel": "spatial",
+      "seed": 17,
+      "weights": "8a9a79a43933db25dff351ab6d30a9883f16747837687b6221ce9a92b49830cb"
+    },
+    "replay": [
+      0.0013885498046875,
+      0.00571441650390625,
+      0.01849365234375,
+      0.063995361328125
+    ],
+    "zero": {
+      "C": 0,
+      "D": 0
+    }
+  },
+  {
+    "abs_vs_CC": {
+      "CC": 0.0,
+      "CD": 0.32250574231147766,
+      "DC": 0.39334291219711304,
+      "DD": 0.5293412208557129,
+      "F": 0.002735978690907359
+    },
+    "file": "5d10eb9b50369e35a321670ba7c4f40f54597dcf6c673632c3afa907c7871b4f",
+    "recipe": {
+      "backend": "cpu",
+      "batch": 8,
+      "code": {
+        "domain.py": "856ea8dad8c6dd0ed165ce92e5433a92cc6f7eca5ff6526ef3c94763ece861bd",
+        "predict.py": "abe036866b914bde0a18c59bb42d5a1758afcbc9368e0839b30c6247cca9ffcb",
+        "queries.csv": "8f00131914d9c4cb9c6d0b5adf9a39a6add1a0e342823c16781d1f7b59bf0b08",
+        "reference_snapshot.json": "b6ce620bfaa849fcf9560df31432308c29b9f2e8bbaef73a5db44f14881a856b",
+        "velocity_age.py": "3c23ed59c8f196f33314c1d38633ba64d782928ac607db5ff1c64661997933c8",
+        "velocity_age_issue.py": "b048eaa631f6d7c5f9ba741210d194b60daf6540e885029affff47449e5002c6",
+        "velocity_age_plan.json": "89439039bd509cc183c4bd2a5caa4e46488305c192df30ec93e2b2a00bbded33",
+        "vertical_issue.py": "b50810dcdabebe251c76bfe66c96772477d1f996ca9366d322135de05f69c714",
+        "wet_field.py": "1519f2706159750282bf4a0ff28dfe3666c832ea9e78333dac109418958ae916",
+        "wind_issue.py": "ae651208204754222df56450ff63be52dc68102c0c63dddf160f6fe9dbb2e220"
+      },
+      "input": "0df9e8109e27edddfbeef07924a2923f260bfcbafec86c711d9a1f56394f7d47",
+      "original": "0df9ef53959bca097b5869623dc47c8f01bf84dffa429c6ac16178d25f4800e0",
+      "panel": "spatial",
+      "seed": 42,
+      "weights": "701a20f771c6e61e9454e2c6074ff61b215ee4cebc39035ded7b233badaa1aad"
+    },
+    "replay": [
+      0.001377105712890625,
+      0.00557708740234375,
+      0.016918949127196825,
+      0.08477783203125
+    ],
+    "zero": {
+      "C": 0,
+      "D": 0
+    }
+  }
+]
