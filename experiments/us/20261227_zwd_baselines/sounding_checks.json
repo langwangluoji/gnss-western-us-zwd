@@ -1,0 +1,29 @@
+{
+  "bootstrap": "paired time (14-day blocks) and launch sites, pointwise 95%",
+  "draws": 4096,
+  "end_utc": "2025-12-31 23:37:00",
+  "grid_sha256": "a0a3307ede882b8794ca429ace019e90a04dd61aa7378c67379ffc2aaf05c439",
+  "height_substitutions": 5761,
+  "humidity": {
+    "dp": 39437,
+    "rh": 1
+  },
+  "launches": 39438,
+  "max_abs_height_adjustment_mm": 1.71345379500345,
+  "max_height_offset_m": 21.0,
+  "max_profile_replay_error_mm": 4.99952079735522e-10,
+  "post_hoc": true,
+  "prior_sha256": {
+    "layer_sources.json": "6a90f51a7a884c3e5f104c593a30b006127158e3e81f0e01523409b73c1049c8",
+    "profile_support.csv": "333420eddc66c74e849a627835f7e4dfad0c119b18134c442e376677904371a7",
+    "profile_support.py": "b084bca989120adffe07d0fb28c377b5f767e910510e981eef5363d429c18582",
+    "resampling.py": "4a14c46e9647649bf219e5d680afb4cf67cc61e66457a3c3cea3f4693697cd8a",
+    "vertical_predictions.json": "89a6d500527d72bf66d6ba442f6f866eca96ea0496670e6a4d5c705fc26d8237",
+    "vertical_score.py": "bb61035a9d572bc376792cec79c7e3ea58d3199629eebf727feaa1ccf0175ff5"
+  },
+  "reproduced_original_rows": 12,
+  "same_profile_surface": true,
+  "sites": 19,
+  "start_utc": "2022-01-01 11:00:00",
+  "surface_sha256": "5e386e65e6d02fc52ae2b6faba4dc0d459c65309724453b02e6ce2d810861170"
+}

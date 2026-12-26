@@ -1,0 +1,11 @@
+{
+  "archive_sha256": "3cdbf9fad33863e3db3f2d464858f2e1949ad24db55a17f915cedaddee447bfe",
+  "background_phase": "release minute",
+  "distinct_hours": 3248,
+  "draws": 4096,
+  "max_kriging_discrepancy_mm": 2.2737367544323206e-13,
+  "post_hoc": true,
+  "reference_access_code_sha256": "b50810dcdabebe251c76bfe66c96772477d1f996ca9366d322135de05f69c714",
+  "references": 179,
+  "releases": 39438
+}

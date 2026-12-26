@@ -1,0 +1,22 @@
+{
+  "status": "post hoc, reconstruction at issue only",
+  "phase": "UTC hour + 30 min",
+  "sources": {
+    "evaluation_seal.json": "074811f8452c3f68fdc3463d460529555887db37140098e9490057bc5a61e9ff",
+    "queries.csv": "8f00131914d9c4cb9c6d0b5adf9a39a6add1a0e342823c16781d1f7b59bf0b08",
+    "means.csv": "bbc5113021a9f89b9fc1eea5b55803c4109a989658e9e2168ad75fca6272f621",
+    "mean_ci.csv": "7bd0df36ef664dffbe20134e788ff1ba13d841bd829fb53534a6be2c8c116a46",
+    "reference_snapshot.json": "b6ce620bfaa849fcf9560df31432308c29b9f2e8bbaef73a5db44f14881a856b",
+    "hourly_pairs.npz": "aff6bb607df6280fab754c4514177d682bd0f67a494b66254f4ec74199dcc978",
+    "gpt3_1.grd": "a0a3307ede882b8794ca429ace019e90a04dd61aa7378c67379ffc2aaf05c439"
+  },
+  "time_blocks": 48,
+  "spatial_blocks": 49,
+  "seed": 25122026,
+  "draws": 4096,
+  "max_kriging_discrepancy_mm": 0.0,
+  "start_instead_of_midpoint_change_mm": {
+    "gpt3_an": -0.0016846722540542203,
+    "gpt3_saas": -0.0007561952971855135
+  }
+}
