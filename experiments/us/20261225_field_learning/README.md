@@ -1,5 +1,7 @@
 # Learning spatial dependence in a western GNSS network
 
+[Matched controls and uncertainty](REVIEW_2019.md) · [Attention keys](ROUTING_2019.md) · [Choice of architecture](SELECTION_2019.md) · [Within-month spatial differences](ANOMALIES_2019.md) · [Separate new-site protocol](evaluation_plan.json)
+
 The inputs are 337 hourly bins of reference-station zenith wet delay (ZWD), observation masks, station geometry, terrain and clock variables. Each query has geometry but no wet-delay history. One issue produces estimates in mm at the issue time and the next six hours. A separate field model connects the seven-dimensional outputs at multiple locations. The daily 30/90-day and radiosonde evaluations use different populations.
 
 ## Run the network without access to observations

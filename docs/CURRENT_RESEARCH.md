@@ -1,3 +1,11 @@
+## 2026 年 12 月 26 日 · 稀疏站网下的空间学习与泛化
+
+[模型实现与复算](../experiments/us/20261225_field_learning/) · [同样本对照](../experiments/us/20261225_field_learning/REVIEW_2019.md) · [地理范围与新位置选择](../experiments/us/20261225_field_learning/evaluation_plan.json)
+
+当前区域沿用 25°–50°N、125°–110°W 的站网边界。2016–2018 年 908 个站点代码对应 891 个物理组，2019 年 223 个开发代码中有 211 个提供本次评分记录。参考站提供逐时湿延迟，查询点只提供位置和地形等静态描述。探空剖面独立用于整柱和分层对照。30 天及 90 天预报使用单独的逐日模型。
+
+在 182 个参考站的三个布局上，完整图网络的站均重建 RMSE 为 9.357 mm，相对坐标版为 9.318 mm。对 39 个方案和三种站网密度进行[排名复核](../experiments/us/20261225_field_learning/SELECTION_2019.md)，两者差值的同时区间包含零。近站[月内差分检验](../experiments/us/20261225_field_learning/ANOMALIES_2019.md)表明，月均差异与月内变化的恢复程度不同。150 个新位置按另行冻结的方案评价，2019 年结果只用于开发分析。
+
 ## 2026 年 12 月 25 日 · 无本站观测的长期湿延迟预报
 
 [英文复算说明与数据来源](../experiments/us/20261225_forecast_evidence/) · [西部长期预报协议](../experiments/us/20261224_horizon90/) · [探空积分与逐年核对](../experiments/us/20261225_forecast_evidence/launch_check/) · [已留存的 90 天预报](../experiments/us/20261224_prospective/)

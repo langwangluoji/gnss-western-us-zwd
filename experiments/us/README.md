@@ -2,6 +2,7 @@
 
 | 要找的内容 | 入口 |
 | --- | --- |
+| 当前空间场学习 | [数据角色与模型](20261225_field_learning/) · [39 种配置](20261225_field_learning/SELECTION_2019.md) · [月内空间结构](20261225_field_learning/ANOMALIES_2019.md) |
 | 汇报与模型原理 | [项目首页](../../README.md) · [逐层结构](20261212_station_graph/LAYERS.md) |
 | 30 天与 90 天均值 | [跨区域结果、探空验证、对照与复算入口](20261225_forecast_evidence/) · [留存预报与待验证日期](20261224_prospective/) |
 | 1–90 天封闭预报 | [长期预报协议、开发消融与探空廓线核查](20261224_horizon90/) |
