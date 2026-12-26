@@ -1,5 +1,7 @@
 ## 当前研究 · 从稀疏观测学习美国西部 ZWD 场
 
+[2026 年 12 月 26 日 · 新站实测检验与复算](experiments/us/20261225_field_learning/evidence/)
+
 [模型与复算入口](experiments/us/20261225_field_learning/) · [站点、数据与评价边界](docs/CURRENT_RESEARCH.md) · [实验索引](docs/EXPERIMENT_INDEX.md) · [本地存储和恢复](maintenance/compact_20261226/)
 
 模型只读取参考站的湿延迟历史、观测掩码、站点几何、地形与时钟。查询点没有本站湿延迟历史。2019 年开发分析同时考察[空间消息与查询打分](experiments/us/20261225_field_learning/ROUTING_2019.md)、[39 种配置的排序](experiments/us/20261225_field_learning/SELECTION_2019.md)和[月内站间差异](experiments/us/20261225_field_learning/ANOMALIES_2019.md)。下列历史版本保留各自的站点分组、输入和评价条件。

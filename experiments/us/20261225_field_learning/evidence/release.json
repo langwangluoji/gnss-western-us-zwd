@@ -1,0 +1,61 @@
+{
+  "code": "c3d9e2f410cf92ccc399fc166a3cd153ff114496896d2cfa0c79a2b7f9d22c11",
+  "completed": "2026-12-26T11:37:25.423224+00:00",
+  "data": "aff6bb607df6280fab754c4514177d682bd0f67a494b66254f4ec74199dcc978",
+  "last_bin": 498194,
+  "opened": "2026-12-26T11:36:51.707427+00:00",
+  "published": "85d3253d7ea590874bc16bb170a2443b51938d37",
+  "quality": "ab688fd533a9b8a21c5db54863a9cf98380614095217ace814430adb52777d41",
+  "seal": "074811f8452c3f68fdc3463d460529555887db37140098e9490057bc5a61e9ff",
+  "shape": [
+    2676,
+    150,
+    7
+  ],
+  "sites_by_lead": [
+    148,
+    148,
+    148,
+    148,
+    148,
+    148,
+    148
+  ],
+  "totals": {
+    "2025": {
+      "archive": 148,
+      "available": 35602,
+      "bad_coord": 65,
+      "bad_format": 0,
+      "duplicate_epochs": 0,
+      "high": 0,
+      "negative": 14851,
+      "present": 36682,
+      "valid_hours": 863456,
+      "valid_hours_before_cut": 863456,
+      "valid_samples": 10356689
+    },
+    "2026": {
+      "archive": 148,
+      "available": 30235,
+      "bad_coord": 255,
+      "bad_format": 0,
+      "duplicate_epochs": 0,
+      "high": 0,
+      "negative": 26552,
+      "present": 30892,
+      "valid_hours": 729012,
+      "valid_hours_before_cut": 727384,
+      "valid_samples": 8745165
+    }
+  },
+  "valid_by_lead": [
+    265048,
+    265022,
+    265045,
+    265113,
+    265100,
+    265078,
+    265054
+  ]
+}

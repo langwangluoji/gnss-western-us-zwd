@@ -1,0 +1,25 @@
+{
+  "blocks": 48,
+  "draws": 4096,
+  "input_issues": 2676,
+  "max_difference": 3.865352482534945e-12,
+  "mean_curvature": {
+    "all": 1.5,
+    "constant": 0.16581096233857281,
+    "high": 0.42719165836401995,
+    "intermediate": 0.3851001673982478,
+    "mild": 0.5218972118991604
+  },
+  "mean_frequency": {
+    "all": 1.0,
+    "constant": 0.16581096233857281,
+    "high": 0.17780150005844572,
+    "intermediate": 0.22404094291579846,
+    "mild": 0.43234659468718206
+  },
+  "minimum": 59,
+  "n": 2676,
+  "projection_check": 4.916671514365589e-10,
+  "projection_n": 2676,
+  "total": 261880
+}

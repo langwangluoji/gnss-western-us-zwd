@@ -1,5 +1,7 @@
 # 实验索引
 
+- 2026-12-26　[新位置冻结验证及 56 种估计方法复核](../experiments/us/20261225_field_learning/evidence/) · [交叉训练与损失消融](../experiments/us/20261225_field_learning/REPLICATION_2019.md)。
+
 - 2026-12-26　[美国西部空间场学习](../experiments/us/20261225_field_learning/) · [分块与时间隔离复核](../experiments/us/20261225_field_learning/REVIEW_2019.md) · [注意力键消融](../experiments/us/20261225_field_learning/ROUTING_2019.md) · [模型排序](../experiments/us/20261225_field_learning/SELECTION_2019.md) · [月内差异](../experiments/us/20261225_field_learning/ANOMALIES_2019.md)。
 
 - 2026-12-25　[长期预报复算、六轮冻结记录与资料来源](../experiments/us/20261225_forecast_evidence/) · [前七天对长期均值的贡献](../experiments/us/20261225_window_skill/) · [九区域同条件检验](../experiments/us/20261225_matched_networks/) · [探空与近邻接收机对照](../experiments/us/20261225_sonde_matching/)。
