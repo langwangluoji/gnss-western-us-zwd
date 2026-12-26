@@ -72,7 +72,7 @@ def run(stage):
         query_scores.run(args[0], args[1], EVIDENCE, read(SEAL)["content"])
         thin_scores.run(args[0], args[1], EVIDENCE, read(SEAL)["content"])
         sector_scores.run(*args, read(SEAL)["content"])
-        velocity_age_scores.run(*args, read(SEAL)["content"])
+        velocity_age_scores.run(args[0], args[1], EVIDENCE, read(SEAL)["content"])
         condition_scores.run(args[0], args[1], EVIDENCE, read(SEAL)["content"])
         next_hour_scores.run(args[0], args[1], EVIDENCE, read(SEAL)["content"])
         update_scale_scores.run(args[0], args[1], EVIDENCE, read(SEAL)["content"])

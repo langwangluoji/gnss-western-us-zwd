@@ -56,6 +56,36 @@ def test_calendar_and_masks(tmp_path):
         release.archive(p, "wrong", "TEST", 2026, pos, first + 1)
 
 
+def test_independent_bad_days_and_truncation(tmp_path):
+    from audit_record import reread
+
+    path = tmp_path / "simulated_days.zip"
+    pos = np.array([12.0, 4.0, 9.0])
+    modifications = [
+        (b"TRWET", b"TRODRY"),
+        (b"26:002:00000", b"26:002:00001"),
+        (b"12 4 9", b"nan 4 9"),
+        (b"26:004:00000 2300.0 0.2 90", b"26:004:00000"),
+    ]
+    with zipfile.ZipFile(path, "w") as archive:
+        for day, (old, new) in enumerate(modifications, 1):
+            raw = gzip.decompress(body(day))
+            assert old in raw
+            archive.writestr(
+                f"TEST.2026.{day:03}.trop.gz", gzip.compress(raw.replace(old, new))
+            )
+        archive.writestr("TEST.2026.005.trop.gz", b"corrupt")
+        archive.writestr("TEST.2026.006.trop.gz", body(6))
+        archive.writestr("TEST.2026.007.trop.gz", b"unused")
+    n = 121
+    sha = digest(path)
+    a, report = release.archive(path, sha, "TEST", 2026, pos, utc("2026-01-01") + n - 1)
+    _, _, b, bad = reread(("TEST", 2026, pos, path, sha, n), with_bad_days=True)
+    assert bad == report["bad_format"] == 5
+    assert np.isfinite(b).sum() == report["valid_hours_before_cut"] == 1
+    np.testing.assert_array_equal(b, a)
+
+
 def test_endpoint():
     times = schedule()
     start = utc("2025-01-01")

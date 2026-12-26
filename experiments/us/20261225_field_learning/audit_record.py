@@ -9,7 +9,7 @@ import numpy as np
 import pandas as pd
 
 from domain import HERE, H, HIST, frame, digest, dump, inputs, utc
-from release import ARCHIVES, EVIDENCE, released, require_marker
+from release import ARCHIVES, EVIDENCE, QUALITY, released, require_marker
 
 
 def cartesian(lat, lon, height):
@@ -37,21 +37,30 @@ def parse(data, sta, location, yr, doy):
     if len(records) != 1:
         raise ValueError("Site identity")
     xyz = np.array([float(x) for x in records[0][4:7]])
+    if xyz.size != 3 or not np.isfinite(xyz).all():
+        raise ValueError("Invalid coordinates")
     if np.linalg.norm(xyz - location) > 100:
         return np.full(24, np.nan)
     block = plain[plain.index("+TROP/SOLUTION") : plain.index("-TROP/SOLUTION")]
+    lines = [line for line in block.splitlines()[1:] if line.strip()]
+    if not lines or [x.strip("*_") for x in lines[0].split()[:5]] != [
+        "SITE", "EPOCH", "TROTOT", "SIG", "TRWET"
+    ]:
+        raise ValueError("Invalid wet-delay header")
     observations = {}
-    for line in block.splitlines()[1:]:
+    for line in lines[1:]:
         parts = line.split()
-        if not parts or parts[0].startswith("*"):
-            continue
         if parts[0] != sta:
             raise ValueError("Unexpected identifier")
+        if not re.fullmatch(r"\d{2}:\d{3}:\d{5}", parts[1]):
+            raise ValueError("Invalid timestamp format")
         year, day, ss = map(int, parts[1].split(":"))
         if year != yr % 100 or day != doy or ss < 0 or ss >= 86400 or ss % 300:
             raise ValueError("Invalid timestamp")
         wet = float(parts[4])
         observations.setdefault(ss, set()).add(wet if 0 <= wet <= 700 else None)
+    if not observations:
+        raise ValueError("Empty day")
     hours = [[] for _ in range(24)]
     for ss, levels in observations.items():
         if len(levels) == 1 and None not in levels:
@@ -59,12 +68,13 @@ def parse(data, sta, location, yr, doy):
     return np.array([sum(v) / len(v) if len(v) >= 6 else np.nan for v in hours])
 
 
-def reread(task):
+def reread(task, *, with_bad_days=False):
     name, year, pos, path, sha, cut = task
     if Path(path).resolve().is_relative_to(ARCHIVES.resolve()):
         require_marker()
     assert digest(path) == sha
     output = np.full(cut, np.nan, dtype="f4")
+    invalid = []
     with zipfile.ZipFile(path) as z:
         for key in z.namelist():
             match = re.fullmatch(r"([A-Z0-9]{4})\.(\d{4})\.(\d{3})\.trop\.gz", key)
@@ -77,8 +87,15 @@ def reread(task):
             base = 24 * (int(doy) - 1)
             if base >= cut:
                 continue
-            values = parse(z.read(key), site, pos, year, int(doy))
+            raw = z.read(key)
+            try:
+                values = parse(raw, site, pos, year, int(doy))
+            except (ValueError, IndexError, EOFError, gzip.BadGzipFile):
+                invalid.append(int(doy))
+                continue
             output[base : base + 24] = values[: cut - base]
+    if with_bad_days:
+        return name, year, output, len(invalid)
     return name, year, output
 
 
@@ -133,7 +150,12 @@ def verify_target():
         rows.append((r.station, r.year, lookup[r.station], path, r.sha256, count))
     assert len(rows) == 296
     # Match the low CPU load of the primary parser while using independent code.
-    for i, (sta, yr, x) in enumerate(map(reread, rows)):
+    quality = pd.read_csv(QUALITY, dtype={"station": str}, keep_default_na=False)
+    counts = quality.set_index(["station", "year"], verify_integrity=True)
+    for i, task in enumerate(rows):
+        sta, yr, x, bad = reread(task, with_bad_days=True)
+        assert counts.loc[(sta, yr), "bad_format"] == bad
+        assert counts.loc[(sta, yr), "valid_hours_before_cut"] == np.isfinite(x).sum()
         index = locations.index[locations.station == sta].item()
         assert sample["names"][index] == sta
         positions = dates - utc(f"{yr}-01-01")
