@@ -1,4 +1,5 @@
 """Synthetic CPU tests. No fitted weights or reference arrays needed."""
+
 import holes as h
 import numpy as np
 import torch
@@ -28,9 +29,9 @@ class Fake(torch.nn.Module):
 
 def fixture():
     q = np.zeros((3, 8))
-    q[:, 0] = [0, .15, .35]
+    q[:, 0] = [0, 0.15, 0.35]
     g = np.zeros((4, 8))
-    g[:, 0] = [0, .4, .19, .75]
+    g[:, 0] = [0, 0.4, 0.19, 0.75]
     groups = np.array([1, 1, 2, 3])
     x = np.full((3, 4, 337), np.nan)
     x[0, :, -1] = [1, 2, 4, 8]
@@ -46,8 +47,8 @@ def test_group_removal_and_boundary():
     np.testing.assert_array_equal(cells, [[0, 0], [1, 0]])
     # All registered queries affect the mask, including the second in cell zero.
     np.testing.assert_array_equal(active, [[0, 0, 0, 1], [0, 0, 1, 1]])
-    q[0, 0] = -.001
-    g[3, 0] = .25
+    q[0, 0] = -0.001
+    g[3, 0] = 0.25
     cells, _, active = h.masks(g, q, groups)
     assert cells[0, 0] == -1
     assert active[1, 3]  # 100 km exactly is retained
@@ -88,7 +89,49 @@ def test_output_scope():
         h.run(["candidate"], h.WORK, None)
 
 
+def test_monitor_windows_and_horizons(monkeypatch):
+    hours = np.arange(429528 - 336, 429528 + 200)
+    origins = np.arange(429528, 429528 + 180)
+    cfg = dict(
+        origins=origins,
+        monitor_indices=list(range(0, 144, 3)),
+        split=dict(
+            fit=list(range(908)), layouts={f"{i}_0.2": list(range(i, i + 182)) for i in range(3)}
+        ),
+    )
+    geo = dict(
+        train=np.zeros((908, 8)),
+        dev=np.zeros((223, 8)),
+        train_groups=np.arange(908) % 891,
+        train_ids=np.arange(908),
+        dev_ids=np.arange(908, 1131),
+    )
+    meta = h.pd.DataFrame(
+        dict(
+            station=np.arange(1131),
+            role=["train"] * 908 + ["dev"] * 223,
+            physical_group=np.arange(1131),
+        )
+    )
+    data = {"hours.npy": hours, "geometry.npz": nullcontext(geo)}
+    for name, n in (("train", 908), ("dev", 223)):
+        data[name + ".npy"] = np.broadcast_to(hours[:, None, None], (len(hours), n, 1))
+    monkeypatch.setattr(h, "read", lambda p: cfg)
+    monkeypatch.setattr(h.pd, "read_csv", lambda p, **kwargs: meta)
+    monkeypatch.setattr(h.np, "load", lambda p, **kwargs: data[p.name])
+    for _, ts, x, _, _, _, y in h.panels():
+        np.testing.assert_array_equal(ts, origins[cfg["monitor_indices"]])
+        assert x.shape == (48, 182, 337) and y.shape == (48, 223, 7)
+        np.testing.assert_array_equal(x[:, 0], ts[:, None] + np.arange(-336, 1))
+        np.testing.assert_array_equal(y[:, 0], ts[:, None] + np.arange(7))
+
+
 def test_checkpoint_only_reuses_matching_inputs(monkeypatch):
+    model = Fake().eval()
+    key = h.model_stamp(model)
+    assert key == h.model_stamp(Fake().eval())
+    model.offset.data.fill_(1)
+    assert key != h.model_stamp(model)
     packet = {"key": "abc", "pred": np.array([1.0])}
     path = Mock()
     path.exists.return_value = True

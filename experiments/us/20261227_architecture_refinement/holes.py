@@ -1,7 +1,9 @@
 """Paired 2019 spatial holes. The caller supplies a fitted eval-mode model."""
+
 import hashlib
 from pathlib import Path
 import re
+import sys
 
 from scores import HERE, WORK, CONTRACT, DATA, SEEDS, ENDPOINTS, direct, digest, dump, read, table
 import numpy as np
@@ -39,11 +41,16 @@ def predict(model, ts, x, g, q, owner, active, ok):
         step = 6 if arm == 0 else 12
         ids = np.flatnonzero(valid)
         for start in range(0, len(ids), step):
-            idx = ids[start:start + step]
+            idx = ids[start : start + step]
             rows = torch.as_tensor(idx, device=device)
             hist = xt[rows].masked_fill(~use[:, None], torch.nan)
-            args = (hist, gt.expand(len(idx), -1, -1), queries.expand(len(idx), -1, -1),
-                    use.expand(len(idx), -1), hours[rows])
+            args = (
+                hist,
+                gt.expand(len(idx), -1, -1),
+                queries.expand(len(idx), -1, -1),
+                use.expand(len(idx), -1),
+                hours[rows],
+            )
             value = model(*args)[0] * 45 + 80
             pred[arm, idx[:, None], sites] = value.cpu().numpy()
 
@@ -59,10 +66,11 @@ def predict(model, ts, x, g, q, owner, active, ok):
 def panels():
     cfg = read(CONTRACT)
     split = cfg["split"]
+    assert len(cfg["origins"]) == 180
     ts = np.asarray(cfg["origins"])[cfg["monitor_indices"]]
     assert len(ts) == len(np.unique(ts)) == 48 and ts.min() >= 429528 and ts.max() + 6 < 438288
     hours = np.load(DATA / "hours.npy")
-    assert np.all(np.diff(hours) == 1) and 403224 <= hours[0] <= ts.min() - 336
+    assert np.all(np.diff(hours) == 1) and max(hours[0], 403224) <= ts.min() - 336
     assert ts.max() + 6 <= hours[-1] < 438288
     end = ts - hours[0]
     with np.load(DATA / "geometry.npz") as geo:
@@ -72,13 +80,14 @@ def panels():
         np.testing.assert_array_equal(geo["dev_ids"], dev.station)
         np.testing.assert_array_equal(geo["train_ids"], meta.loc[meta.role == "train", "station"])
         assert len(q) == 223 and set(dev.physical_group).isdisjoint(groups[split["fit"]])
+        assert len(split["fit"]) == 908 and len(np.unique(groups[split["fit"]])) == 891
     raw = np.load(DATA / "train.npy", mmap_mode="r")
     target = np.load(DATA / "dev.npy", mmap_mode="r")[end[:, None] + np.arange(7), :, 0]
     layouts = {k: v for k, v in split["layouts"].items() if k.endswith("_0.2")}
     assert len(layouts) == 3
     for layout, ids in layouts.items():
         ids = np.asarray(ids)
-        assert len(ids) == 182 and np.isin(ids, split["fit"]).all()
+        assert len(ids) == len(np.unique(ids)) == 182 and np.isin(ids, split["fit"]).all()
         x = raw[end[:, None, None] + np.arange(-336, 1), ids[None, :, None], 0]
         yield layout, ts, x, g[ids], q, groups[ids], target.transpose(0, 2, 1)
 
@@ -91,8 +100,25 @@ def fingerprint(*arrays):
     return stamp.hexdigest()
 
 
+def model_stamp(model):
+    """Include the generated core, model-specific definitions and execution precision."""
+    device = next(model.parameters()).device.type
+    stamp = [type(model).__name__, device, str(torch.__version__)]
+    if device == "cuda":
+        stamp.extend([torch.backends.cuda.matmul.allow_tf32, torch.backends.cudnn.allow_tf32])
+    for name in sorted({cls.__module__ for cls in type(model).mro()} | {"direction"}):
+        module = sys.modules.get(name)
+        if name.startswith("torch.") or not getattr(module, "__file__", None):
+            continue
+        stamp.extend([name, digest(module.__file__), getattr(module, "core_sha256", None)])
+    return fingerprint(
+        np.frombuffer(repr(stamp).encode(), dtype=np.uint8),
+        *(v.detach().cpu().numpy() for v in model.state_dict().values()),
+    )
+
+
 def cached(path, key, model, args):
-    """Commit only completed layouts. Changed sources or weights invalidate reuse."""
+    """Commit only completed layouts. Check the scorer, panel and weight hashes."""
     if path.exists():
         with np.load(path) as packet:
             if str(packet["key"]) != key:
@@ -119,9 +145,17 @@ def run(tags, out, build):
         ok = available(x, active)
         recent = available(x[..., -168:], active)
         for b, (ix, iy) in enumerate(cells):
-            support.append(dict(layout=layout, cell_x=ix, cell_y=iy, queries=(owner == b).sum(),
-                                removed=(~active[b]).sum(), skipped=(~ok[b]).sum(),
-                                no_recent=(~recent[b]).sum()))
+            support.append(
+                dict(
+                    layout=layout,
+                    cell_x=ix,
+                    cell_y=iy,
+                    queries=(owner == b).sum(),
+                    removed=(~active[b]).sum(),
+                    skipped=(~ok[b]).sum(),
+                    no_recent=(~recent[b]).sum(),
+                )
+            )
         hashes[layout] = fingerprint(ts, x, g, q, groups, y)
         layouts.append((layout, (ts, x, g, q, owner, active, ok), y))
     for tag in dict.fromkeys(tags):
@@ -129,15 +163,25 @@ def run(tags, out, build):
             model = build(tag, seed)
             assert not model.training
             name = f"{tag}_{seed}"
-            hashes[name] = fingerprint(*(v.detach().cpu().numpy() for v in model.state_dict().values()))
+            hashes[name] = model_stamp(model)
             for layout, args, y in layouts:
                 key = program + hashes[layout] + hashes[name]
                 path = WORK / "holes" / name / f"{layout}.npz"
                 pred = cached(path, key, model, args)
+                owner, _, ok = args[-3:]
+                assert pred.shape == (2, *y.shape)
+                assert np.all(np.isfinite(pred) == ok[owner].T[..., None])
                 scores = direct(pred.astype(float) - y)
                 for mask, v in zip(("intact", "hole"), scores):
-                    rows.append(dict(model=tag, seed=seed, layout=layout, mask=mask,
-                                     **dict(zip(ENDPOINTS, v))))
+                    rows.append(
+                        dict(
+                            model=tag,
+                            seed=seed,
+                            layout=layout,
+                            mask=mask,
+                            **dict(zip(ENDPOINTS, v)),
+                        )
+                    )
                 print("hole", name, layout, scores[:, 0], flush=True)
             del model
 
@@ -150,13 +194,22 @@ def run(tags, out, build):
     table(out / "hole_support.csv", pd.DataFrame(support))
     table(out / "hole_members.csv", frame)
     table(out / "hole_means.csv", means.reset_index())
-    dump(out / "holes.json", dict(
-        program=program, inputs=hashes, contract=digest(CONTRACT), seeds=list(SEEDS),
-        torch=str(torch.__version__), issues=len(ts), references=len(g), queries=len(q),
-        skipped=int(sum(r["skipped"] for r in support)),
-        rule="200 km projected cells. Drop whole source groups within <100 km of any registered "
-             "query in the cell, at all 337 hours. Skip both scores without retained history. "
-             "no_recent counts cell-issues without a report in the latest 168 hours.",
-        score="2019 monitor. Station RMSE in mm, then equal sites, layouts and seeds. "
-              "Future averages leads 1-6. Differences are model minus 111 and mask minus intact.",
-    ))
+    dump(
+        out / "holes.json",
+        dict(
+            program=program,
+            inputs=hashes,
+            contract=digest(CONTRACT),
+            seeds=list(SEEDS),
+            torch=str(torch.__version__),
+            issues=len(ts),
+            references=len(g),
+            queries=len(q),
+            skipped=int(sum(r["skipped"] for r in support)),
+            rule="200 km projected cells. Drop whole source groups within <100 km of any registered "
+            "query in the cell, at all 337 hours. Skip both scores without retained history. "
+            "no_recent counts cell-issues without a report in the latest 168 hours.",
+            score="2019 monitor. Station RMSE in mm, then equal sites, layouts and seeds. "
+            "Future averages leads 1-6. Differences are model minus 111 and mask minus intact.",
+        ),
+    )
