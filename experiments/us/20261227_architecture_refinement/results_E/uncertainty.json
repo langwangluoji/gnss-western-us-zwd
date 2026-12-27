@@ -1,0 +1,103 @@
+{
+  "architecture": "111",
+  "blocks": {
+    "days": 14,
+    "draws": 4096,
+    "issues_per_time_block": [
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      6,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      6,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      6,
+      1
+    ],
+    "km": 200,
+    "seed": 25122026,
+    "space_groups": 27,
+    "stations_per_square": [
+      17,
+      10,
+      2,
+      14,
+      11,
+      7,
+      1,
+      21,
+      7,
+      6,
+      3,
+      4,
+      1,
+      38,
+      4,
+      1,
+      1,
+      1,
+      6,
+      4,
+      1,
+      1,
+      2,
+      2,
+      4,
+      2,
+      6
+    ],
+    "time_groups": 27
+  },
+  "contrast": "neural minus sites",
+  "exact_replays": 6,
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "inputs": {
+    "111_17": {
+      "errors": "ad86b375dcbcc17e757546d2c80c390993c9699d4f59dbebadb7f3306ac84d09",
+      "lock": "e44c4350b423556f4044f8a3325d7610788bbd383610702830e3d53211303eee",
+      "weights": "1a0e3573c88e550753a3819e7b726ceb3ad6a4fa14bc07cfc165fd96d78be1c8"
+    },
+    "111_42": {
+      "errors": "3103aea546e650e8e7b3d4fa3a285e0d20a642c23230e24dfd630a51ad8046db",
+      "lock": "e44c4350b423556f4044f8a3325d7610788bbd383610702830e3d53211303eee",
+      "weights": "3cdfa724e095d47a8596839415a13019fe997806d5b9d5500ad07fb21362c8ac"
+    }
+  },
+  "issues": 180,
+  "panel": "c5826895e47036fbfde7e88a4ec5ce0d4075023ce0db147fb27117390ae878ef",
+  "plan": "35af3605ff79fb11e0e58c0fd73a682bac45b3a77418bf37563af0d2608586ef",
+  "program": "19e30301bdb2bd89d4152bcb429cd79b3a6c019f80aa960049283e48cabd477c",
+  "sources": {
+    "field_law.py": "6b2e09b73e6bd77a2b9f1a2fb6179074df5c7c43fdf7ffb746c26bb5a04205e1",
+    "innovations.py": "57e84282666dade5f1a271bcc36cdd4ca3616f466f2342ecc296daf39865d0dc",
+    "paired.py": "846ce525331ee692d5a676938dab7cd4132168a0ca59c92e3e0e33c8c935b99c",
+    "resampling.py": "4a14c46e9647649bf219e5d680afb4cf67cc61e66457a3c3cea3f4693697cd8a",
+    "scores.py": "546a75a0860f09e4eec7b1c3b30cf85b79d9815ce2da595bdc18d1d3796d0de6",
+    "validate_field.py": "bd1c85b8a5733e6900ee6a00a367ddb91700fa91200236fc6a11a950e2e96b1e"
+  },
+  "stations": 177,
+  "tables": {
+    "uncertainty.csv": "a15fcc8f5cb39c574212ef1ff149b059a8d0892d572cb257e70668a21e7ccb4d",
+    "uncertainty_members.csv": "6aac8185602eef7d1a2c6064fd96db996e345cecec817c7e608d0c9cb74e6522"
+  },
+  "torch": "2.8.0+cu129",
+  "trajectories": 29698
+}

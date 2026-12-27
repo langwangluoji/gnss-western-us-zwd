@@ -1,0 +1,18 @@
+{
+  "contract": "9ab79862ce51ebf9049e3a81bf46720b2ad58a8b7c656caa8aeeb9080d028577",
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "lock": "7a2e1a49315b658f9c37832e01491f7c1c148dae3f19ae246249520c0f700d7f",
+  "protocol": "First 182-reference layout, 223 queries, FP32 with TF32, batch 1. Rotate methods by monitor index and reverse for seed 42. Synchronized wall times. Total = paired build at t-1 plus update at t. Fresh includes an original prior build. Priors do no update. Cached includes guards. Cached and fresh exactly equal. Independent peak allocated MiB per model over all cases, excluding preloaded inputs. First case FlopCounterMode, two FLOPs per multiply-add. Unsupported operations including fused recurrent kernels, sorting and indexing are omitted.",
+  "tables": {
+    "cost_update.csv": "393c5bbf5c16c32863ef153ed87bcd1bb2ccc66ebfd4671d84abcaaaa334d0e8",
+    "cost_update_samples.csv": "d7ce3db426425d02af330fe0d6b6f2f6f1d6ee3ea77b6b665ae2176257f57367"
+  },
+  "torch": "2.8.0+cu129",
+  "warmups": 8,
+  "weights": {
+    "111_17": "1a0e3573c88e550753a3819e7b726ceb3ad6a4fa14bc07cfc165fd96d78be1c8",
+    "111_42": "3cdfa724e095d47a8596839415a13019fe997806d5b9d5500ad07fb21362c8ac",
+    "increment_17": "9e04cdc9e07ed4341b53622580cf618cb60a0de30d5b859386093de16329955e",
+    "increment_42": "057b2eb9e754e32653a847fd9cd554e17834171e8d59695768ea0007361907cb"
+  }
+}

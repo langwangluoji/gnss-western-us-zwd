@@ -1,0 +1,53 @@
+{
+  "lock": {
+    "code": {
+      "cost_update.py": "f36808f225a6d04416cd9cd4772087095384634e564db160a4cffdc3eb17b7e6",
+      "design.json": "36cd50d7720c38ac7ce1120c1b028f206673f3300e1637664308f0dd2b016236",
+      "direction.py": "8e2ba6f7158843260d06e3819177c68e5ce4b131a871dffaf98d84229d398d99",
+      "fit_update.py": "d22478f1fc6911b96b057ee5936287c75153458710f6a84561d364d794a53bbe",
+      "gain.py": "40abe3dad055033e79e76b993e13b0eaa33540ed7a59fc48de44610789ebb0ea",
+      "reuse.py": "c667bd9121dc8839e2bb0cbd7169955343aef5656cb24c9d5af45a9f582f79b6",
+      "score_update.py": "003b3823a01981365a9c98aa7be7ad32eabd9acdd3ce061504fc3a8a8696d95e",
+      "test_gain.py": "b0f8cb4d864a742c91223c2d925d8576196aecf0a87c297a2002b0023e75bc68",
+      "update_plan.json": "ab834bed8a814b0f05eff7c1ea7a05dfa7b4a4e6503574c86827eb6b6b6b01bf"
+    },
+    "core": "06719b90077176cb645f5a3d20b407d5e8ddca27b355bf196cf398a23261977f",
+    "replay": "9c5b3081a4e721f85ca9e2ffa1e50918c48d47d95456b9b07c51cc2b3533dbc0"
+  },
+  "members": [
+    {
+      "lock": "7a2e1a49315b658f9c37832e01491f7c1c148dae3f19ae246249520c0f700d7f",
+      "monitor_0_5": [
+        9.857458080074402,
+        14.209058868450155
+      ],
+      "parameters": 440734,
+      "pilot_0_5": [
+        10.879542114077594,
+        15.919085046323923
+      ],
+      "reference_0_seed17": 10.614529827896755,
+      "seconds": 320.09299999999894,
+      "seed": 17,
+      "steps": 26000,
+      "weights": "9e04cdc9e07ed4341b53622580cf618cb60a0de30d5b859386093de16329955e"
+    },
+    {
+      "lock": "7a2e1a49315b658f9c37832e01491f7c1c148dae3f19ae246249520c0f700d7f",
+      "monitor_0_5": [
+        9.889387287401386,
+        14.397839739229264
+      ],
+      "parameters": 440734,
+      "pilot_0_5": [
+        10.915378149021828,
+        15.873691789457695
+      ],
+      "reference_0_seed17": 10.614529827896755,
+      "seconds": 324.0470000000041,
+      "seed": 42,
+      "steps": 26000,
+      "weights": "057b2eb9e754e32653a847fd9cd554e17834171e8d59695768ea0007361907cb"
+    }
+  ]
+}

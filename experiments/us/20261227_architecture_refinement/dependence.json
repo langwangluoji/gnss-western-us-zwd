@@ -1,0 +1,6 @@
+{
+  "role": "Exploratory description after mean freeze, separate from the prespecified E comparison. No refitting or selection.",
+  "panel": "Same 177 groups, 29698 full trajectories, 182 reference codes, three layouts, seeds 17 and 42. Frozen errors only. No retained labels.",
+  "estimand": "Within each pair and calendar month with at least 6 common issues, remove the mean of each series. Pool its centred records over months for one Pearson correlation per pair. Average correlations equally by pair, then by member. Report site observations and 111 errors separately at 0 and 6 h. No effective range fitted.",
+  "strata": "Separation (0,25], (25,75], (75,150], (150,250], (250,500] km and absolute height difference below or at least 500 m. Exploratory only. Pairs share sites. These bins describe neither attention weights nor latent atmospheric correlation in the absence of observation errors."
+}
