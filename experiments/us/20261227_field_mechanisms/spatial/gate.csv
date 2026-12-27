@@ -1,0 +1,5 @@
+model,worst_bound_cell,max_upper_pct,precision_pass,tracked_flop_change,recommend
+011,011/363/h6,3.40671348727,False,0,False
+101,101/363/h0,12.0422015362,False,0,False
+110,110/363/h1,1.68626682528,False,0,False
+010,010/363/h6,3.37228428142,False,0,False

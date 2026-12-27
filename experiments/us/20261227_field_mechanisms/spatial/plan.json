@@ -1,0 +1,29 @@
+{
+  "purpose": "Exploratory analysis of archived 2019 development residuals. Previous aggregate scores had been inspected.",
+  "models": ["000","001","010","011","100","101","110","111"],
+  "seeds": [17,42],
+  "selection": "Require at least 120 complete seven-hour trajectories. Keep the code with the most complete trajectories per physical group, then lexical order. All leads use matched issues.",
+  "factorial": {
+    "references": [91,182,363],
+    "layouts_per_density": 3,
+    "score": "Average station RMSE over members and layouts. On minus off. GxQ averaged across H. G and Q single deletions conditioned on remaining switches enabled.",
+    "interactions": "G, Q and GxQ at leads 0 and 6 across densities, their paired 6 minus 0 differences, and dense minus sparse differences at each lead and in the lead effect. One simultaneous family.",
+    "precision_screen": "For each deletion report the simultaneous upper bound for relative RMSE cost across all densities and seven leads, using one family of 84 comparisons. Consider simplification only if all upper limits are below one percent and the implementation reduces profiled cost.",
+    "deletions": ["011","101","110","010"],
+    "margin_pct": 1.0,
+    "bootstrap": "4096 draws, 14-day time blocks crossed with 200 km station squares. Fixed seeds and layouts shared across comparisons."
+  },
+  "scale": {
+    "model": "111",
+    "references": 182,
+    "leads": [0,6],
+    "edges_km": [0,25,75,150,350,4000],
+    "height_split_m": 250,
+    "minimum_common_per_month": 6,
+    "score": "Centre observed and forecast increments separately within each pair and verification calendar month. Retain raw scores on the same records. Decompose residual alignment and the ceiling for scalar calibration. Also score the mean of the two fitted predictors.",
+    "controls": "Leave one month out. Purge any overlap of the 337-hour input and 7-hour output windows by dropping entire neighbouring months when necessary. Fit one least squares slope and one variance-restoring multiplier per stratum on the retained months. Score predicted contrasts on the omitted month. Both are retrospective diagnostics.",
+    "support": "Summarise all evaluable strata and the pooled 0-25 km and 25-150 km bands. Compare paired errors by deleting each month and each occupied endpoint square in turn, with both scales re-estimated. Require at least 10 station pairs and 8 occupied endpoint squares for decisions.",
+    "decision": "Pursue rescaling only when forward transport (first half to second, purged) and held-month scores both improve over unit scale and the gain survives all month and spatial deletions. If neither candidate passes, stop. This diagnostic cannot identify irreducible variance."
+  },
+  "scope": "No new training, new evaluation receivers, or model selection on a test year."
+}

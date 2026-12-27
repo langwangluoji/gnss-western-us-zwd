@@ -1,0 +1,44 @@
+{
+  "blocks": 27,
+  "critical": 2.909212025186618,
+  "dev_statistics": "905f1aa91f0e2255cc12c24fc12423b71bf161409d406ba8fc89e0aff56e6157",
+  "draws": 4096,
+  "family": 30,
+  "groups": 177,
+  "issues": 180,
+  "layouts": [
+    "20261210_0.2",
+    "20261211_0.2",
+    "20261212_0.2"
+  ],
+  "max_modes": [
+    1,
+    59,
+    58,
+    58
+  ],
+  "max_parseval_mm2": 1.2732925824820995e-10,
+  "min_modes": [
+    1,
+    21,
+    20,
+    20
+  ],
+  "min_relative_eigengap": 7.999613995318063e-06,
+  "outputs": {
+    "bands.csv": "5d092f146395284794ebf440b79a6dca21521330e7f5d8cf5a94248c56394904",
+    "members.csv": "0e8c922da4acfc856c51c12a6b646a3db77be0a8c4e0975e904f17e9c99f2429"
+  },
+  "paired": "846ce525331ee692d5a676938dab7cd4132168a0ca59c92e3e0e33c8c935b99c",
+  "plan": "a06f880dbbba9cabea8989a71bb15d24e7970274528a3b26d465da354e5abb64",
+  "records": 29698,
+  "residuals": {
+    "111_17": "ad86b375dcbcc17e757546d2c80c390993c9699d4f59dbebadb7f3306ac84d09",
+    "111_42": "3103aea546e650e8e7b3d4fa3a285e0d20a642c23230e24dfd630a51ad8046db",
+    "attention_17": "08b17989b5508afbcecf835396005938790f048240b7bd1acbeaaaa93b6c0afc",
+    "attention_42": "6e3ae42b81c019d564a41935689c3c5ea8956a35fc19b6e799ec13e973ab4b42"
+  },
+  "script": "7c8ec43d4af76c89242deb46f17b6175f9562a117abca71fcd58f6f665840ed2",
+  "sites_max": 176,
+  "sites_min": 62
+}

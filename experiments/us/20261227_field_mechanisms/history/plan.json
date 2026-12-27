@@ -1,0 +1,12 @@
+{
+  "role": "One post hoc 2019 development analysis. Existing model scores and aggregate history experiments were known. Retain the 177 physical representatives and complete trajectories in ../spatial/plan.json.",
+  "reference_codes": 182,
+  "seeds": [17,42],
+  "leads": [0,6],
+  "baseline": "111",
+  "comparators": ["short","cap168","cap336","shared_gate"],
+  "grouping": "Compute before reading development labels. Define recent change as the median absolute change from t-6 to t among the eight nearest reference codes with reports at both times. Split at its median across the 223 scheduled query geometries, 180 issue times and three layouts pooled without verification masks. Separately split nearest current reporting code distance at 50 km. High and far include ties. Groups are observational and can change at each issue. No target values used to determine thresholds.",
+  "score": "Compute RMSE within each receiver with at least one selected complete trajectory, then average receivers, layouts and fitted members. Comparator minus 111 in mm. Positive values favour 111. Include direct high minus low and far minus near effects. No interaction of the two grouping variables is screened.",
+  "uncertainty": "4096 paired draws over 14-day and 200 km groups. One simultaneous family of 56 contrasts covers 4 model changes, 2 leads and 7 contrasts. Fitted seeds, layouts and thresholds stay fixed.",
+  "decision": "Report effects and interaction contrasts once. Positive lower simultaneous limit supports benefit of 111 relative to that comparator on this development population. Intervals spanning zero do not establish equivalence. No parameter changes, new training, threshold search, or test release."
+}

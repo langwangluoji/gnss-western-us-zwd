@@ -1,0 +1,20 @@
+{
+  "adopt": false,
+  "arrays": {
+    "bearing_17_0.npy": "c8c1c8b9072c96114e2f890dd1caa8dbe5c58703a457c2314761cc541916ee7d",
+    "bearing_17_1.npy": "f94005d01586d23f809a40bffa799d080a09ca09521b87ad0aedfc445730ff14",
+    "bearing_17_2.npy": "e14fc4f8dd1dff5ad57f7f60522b7fe8c7ae5c9f9cab48117e68a633de007651",
+    "bearing_42_0.npy": "83af7962170323ababd2832c9041866bd7e9bc9266cd2ec1b90a5e3fb6b98d8e",
+    "bearing_42_1.npy": "921ee2dc70c755f97e775945716cf926d4b37c5ffcb8604833705dc06b345309",
+    "bearing_42_2.npy": "251d9adee758e577bcb59daa4ec91250f0ce1870408e66b36bc794790d01598b"
+  },
+  "code": "ec0ce9b57b2b0ade84bec612f66c7baa9d87420f6689131676ebe3ecae107a35",
+  "issued": "a121f1d758eb60dabb4a4711c35280fb61aa79c710fe30ef335b9767578e46fb",
+  "outputs": {
+    "bearing_effects.csv": "879a33ce0391a64da6be7d0a25f289ddfcd423911312d92de432b68b5b2da4ea",
+    "bearing_geometry.csv": "01e02120c53dbad338756c0f2bbf5f05bdf895fd2e6f3b93b4dba41d34ee2342",
+    "bearing_members.csv": "193a5f2ed56d4f5cbc9834d64bee650ae4ff5326d098a76c6f19219820385f30"
+  },
+  "plan": "e2586dfe80a22535f93cc5f21c58c045868a01d1da99cc0f903b15872a73c019",
+  "scorer": "4260cf3133b0e5c1a6e33a367eb22972b57d10c7b6ee8c862e617fe6eab5dc58"
+}

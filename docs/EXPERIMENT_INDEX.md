@@ -1,5 +1,7 @@
 # 实验索引
 
+- 2026-12-27　[空间尺度、固定站数遮挡与模型取舍](../experiments/us/20261227_field_mechanisms/) · [时间记忆与截断](../experiments/us/20261227_field_mechanisms/horizon/plan.json) · [GPT3 与残差改正](../experiments/us/20261227_zwd_baselines/)。
+
 - 2026-12-26　[新位置冻结验证及 56 种估计方法复核](../experiments/us/20261225_field_learning/evidence/) · [交叉训练与损失消融](../experiments/us/20261225_field_learning/REPLICATION_2019.md)。
 
 - 2026-12-26　[美国西部空间场学习](../experiments/us/20261225_field_learning/) · [分块与时间隔离复核](../experiments/us/20261225_field_learning/REVIEW_2019.md) · [注意力键消融](../experiments/us/20261225_field_learning/ROUTING_2019.md) · [模型排序](../experiments/us/20261225_field_learning/SELECTION_2019.md) · [月内差异](../experiments/us/20261225_field_learning/ANOMALIES_2019.md)。
