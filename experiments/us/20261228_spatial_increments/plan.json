@@ -1,0 +1,15 @@
+{
+  "scope": "Exploratory analysis of the already released western new-site experiment. Existing raw scores were public before this plan. Use only the frozen 26k graph 111 and matched attention fits (17, 42), the fixed height-adjusted kriging field held across leads and the released hourly verification packet. No training, recalibration, selection, additional locations or new observation release.",
+  "question": "How closely do the predicted differences track observed differences at a given spatial scale, and how much amplitude do they retain?",
+  "sample": "Use the original 2676 issue times, leads 0 and 6, and at least 120 finite observations per station and lead. Use all unordered distinct station pairs with simultaneous observations. The common mask within each lead is identical across all methods and fits. Use projected km and bins open at the lower edge and closed at the upper edge.",
+  "edges_km": [0, 25, 50, 100, 150, 300, 600, 1000, 5000],
+  "panels": {
+    "raw": "Replicate increments.py using every eligible observation pair. Compare with the corresponding published raw moments.",
+    "matched_raw": "Use only pair-by-verification-year-month groups with at least six common observations, as in review_anomalies.py.",
+    "pair_month": "Use the same rows as matched_raw and subtract each pair's observed or predicted increment mean separately within each verification year-month. Means are diagnostic and conditional on the same finite observations. This differs from centering each station in a pooled month of the year.",
+    "common_leads": "Repeat the raw analysis using only station-issue pairs observed and eligible at both leads to check the effect of changing coverage."
+  },
+  "metrics": "Pool equally weighted pair-issue increments within a bin per fitted model. Compute observed and estimated semivariances, their ratio, its square root A, cosine rho, increment RMSE and normalized MSE. Verify normalized MSE = 1 - rho^2 + (A - rho)^2 directly per fit. In pair_month, rho equals the pooled correlation of the centred differences. Report both terms as empirical geometry. Neither is a physical limit. Average scores and terms across the two neural fits after nonlinear transformations. Include fit-specific results and station-pair support.",
+  "intervals": "Use the original 4096 multinomial temporal block draws with seed 25122026 over consecutive nonoverlapping 14-day issue blocks. Reuse draws for both leads and all methods. With stations, eligibility, pair-month inclusion and centering constants held fixed, recompute scores from block sums. Report pointwise percentile 95% intervals for levels, 111 minus each comparator, and 6 h minus 0 h. Leads retain their own masks except in common_leads. Intervals describe temporal variation only. The closest bin has few spatial pairs and overlapping endpoints.",
+  "checks": "Require source hashes, site and issue identity, existing raw moments, support equality, the decomposition per fit and draw, and direct recomputation of near-distance centred moments."
+}

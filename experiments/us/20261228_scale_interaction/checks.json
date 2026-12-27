@@ -1,0 +1,20 @@
+{
+  "leave_one_site_out": [
+    {
+      "lead": 0,
+      "site_count": 41,
+      "min_mm": 0.015543361614639206,
+      "max_mm": 0.04220499569994196,
+      "sign_changes": 0
+    },
+    {
+      "lead": 6,
+      "site_count": 41,
+      "min_mm": -0.020344517204864854,
+      "max_mm": -0.004547527462074985,
+      "sign_changes": 0
+    }
+  ],
+  "max_t_critical": 2.7771257121951276,
+  "family": 16
+}
