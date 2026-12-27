@@ -1,0 +1,26 @@
+{
+  "climate": "096209f80744b083723d20131e3c05fbd8dda7a606dcb4e18e614c98a7ffc387",
+  "core": "283f85519694c67d1184111bab023ef4a8e77ae20202747148b055a98211a7aa",
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "grid": "a0a3307ede882b8794ca429ace019e90a04dd61aa7378c67379ffc2aaf05c439",
+  "parameters": 471884,
+  "schedule": {
+    "17": "e72f35da0fd6e9935c59c8c99fbd224e8cb935a15d625e8f8c7cefbe11ead1b5",
+    "42": "547eb23a85c489b694b0a6a8a75469dc9d7a31b50ba49eab73c6e0e2cad6b74e"
+  },
+  "sources": {
+    "20261227_architecture_refinement/fit.py": "7b77b1bdf18cd71cb8571f5d0ccbc775f29d8a6c6a8c0b7da95b7032711242a3",
+    "20261227_architecture_refinement/holes.py": "3076425cbd9e2e70a605c2395f7bc59c49c2a13cb363b20ad794020db6709ca1",
+    "20261227_architecture_refinement/replay.json": "f5e147b9a3bf81cd971806d5d710972abf74f4b1c842fad7afff318df23dc8b5",
+    "20261227_architecture_refinement/replay.py": "82356e5ac2a79d0d60270f228308a2a12a4227fd65f3b9801d23368aba7ef0d6",
+    "20261227_architecture_refinement/scores.py": "546a75a0860f09e4eec7b1c3b30cf85b79d9815ce2da595bdc18d1d3796d0de6",
+    "20261227_gpt3_field/climate.py": "98306fd8231c7f14a58319333f2ef84fdf45bef0d634f6c63683d604dad9a4c6",
+    "20261227_gpt3_field/design.json": "765ba2994bd1d51314f9821e436e9ca9ef9dc426f29dc37d0eadcb5dd4759f85",
+    "20261227_gpt3_field/fit_seasonal.py": "5307a101e83880c730ceee643d39eaa28fdf6cd5db5a0fadc731f0baf1ae7866",
+    "20261227_gpt3_field/test_climate.py": "1a15d27d1280df5bdd46af3609153f88b84e5c78484ce0c641c83bb5f4cc4380",
+    "20261227_zwd_baselines/gpt3_baseline.py": "f26415bb7d264339dd010263d17a79c78bd3ced6963ea2cee91184b0e3edef77"
+  },
+  "torch": "2.8.0+cu129",
+  "updates": 26000,
+  "zero": 0.0
+}

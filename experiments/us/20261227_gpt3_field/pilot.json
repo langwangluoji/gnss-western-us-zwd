@@ -1,0 +1,23 @@
+{
+  "difference": [
+    -0.01171106419917578,
+    -0.009938047266725647
+  ],
+  "grad": 0.004057181067764759,
+  "passed": true,
+  "record": {
+    "arm": "gpt3",
+    "curve": "0ea375e0c43b5b17659eb788c029912df753b5c0d88c841fc9a8c74db3d10953",
+    "dev": "450d6062c398391c0f1993391399ad1d56c539dbd71de5844411e251ab890076",
+    "last_session_s": 59.21899999999914,
+    "lock": "d1ba63acdea2ec258303734015eb961e639acfdbe8f046bcc80d35ec457fa277",
+    "monitor": [
+      10.602818763697579,
+      16.17819987457672
+    ],
+    "peak_allocated": 855438848,
+    "seed": 17,
+    "steps": 1000,
+    "weights": "206dd16412c0c7c0723c046924ead489075ad3a6e3732a8c909eac374413552c"
+  }
+}
