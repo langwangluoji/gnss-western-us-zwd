@@ -1,0 +1,73 @@
+{
+  "lock": "0c0175fef6f228037179689c69fc41e0adb60e74672ded5a7a67b9acda3b85de",
+  "pilots": [
+    {
+      "arm": "bearing",
+      "curve": "e1669e26c63691d347b87e71b9f44a094732979bbc9b7dacae436d66f906aa92",
+      "delta_0_6": [
+        0.008686453862244647,
+        0.030775503977395147
+      ],
+      "dev": "15404c6bd04b22fe08780afc822af1d61a18c6c660df6a97751f3334611144ef",
+      "last_session_s": 42.4380000000001,
+      "lock": "0c0175fef6f228037179689c69fc41e0adb60e74672ded5a7a67b9acda3b85de",
+      "monitor": [
+        10.623216281759,
+        16.21891342582084
+      ],
+      "passed": true,
+      "peak_allocated": 852523520,
+      "seed": 17,
+      "steps": 1000,
+      "weights": "7f118f2c7fb52e401fd0a023be0523e304d1f19abd0eb9f0352c6e89e927315c"
+    },
+    {
+      "arm": "fixed_bearing",
+      "curve": "619089be91fdeea4d6228b4dfb79085029729fcdbb50b0ef5c7e69d8b0bdf8e0",
+      "delta_0_6": [
+        0.02335681583331528,
+        0.1648216046673987
+      ],
+      "dev": "3b19ae04b6b0ceeab1b6064930006b705d9740d2132b39a8a0d3c300d832bef8",
+      "last_session_s": 43.57799999999952,
+      "lock": "0c0175fef6f228037179689c69fc41e0adb60e74672ded5a7a67b9acda3b85de",
+      "monitor": [
+        10.63788664373007,
+        16.352959526510844
+      ],
+      "passed": true,
+      "peak_allocated": 869615616,
+      "seed": 17,
+      "steps": 1000,
+      "weights": "2b6b03fb62639b32b1f94ea5b88998adedcdc1e6fa0d0697f4f74c619b4198c0"
+    },
+    {
+      "arm": "range_control",
+      "curve": "7dc89018a4cd0635bcdd8a553fc86ac12b5252cb6d1ae82d2d0df3538e3ccdd5",
+      "delta_0_6": [
+        -0.0016754398646092739,
+        0.002335506264586229
+      ],
+      "dev": "a3da53bbae8dcb5efcfeba1b2ec0a158cc499879483c87cce5fef744cbb9eb2d",
+      "last_session_s": 49.03200000000015,
+      "lock": "0c0175fef6f228037179689c69fc41e0adb60e74672ded5a7a67b9acda3b85de",
+      "monitor": [
+        10.612854388032146,
+        16.19047342810803
+      ],
+      "passed": true,
+      "peak_allocated": 886602240,
+      "seed": 17,
+      "steps": 1000,
+      "weights": "cc3579edfec37e2e3d00ef4199e49c16a7ca0494c110d1128ffc946abf4d2f3e"
+    }
+  ],
+  "reference": [
+    10.614529827896755,
+    16.188137921843445
+  ],
+  "scoring": {
+    "contrasts.py": "d8dc87abf7bd9ad7866cfcead5b9237e22ebd6208f1050c902049c3c99363b82",
+    "scores.py": "546a75a0860f09e4eec7b1c3b30cf85b79d9815ce2da595bdc18d1d3796d0de6"
+  }
+}

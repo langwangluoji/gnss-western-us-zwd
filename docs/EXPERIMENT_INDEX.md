@@ -1,5 +1,7 @@
 # 实验索引
 
+- 2026-12-27　[稀疏观测下的网络架构配对实验](../experiments/us/20261227_architecture_refinement/) · [数据、指标和停止规则](../experiments/us/20261227_architecture_refinement/design.json)。
+
 - 2026-12-27　[空间尺度、固定站数遮挡与模型取舍](../experiments/us/20261227_field_mechanisms/) · [时间记忆与截断](../experiments/us/20261227_field_mechanisms/horizon/plan.json) · [GPT3 与残差改正](../experiments/us/20261227_zwd_baselines/)。
 
 - 2026-12-26　[新位置冻结验证及 56 种估计方法复核](../experiments/us/20261225_field_learning/evidence/) · [交叉训练与损失消融](../experiments/us/20261225_field_learning/REPLICATION_2019.md)。

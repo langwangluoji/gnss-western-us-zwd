@@ -1,0 +1,36 @@
+{
+  "checks": {
+    "bearing": {
+      "extra": 96,
+      "extra_grad_l1": 0.026789408177137375,
+      "init_max_mm": 0.0,
+      "parameters": 471979
+    },
+    "fixed_bearing": {
+      "extra": 0,
+      "extra_grad_l1": 0,
+      "init_max_mm": 8.358731269836426,
+      "parameters": 471883
+    },
+    "range_control": {
+      "extra": 96,
+      "extra_grad_l1": 0.013033009134232998,
+      "init_max_mm": 0.0,
+      "parameters": 471979
+    }
+  },
+  "seeds": [
+    17,
+    42
+  ],
+  "sources": {
+    "design.json": "36cd50d7720c38ac7ce1120c1b028f206673f3300e1637664308f0dd2b016236",
+    "direction.py": "8e2ba6f7158843260d06e3819177c68e5ce4b131a871dffaf98d84229d398d99",
+    "export": "f8710b79ac4aac603998be97594347a0015fd199e1ba48e1360e4ad5be3a8a7d",
+    "fit.py": "7b77b1bdf18cd71cb8571f5d0ccbc775f29d8a6c6a8c0b7da95b7032711242a3",
+    "portable": "8a85eea903f584521ac932de0d9cb12ff56498dd2e847024a5c6911d995bc697",
+    "replay": "9c5b3081a4e721f85ca9e2ffa1e50918c48d47d95456b9b07c51cc2b3533dbc0",
+    "test_direction.py": "2375e6948cc60fbd3ff12915b575b9f684879245c61be074c74142620265e419"
+  },
+  "updates": 26000
+}

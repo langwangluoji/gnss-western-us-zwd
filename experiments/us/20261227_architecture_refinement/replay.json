@@ -1,0 +1,126 @@
+{
+  "controls": [
+    {
+      "errors": "ad86b375dcbcc17e757546d2c80c390993c9699d4f59dbebadb7f3306ac84d09",
+      "exact": true,
+      "max_mm": 0.0,
+      "schedule": "e72f35da0fd6e9935c59c8c99fbd224e8cb935a15d625e8f8c7cefbe11ead1b5",
+      "scores": [
+        [
+          10.502606234059837,
+          11.080438754002444,
+          11.581258694743722,
+          12.127921221854114,
+          12.953336752650253,
+          13.694116408646428,
+          14.526393536274194
+        ],
+        [
+          9.374547252760603,
+          10.039753130906812,
+          10.634831641280156,
+          11.247258338999623,
+          12.110948982811232,
+          12.894932778980753,
+          13.772194178421765
+        ],
+        [
+          8.402958231998541,
+          9.175927058632107,
+          9.853408368852516,
+          10.502847665797722,
+          11.443610557251167,
+          12.305272445752593,
+          13.309815710235364
+        ]
+      ],
+      "seed": 17,
+      "valid": [
+        33214,
+        33215,
+        33230,
+        33197,
+        33175,
+        33159,
+        33176
+      ],
+      "weights": "1a0e3573c88e550753a3819e7b726ceb3ad6a4fa14bc07cfc165fd96d78be1c8"
+    },
+    {
+      "errors": "3103aea546e650e8e7b3d4fa3a285e0d20a642c23230e24dfd630a51ad8046db",
+      "exact": true,
+      "max_mm": 0.0,
+      "schedule": "547eb23a85c489b694b0a6a8a75469dc9d7a31b50ba49eab73c6e0e2cad6b74e",
+      "scores": [
+        [
+          10.419816957251648,
+          11.012378264878828,
+          11.541832595417292,
+          12.136040861047567,
+          13.030268293031318,
+          13.810484221703987,
+          14.671497195190215
+        ],
+        [
+          9.339161072711955,
+          10.00573080083756,
+          10.610950605176285,
+          11.26779879397955,
+          12.198414420884268,
+          13.038766028540996,
+          13.944105428815012
+        ],
+        [
+          8.352510649064621,
+          9.110629917973393,
+          9.791842653705118,
+          10.486571424763007,
+          11.468827722283692,
+          12.376512832670437,
+          13.399025032374764
+        ]
+      ],
+      "seed": 42,
+      "valid": [
+        33214,
+        33215,
+        33230,
+        33197,
+        33175,
+        33159,
+        33176
+      ],
+      "weights": "3cdfa724e095d47a8596839415a13019fe997806d5b9d5500ad07fb21362c8ac"
+    }
+  ],
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "inputs": {
+    "artifacts/ground_field_v2/data_v1/dev.npy": "33c5bf7559daeb88f5a0ef37ba3cf6b5dae882d61bd676ca0c690e747665b463",
+    "artifacts/ground_field_v2/data_v1/geometry.npz": "5772639c1492ac35d8cbae0ae17f4421f4ce630b82195155a146498a949e1f9d",
+    "artifacts/ground_field_v2/data_v1/hours.npy": "dd7d76661e734848ed961e8256f5c126d576f591aa6945f7a1ae8f40326a6d29",
+    "artifacts/ground_field_v2/data_v1/split.csv": "806afd735864e5ad4a660dda40e4ea6680c0f4736dde21c8ca7cf8998d43dfd8",
+    "artifacts/ground_field_v2/data_v1/train.npy": "209da70c05e25887f1432f94c9fa6938d9a74b52b881f4e6cf354c30a1b49784",
+    "artifacts/ground_field_v2/refinement_v4_backbone/samples_17.npz": "a2b91ef36dc6ef3c290a4ae6c1e1ff93e93cad95259f21fdb303eef64d938cd7",
+    "artifacts/ground_field_v2/refinement_v4_backbone/samples_42.npz": "59faf35f49db23580cb33ec279caadfee87d4948a95462368f55a953b755e7c0",
+    "artifacts/ground_field_v2/tongji_v3/formal_01/contract.json": "9ab79862ce51ebf9049e3a81bf46720b2ad58a8b7c656caa8aeeb9080d028577",
+    "experiments/us/20261215_v37_dynamics/model.py": "dc677834e405a2e5096e0f4d5d98295861036073fca194383f7083922f63a672",
+    "experiments/us/20261215_v37_dynamics/run.py": "8169112efdda7b4cc40927bbf443d98c05a6c62efd395d6f0def5611fa0f556e",
+    "experiments/us/20261215_v37_dynamics/score.py": "2f86753f5c8591a74ce47e777d138bbba4a105085d1f149fcb08e1e397c91244",
+    "experiments/us/20261216_v310_transport/transport.py": "c7cdde30cabb3b33d103d74605df6e0318154ffa36b718f340be9b2022717ebd",
+    "experiments/us/20261216_v311_memory/dual.py": "09c825a99ac581df3005567ac24524cc06bfedbf0ba6fa628e38dfe4520b759d",
+    "experiments/us/20261216_v38_scale/scale.py": "a2c413fae6434389366ac1d8bc98b540074d7ee6d58e7345616c0f96e3c01a83",
+    "experiments/us/20261216_v39_history/dynamics.py": "12d10405ac44d2eaf7dff92f6d663951e6b1fcee9cac3523dcf1b70f5e7ee41d",
+    "experiments/us/20261216_v39_history/history.py": "02aa66e7c4cf4dcbc68307692ee7f35b1c8d197c8297e5124c9a0c73d102b8e9",
+    "experiments/us/20261216_v40_evolution/evaluation.py": "576a9194681dcea20208ea62bb218b273fbd69339b047b91bbababe130bd23e6",
+    "experiments/us/20261216_v40_evolution/evolution.py": "1f488ac5d5ca84a4b855d1e8092be81e6a726c85eaab8b59b056f014283de0f2",
+    "experiments/us/20261216_v40_evolution/observations.py": "72829017c009ee43ebd819adb23049f4db5127916cc59630c4ce04f7ba57bd3d",
+    "experiments/us/20261216_v40_evolution/train.py": "6f124f7b85ca80b050e0a5b4828200167a1a8ed6bd4b6eba4ed8630b5179cb34",
+    "experiments/us/20261216_v44_density/density.py": "59f55d05262c4525d3d333ce60efc30a7667ad175aae62bdb515954ecb537a79",
+    "experiments/us/20261216_v45_temporal/encoders.py": "6029ce23cd0f5a3317af477ba453368fc2989aeb25d0023d92f3b5a0aca9d42f",
+    "experiments/us/20261217_v48_joint/joint.py": "214aaeedd62f2e4cbc2ad32da66f773ed3d7d539479a72ab729de84278d40169",
+    "experiments/us/20261225_field_learning/design.json": "052813ade53dd443eb0def7a0de9c65f92a7ebcc8e5b6dbc6ddc54117f5912b9",
+    "experiments/us/20261225_field_learning/experiment.py": "186c8f8ce62038e58be0a9994efd58b3ac6357b1adc949df9c2cee74839c9e36"
+  },
+  "script": "82356e5ac2a79d0d60270f228308a2a12a4227fd65f3b9801d23368aba7ef0d6",
+  "torch": "2.8.0+cu129"
+}
