@@ -1,0 +1,32 @@
+{
+  "checks": {
+    "local_delta": {
+      "extra": 8,
+      "extra_grad_l1": 0.1122308298945427,
+      "init_max_mm": 0.0,
+      "parameters": 471891
+    },
+    "local_plain": {
+      "extra": 8,
+      "extra_grad_l1": 0.2597467303276062,
+      "init_max_mm": 0.0,
+      "parameters": 471891
+    }
+  },
+  "seeds": [
+    17,
+    42
+  ],
+  "sources": {
+    "design.json": "36cd50d7720c38ac7ce1120c1b028f206673f3300e1637664308f0dd2b016236",
+    "direction.py": "8e2ba6f7158843260d06e3819177c68e5ce4b131a871dffaf98d84229d398d99",
+    "export": "f8710b79ac4aac603998be97594347a0015fd199e1ba48e1360e4ad5be3a8a7d",
+    "fit.py": "7b77b1bdf18cd71cb8571f5d0ccbc775f29d8a6c6a8c0b7da95b7032711242a3",
+    "local_plan.json": "ec226088db15db13f6a10165e60ac669f41498d9701a0196b3bfea897ba1cd6a",
+    "local_read.py": "23156ccac7f1f3b96ff0ae8173e3ec9e34dc83c8050954470b5a95ee37878dce",
+    "portable": "8a85eea903f584521ac932de0d9cb12ff56498dd2e847024a5c6911d995bc697",
+    "replay": "9c5b3081a4e721f85ca9e2ffa1e50918c48d47d95456b9b07c51cc2b3533dbc0",
+    "test_local_read.py": "f81f777838b4882710035b106fdc731e26500272ba57cdd22c9ca029a9439a43"
+  },
+  "updates": 26000
+}

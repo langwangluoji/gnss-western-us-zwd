@@ -1,0 +1,119 @@
+{
+  "blocks": {
+    "days": 14,
+    "draws": 4096,
+    "issues_per_time_block": [
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      6,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      6,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      6,
+      1
+    ],
+    "km": 200,
+    "seed": 25122026,
+    "space_groups": 28,
+    "stations_per_square": [
+      17,
+      11,
+      2,
+      14,
+      33,
+      10,
+      1,
+      26,
+      9,
+      6,
+      3,
+      5,
+      2,
+      43,
+      4,
+      1,
+      2,
+      1,
+      7,
+      4,
+      1,
+      1,
+      2,
+      2,
+      2,
+      5,
+      2,
+      7
+    ],
+    "time_groups": 27
+  },
+  "data": "9ab79862ce51ebf9049e3a81bf46720b2ad58a8b7c656caa8aeeb9080d028577",
+  "edges": {
+    "coast_km": [
+      50,
+      200
+    ],
+    "distance_km": [
+      25,
+      75,
+      150,
+      250
+    ],
+    "height_m": [
+      500,
+      1500
+    ],
+    "relief_m": [
+      100,
+      300
+    ],
+    "slope": [
+      0.005,
+      0.02
+    ]
+  },
+  "errors": {
+    "111_17": "ad86b375dcbcc17e757546d2c80c390993c9699d4f59dbebadb7f3306ac84d09",
+    "111_42": "3103aea546e650e8e7b3d4fa3a285e0d20a642c23230e24dfd630a51ad8046db",
+    "bearing_17": "0427b9b1bf040d78fab583671ba2cc99b720b12e77ba7f15aef107a081545773",
+    "bearing_42": "d5ec08c8500aca5eb37e99b3ec2456496c2f0df049b7418524e87356441bb703",
+    "fixed_bearing_17": "11fb506c3bc52d422982b60d24407da45ae792df563196f77fd24672b7a44025",
+    "fixed_bearing_42": "bf54053e7b5fb937fef885791b34f63fd82586a24fa6bd52403380732c182ad8",
+    "range_control_17": "ddf1fa60e5217c5ef6343babb2359635e5b5974904054a4db4047425ece83909",
+    "range_control_42": "fd22d5c292afa85ff773f95d2ee4897fdec4c98733e236ad24f9a66a5227fce8"
+  },
+  "inputs": {
+    "dev_statistics.py": "905f1aa91f0e2255cc12c24fc12423b71bf161409d406ba8fc89e0aff56e6157",
+    "development_detail.csv": "5871f8b937422061125691b7632b1198f2507f361ab7b665112c12da1ea87aa1",
+    "resampling.py": "4a14c46e9647649bf219e5d680afb4cf67cc61e66457a3c3cea3f4693697cd8a"
+  },
+  "primary": "Two-way 182-code 0 h max-|t| family over supplied candidates minus 111. Other intervals are pointwise. 111 alone checks replay only.",
+  "program": "546a75a0860f09e4eec7b1c3b30cf85b79d9815ce2da595bdc18d1d3796d0de6",
+  "scores": "Prediction minus observation (mm). 0 h unless specified. Spatial pairs across distinct groups <=150 km. Increment across adjacent leads. Equal weights per layout and seed.",
+  "strata": "Issue time, left-closed bins numbered from 0. Month 1-12. -1 unavailable. one_sided=1 when mean unit bearing length >=0.7 for nearest 8 reporting physical groups.",
+  "tables": {
+    "ci": "2b288b0b4deedbdfd251ec0a4453b795b568fd2be4844fda3fb38299ab38dd5a",
+    "detail": "ac673b3931aa4da096329ee0b764d224ba0b38ac7fd85c46c78137d6eb63ee8a",
+    "means": "d1cc692940e15cd8ab8b12de2c2721c8b4844b1bcf666592f3ed9d1dd0c9344e",
+    "strata": "a8b31bc94dbb7e7bb5b9024ca81ba96cc42bbaa5b17b9ca5714a03282f302469"
+  }
+}

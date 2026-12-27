@@ -1,0 +1,39 @@
+{
+  "bootstrap": {
+    "days": 14,
+    "draws": 4096,
+    "km": 200,
+    "midpoint_cells": 15,
+    "midpoint_seed": 25122028,
+    "simultaneous": "max abs t",
+    "time_seed": 25122026
+  },
+  "code": "d8dc87abf7bd9ad7866cfcead5b9237e22ebd6208f1050c902049c3c99363b82",
+  "contrast": "candidate minus 111, within-month (0,25] km RMSE mm",
+  "family": [
+    "bearing",
+    "fixed_bearing",
+    "range_control"
+  ],
+  "historical_replay": true,
+  "inputs": {
+    "111_17": "ad86b375dcbcc17e757546d2c80c390993c9699d4f59dbebadb7f3306ac84d09",
+    "111_42": "3103aea546e650e8e7b3d4fa3a285e0d20a642c23230e24dfd630a51ad8046db",
+    "bearing_17": "0427b9b1bf040d78fab583671ba2cc99b720b12e77ba7f15aef107a081545773",
+    "bearing_42": "d5ec08c8500aca5eb37e99b3ec2456496c2f0df049b7418524e87356441bb703",
+    "fixed_bearing_17": "11fb506c3bc52d422982b60d24407da45ae792df563196f77fd24672b7a44025",
+    "fixed_bearing_42": "bf54053e7b5fb937fef885791b34f63fd82586a24fa6bd52403380732c182ad8",
+    "range_control_17": "ddf1fa60e5217c5ef6343babb2359635e5b5974904054a4db4047425ece83909",
+    "range_control_42": "fd22d5c292afa85ff773f95d2ee4897fdec4c98733e236ad24f9a66a5227fce8"
+  },
+  "issues": 180,
+  "lead": 0,
+  "month": "Fixed pair-month means on >=6 common dates. Spectrum uses site-month means.",
+  "panel": "c5826895e47036fbfde7e88a4ec5ce0d4075023ce0db147fb27117390ae878ef",
+  "pooling": "seed=0 pools squared losses over seeds and layouts before square root",
+  "readers": "546a75a0860f09e4eec7b1c3b30cf85b79d9815ce2da595bdc18d1d3796d0de6",
+  "references": 182,
+  "spectrum": "Equal issues. Combinatorial Laplacian exp(-distance/100 km), energy in mm2.",
+  "stations": 177,
+  "trajectories": 29698
+}

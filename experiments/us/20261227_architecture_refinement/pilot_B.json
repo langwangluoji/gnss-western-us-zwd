@@ -1,0 +1,53 @@
+{
+  "lock": "d398fdb5235f447974095180f00b877f41627dbb34cdd0704c125a5cb892a3f3",
+  "pilots": [
+    {
+      "arm": "local_delta",
+      "curve": "b4a4f4c1ba98d34fde1208c936f72958a82cf9ad1c30bbb9b090d06221a59727",
+      "delta_0_6": [
+        0.012352716369264272,
+        0.03892547353904163
+      ],
+      "dev": "9e5083d98eb75eb3fdc65ca419369ee3f901351ec8534e36d411ad2cd23eba4e",
+      "last_session_s": 41.57799999999952,
+      "lock": "d398fdb5235f447974095180f00b877f41627dbb34cdd0704c125a5cb892a3f3",
+      "monitor": [
+        10.626882544266019,
+        16.227063395382487
+      ],
+      "passed": true,
+      "peak_allocated": 852036608,
+      "seed": 17,
+      "steps": 1000,
+      "weights": "2621f84f4543f1989886509335c98c9cec1713f4351099f90bed6527a320ce0b"
+    },
+    {
+      "arm": "local_plain",
+      "curve": "acddff370d05dfd2b00066db4def8f9923c9f26951a5e1f759ab6468fedc6432",
+      "delta_0_6": [
+        -0.0018343056448557604,
+        -0.0065574442204727745
+      ],
+      "dev": "386c1e76c871427ccd5560e4ece3057f9511bdf5751da2e26ef2d9f442a45b74",
+      "last_session_s": 46.28099999999995,
+      "lock": "d398fdb5235f447974095180f00b877f41627dbb34cdd0704c125a5cb892a3f3",
+      "monitor": [
+        10.612695522251899,
+        16.181580477622973
+      ],
+      "passed": true,
+      "peak_allocated": 869075968,
+      "seed": 17,
+      "steps": 1000,
+      "weights": "955038c10ebefcf66d1eed4b6f9816e19ef3b20399e92d0d53d9de60e9bd744b"
+    }
+  ],
+  "reference": [
+    10.614529827896755,
+    16.188137921843445
+  ],
+  "scoring": {
+    "contrasts.py": "d8dc87abf7bd9ad7866cfcead5b9237e22ebd6208f1050c902049c3c99363b82",
+    "scores.py": "546a75a0860f09e4eec7b1c3b30cf85b79d9815ce2da595bdc18d1d3796d0de6"
+  }
+}
