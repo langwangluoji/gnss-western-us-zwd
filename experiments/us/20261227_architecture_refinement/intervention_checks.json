@@ -1,0 +1,19 @@
+{
+  "exact_intact": 30,
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "plan": "729994fc6310024b71dca10e17537c5a3d218a332b3f84f5c457c5aa286a5c62",
+  "program": "f6dfbbbc39588d82644216d61da54e03157ef1837a1ffc2807ecf297a2139431",
+  "torch": "2.8.0+cu129",
+  "weights": {
+    "bearing_17": "5e06dce085bc5c0a4a9588c815575945613902d02ce7e14d830bea70fd37ff04",
+    "bearing_42": "f06b0792f31eeada2fc4996752cd0fea10f8d79d380a82b01981b3365b3ac1ff",
+    "fixed_bearing_17": "cd0258b7fbb2ab1ded64ec3c4c5a8e618e46cdff0438509391566878fb888c86",
+    "fixed_bearing_42": "fd83fb254c1b5c1a761ba7224f87347db0d489da468bc70a34d61fb8892e1d56",
+    "local_delta_17": "c2b0ed560d0a104b0325923bfad8c8f0ecb5fb8f7464cd07a4537870fa426461",
+    "local_delta_42": "a772da1ca40971c7b664aa9e6904a788f4312655568ad4f168b5724bf988d7e2",
+    "local_plain_17": "4c21e1e3d24b997bdea47349365ac85bb7a4139ccc7cdc7bb17db7593131b90d",
+    "local_plain_42": "e1d44438241cbfad5a0e5c34ecc06374da3dd912daba81fafea2bb870281fd26",
+    "range_control_17": "97aae59c8d66bb0cb1571e3c4b501dc37f3e9ac2352bf0305f9506b316e8fd8d",
+    "range_control_42": "eb10a102ce508bb75d38b53dfaae4d5559a387e657d793da93a1305b07649584"
+  }
+}

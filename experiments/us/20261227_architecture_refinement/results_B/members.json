@@ -1,0 +1,62 @@
+{
+  "local_delta_17": {
+    "arm": "local_delta",
+    "curve": "b13e4bc23b903f9ed11c05e7609f6cf5401f82b56b04060847b7cbec12d1b58d",
+    "dev": "4eac6253ede6d09387caa1decef039654e8926bcdf0e857cc5883975134ece5a",
+    "last_session_s": 623.2189999999991,
+    "lock": "d398fdb5235f447974095180f00b877f41627dbb34cdd0704c125a5cb892a3f3",
+    "monitor": [
+      9.665774221530318,
+      14.730981280457245
+    ],
+    "peak_allocated": 886725120,
+    "seed": 17,
+    "steps": 26000,
+    "weights": "c2b0ed560d0a104b0325923bfad8c8f0ecb5fb8f7464cd07a4537870fa426461"
+  },
+  "local_delta_42": {
+    "arm": "local_delta",
+    "curve": "cad942e9ffeb008606178dcbba7f07f2c3f03f4419a7976eed276bd16a31adce",
+    "dev": "c2a50593ad6b1cd656f6125f77a536aa598a6f490b038a6e94e2300a3ec417f8",
+    "last_session_s": 620.7339999999986,
+    "lock": "d398fdb5235f447974095180f00b877f41627dbb34cdd0704c125a5cb892a3f3",
+    "monitor": [
+      9.635058867765592,
+      14.89065844897202
+    ],
+    "peak_allocated": 903764480,
+    "seed": 42,
+    "steps": 26000,
+    "weights": "a772da1ca40971c7b664aa9e6904a788f4312655568ad4f168b5724bf988d7e2"
+  },
+  "local_plain_17": {
+    "arm": "local_plain",
+    "curve": "ede1df64e4d48f5d11cf1a5de32905b0142e6c0bb384e72e347baa2c3ea6dd9e",
+    "dev": "aa0ea9057c3639c0dce0ce6a1d89d16ad137b577dc2e9312630f8a38c01b19a3",
+    "last_session_s": 614.6089999999986,
+    "lock": "d398fdb5235f447974095180f00b877f41627dbb34cdd0704c125a5cb892a3f3",
+    "monitor": [
+      9.669631293296105,
+      14.661930108884306
+    ],
+    "peak_allocated": 924680192,
+    "seed": 17,
+    "steps": 26000,
+    "weights": "4c21e1e3d24b997bdea47349365ac85bb7a4139ccc7cdc7bb17db7593131b90d"
+  },
+  "local_plain_42": {
+    "arm": "local_plain",
+    "curve": "15f2d03dd6be219ce582fb8db8ad293a9722754a37a612794269066626a615bc",
+    "dev": "2149782de909ba0ece8e8753c4d1c75f6bc6e4e2c13ade5ca993759b9b33b822",
+    "last_session_s": 601.0939999999991,
+    "lock": "d398fdb5235f447974095180f00b877f41627dbb34cdd0704c125a5cb892a3f3",
+    "monitor": [
+      9.647445530490863,
+      14.883761551790391
+    ],
+    "peak_allocated": 937824768,
+    "seed": 42,
+    "steps": 26000,
+    "weights": "e1d44438241cbfad5a0e5c34ecc06374da3dd912daba81fafea2bb870281fd26"
+  }
+}

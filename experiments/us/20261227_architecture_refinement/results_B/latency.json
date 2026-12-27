@@ -1,0 +1,6 @@
+{
+  "condition": "182 references, 223 queries, batch 1, FP32 with TF32 products. One 2019 issue. 8 warmups then 40 host-to-CUDA-synchronization calls per fit. Reversed order for seed 42. Peak allocated tensor memory includes model state. Excludes disk and input transfer.",
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "program": "bd1c85b8a5733e6900ee6a00a367ddb91700fa91200236fc6a11a950e2e96b1e",
+  "torch": "2.8.0+cu129"
+}

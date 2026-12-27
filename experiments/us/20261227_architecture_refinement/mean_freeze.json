@@ -1,0 +1,46 @@
+{
+  "checks": {
+    "cost_update.py": "f36808f225a6d04416cd9cd4772087095384634e564db160a4cffdc3eb17b7e6",
+    "design.json": "36cd50d7720c38ac7ce1120c1b028f206673f3300e1637664308f0dd2b016236",
+    "fit_update.py": "d22478f1fc6911b96b057ee5936287c75153458710f6a84561d364d794a53bbe",
+    "gain.py": "40abe3dad055033e79e76b993e13b0eaa33540ed7a59fc48de44610789ebb0ea",
+    "local_plan.json": "ec226088db15db13f6a10165e60ac669f41498d9701a0196b3bfea897ba1cd6a",
+    "pilot_A.json": "c89af1a43126216c90a729e1098d5b1b2d5837c2b8c505e27031f822f586a618",
+    "pilot_B.json": "4dc41b7f0ef0f9d435ea9969b43507c60b1eb79b3120ac693ec498d1e00a2343",
+    "replay.json": "f5e147b9a3bf81cd971806d5d710972abf74f4b1c842fad7afff318df23dc8b5",
+    "results_A/ci.csv": "2b288b0b4deedbdfd251ec0a4453b795b568fd2be4844fda3fb38299ab38dd5a",
+    "results_A/contrast_checks.json": "2cb1a3e518be9f1cc9da71adb82778bdf5b618fe402263179d05e417837aa272",
+    "results_A/contrast_intervals.csv": "23f3b1ec21a3466df8510efd9b2d5e826e66386a832ed24f2de0ea4959fc3083",
+    "results_A/contrast_pairs.csv": "b02b098010dd9d81320054a86d43978c91db23bee6abcb517c82c7ad475e36e2",
+    "results_A/means.csv": "d1cc692940e15cd8ab8b12de2c2721c8b4844b1bcf666592f3ed9d1dd0c9344e",
+    "results_A/members.json": "0935c31fe426a5df68a3a0c445a3b0a24bb62d7ff259692bb2086d8c7ae144bf",
+    "results_B/ci.csv": "0edafe5ca703c4e18d114d36708ac1d75effafb2d712745211bb3ce90ad81595",
+    "results_B/contrast_checks.json": "a97fb266d3783c47fc91b50312666f897ffcbacc0d6325c34f0cce6b93835f47",
+    "results_B/contrast_intervals.csv": "fa96ba76204e4320574a723f797da06f4f42cd214a1111cbab7df6112eaf99a3",
+    "results_B/contrast_pairs.csv": "541d36bf7562346e2bdfca2fc239ee3119b80f38fb5a546312bd27f7ded0ac47",
+    "results_B/means.csv": "895085e38d3c8eebbabece7a530b071f2ccc01c211cbae3fda05aa852988bab0",
+    "results_B/members.json": "a4145d7828df522d11efd2435cab6d6be319eea4544430a28dee9945fc0c9cf8",
+    "score_update.py": "003b3823a01981365a9c98aa7be7ad32eabd9acdd3ce061504fc3a8a8696d95e",
+    "uncertainty.py": "19e30301bdb2bd89d4152bcb429cd79b3a6c019f80aa960049283e48cabd477c",
+    "uncertainty_plan.json": "35af3605ff79fb11e0e58c0fd73a682bac45b3a77418bf37563af0d2608586ef",
+    "update_plan.json": "ab834bed8a814b0f05eff7c1ea7a05dfa7b4a4e6503574c86827eb6b6b6b01bf",
+    "validate_field.py": "bd1c85b8a5733e6900ee6a00a367ddb91700fa91200236fc6a11a950e2e96b1e"
+  },
+  "criteria": {
+    "A": "No candidate reached the minimum effect. All primary simultaneous intervals overlap zero.",
+    "B": "No candidate reached the minimum effect. All primary simultaneous intervals overlap zero."
+  },
+  "members": {
+    "17": {
+      "path": "artifacts/ground_field_v2/field_learning/fit/111_17/final.pt",
+      "sha256": "1a0e3573c88e550753a3819e7b726ceb3ad6a4fa14bc07cfc165fd96d78be1c8"
+    },
+    "42": {
+      "path": "artifacts/ground_field_v2/field_learning/fit/111_42/final.pt",
+      "sha256": "3cdfa724e095d47a8596839415a13019fe997806d5b9d5500ad07fb21362c8ac"
+    }
+  },
+  "role": "2019 development only. Two separate fitted members, scored before averaging. C tests latency only. No new verification data.",
+  "selection": "111",
+  "steps": 26000
+}
