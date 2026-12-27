@@ -1,0 +1,32 @@
+{
+  "17": {
+    "arm": "feature",
+    "curve": "72097431c851a0c0d11fca1ea506a0287cba317416059d3a26f4da32383474ec",
+    "dev": "d548a2ff763cc2fd9ed4f026c641f5b29cfbea99e1219462c25c19fdc11e0829",
+    "last_session_s": 608.4069999999992,
+    "lock": "94a799f3c4db80cbdcc514e6236c912ea0ed891e03090973e76b12348057421c",
+    "monitor": [
+      9.60926802800588,
+      14.614638429167846
+    ],
+    "peak_allocated": 901521920,
+    "seed": 17,
+    "steps": 26000,
+    "weights": "ffe39c8299bd3691f418e07bbc7ec2ea75853368dfe1bb7da6c97fcc1295aaca"
+  },
+  "42": {
+    "arm": "feature",
+    "curve": "f949bacdfe5cfc44304093570c0fcd9deda099943819bc2df1d6c7c6fb3c8c2b",
+    "dev": "213161a8e8248f9d18c361cc4a257813d26aba732072519cdccffd505eb27cf1",
+    "last_session_s": 628.844000000001,
+    "lock": "94a799f3c4db80cbdcc514e6236c912ea0ed891e03090973e76b12348057421c",
+    "monitor": [
+      9.606438783878477,
+      14.826518616640238
+    ],
+    "peak_allocated": 919314432,
+    "seed": 42,
+    "steps": 26000,
+    "weights": "5f7312cc649464b815e08ee64241deef4a178cad34aa86c10ff3c2f14e1cde66"
+  }
+}

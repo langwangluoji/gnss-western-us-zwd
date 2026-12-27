@@ -1,0 +1,36 @@
+{
+  "bootstrap": {
+    "days": 14,
+    "draws": 4096,
+    "km": 200,
+    "midpoint_cells": 15,
+    "midpoint_seed": 25122028,
+    "simultaneous": "max abs t",
+    "time_seed": 25122026
+  },
+  "code": "d8dc87abf7bd9ad7866cfcead5b9237e22ebd6208f1050c902049c3c99363b82",
+  "contrast": "candidate minus 111, within-month (0,25] km RMSE mm",
+  "family": [
+    "feature",
+    "residual"
+  ],
+  "historical_replay": true,
+  "inputs": {
+    "111_17": "ad86b375dcbcc17e757546d2c80c390993c9699d4f59dbebadb7f3306ac84d09",
+    "111_42": "3103aea546e650e8e7b3d4fa3a285e0d20a642c23230e24dfd630a51ad8046db",
+    "feature_17": "d548a2ff763cc2fd9ed4f026c641f5b29cfbea99e1219462c25c19fdc11e0829",
+    "feature_42": "213161a8e8248f9d18c361cc4a257813d26aba732072519cdccffd505eb27cf1",
+    "residual_17": "0098f16561ca1640a982f8a4629580e8f1e1a5cb1e43e7444166f4366d7651e4",
+    "residual_42": "2e477adf27a0e317807e981fecd0384479cb7ef9fd652704b1b3103024c0abd9"
+  },
+  "issues": 180,
+  "lead": 0,
+  "month": "Fixed pair-month means on >=6 common dates. Spectrum uses site-month means.",
+  "panel": "c5826895e47036fbfde7e88a4ec5ce0d4075023ce0db147fb27117390ae878ef",
+  "pooling": "seed=0 pools squared losses over seeds and layouts before square root",
+  "readers": "546a75a0860f09e4eec7b1c3b30cf85b79d9815ce2da595bdc18d1d3796d0de6",
+  "references": 182,
+  "spectrum": "Equal issues. Combinatorial Laplacian exp(-distance/100 km), energy in mm2.",
+  "stations": 177,
+  "trajectories": 29698
+}

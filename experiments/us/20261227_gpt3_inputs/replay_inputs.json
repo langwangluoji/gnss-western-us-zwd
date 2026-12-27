@@ -1,0 +1,12 @@
+{
+  "exact": {
+    "feature_17": "d548a2ff763cc2fd9ed4f026c641f5b29cfbea99e1219462c25c19fdc11e0829",
+    "feature_42": "213161a8e8248f9d18c361cc4a257813d26aba732072519cdccffd505eb27cf1",
+    "residual_17": "0098f16561ca1640a982f8a4629580e8f1e1a5cb1e43e7444166f4366d7651e4",
+    "residual_42": "2e477adf27a0e317807e981fecd0384479cb7ef9fd652704b1b3103024c0abd9"
+  },
+  "lock": "94a799f3c4db80cbdcc514e6236c912ea0ed891e03090973e76b12348057421c",
+  "plan": "7a978658183dac130f4ad8d578d7513dca19fb9d439013472af1b9fa477d31e8",
+  "program": "6bf401e6c266462eb81ba4486070e0e42f5e6475c69e5d91bae9289d554f9580",
+  "task": "All nine layouts reproduced exactly. Neutral 80 mm at 182 references. Deltas are intervention minus the matching trained model, mm."
+}
