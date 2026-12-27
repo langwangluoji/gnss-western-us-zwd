@@ -1,0 +1,22 @@
+{
+  "change": [
+    0.06511775060284819,
+    -0.14455020778526517
+  ],
+  "passed": true,
+  "record": {
+    "arm": "residual",
+    "curve": "5533003962e7551cc16df137e6a1ebc5c2ae19a45b2f68677c782f322c7deb13",
+    "dev": "4947ed682ff5797504bc08feed4da7d8dc64e1d33a3431f137fcb1195a362fc1",
+    "last_session_s": 40.03100000000268,
+    "lock": "94a799f3c4db80cbdcc514e6236c912ea0ed891e03090973e76b12348057421c",
+    "monitor": [
+      10.679647578499603,
+      16.04358771405818
+    ],
+    "peak_allocated": 879609856,
+    "seed": 17,
+    "steps": 1000,
+    "weights": "8d2c4fae4117e6a9f6b56d9359174c856650bf729e3a333ea1992c6b93f35d26"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "role": "Descriptive only. Compare each new fit with 111 under the primary design. Separately compute differences among methods that use the same GPT3 product, including the archived edge experiment. Do not retrain the old edge model.",
+  "same_background": "182 scheduled references. Feature minus edge, residual minus edge and residual minus feature. Same blocked resamples and three-contrast simultaneous bands per endpoint, 0 h and mean of 1–6 h.",
+  "switch": "Hold weights fixed. Neutralize all seasonal information with B=80 mm (the original normalization centre). This equals zero on the standardized feature channels. For residual, remove the geographic and seasonal structure at both subtraction and restoration, preserving the anomaly convention. Also neutralize reference inputs alone or query inputs alone in feature, at the main reference density. Do not use these interventions for model selection.",
+  "holes": "Use the existing 48 issues and masked neighborhoods from 20261227_architecture_refinement. Compare feature and residual with the frozen 111 weights. Report simultaneous intervals for two 0 h hole contrasts as secondary analysis. Repeat the ordinary 111 masked panels or verify cached arrays via prior hashes.",
+  "cost": "One 182-slot issue with 223 queries and data on CUDA. 8 warmups, 40 timed synchronized calls per member, reversed order for second seed."
+}

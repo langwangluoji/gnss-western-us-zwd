@@ -1,0 +1,54 @@
+{
+  "calendar": "096209f80744b083723d20131e3c05fbd8dda7a606dcb4e18e614c98a7ffc387",
+  "checks": {
+    "feature": {
+      "extra_grads": {
+        "long.history_inputs.0.weight": 0.011852050200104713,
+        "long.history_inputs.1.weight": 0.026262791827321053,
+        "long.history_inputs.2.weight": 0.020422618836164474,
+        "long.history_inputs.3.weight": 0.019673705101013184,
+        "query_input.weight": 0.06221301481127739,
+        "recent_input.weight": 0.006087842397391796
+      },
+      "height_grad": 0.06897278875112534,
+      "initial_change_mm": 0.0,
+      "loss": 0.22520865499973297,
+      "loss_restore_abs": 0.0,
+      "parameters": 473483
+    },
+    "residual": {
+      "extra_grads": {},
+      "height_grad": 0.06169046461582184,
+      "initial_change_mm": 16.68903350830078,
+      "loss": 0.2357296496629715,
+      "loss_restore_abs": 1.4901161193847656e-08,
+      "parameters": 471883
+    }
+  },
+  "core": "a8b8f26577017f9fc6e75fcbd6c71d84c199fd9a6630ac3bc331142a38624097",
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "schedule": {
+    "17": "e72f35da0fd6e9935c59c8c99fbd224e8cb935a15d625e8f8c7cefbe11ead1b5",
+    "42": "547eb23a85c489b694b0a6a8a75469dc9d7a31b50ba49eab73c6e0e2cad6b74e"
+  },
+  "seeds": [
+    17,
+    42
+  ],
+  "sources": {
+    "20261227_architecture_refinement/contrasts.py": "d8dc87abf7bd9ad7866cfcead5b9237e22ebd6208f1050c902049c3c99363b82",
+    "20261227_architecture_refinement/fit.py": "7b77b1bdf18cd71cb8571f5d0ccbc775f29d8a6c6a8c0b7da95b7032711242a3",
+    "20261227_architecture_refinement/holes.py": "3076425cbd9e2e70a605c2395f7bc59c49c2a13cb363b20ad794020db6709ca1",
+    "20261227_architecture_refinement/replay.py": "82356e5ac2a79d0d60270f228308a2a12a4227fd65f3b9801d23368aba7ef0d6",
+    "20261227_architecture_refinement/scores.py": "546a75a0860f09e4eec7b1c3b30cf85b79d9815ce2da595bdc18d1d3796d0de6",
+    "20261227_gpt3_field/evaluate.py": "42508d091c656cd323de240a3004efb6f5b75e9a8efbfc701783655eefb9bda1",
+    "20261227_gpt3_field/lock.json": "d1ba63acdea2ec258303734015eb961e639acfdbe8f046bcc80d35ec457fa277",
+    "20261227_gpt3_field/reproduction.json": "2e00f9ec158bfad4684673b15846f7e26de195232476c852146bf89adbb8563c",
+    "20261227_gpt3_inputs/background_models.py": "52e6fa6c4d0aa6ca4e21154f99b019e04e2d810e0b044e37dae794267801e5b5",
+    "20261227_gpt3_inputs/design.json": "7e5c1c10544809abd7192d54eb8aeeb008b30d3d78f1785bb60a5bead214f8d2",
+    "20261227_gpt3_inputs/fit_inputs.py": "7af12e59734494c9ae26156e6e8498c3c0a4b7d628bbb0f8e9c59fbf94d718c8",
+    "20261227_gpt3_inputs/test_background_models.py": "ab8d2daf09e1b331e4a3dca551c8f7fd47a36d750647cc8f94e20e5775490aed"
+  },
+  "steps": 26000,
+  "torch": "2.8.0+cu129"
+}
