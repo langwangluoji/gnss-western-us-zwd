@@ -1,0 +1,115 @@
+{
+  "blocks": {
+    "days": 14,
+    "draws": 4096,
+    "issues_per_time_block": [
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      6,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      6,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      6,
+      1
+    ],
+    "km": 200,
+    "seed": 25122026,
+    "space_groups": 28,
+    "stations_per_square": [
+      17,
+      11,
+      2,
+      14,
+      33,
+      10,
+      1,
+      26,
+      9,
+      6,
+      3,
+      5,
+      2,
+      43,
+      4,
+      1,
+      2,
+      1,
+      7,
+      4,
+      1,
+      1,
+      2,
+      2,
+      2,
+      5,
+      2,
+      7
+    ],
+    "time_groups": 27
+  },
+  "data": "9ab79862ce51ebf9049e3a81bf46720b2ad58a8b7c656caa8aeeb9080d028577",
+  "edges": {
+    "coast_km": [
+      50,
+      200
+    ],
+    "distance_km": [
+      25,
+      75,
+      150,
+      250
+    ],
+    "height_m": [
+      500,
+      1500
+    ],
+    "relief_m": [
+      100,
+      300
+    ],
+    "slope": [
+      0.005,
+      0.02
+    ]
+  },
+  "errors": {
+    "111_17": "ad86b375dcbcc17e757546d2c80c390993c9699d4f59dbebadb7f3306ac84d09",
+    "111_42": "3103aea546e650e8e7b3d4fa3a285e0d20a642c23230e24dfd630a51ad8046db",
+    "gpt3_17": "0eac0a770fd32cbe9c61e2deb8ffd8bd64b85e3a7c96048157caecf103b4aa0d",
+    "gpt3_42": "35adf78c7387b53eb251dba69173c5c1aae2905658346d2776ddaa2aee97264a"
+  },
+  "inputs": {
+    "dev_statistics.py": "905f1aa91f0e2255cc12c24fc12423b71bf161409d406ba8fc89e0aff56e6157",
+    "development_detail.csv": "5871f8b937422061125691b7632b1198f2507f361ab7b665112c12da1ea87aa1",
+    "resampling.py": "4a14c46e9647649bf219e5d680afb4cf67cc61e66457a3c3cea3f4693697cd8a"
+  },
+  "primary": "Two-way 182-code 0 h max-|t| family over supplied candidates minus 111. Other intervals are pointwise. 111 alone checks replay only.",
+  "program": "546a75a0860f09e4eec7b1c3b30cf85b79d9815ce2da595bdc18d1d3796d0de6",
+  "scores": "Prediction minus observation (mm). 0 h unless specified. Spatial pairs across distinct groups <=150 km. Increment across adjacent leads. Equal weights per layout and seed.",
+  "strata": "Issue time, left-closed bins numbered from 0. Month 1-12. -1 unavailable. one_sided=1 when mean unit bearing length >=0.7 for nearest 8 reporting physical groups.",
+  "tables": {
+    "ci": "0e4443523c1caa5d622b2e58a23e8d4573d3141d717d95092a75972be5c92cd1",
+    "detail": "39af06893a4377e9af2d591bd8c5b015e5e8034d909211988e8c4d5ccd045978",
+    "means": "7a81648899c4dcf6c497e721c607e609b01d1d015447b4df22d4aa66b5893e2a",
+    "strata": "706e7a0b3547074b724a39a50933b3e312234529b08341d02ccb27f30d6aab15"
+  }
+}

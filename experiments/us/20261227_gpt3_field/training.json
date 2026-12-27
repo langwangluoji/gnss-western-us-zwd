@@ -1,0 +1,34 @@
+{
+  "gpt3_17": {
+    "alpha": 0.4244879186153412,
+    "arm": "gpt3",
+    "curve": "6d662a580cd6b425f6f70999af1775abefad326c825ab0ab0c7d4e5f937f1ae1",
+    "dev": "0eac0a770fd32cbe9c61e2deb8ffd8bd64b85e3a7c96048157caecf103b4aa0d",
+    "last_session_s": 593.6399999999994,
+    "lock": "d1ba63acdea2ec258303734015eb961e639acfdbe8f046bcc80d35ec457fa277",
+    "monitor": [
+      9.673436675773877,
+      14.69613966711844
+    ],
+    "peak_allocated": 872480256,
+    "seed": 17,
+    "steps": 26000,
+    "weights": "6381df36ddaf9dec63230739f88f8718a36781e1c01b9d768b173a90a3e404b4"
+  },
+  "gpt3_42": {
+    "alpha": 0.42575803399086,
+    "arm": "gpt3",
+    "curve": "cd9960bcb1e22463308f64d81389199b17901ba152538f3dbfea3f98569959c7",
+    "dev": "35adf78c7387b53eb251dba69173c5c1aae2905658346d2776ddaa2aee97264a",
+    "last_session_s": 622.7340000000004,
+    "lock": "d1ba63acdea2ec258303734015eb961e639acfdbe8f046bcc80d35ec457fa277",
+    "monitor": [
+      9.622339241109943,
+      14.887179825209808
+    ],
+    "peak_allocated": 889519616,
+    "seed": 42,
+    "steps": 26000,
+    "weights": "ac990532db72535bdd41604e47134880aa0578f49e968a60f4ce1c23292df404"
+  }
+}

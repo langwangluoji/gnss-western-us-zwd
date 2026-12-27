@@ -1,0 +1,24 @@
+{
+  "contract": "9ab79862ce51ebf9049e3a81bf46720b2ad58a8b7c656caa8aeeb9080d028577",
+  "inputs": {
+    "111_17": "dcda7538b07f6c4d19adbb258559db2b38893eeb44750255f5463dc7d67aad23",
+    "111_42": "ec93bf229215967dd1c64274b52c6503e591fa28ab6ef25b86d7810050094936",
+    "20261210_0.2": "f157b9097926c98c952ad63856f59c3bc5c40febcd06aa25191abb4cd9d0b09d",
+    "20261211_0.2": "c3abf5ec7a5e3596065d06b707038dbf317247abd043c083294adf7073b4b584",
+    "20261212_0.2": "7b9398a0347ac8dc023e31f1af1cc012fb231cd60780c5ffc3666f173609e2fa",
+    "gpt3_17": "6499f39522d96bb74b42660ae0b6fa0758b8941854ab9e76c56df1b8925addee",
+    "gpt3_42": "c6987798fe975fae3e1f5ecce97daae002074dc29f9bd6cf955c2be0d9d93f95"
+  },
+  "issues": 48,
+  "program": "3076425cbd9e2e70a605c2395f7bc59c49c2a13cb363b20ad794020db6709ca1",
+  "queries": 223,
+  "references": 182,
+  "rule": "200 km projected cells. Drop whole source groups within <100 km of any registered query in the cell, at all 337 hours. Skip both scores without retained history. no_recent counts cell-issues without a report in the latest 168 hours.",
+  "score": "2019 monitor. Station RMSE in mm, then equal sites, layouts and seeds. Future averages leads 1-6. Differences are model minus 111 and mask minus intact.",
+  "seeds": [
+    17,
+    42
+  ],
+  "skipped": 0,
+  "torch": "2.8.0+cu129"
+}

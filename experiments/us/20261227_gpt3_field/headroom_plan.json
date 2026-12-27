@@ -1,0 +1,6 @@
+{
+  "question": "How much does a fixed 26k 111 change on the same 2019 development targets when its reference set grows? Does a simple two-fit prediction average change error with the same available observations?",
+  "role": "Exploratory diagnostics of the original model. Density means have been viewed. This analysis neither changes the GPT3 test nor estimates a Bayes limit.",
+  "fixed": "Verify three sets of nested 91,182,363 reference codes from the training pool. Match 180 development issues, eligibility masks and original model weights. Compare 182 minus 91 and 363 minus 182 averaged over the three corresponding layouts and two separate 111 fits. At 182 also compare equal-weight prediction averaging within layout against the average of the two individual station RMSEs. The latter uses twice as many model evaluations. No fitting or weight tuning.",
+  "uncertainty": "Compute station RMSE first. 4096 paired 14-day by 200-km resamples, max absolute t simultaneous intervals for the three 0 h descriptive contrasts. Report means for hours 1-6 separately. All in mm."
+}

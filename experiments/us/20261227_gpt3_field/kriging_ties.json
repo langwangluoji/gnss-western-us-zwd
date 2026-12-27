@@ -1,0 +1,207 @@
+{
+  "comparison": "NumPy 2.3.5, Python 3.13.9, base environment reproduces the earlier conventional estimates. For each layout, change only the tied choices and recompute both estimates. Counts refer to issue-query pairs within each layout. Maximum prediction differences use only scored records. Macro differences are absolute.",
+  "layouts": {
+    "20261210_0.1": {
+      "history": {
+        "cutoff_ties": 772,
+        "different": 373,
+        "different_scored": 343,
+        "historical_replay_error_mm": 3.40563133249816e-11,
+        "macro_shift_mm": [
+          7.859164405488173e-06,
+          2.3743125225905715e-06
+        ],
+        "max_delta_shift_mm": 5.484851882897601e-06,
+        "max_scored_mm": [
+          0.2581499826595888,
+          0.2581502443668455
+        ],
+        "scored_ties": 720
+      },
+      "mask_index_sha256": "36c797a387e8580ce551cb3e66701875e24d0e3fe2afee07588b497308808772",
+      "packed_big_endian": "7fff9fdff7dff7f7fdffeffbfeffbdffedb5bffffa9812b9c0000004ae61fffd80262000a90005720005720d77fffef131ffbc7ff78ffef9ffde31c10000000021001001500470638b1f13ef840905fd3eebf55feaabf7e0",
+      "ties": 700
+    },
+    "20261210_0.2": {
+      "history": {
+        "cutoff_ties": 110,
+        "different": 56,
+        "different_scored": 50,
+        "historical_replay_error_mm": 4.695799304954562e-11,
+        "macro_shift_mm": [
+          6.844976896402954e-05,
+          8.817754453538384e-05
+        ],
+        "max_delta_shift_mm": 1.97277755713543e-05,
+        "max_scored_mm": [
+          0.3251233264972342,
+          0.32512506369401706
+        ],
+        "scored_ties": 97
+      },
+      "mask_index_sha256": "a124750e253fd0f8ad4eeab9b5ad363294c529a23b5339cce89d3db764d97fce",
+      "packed_big_endian": "eabbfb99dec3b7bf0cb5c6000000",
+      "ties": 108
+    },
+    "20261210_0.4": {
+      "history": {
+        "cutoff_ties": 62,
+        "different": 30,
+        "different_scored": 29,
+        "historical_replay_error_mm": 1.5631940186722204e-12,
+        "macro_shift_mm": [
+          3.642056942609884e-05,
+          6.881597473373802e-05
+        ],
+        "max_delta_shift_mm": 3.239540530763918e-05,
+        "max_scored_mm": [
+          0.5585220422605204,
+          0.5585250265517487
+        ],
+        "scored_ties": 61
+      },
+      "mask_index_sha256": "4264ba3c23a82516809e2fb22e83808c859137a6ee1ad00b8d51399f661ce410",
+      "packed_big_endian": "175e432ae85dc660",
+      "ties": 62
+    },
+    "20261211_0.1": {
+      "history": {
+        "cutoff_ties": 0,
+        "different": 0,
+        "different_scored": 0,
+        "historical_replay_error_mm": 0.0,
+        "macro_shift_mm": [
+          0.0,
+          0.0
+        ],
+        "max_delta_shift_mm": 0.0,
+        "max_scored_mm": [
+          0.0,
+          0.0
+        ],
+        "scored_ties": 0
+      },
+      "mask_index_sha256": "bb00283712981ad2c4114edc49113e7e3fea28e8111b3967552c08ce91722d4e",
+      "packed_big_endian": "",
+      "ties": 0
+    },
+    "20261211_0.2": {
+      "history": {
+        "cutoff_ties": 0,
+        "different": 0,
+        "different_scored": 0,
+        "historical_replay_error_mm": 0.0,
+        "macro_shift_mm": [
+          0.0,
+          0.0
+        ],
+        "max_delta_shift_mm": 0.0,
+        "max_scored_mm": [
+          0.0,
+          0.0
+        ],
+        "scored_ties": 0
+      },
+      "mask_index_sha256": "24ac789a2a18190249ae3fb2d34557d46739ac967bd8d6cca89ee92915995406",
+      "packed_big_endian": "",
+      "ties": 0
+    },
+    "20261211_0.4": {
+      "history": {
+        "cutoff_ties": 0,
+        "different": 0,
+        "different_scored": 0,
+        "historical_replay_error_mm": 0.0,
+        "macro_shift_mm": [
+          0.0,
+          0.0
+        ],
+        "max_delta_shift_mm": 0.0,
+        "max_scored_mm": [
+          0.0,
+          0.0
+        ],
+        "scored_ties": 0
+      },
+      "mask_index_sha256": "4f644e8a0e6eec3684e6829a1e83bcbca1cb568035aeb7ff030815521b3cc34f",
+      "packed_big_endian": "",
+      "ties": 0
+    },
+    "20261212_0.1": {
+      "history": {
+        "cutoff_ties": 0,
+        "different": 0,
+        "different_scored": 0,
+        "historical_replay_error_mm": 0.0,
+        "macro_shift_mm": [
+          0.0,
+          0.0
+        ],
+        "max_delta_shift_mm": 0.0,
+        "max_scored_mm": [
+          0.0,
+          0.0
+        ],
+        "scored_ties": 0
+      },
+      "mask_index_sha256": "136929077eb03fc06845c943871a7f2fc83266af2bc3ac80a3b54b47e778e3f1",
+      "packed_big_endian": "",
+      "ties": 0
+    },
+    "20261212_0.2": {
+      "history": {
+        "cutoff_ties": 0,
+        "different": 0,
+        "different_scored": 0,
+        "historical_replay_error_mm": 0.0,
+        "macro_shift_mm": [
+          0.0,
+          0.0
+        ],
+        "max_delta_shift_mm": 0.0,
+        "max_scored_mm": [
+          0.0,
+          0.0
+        ],
+        "scored_ties": 0
+      },
+      "mask_index_sha256": "a0bb0d5812643749435c6eb045479301b2685d85fbe22010811857cfa174cbf0",
+      "packed_big_endian": "",
+      "ties": 0
+    },
+    "20261212_0.4": {
+      "history": {
+        "cutoff_ties": 0,
+        "different": 0,
+        "different_scored": 0,
+        "historical_replay_error_mm": 0.0,
+        "macro_shift_mm": [
+          0.0,
+          0.0
+        ],
+        "max_delta_shift_mm": 0.0,
+        "max_scored_mm": [
+          0.0,
+          0.0
+        ],
+        "scored_ties": 0
+      },
+      "mask_index_sha256": "b60c1e8a0c93507f61f98b2e7f7118291df29bdfcced1ae0ff32e7bff45fb2a0",
+      "packed_big_endian": "",
+      "ties": 0
+    }
+  },
+  "order": "Lexicographic mask, then query column. Bits are packed high to low. 0 chooses the smaller reference column and 1 chooses the larger.",
+  "pair_order": [
+    "kriging",
+    "gpt3_kriging"
+  ],
+  "scope": "Frozen after the paired 2019 development comparison. This file preserves the original reference choices for kriging.csv. Both estimates use the same selection at every exact 24/25 tie.",
+  "sha256": {
+    "20261225_field_learning/review_classical_detail.csv": "ec028979832fb71f35adf75326dac7f456810f3633a59c54a79561478e31f1ff",
+    "20261227_gpt3_field/kriging.csv": "5f7c8a504976a7256a2b248324cfd7f834007ac981d6f12f7fe1d4ce964f1866",
+    "20261227_gpt3_field/supplement.json": "214ca48e2def3a3e415abb3066f0ac72962a055035c9671b79f6e6ec3706417f",
+    "20261227_zwd_baselines/cutoff_ties.py": "069cb7031b0ebc340e014a67a076b97ac6f533862ad409ce9b516c1f52b6f48b"
+  },
+  "source": "NumPy 2.3.5, Python 3.11.13, pytorch environment on CPU"
+}

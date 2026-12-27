@@ -1,0 +1,13 @@
+{
+  "role": "Exploratory 0 h kriging comparison on the exposed 2019 development sample. This diagnostic leaves the graph selection rule unchanged.",
+  "sample": "Use dev_statistics.dev_data for all 180 issues and nine original layouts of 91, 182 or 363 scheduled fit codes. For each issue read only contemporaneous TROWET from its reference codes. Score only lead zero at the same 211 reporting development codes from the 223 registered codes. No target history, held-out observations or additional years enter the estimates.",
+  "background": "Use climate.prepare and verify the grid and float32 field against lock.json. GPT3 Askne-Nordius at ellipsoidal height and day of year at 00 UTC supplies B for references and queries.",
+  "estimates": "For each reporting mask, use geostatistics.spatial_inputs and kriging once for both estimates. Take the 24 closest reporting codes, a 250 km exponential covariance and a 0.01 diagonal addition. With L = exp(clip((h_ref-h_query)/2200, -1, 1)), compare sum(w L z) with B_query + sum(w L (z-B_ref)). Use float64 arithmetic on the stored coordinates, reports and background. Retain the original NumPy 2.3.5 distance ordering for ties.",
+  "scores": "Compute RMSE in mm within each available code and average codes equally per layout. Report both estimates, residual minus conventional RMSE, and the common code and record counts. Average the three layouts equally within each density. No fitting or selection.",
+  "verification": "Check unit weight sums and the additive identity for every prediction. Independently solve the augmented kriging system at 12 issues and 18 queries per layout. Compare each estimate within 2e-9 mm. Recompute both station averages by a separate loop.",
+  "sha256": {
+    "20261227_gpt3_field/lock.json": "d1ba63acdea2ec258303734015eb961e639acfdbe8f046bcc80d35ec457fa277",
+    "20261225_field_learning/dev_statistics.py": "905f1aa91f0e2255cc12c24fc12423b71bf161409d406ba8fc89e0aff56e6157",
+    "20261225_field_learning/geostatistics.py": "ab03edf6fed2aeb864a3f27c164874f95ff3452285be6f00fc53cdd685343a1d"
+  }
+}

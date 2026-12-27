@@ -1,5 +1,7 @@
 # 实验索引
 
+- 2026-12-27　[GPT3 季节背景与稀疏站网重建](../experiments/us/20261227_gpt3_field/) · [原图与背景组配对检验](../experiments/us/20261227_gpt3_field/paired/ci.csv) · [空间挖洞](../experiments/us/20261227_gpt3_field/holes/exploratory.csv) · [参考站加密和预测平均](../experiments/us/20261227_gpt3_field/headroom.csv)。
+
 - 2026-12-27　[稀疏观测下的网络架构配对实验](../experiments/us/20261227_architecture_refinement/) · [数据、指标和停止规则](../experiments/us/20261227_architecture_refinement/design.json)。
 
 - 2026-12-27　[空间尺度、固定站数遮挡与模型取舍](../experiments/us/20261227_field_mechanisms/) · [时间记忆与截断](../experiments/us/20261227_field_mechanisms/horizon/plan.json) · [GPT3 与残差改正](../experiments/us/20261227_zwd_baselines/)。

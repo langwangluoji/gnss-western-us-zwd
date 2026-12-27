@@ -1,0 +1,12 @@
+{
+  "calendar": "096209f80744b083723d20131e3c05fbd8dda7a606dcb4e18e614c98a7ffc387",
+  "exact_error_arrays": {
+    "111_17": "ad86b375dcbcc17e757546d2c80c390993c9699d4f59dbebadb7f3306ac84d09",
+    "111_42": "3103aea546e650e8e7b3d4fa3a285e0d20a642c23230e24dfd630a51ad8046db",
+    "gpt3_17": "0eac0a770fd32cbe9c61e2deb8ffd8bd64b85e3a7c96048157caecf103b4aa0d",
+    "gpt3_42": "35adf78c7387b53eb251dba69173c5c1aae2905658346d2776ddaa2aee97264a"
+  },
+  "lock": "d1ba63acdea2ec258303734015eb961e639acfdbe8f046bcc80d35ec457fa277",
+  "program": "c832da0c3085ca5c2d17a125314994a1156810b2cfea98b9807247ed2968084a",
+  "scores": "Each frozen intervention minus its own parent. Full uses original 111 weights at alpha=1. Off uses jointly trained weights at alpha=0. RMS change in predictions uses valid pairs per member, then averages members."
+}
