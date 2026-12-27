@@ -1,0 +1,6 @@
+{
+  "status": "Post hoc sensitivity check added after inspecting the same-seed results. The original estimators, tests and summary.csv remain unchanged.",
+  "reason": "Both single-switch differences normally subtract the same fitted 00H baseline. An error particular to that fit could contribute to their positive alignment.",
+  "method": "At the same H, issue, layout and lead, pair g from fit 17 with q from fit 42 and conversely. Each difference uses its own baseline. Pool the two inner products and corresponding energies before computing one cosine. Keep the two directions paired in each 14-day block draw. Use the support, weighting, 4096 draws and descriptive percentiles in plan.json. Report H-specific and pooled results.",
+  "scope": "The fits differ in initialization and training draws. The paired changes use the same observations, locations and evaluation times. This check removes reuse of one fitted baseline within each product. Shared training data and prediction biases remain possible sources of alignment."
+}

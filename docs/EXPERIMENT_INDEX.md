@@ -1,5 +1,7 @@
 # 实验索引
 
+- 2026-12-27　[参考站消息与查询打分的预测改变量分解](../experiments/us/20261227_message_overlap/) · [2019 年同种子结果](../experiments/us/20261227_message_overlap/summary.csv) · [交叉种子复核](../experiments/us/20261227_message_overlap/cross_seed.csv)。
+
 - 2026-12-27　[GPT3 输入特征与残差学习](../experiments/us/20261227_gpt3_inputs/) · [两种网络实现](../experiments/us/20261227_gpt3_inputs/background_models.py) · [主检验](../experiments/us/20261227_gpt3_inputs/paired/ci.csv) · [同一背景产品下的比较](../experiments/us/20261227_gpt3_inputs/secondary.csv) · [空间挖洞](../experiments/us/20261227_gpt3_inputs/holes/intervals.csv)。
 
 - 2026-12-27　[GPT3 季节背景与稀疏站网重建](../experiments/us/20261227_gpt3_field/) · [原图与背景组配对检验](../experiments/us/20261227_gpt3_field/paired/ci.csv) · [空间挖洞](../experiments/us/20261227_gpt3_field/holes/exploratory.csv) · [参考站加密和预测平均](../experiments/us/20261227_gpt3_field/headroom.csv)。

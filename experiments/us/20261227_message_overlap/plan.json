@@ -1,0 +1,9 @@
+{
+  "status": "Post hoc arithmetic diagnostic of the published G by Q interaction, designed after the original results. All fitted networks and model choices stay fixed.",
+  "input": "Read only the sixteen 2019 errors.npz archives matching the hashes in ../20261225_field_learning/development_projection_checks.json and the public development projection summaries. These are the eight original 26000-update combinations, seeds 17 and 42. No target archive, new-site records or retraining.",
+  "layouts": ["20261210_0.2", "20261211_0.2", "20261212_0.2"],
+  "panel": "Each layout has 182 scheduled references. Apply the original 120-record threshold separately at all seven leads. On each issue use only receivers with all seven leads complete. Require at least 12 receivers. Examine 0 h and 6 h on the full vector and after removing its within-issue receiver mean.",
+  "identity": "At fixed H, seed, layout and issue let e be prediction minus observation, g = e10 - e00, q = e01 - e00 and d = e11 - e00 - g - q. Inner products include division by the number of receivers. The interaction in squared error equals 2<g,q> plus ||e11||^2 - ||e00+g+q||^2. The latter equals 2<e00+g+q,d> + ||d||^2. Report cosine as E<g,q> / sqrt(E||g||^2 E||q||^2).",
+  "averaging": "Weight issues, layouts, seeds and H levels equally after forming the products. Also report both H levels, each seed and each H by seed combination. Positive alignment describes changes in predictions, without identifying unique or shared causal mechanisms.",
+  "intervals": "Reproduce the original 4096 paired draws over 14-day blocks with seed 25122026. Preserve all receivers, fits and layouts together. Compute pointwise descriptive 2.5 and 97.5 percentiles, including the pooled cosine in each draw. Verify both identities and the published interaction estimates and intervals in development_projection_effects.csv."
+}
