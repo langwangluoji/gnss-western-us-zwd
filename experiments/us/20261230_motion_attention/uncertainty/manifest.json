@@ -1,0 +1,14 @@
+{
+  "sources": {
+    "world.py": "7ed9807f0168a010fff3297bdf49548e72bfbabbcba00d34c84e183f5a375581",
+    "matched_field.py": "5fc42192eecca956ea68617355454bf0a77231edcbe78cd40a4c70289ebdbfc9",
+    "uncertainty.py": "a8df40446eccb7b0731d00d3396e24fd05caaf151c518d056d72bacd09efe926",
+    "uncertainty_design.json": "d46cb0df98006206b76f31a2a15940274932bb7a6d4f0f04291dd20e317423ad"
+  },
+  "tables": {
+    "intervals.csv": "859c2cba10eb8cb028eb9273e5429eedcc87056dedf893079621db77fd5a592e",
+    "scores.csv": "6ae2e67d06501c30138547c87ae270dde944033fd98c8452f6728f406b30221c",
+    "theory.csv": "a9f42cbe20d1cc56a871f6a54c74249693dbbe8c94afa1bfa8ffa4ced46ae0a3",
+    "units.csv": "56baefd043b7fc5b98d384594b2195466420486105f96b27580618dd55df74c7"
+  }
+}

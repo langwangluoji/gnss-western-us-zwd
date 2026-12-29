@@ -1,0 +1,6 @@
+{
+  "id": "pairwise_common_time_centering",
+  "reason": "The temporal determinant vanishes for disjoint times with a separable exponential law and shared transforms. Station-specific visible means can transform the rank-one cross-window factors differently. The initial design was too broad. Retain every initial observation and result without revising the earlier lock.",
+  "test": "Construct the analytic missing-mask counterexample and verify by independent Gaussian Wick expansion. Recompute 2019 interleaved split-window alignment within each station pair, centering both series at the common observed timestamps within each 13 h window. Require the same four available reports for products as before. Preserve projection weights, valid product count and 1+sqrt denominator. No new labels, training, or model change.",
+  "implementation": "Subtract the two common-mask temporal means per station pair from the existing antisymmetric products by algebra. Validate against explicit loops on masked inputs and agreement with the original statistic under complete data. Report concurrent and nonoverlapping results by pre-tanh and post-tanh, same block procedure. Descriptive only."
+}
