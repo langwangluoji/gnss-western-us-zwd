@@ -1,0 +1,26 @@
+{
+  "detail": "ab9adf05394dd55500f76d561aeb1ac7f7f3cd05c70dfb8d88c267163ad99599",
+  "files": {
+    "decomposition.csv": "a7a3fab17d085a7283cfa1919f2fdcdae642f91393b9945fb2685f4741653840",
+    "layouts.csv": "bef06d77910cd75f10976b2d818e2d91d6e36d6e0eaf271caecf5465828aac16"
+  },
+  "interpretation": "Demeaned columns recompute roots after removing each model's own code or code-month mean error on the observed sample. These retrospective statistics are not available forecasts. Count improved codes after averaging six RMSE differences per code. leave_out_mm averages the two remaining layouts over both seeds.",
+  "method": "Per code, seed and layout, split MSE into squared sample mean error, variance of monthly means weighted by valid counts, and mean squared deviations within months. Divide each first-minus-second MSE term by the sum of the two RMSEs, with zero for two perfect fits. Then average codes, layouts and seeds equally. The three terms add to delta_mm.",
+  "scope": "Exploratory after inspecting 2019 development. Lead zero, 180 origins, 211 eligible codes, 33214 observations per layout and seed. Three layouts of 182 references, seeds 17 and 42. No new inference or change to the registered selection.",
+  "scores": "261223c88352db58808356248305768bbf93880964ba5c9e95dab003edc22b93",
+  "script": "abfdcf40811dedc130047b0f493cc57386377da0a4ef50ee425427b0507facf6",
+  "verified_archives": {
+    "111_17": "ad86b375dcbcc17e757546d2c80c390993c9699d4f59dbebadb7f3306ac84d09",
+    "111_42": "3103aea546e650e8e7b3d4fa3a285e0d20a642c23230e24dfd630a51ad8046db",
+    "111_C_17": "7f8e0dc8e36a88b6c0646e7b2fe4a6f4d83b2d736df2afa516f179c198f2f5ba",
+    "111_C_42": "9901a32bb8cdbc048dc8b281a4be641df717e08db049b9c2cccdbab34f231051",
+    "111_D_17": "6227b7bb66c493e209313ea058994e0b14b010c4b7241b3ae2a56820a2bc1841",
+    "111_D_42": "a286e3772f8cc9bacc2bf9c63c6a6d650cffc22d2477845739b23e8335b2717d",
+    "attention_17": "08b17989b5508afbcecf835396005938790f048240b7bd1acbeaaaa93b6c0afc",
+    "attention_42": "6e3ae42b81c019d564a41935689c3c5ea8956a35fc19b6e799ec13e973ab4b42",
+    "attention_C_17": "87cb9f0a5da810f690c59eaccaa22036184fc72bdee4c8347c2b882781317080",
+    "attention_C_42": "d01be652b9c21d69fe0e610d8fc71213adc503267f20b8ff07dacc11113ae25c",
+    "attention_D_17": "c2f21fe47378d791f5492739c29178fc0cdcbfbce6257af3a664465b4243331d",
+    "attention_D_42": "984f0169fef98ceede9b8214dd53b79f430ccabfa8089da8d63576e3b1b42357"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "sources": {
+    "lock": "47841f037691e85d52d54b0278bdad0709ef9a6b0322749b8b1f1389aacd0ae6",
+    "runs": {
+      "attention_C_17": {
+        "weights": "c3305e6d7d5f94de6c711ef2799ae313de9c083eb120d286d3e95b36dfa7268e",
+        "dev": "87cb9f0a5da810f690c59eaccaa22036184fc72bdee4c8347c2b882781317080"
+      },
+      "attention_C_42": {
+        "weights": "02902a685dbe9f20cacf1ac1b5d67de217f3fc21df8d1716de4dbaf7ee2c9986",
+        "dev": "d01be652b9c21d69fe0e610d8fc71213adc503267f20b8ff07dacc11113ae25c"
+      },
+      "attention_D_17": {
+        "weights": "e511763c0521c825a985d34a6205269c005927c45f88868cc66d88fb4b07ee23",
+        "dev": "c2f21fe47378d791f5492739c29178fc0cdcbfbce6257af3a664465b4243331d"
+      },
+      "attention_D_42": {
+        "weights": "64aacae1a62980e5fd15672308ac36745be38aafb5e2a0a996b6f82e694fba19",
+        "dev": "984f0169fef98ceede9b8214dd53b79f430ccabfa8089da8d63576e3b1b42357"
+      },
+      "111_C_17": {
+        "weights": "634e25837c315c5b05798eb56927fb35cfdd96e21649718bcba1016f6040d51c",
+        "dev": "7f8e0dc8e36a88b6c0646e7b2fe4a6f4d83b2d736df2afa516f179c198f2f5ba"
+      },
+      "111_C_42": {
+        "weights": "4b294b73c19d63db326a11a1785d54e11c853ed63cd4db2d3abb5cf8d01550e2",
+        "dev": "9901a32bb8cdbc048dc8b281a4be641df717e08db049b9c2cccdbab34f231051"
+      },
+      "111_D_17": {
+        "weights": "9b3244900c335723779381ecd7e523bb8e903bdd9c5f409f89c65ad0e360c416",
+        "dev": "6227b7bb66c493e209313ea058994e0b14b010c4b7241b3ae2a56820a2bc1841"
+      },
+      "111_D_42": {
+        "weights": "c22969c2b329cc39c52b1b2a81ad7fc71f3c8ecf8602c4a63086fa702c2139d1",
+        "dev": "a286e3772f8cc9bacc2bf9c63c6a6d650cffc22d2477845739b23e8335b2717d"
+      }
+    },
+    "design": "b2247c0a9fd35593f24cd3e15e03294810f4b6e8908f69173d98c0dbdb929ee9",
+    "script": "c03b970fd370c0d65f6797dff2bf3b8d5a263e3438155afa6f0724a6197573d2"
+  },
+  "exact_replays": 8,
+  "files": {
+    "changes.csv": "5f61d8cefa91b140ac26bd470f3a7ee6daf634052f8a88fd5a6ffef0f67e8b0f",
+    "temporal.csv": "c890ac02ee87d8a8b2688423f39011c73952321181f42d914a312a017c2eebe1"
+  }
+}

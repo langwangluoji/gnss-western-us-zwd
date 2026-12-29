@@ -1,5 +1,7 @@
 # 实验索引
 
+- 2026-12-29　[共享与目标条件时间注意力](../experiments/us/20261229_attention_field/) · [数学推导](../experiments/us/20261229_attention_field/THEORY.md) · [受限容量](../experiments/us/20261229_attention_field/line_results/capacity.csv) · [二维平移](../experiments/us/20261229_attention_field/planar_results/primary.csv) · [真实 GNSS 开发](../experiments/us/20261229_attention_field/real_results/means.csv) · [冻结干预](../experiments/us/20261229_attention_field/read_results/) · [边际校准](../experiments/us/20261229_attention_field/calibration_results/) · [计算开销](../experiments/us/20261229_attention_field/resources/cost.json)。
+
 - 2026-12-28　美国西部已评价新站的事后复核 · [空间改变量分解](../experiments/us/20261228_western_alignment/) · [站对增量、振幅与相关](../experiments/us/20261228_spatial_increments/) · [尺度交互、协方差与同时区间](../experiments/us/20261228_scale_interaction/) · [固定锚点和时刻的三站比较](../experiments/us/20261228_matched_triplets/)。
 
 - 2026-12-27　[参考站消息与查询打分的预测改变量分解](../experiments/us/20261227_message_overlap/) · [2019 年同种子结果](../experiments/us/20261227_message_overlap/summary.csv) · [交叉种子复核](../experiments/us/20261227_message_overlap/cross_seed.csv)。

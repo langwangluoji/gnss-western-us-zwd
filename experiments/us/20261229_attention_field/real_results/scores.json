@@ -1,0 +1,294 @@
+{
+  "blocks": {
+    "days": 14,
+    "draws": 4096,
+    "issues_per_time_block": [
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      6,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      6,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      6,
+      1
+    ],
+    "km": 200,
+    "seed": 25122026,
+    "space_groups": 28,
+    "stations_per_square": [
+      17,
+      11,
+      2,
+      14,
+      33,
+      10,
+      1,
+      26,
+      9,
+      6,
+      3,
+      5,
+      2,
+      43,
+      4,
+      1,
+      2,
+      1,
+      7,
+      4,
+      1,
+      1,
+      2,
+      2,
+      2,
+      5,
+      2,
+      7
+    ],
+    "time_groups": 27
+  },
+  "bootstrap": "draws.csv row 0 is observed. near_ columns use pair midpoint resampling. Separate simultaneous families for current point and near-pair scores.",
+  "data": "9ab79862ce51ebf9049e3a81bf46720b2ad58a8b7c656caa8aeeb9080d028577",
+  "decisions": {
+    "both": false,
+    "eligible": [],
+    "replication": {
+      "111": false,
+      "attention": false
+    },
+    "selected": "111"
+  },
+  "evidence": "Previously examined 2019 development, conditional on fitted seeds and layouts.",
+  "limits": {
+    "coast_km": [
+      50,
+      200
+    ],
+    "distance_km": [
+      25,
+      75,
+      150,
+      250
+    ],
+    "height_m": [
+      500,
+      1500
+    ],
+    "longest_gap24_h": [
+      1,
+      3,
+      6,
+      12,
+      24
+    ],
+    "missing24_h": [
+      1,
+      6,
+      12,
+      24
+    ],
+    "nearest_age_h": [
+      1,
+      3,
+      6,
+      12,
+      25
+    ],
+    "nearest_dh_m": [
+      100,
+      500,
+      1000
+    ],
+    "reference_change6_mm": [
+      5,
+      15
+    ],
+    "relief_m": [
+      100,
+      300
+    ],
+    "reporting8": [
+      1,
+      4,
+      7,
+      8
+    ],
+    "slope": [
+      0.005,
+      0.02
+    ]
+  },
+  "midpoint_cells": 15,
+  "panel": "c5826895e47036fbfde7e88a4ec5ce0d4075023ce0db147fb27117390ae878ef",
+  "receipts": {
+    "111_17": {
+      "arm": "111",
+      "dev": "ad86b375dcbcc17e757546d2c80c390993c9699d4f59dbebadb7f3306ac84d09",
+      "lock": "e44c4350b423556f4044f8a3325d7610788bbd383610702830e3d53211303eee",
+      "seed": 17,
+      "steps": 26000,
+      "weights": "1a0e3573c88e550753a3819e7b726ceb3ad6a4fa14bc07cfc165fd96d78be1c8"
+    },
+    "111_42": {
+      "arm": "111",
+      "dev": "3103aea546e650e8e7b3d4fa3a285e0d20a642c23230e24dfd630a51ad8046db",
+      "lock": "e44c4350b423556f4044f8a3325d7610788bbd383610702830e3d53211303eee",
+      "seed": 42,
+      "steps": 26000,
+      "weights": "3cdfa724e095d47a8596839415a13019fe997806d5b9d5500ad07fb21362c8ac"
+    },
+    "111_C_17": {
+      "arm": "111_C",
+      "dev": "7f8e0dc8e36a88b6c0646e7b2fe4a6f4d83b2d736df2afa516f179c198f2f5ba",
+      "initial": "54a937c141d2e74cf31dca9414c5dc9ca653216fc49bb68328354e629a401365",
+      "lock": "47841f037691e85d52d54b0278bdad0709ef9a6b0322749b8b1f1389aacd0ae6",
+      "schedule": "e72f35da0fd6e9935c59c8c99fbd224e8cb935a15d625e8f8c7cefbe11ead1b5",
+      "seed": 17,
+      "steps": 26000,
+      "weights": "634e25837c315c5b05798eb56927fb35cfdd96e21649718bcba1016f6040d51c"
+    },
+    "111_C_42": {
+      "arm": "111_C",
+      "dev": "9901a32bb8cdbc048dc8b281a4be641df717e08db049b9c2cccdbab34f231051",
+      "initial": "1d5e3e6ab2c387480435456b8d548cb261b4bc13fc9ec15c78f1f72124061ab3",
+      "lock": "47841f037691e85d52d54b0278bdad0709ef9a6b0322749b8b1f1389aacd0ae6",
+      "schedule": "547eb23a85c489b694b0a6a8a75469dc9d7a31b50ba49eab73c6e0e2cad6b74e",
+      "seed": 42,
+      "steps": 26000,
+      "weights": "4b294b73c19d63db326a11a1785d54e11c853ed63cd4db2d3abb5cf8d01550e2"
+    },
+    "111_D_17": {
+      "arm": "111_D",
+      "dev": "6227b7bb66c493e209313ea058994e0b14b010c4b7241b3ae2a56820a2bc1841",
+      "initial": "54a937c141d2e74cf31dca9414c5dc9ca653216fc49bb68328354e629a401365",
+      "lock": "47841f037691e85d52d54b0278bdad0709ef9a6b0322749b8b1f1389aacd0ae6",
+      "schedule": "e72f35da0fd6e9935c59c8c99fbd224e8cb935a15d625e8f8c7cefbe11ead1b5",
+      "seed": 17,
+      "steps": 26000,
+      "weights": "9b3244900c335723779381ecd7e523bb8e903bdd9c5f409f89c65ad0e360c416"
+    },
+    "111_D_42": {
+      "arm": "111_D",
+      "dev": "a286e3772f8cc9bacc2bf9c63c6a6d650cffc22d2477845739b23e8335b2717d",
+      "initial": "1d5e3e6ab2c387480435456b8d548cb261b4bc13fc9ec15c78f1f72124061ab3",
+      "lock": "47841f037691e85d52d54b0278bdad0709ef9a6b0322749b8b1f1389aacd0ae6",
+      "schedule": "547eb23a85c489b694b0a6a8a75469dc9d7a31b50ba49eab73c6e0e2cad6b74e",
+      "seed": 42,
+      "steps": 26000,
+      "weights": "c22969c2b329cc39c52b1b2a81ad7fc71f3c8ecf8602c4a63086fa702c2139d1"
+    },
+    "attention_17": {
+      "arm": "attention",
+      "dev": "08b17989b5508afbcecf835396005938790f048240b7bd1acbeaaaa93b6c0afc",
+      "lock": "94c7f3cb3d55a4a2ebddaee49c322d33fbda33ae6eda6083dccb2138f6dfd30d",
+      "seed": 17,
+      "steps": 26000,
+      "weights": "0fe4894e783ce743fcded0b0a9749707527ff50538189b2ecd69b8aec207ca1f"
+    },
+    "attention_42": {
+      "arm": "attention",
+      "dev": "6e3ae42b81c019d564a41935689c3c5ea8956a35fc19b6e799ec13e973ab4b42",
+      "lock": "94c7f3cb3d55a4a2ebddaee49c322d33fbda33ae6eda6083dccb2138f6dfd30d",
+      "seed": 42,
+      "steps": 26000,
+      "weights": "686dc539d510475be93a6f2a360d0dbf36fc9584ea516c7c9fe730a94fc38c3c"
+    },
+    "attention_C_17": {
+      "arm": "attention_C",
+      "dev": "87cb9f0a5da810f690c59eaccaa22036184fc72bdee4c8347c2b882781317080",
+      "initial": "0f6d4d45ba666f99c1ace9f9c201273287b4abb8f2cc6f549f7363af9e409cc0",
+      "lock": "47841f037691e85d52d54b0278bdad0709ef9a6b0322749b8b1f1389aacd0ae6",
+      "schedule": "e72f35da0fd6e9935c59c8c99fbd224e8cb935a15d625e8f8c7cefbe11ead1b5",
+      "seed": 17,
+      "steps": 26000,
+      "weights": "c3305e6d7d5f94de6c711ef2799ae313de9c083eb120d286d3e95b36dfa7268e"
+    },
+    "attention_C_42": {
+      "arm": "attention_C",
+      "dev": "d01be652b9c21d69fe0e610d8fc71213adc503267f20b8ff07dacc11113ae25c",
+      "initial": "0ab4ec3887e4d969792deda499fd98eaa3df67cbc2b536c635341286763d80ff",
+      "lock": "47841f037691e85d52d54b0278bdad0709ef9a6b0322749b8b1f1389aacd0ae6",
+      "schedule": "547eb23a85c489b694b0a6a8a75469dc9d7a31b50ba49eab73c6e0e2cad6b74e",
+      "seed": 42,
+      "steps": 26000,
+      "weights": "02902a685dbe9f20cacf1ac1b5d67de217f3fc21df8d1716de4dbaf7ee2c9986"
+    },
+    "attention_D_17": {
+      "arm": "attention_D",
+      "dev": "c2f21fe47378d791f5492739c29178fc0cdcbfbce6257af3a664465b4243331d",
+      "initial": "0f6d4d45ba666f99c1ace9f9c201273287b4abb8f2cc6f549f7363af9e409cc0",
+      "lock": "47841f037691e85d52d54b0278bdad0709ef9a6b0322749b8b1f1389aacd0ae6",
+      "schedule": "e72f35da0fd6e9935c59c8c99fbd224e8cb935a15d625e8f8c7cefbe11ead1b5",
+      "seed": 17,
+      "steps": 26000,
+      "weights": "e511763c0521c825a985d34a6205269c005927c45f88868cc66d88fb4b07ee23"
+    },
+    "attention_D_42": {
+      "arm": "attention_D",
+      "dev": "984f0169fef98ceede9b8214dd53b79f430ccabfa8089da8d63576e3b1b42357",
+      "initial": "0ab4ec3887e4d969792deda499fd98eaa3df67cbc2b536c635341286763d80ff",
+      "lock": "47841f037691e85d52d54b0278bdad0709ef9a6b0322749b8b1f1389aacd0ae6",
+      "schedule": "547eb23a85c489b694b0a6a8a75469dc9d7a31b50ba49eab73c6e0e2cad6b74e",
+      "seed": 42,
+      "steps": 26000,
+      "weights": "64aacae1a62980e5fd15672308ac36745be38aafb5e2a0a996b6f82e694fba19"
+    }
+  },
+  "replay": "22c82d45aba274c1316a32383c1a0630d94ea384086f5fef9a626a5a19bb4745",
+  "sources": {
+    "20261225_field_learning/catalog.py": "bd3ffd1a458541cdf120b10fce788516412db60c0b6bb7473c3fb263d7a78dea",
+    "20261225_field_learning/dev_statistics.py": "905f1aa91f0e2255cc12c24fc12423b71bf161409d406ba8fc89e0aff56e6157",
+    "20261225_field_learning/development_ci.csv": "efbb41ebef6969298193ae1b097d1fa930aa4dbe860aa6b9979abc395b822876",
+    "20261225_field_learning/development_detail.csv": "5871f8b937422061125691b7632b1198f2507f361ab7b665112c12da1ea87aa1",
+    "20261225_field_learning/domain.py": "856ea8dad8c6dd0ed165ce92e5433a92cc6f7eca5ff6526ef3c94763ece861bd",
+    "20261225_field_learning/resampling.py": "4a14c46e9647649bf219e5d680afb4cf67cc61e66457a3c3cea3f4693697cd8a",
+    "20261227_architecture_refinement/contrasts.py": "d8dc87abf7bd9ad7866cfcead5b9237e22ebd6208f1050c902049c3c99363b82",
+    "20261227_architecture_refinement/scores.py": "546a75a0860f09e4eec7b1c3b30cf85b79d9815ce2da595bdc18d1d3796d0de6",
+    "20261227_field_mechanisms/spatial/increments.csv": "6668af7fc0d05b0b0ac01477d0734e341ddec6c302e710e79774be34121480bf",
+    "20261227_field_mechanisms/spatial/inputs.json": "3e9d37fdbd62279133a76176e4904dddb04d1462d158cb06936ac6cdeeedac8f",
+    "20261227_field_mechanisms/spatial/paired.py": "846ce525331ee692d5a676938dab7cd4132168a0ca59c92e3e0e33c8c935b99c",
+    "20261227_field_mechanisms/spatial/plan.json": "000851c6ba1327cb995ca13d8f8a9c9fbb07ed2762b25300408736c954a21d99",
+    "20261227_field_mechanisms/spectrum/bands.csv": "5d092f146395284794ebf440b79a6dca21521330e7f5d8cf5a94248c56394904",
+    "20261227_field_mechanisms/spectrum/spectrum.py": "7c8ec43d4af76c89242deb46f17b6175f9562a117abca71fcd58f6f665840ed2",
+    "20261229_attention_field/protocol.json": "50be693c8d77aa682c01f47cd730cb482f7866ed6aecc7fec6bd00f3e5652afa",
+    "20261229_attention_field/real_design.json": "d643121e726ece97538d773936d85aeb1e7a9a6426af6d4cedd9617f711da9f5",
+    "20261229_attention_field/real_models.py": "da3ce4abe269aad2320ca79be4c360299db952b780ccac4ae9dfee362410a440",
+    "20261229_attention_field/real_replay.py": "b464d8e711263e2a08742c837526efeaf549161d2887bc88b15b823937449e4c",
+    "20261229_attention_field/real_train.py": "a386b1ab8f310faaae7b580b3bc8204769ff79faedb42336c6d83ab69b3e2700",
+    "20261229_attention_field/score_design.json": "02d85bd4d8a453f0406f2106a969e367942b0dd4eccb9df0c77f2697b8a0b892",
+    "20261229_attention_field/score_real.py": "7734f13b3b7e8007e32e4deabb977bd26e91115ccb8e081eb9271e66334231e5",
+    "20261229_attention_field/test_real_models.py": "a0fea038d2b218d69aa53a6f4ec44afef5ecec61843e8c75de7c9a948d54931b"
+  },
+  "strata": "Equal members and nonempty layouts. Count reports once per layout. Left-closed bins indexed from 0, -1 missing. Current age=25 for no report in 25 h. Missing counts and longest run use 24 preceding hours for the closest scheduled physical group. Variability is the median absolute 6 h difference over jointly observed reference codes.",
+  "tables": {
+    "ci": "f248c5f452d1f5d7408d03d996b5556790313bd5ac3a10678d64c41db860d3e9",
+    "contrast_intervals": "78970182b15d1a799f334219785954665c8e68685bc109e3eaa14e3c6ed24359",
+    "contrast_pairs": "c249e052b7613223d87069a8751a71548a414ef9c5238f99191ec8fe82e7da6a",
+    "contrast_spectrum": "ada1f06c45276d96e3eb3f9cc75f50f5c2c9cb7b3b364ce31a2f1194ae0ff60c",
+    "detail": "ab9adf05394dd55500f76d561aeb1ac7f7f3cd05c70dfb8d88c267163ad99599",
+    "draws": "93d7a5a073f7fce0a84796391dba47e6c890c7b804abceacf3d43f9d1f97a0f0",
+    "means": "475e81e133ee854bc2ea730e1069174382e5cafddaa76a90d804700fc3bbe0e1",
+    "strata": "dfd808f705c50482524f8239e8074ea4c6a0ae485d97bbbaddb6863e6243a8b7",
+    "temporal": "f40225d354a616de0bf2e9e85f751000a42eeeb07ef0f3505d100d7d9d95dcaa"
+  },
+  "units": "mm except squared units for spectrum and semivariance. Density is a percent."
+}

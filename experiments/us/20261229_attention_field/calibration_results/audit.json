@@ -1,0 +1,76 @@
+{
+  "sources": {
+    "design": "7d3211833f6af3c79e591c048bd42fa491154e33cda7744939dc02e5b67c4f9b",
+    "script": "ae997f160ec2a037bc344ee812d8d63f37f962a398d9e77801571a3eda7a4f6e",
+    "runs": {
+      "111_17": {
+        "weights": "1a0e3573c88e550753a3819e7b726ceb3ad6a4fa14bc07cfc165fd96d78be1c8",
+        "dev": "ad86b375dcbcc17e757546d2c80c390993c9699d4f59dbebadb7f3306ac84d09",
+        "lock": "e44c4350b423556f4044f8a3325d7610788bbd383610702830e3d53211303eee"
+      },
+      "111_42": {
+        "weights": "3cdfa724e095d47a8596839415a13019fe997806d5b9d5500ad07fb21362c8ac",
+        "dev": "3103aea546e650e8e7b3d4fa3a285e0d20a642c23230e24dfd630a51ad8046db",
+        "lock": "e44c4350b423556f4044f8a3325d7610788bbd383610702830e3d53211303eee"
+      },
+      "attention_17": {
+        "weights": "0fe4894e783ce743fcded0b0a9749707527ff50538189b2ecd69b8aec207ca1f",
+        "dev": "08b17989b5508afbcecf835396005938790f048240b7bd1acbeaaaa93b6c0afc",
+        "lock": "94c7f3cb3d55a4a2ebddaee49c322d33fbda33ae6eda6083dccb2138f6dfd30d"
+      },
+      "attention_42": {
+        "weights": "686dc539d510475be93a6f2a360d0dbf36fc9584ea516c7c9fe730a94fc38c3c",
+        "dev": "6e3ae42b81c019d564a41935689c3c5ea8956a35fc19b6e799ec13e973ab4b42",
+        "lock": "94c7f3cb3d55a4a2ebddaee49c322d33fbda33ae6eda6083dccb2138f6dfd30d"
+      },
+      "111_C_17": {
+        "weights": "634e25837c315c5b05798eb56927fb35cfdd96e21649718bcba1016f6040d51c",
+        "dev": "7f8e0dc8e36a88b6c0646e7b2fe4a6f4d83b2d736df2afa516f179c198f2f5ba",
+        "lock": "47841f037691e85d52d54b0278bdad0709ef9a6b0322749b8b1f1389aacd0ae6"
+      },
+      "111_C_42": {
+        "weights": "4b294b73c19d63db326a11a1785d54e11c853ed63cd4db2d3abb5cf8d01550e2",
+        "dev": "9901a32bb8cdbc048dc8b281a4be641df717e08db049b9c2cccdbab34f231051",
+        "lock": "47841f037691e85d52d54b0278bdad0709ef9a6b0322749b8b1f1389aacd0ae6"
+      },
+      "111_D_17": {
+        "weights": "9b3244900c335723779381ecd7e523bb8e903bdd9c5f409f89c65ad0e360c416",
+        "dev": "6227b7bb66c493e209313ea058994e0b14b010c4b7241b3ae2a56820a2bc1841",
+        "lock": "47841f037691e85d52d54b0278bdad0709ef9a6b0322749b8b1f1389aacd0ae6"
+      },
+      "111_D_42": {
+        "weights": "c22969c2b329cc39c52b1b2a81ad7fc71f3c8ecf8602c4a63086fa702c2139d1",
+        "dev": "a286e3772f8cc9bacc2bf9c63c6a6d650cffc22d2477845739b23e8335b2717d",
+        "lock": "47841f037691e85d52d54b0278bdad0709ef9a6b0322749b8b1f1389aacd0ae6"
+      },
+      "attention_C_17": {
+        "weights": "c3305e6d7d5f94de6c711ef2799ae313de9c083eb120d286d3e95b36dfa7268e",
+        "dev": "87cb9f0a5da810f690c59eaccaa22036184fc72bdee4c8347c2b882781317080",
+        "lock": "47841f037691e85d52d54b0278bdad0709ef9a6b0322749b8b1f1389aacd0ae6"
+      },
+      "attention_C_42": {
+        "weights": "02902a685dbe9f20cacf1ac1b5d67de217f3fc21df8d1716de4dbaf7ee2c9986",
+        "dev": "d01be652b9c21d69fe0e610d8fc71213adc503267f20b8ff07dacc11113ae25c",
+        "lock": "47841f037691e85d52d54b0278bdad0709ef9a6b0322749b8b1f1389aacd0ae6"
+      },
+      "attention_D_17": {
+        "weights": "e511763c0521c825a985d34a6205269c005927c45f88868cc66d88fb4b07ee23",
+        "dev": "c2f21fe47378d791f5492739c29178fc0cdcbfbce6257af3a664465b4243331d",
+        "lock": "47841f037691e85d52d54b0278bdad0709ef9a6b0322749b8b1f1389aacd0ae6"
+      },
+      "attention_D_42": {
+        "weights": "64aacae1a62980e5fd15672308ac36745be38aafb5e2a0a996b6f82e694fba19",
+        "dev": "984f0169fef98ceede9b8214dd53b79f430ccabfa8089da8d63576e3b1b42357",
+        "lock": "47841f037691e85d52d54b0278bdad0709ef9a6b0322749b8b1f1389aacd0ae6"
+      }
+    },
+    "replay": "22c82d45aba274c1316a32383c1a0630d94ea384086f5fef9a626a5a19bb4745",
+    "core": "2d5eb0161cb9ae068efa751f2dfe7e1b07691a70bd68512379ea0312efbfddaa"
+  },
+  "exact_replays": 12,
+  "files": {
+    "marginals.csv": "68e5843f0ff1b40c719b6b9f7babee1d6bd7353feee73d9698432f086acc013e",
+    "reliability.csv": "60818c44e1b0bcb62f3bd73a1f24bd56ebda9058fe3cdbd139dc2651f594bef4"
+  },
+  "scope": "Frozen 2019 development Gaussian marginals. No refitting or selection."
+}

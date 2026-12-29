@@ -1,0 +1,158 @@
+[
+  {
+    "arm": "111_C",
+    "seed": 17,
+    "steps": 26000,
+    "lock": "47841f037691e85d52d54b0278bdad0709ef9a6b0322749b8b1f1389aacd0ae6",
+    "resumed_from": 1000,
+    "last_session_s": 597.0619999999999,
+    "peak_allocated": 990794240,
+    "monitor": [
+      9.64998525477164,
+      14.655899586978117
+    ],
+    "initial": "54a937c141d2e74cf31dca9414c5dc9ca653216fc49bb68328354e629a401365",
+    "schedule": "e72f35da0fd6e9935c59c8c99fbd224e8cb935a15d625e8f8c7cefbe11ead1b5",
+    "weights": "634e25837c315c5b05798eb56927fb35cfdd96e21649718bcba1016f6040d51c",
+    "dev": "7f8e0dc8e36a88b6c0646e7b2fe4a6f4d83b2d736df2afa516f179c198f2f5ba",
+    "curve": "c2b84c11f0066d800c66533d6b33c3e0f2ae53269a92abaa375c4def3a8138f0",
+    "checkpoint": "2458d18380f8a5ee60739b1db8e3b647f0a47a23896bbdb01ad647d229f68b3d",
+    "pilot_session_s": 43.34400000000005
+  },
+  {
+    "arm": "111_C",
+    "seed": 42,
+    "steps": 26000,
+    "lock": "47841f037691e85d52d54b0278bdad0709ef9a6b0322749b8b1f1389aacd0ae6",
+    "resumed_from": 0,
+    "last_session_s": 671.031,
+    "peak_allocated": 1007833600,
+    "monitor": [
+      9.621485387161245,
+      14.842970332187198
+    ],
+    "initial": "1d5e3e6ab2c387480435456b8d548cb261b4bc13fc9ec15c78f1f72124061ab3",
+    "schedule": "547eb23a85c489b694b0a6a8a75469dc9d7a31b50ba49eab73c6e0e2cad6b74e",
+    "weights": "4b294b73c19d63db326a11a1785d54e11c853ed63cd4db2d3abb5cf8d01550e2",
+    "dev": "9901a32bb8cdbc048dc8b281a4be641df717e08db049b9c2cccdbab34f231051",
+    "curve": "a180b43708b28013faaa8b1442637360bf87d753e11b57593729856cd6ce2e4b",
+    "checkpoint": "5aafedb4e93def434469d8a5c41f1a403a3d03f99c43ddf2816ab0f33f585cf9"
+  },
+  {
+    "arm": "111_D",
+    "seed": 17,
+    "steps": 26000,
+    "lock": "47841f037691e85d52d54b0278bdad0709ef9a6b0322749b8b1f1389aacd0ae6",
+    "resumed_from": 1000,
+    "last_session_s": 662.4689999999991,
+    "peak_allocated": 1027515392,
+    "monitor": [
+      9.647642732506329,
+      14.67624726330711
+    ],
+    "initial": "54a937c141d2e74cf31dca9414c5dc9ca653216fc49bb68328354e629a401365",
+    "schedule": "e72f35da0fd6e9935c59c8c99fbd224e8cb935a15d625e8f8c7cefbe11ead1b5",
+    "weights": "9b3244900c335723779381ecd7e523bb8e903bdd9c5f409f89c65ad0e360c416",
+    "dev": "6227b7bb66c493e209313ea058994e0b14b010c4b7241b3ae2a56820a2bc1841",
+    "curve": "cd65b9cab177b13457a5ac72c96e931154d7a1796fe0af11180d747fc7ce52ca",
+    "checkpoint": "79fd5e1320902ce5399b15b52ca4393022128e3b85d04ce63e253e8770b214ba",
+    "pilot_session_s": 45.03200000000015
+  },
+  {
+    "arm": "111_D",
+    "seed": 42,
+    "steps": 26000,
+    "lock": "47841f037691e85d52d54b0278bdad0709ef9a6b0322749b8b1f1389aacd0ae6",
+    "resumed_from": 0,
+    "last_session_s": 688.9210000000003,
+    "peak_allocated": 1041912320,
+    "monitor": [
+      9.626600239711603,
+      14.786062348610827
+    ],
+    "initial": "1d5e3e6ab2c387480435456b8d548cb261b4bc13fc9ec15c78f1f72124061ab3",
+    "schedule": "547eb23a85c489b694b0a6a8a75469dc9d7a31b50ba49eab73c6e0e2cad6b74e",
+    "weights": "c22969c2b329cc39c52b1b2a81ad7fc71f3c8ecf8602c4a63086fa702c2139d1",
+    "dev": "a286e3772f8cc9bacc2bf9c63c6a6d650cffc22d2477845739b23e8335b2717d",
+    "curve": "cff9c357465e67ba6ba48794f474dff59bafae1203ada3ea6f039de6345e27cb",
+    "checkpoint": "75fee8a320685657aece46aab6a9ecba1d849a75e2a5577c72be8dfc87e7ad51"
+  },
+  {
+    "arm": "attention_C",
+    "seed": 17,
+    "steps": 26000,
+    "lock": "47841f037691e85d52d54b0278bdad0709ef9a6b0322749b8b1f1389aacd0ae6",
+    "resumed_from": 1000,
+    "last_session_s": 536.6880000000001,
+    "peak_allocated": 993613824,
+    "monitor": [
+      9.862069649137908,
+      14.764685618064883
+    ],
+    "initial": "0f6d4d45ba666f99c1ace9f9c201273287b4abb8f2cc6f549f7363af9e409cc0",
+    "schedule": "e72f35da0fd6e9935c59c8c99fbd224e8cb935a15d625e8f8c7cefbe11ead1b5",
+    "weights": "c3305e6d7d5f94de6c711ef2799ae313de9c083eb120d286d3e95b36dfa7268e",
+    "dev": "87cb9f0a5da810f690c59eaccaa22036184fc72bdee4c8347c2b882781317080",
+    "curve": "73ed15a040d310a197d182d76faabc12a36937ea0f96ef2b572f6555755bce74",
+    "checkpoint": "d39bb22795b4e11e4563f7939fdb5ce2c67034716eb4f0e008fd7d4b4ff284c1",
+    "pilot_session_s": 33.15599999999995
+  },
+  {
+    "arm": "attention_C",
+    "seed": 42,
+    "steps": 26000,
+    "lock": "47841f037691e85d52d54b0278bdad0709ef9a6b0322749b8b1f1389aacd0ae6",
+    "resumed_from": 0,
+    "last_session_s": 548.5940000000005,
+    "peak_allocated": 986313216,
+    "monitor": [
+      10.004563364534519,
+      14.82117195284647
+    ],
+    "initial": "0ab4ec3887e4d969792deda499fd98eaa3df67cbc2b536c635341286763d80ff",
+    "schedule": "547eb23a85c489b694b0a6a8a75469dc9d7a31b50ba49eab73c6e0e2cad6b74e",
+    "weights": "02902a685dbe9f20cacf1ac1b5d67de217f3fc21df8d1716de4dbaf7ee2c9986",
+    "dev": "d01be652b9c21d69fe0e610d8fc71213adc503267f20b8ff07dacc11113ae25c",
+    "curve": "616ddfee5fede9286391c4a56027da98dc0df9234c17dab35effcf7dda006620",
+    "checkpoint": "449a3cd28d4a15f464b5df99b730734660b9bae18d9a5d656b9205323e8e797a"
+  },
+  {
+    "arm": "attention_D",
+    "seed": 17,
+    "steps": 26000,
+    "lock": "47841f037691e85d52d54b0278bdad0709ef9a6b0322749b8b1f1389aacd0ae6",
+    "resumed_from": 1000,
+    "last_session_s": 533.7649999999994,
+    "peak_allocated": 1014984192,
+    "monitor": [
+      9.833544607783109,
+      14.819354235634341
+    ],
+    "initial": "0f6d4d45ba666f99c1ace9f9c201273287b4abb8f2cc6f549f7363af9e409cc0",
+    "schedule": "e72f35da0fd6e9935c59c8c99fbd224e8cb935a15d625e8f8c7cefbe11ead1b5",
+    "weights": "e511763c0521c825a985d34a6205269c005927c45f88868cc66d88fb4b07ee23",
+    "dev": "c2f21fe47378d791f5492739c29178fc0cdcbfbce6257af3a664465b4243331d",
+    "curve": "b0045589a0a8e00cee05d3a748bce7a3a59fb135b816005087ef09c8b7b5aa7f",
+    "checkpoint": "5a833101d64997197f8ddd69f8f0d713e530ffee70cdf26e7b211441af6d32fe",
+    "pilot_session_s": 41.42099999999982
+  },
+  {
+    "arm": "attention_D",
+    "seed": 42,
+    "steps": 26000,
+    "lock": "47841f037691e85d52d54b0278bdad0709ef9a6b0322749b8b1f1389aacd0ae6",
+    "resumed_from": 0,
+    "last_session_s": 2385.563,
+    "peak_allocated": 1028119552,
+    "monitor": [
+      9.991001434289503,
+      14.808584592723344
+    ],
+    "initial": "0ab4ec3887e4d969792deda499fd98eaa3df67cbc2b536c635341286763d80ff",
+    "schedule": "547eb23a85c489b694b0a6a8a75469dc9d7a31b50ba49eab73c6e0e2cad6b74e",
+    "weights": "64aacae1a62980e5fd15672308ac36745be38aafb5e2a0a996b6f82e694fba19",
+    "dev": "984f0169fef98ceede9b8214dd53b79f430ccabfa8089da8d63576e3b1b42357",
+    "curve": "a41d408447d59ecaff7d9a010362fd80ce8a30455ce94aae3306214988cb080e",
+    "checkpoint": "8354d351720acb5674d41208f7e8bd1f2ff673f09588028034b267eca820f169"
+  }
+]

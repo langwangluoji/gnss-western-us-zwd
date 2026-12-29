@@ -1,0 +1,70 @@
+{
+  "sources": {
+    "protocol.json": "50be693c8d77aa682c01f47cd730cb482f7866ed6aecc7fec6bd00f3e5652afa",
+    "score_design.json": "02d85bd4d8a453f0406f2106a969e367942b0dd4eccb9df0c77f2697b8a0b892",
+    "real_design.json": "d643121e726ece97538d773936d85aeb1e7a9a6426af6d4cedd9617f711da9f5",
+    "real_models.py": "da3ce4abe269aad2320ca79be4c360299db952b780ccac4ae9dfee362410a440",
+    "real_replay.py": "b464d8e711263e2a08742c837526efeaf549161d2887bc88b15b823937449e4c",
+    "real_train.py": "a386b1ab8f310faaae7b580b3bc8204769ff79faedb42336c6d83ab69b3e2700",
+    "test_real_models.py": "a0fea038d2b218d69aa53a6f4ec44afef5ecec61843e8c75de7c9a948d54931b",
+    "replay": "22c82d45aba274c1316a32383c1a0630d94ea384086f5fef9a626a5a19bb4745",
+    "core": "2d5eb0161cb9ae068efa751f2dfe7e1b07691a70bd68512379ea0312efbfddaa"
+  },
+  "starts": {
+    "attention_17": {
+      "original": "75be7dc3e11e0920669f5ae047dca8f4bb0d16921ae63b0332960e8edc5759b0",
+      "augmented": "0f6d4d45ba666f99c1ace9f9c201273287b4abb8f2cc6f549f7363af9e409cc0"
+    },
+    "attention_42": {
+      "original": "167955257fbaf025a3ff24d29b5c8a988686b56c357a6517c0863bf8a20928d4",
+      "augmented": "0ab4ec3887e4d969792deda499fd98eaa3df67cbc2b536c635341286763d80ff"
+    },
+    "111_17": {
+      "original": "1cb6384f776e653b432a3c522971af1c875d4c4a15c59adac9b0dced2bf40111",
+      "augmented": "54a937c141d2e74cf31dca9414c5dc9ca653216fc49bb68328354e629a401365"
+    },
+    "111_42": {
+      "original": "4491eab0ecb920baa7973869bc2caa18da7b0116ebd82eace2be032b4b3616cf",
+      "augmented": "1d5e3e6ab2c387480435456b8d548cb261b4bc13fc9ec15c78f1f72124061ab3"
+    }
+  },
+  "seeds": [
+    17,
+    42
+  ],
+  "steps": 26000,
+  "schedules": {
+    "17": "e72f35da0fd6e9935c59c8c99fbd224e8cb935a15d625e8f8c7cefbe11ead1b5",
+    "42": "547eb23a85c489b694b0a6a8a75469dc9d7a31b50ba49eab73c6e0e2cad6b74e"
+  },
+  "checks": {
+    "attention_C": {
+      "parameters": 472903,
+      "extra": 586,
+      "gate_grad_l1": 0.06742081791162491,
+      "init_max_mm": 0.0,
+      "loss": 0.3096040189266205
+    },
+    "attention_D": {
+      "parameters": 472903,
+      "extra": 586,
+      "gate_grad_l1": 0.0673021599650383,
+      "init_max_mm": 0.0,
+      "loss": 0.3096040189266205
+    },
+    "111_C": {
+      "parameters": 472469,
+      "extra": 586,
+      "gate_grad_l1": 0.07835525274276733,
+      "init_max_mm": 0.0,
+      "loss": 0.22520865499973297
+    },
+    "111_D": {
+      "parameters": 472469,
+      "extra": 586,
+      "gate_grad_l1": 0.07869832217693329,
+      "init_max_mm": 0.0,
+      "loss": 0.22520865499973297
+    }
+  }
+}

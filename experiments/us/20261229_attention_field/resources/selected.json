@@ -1,0 +1,12 @@
+{
+  "selected": "111",
+  "training": "2016-2018",
+  "assessment": "2019 development",
+  "steps": 26000,
+  "weights_are_separate": true,
+  "module": "cafa19f9acd0d900c6dd57be31d37b46e5c1e09890bcdeecb10ccff0f1fcb4b3",
+  "weights": {
+    "17": "1a0e3573c88e550753a3819e7b726ceb3ad6a4fa14bc07cfc165fd96d78be1c8",
+    "42": "3cdfa724e095d47a8596839415a13019fe997806d5b9d5500ad07fb21362c8ac"
+  }
+}
