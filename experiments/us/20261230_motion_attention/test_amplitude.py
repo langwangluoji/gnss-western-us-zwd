@@ -120,3 +120,32 @@ def test_equal_variance_swap():
     # For the conditionally optimal direction the gap is strictly positive.
     p = v @ k
     assert h(k) - h(w) > 0
+
+
+def test_swapped_response_conditions_on_donor():
+    """Unpaired donors can create an apparent benefit even with equal signal."""
+    # Given the current history, U, W and the donor choice are independent.
+    u, w = np.array([[-1, -1], [-1, 1], [1, -1], [1, 1]], float).T
+    x = u + w
+    z = np.stack([1 + u, -1 + w])
+    np.testing.assert_array_equal(np.cov(z, bias=True), np.eye(2))
+    np.testing.assert_array_equal((z * x).mean(axis=1), np.ones(2))
+
+    def risk(pred):
+        return np.mean((x - pred) ** 2)
+
+    for r in (np.zeros((2, 1)), np.array([[1], [-1]]), np.array([[2], [3]])):
+        # Original row e1. The equal-variance swap uses e1 or e2.
+        swapped = z - r
+        original = swapped[0]
+        by_donor = swapped.mean(axis=1, keepdims=True)
+        h = risk(original.mean()) - risk(original)
+        fixed = risk(by_donor) - risk(swapped)
+        redrawn = risk(swapped.mean()) - risk(swapped)
+        np.testing.assert_allclose(h, 1)
+        np.testing.assert_allclose(fixed, h)
+        np.testing.assert_allclose(fixed - redrawn, np.var(by_donor))
+        if not r.any():
+            np.testing.assert_allclose(redrawn, 0)
+        if not by_donor.any():
+            np.testing.assert_allclose(redrawn, fixed)
