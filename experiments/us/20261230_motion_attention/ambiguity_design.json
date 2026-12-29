@@ -1,0 +1,35 @@
+{
+  "id": "motion_additional_information_curve",
+  "status": "Post-primary design correction before extra simulations. The 0.1 aperture was still almost perfectly informative in the initial analytic run. Preserve all primary results and all training. No changes to the architecture, main tests or transfer decision.",
+  "question": "What happens when the sign is partially identifiable? Separate a change in observation coverage from a change in evidence alone.",
+  "continuum": "Use fresh templates 400..415 with 128 paired full histories for each geometry. Both original gaps, no retraining. Scale the horizontal coordinates on the open layout by the preregistered list, retaining target positions, chronological reporting windows, masks and shared Gaussian innovations. Compute posterior confidence, optimal linear vs known-sign vs posterior, hard MAP, gate-only regret, direct sign replacement on frozen signed models, native and unsigned baselines. Record all widths. Main focus off-axis current points. Template is the sampling unit. Compare diagnostics at 0 and 6 hours. Width changes both spatial coverage and sign information.",
+  "widths": [
+    0,
+    0.00125,
+    0.0025,
+    0.005,
+    0.01,
+    0.015,
+    0.02,
+    0.03,
+    0.05,
+    0.1,
+    0.25,
+    0.5,
+    1
+  ],
+  "evidence_only": "Hold the line layout, main field and mask fixed. Add an independent simulated tracer conditional on the same hidden sign, absent from all networks, only for known-law theory checks. Each cue is a standardized pair of noisy values on a fresh independent realization, separated by 54 km in x and 3 h. Control uses the same 54 km in y. Same sensor count and marginal noise, independent realizations conditional on sign. The cues carry no information about the main field given sign. Compare nested counts, posterior vs MAP vs equal sign weights. Evaluate the predicted factorization of remaining risk into target sensitivity times mean 4p(1-p).",
+  "cue_counts": [
+    0,
+    1,
+    2,
+    4,
+    8,
+    16,
+    32,
+    64,
+    128
+  ],
+  "cue_episodes": 65536,
+  "verification": "Covariance is analytic. The primary line sensitivity comes from the difference of exact linear and sign-known risk. Check product identity against an independent Monte Carlo coupling of cue sign and scalar target difference. Confirm posterior is 1/2 for all perpendicular pairs. Report Monte Carlo resolution and compare with the matched simulation. No cue is included in a trained model or real GNSS conditions."
+}

@@ -1,0 +1,77 @@
+{
+  "id": "zwd_signed_transfer",
+  "status": "Activated by the known-expert gate test. No new real outcomes viewed at registration.",
+  "trigger": "mechanism/manifest.json. Held-template recovery relative to the equal sign blend versus posterior. Both seeds must be >= 0.10. This is a transfer trigger, not a benefit claim for the actual networks.",
+  "inherits": [
+    "protocol.json",
+    "architecture.json",
+    "../20261225_field_learning/design.json",
+    "../20261225_field_learning/attention_plan.json",
+    "../20261229_attention_field/score_design.json (estimator, diagnostics and split only)"
+  ],
+  "models": [
+    "111",
+    "attention",
+    "111_U",
+    "111_S",
+    "attention_U",
+    "attention_S"
+  ],
+  "seeds": [
+    17,
+    42
+  ],
+  "steps": 26000,
+  "scope": "Original Western US 25 to 50 N, 125 to 110 W. Existing reference-only TROWET, availability and ages, static geometry, terrain, hour. Query static only. No GPT3, external weather, target history, water column or soundings. No 2020, additional verification labels, 148 supplementary sites, daily or other new panels.",
+  "training": "Full from-scratch paired S=signed and U=unsigned per architecture.json. Two candidate axes x and y in projected coordinates, one shared coefficient vector. This is a fixed family of read offsets; no observed winds, predicted direction labels, synthetic pretraining or teacher. 908 codes (891 groups), 2016-18, reference 337-slot union, 64 pseudo-queries per draw. Original fixed sampling, masks, optimizer, schedules, auxiliary and proper scores. Hash the original inputs and replay both native controls exactly for both seeds. Pilot first 1000 steps seed17 then resume, 1000-step monitors; pause for inspection if 0 or +6 h degradation exceeds 1 mm at pilot. No selecting on monitors. Terminal checkpoint for all. GPU serial local, resume and thermal check at each checkpoint.",
+  "development": "2019 exposed development, 223 registered codes, 180 origins, three paired layouts each at 91, 182, 363 scheduled references. No selection outside the registered primary comparison.",
+  "primary_count": 182,
+  "primary": "Mean across eligible station codes of the root of their mean squared error over valid origins at lead zero, then equal layout and seed weights. No prediction ensembling. Contrast S minus U and S minus native per backbone, S interaction and Transformer S vs graph 111. Negative favors first model. One simultaneous family at 182 planned references.",
+  "contrasts": {
+    "attention_S-attention_U": {
+      "attention_S": 1,
+      "attention_U": -1
+    },
+    "111_S-111_U": {
+      "111_S": 1,
+      "111_U": -1
+    },
+    "attention_S-attention": {
+      "attention_S": 1,
+      "attention": -1
+    },
+    "111_S-111": {
+      "111": -1,
+      "111_S": 1
+    },
+    "interaction": {
+      "attention_S": 1,
+      "attention_U": -1,
+      "111_S": -1,
+      "111_U": 1
+    },
+    "attention_S-111": {
+      "111": -1,
+      "attention_S": 1
+    }
+  },
+  "bootstrap": {
+    "draws": 4096,
+    "days": 14,
+    "km": 200,
+    "seed": 25122026,
+    "method": "Same crossed paired spatial and temporal blocks and 95% maximum standardized deviations as 20261229. Also time-only sensitivity. Report all seeds and layouts."
+  },
+  "replication": "Both S-U estimates negative within each seed and simultaneous upper bounds below zero for each backbone. Interpret S-U as incremental utility in full networks.",
+  "adoption": {
+    "parent": "111",
+    "now_gain_min_mm": 0.1,
+    "future_cost_max_mm": 0.05,
+    "both_seeds_negative": true,
+    "simultaneous_upper_below_zero": true,
+    "selection": "S only. Compare each to graph 111. Among passing models choose the lower main endpoint; else retain 111. Never claim independent confirmation."
+  },
+  "secondary": "All leads, mean +1..6 h, MAE, signed bias, micro RMSE, absolute quantiles, increments, terrain, height, station count, nearest distance, duration and proximity of missingness, reference variability, monthly anomalies, station differences 0-25/25-75/75-150 km, graph spectra as in preceding study. Separate family for the pooled monthly centered <=25 km difference at 182, requiring 120 complete trajectories per physical group and six common dates per month. No selection on secondary metrics.",
+  "interventions": "Freeze trained S, decompose the exact terminal read by removing odd, reversing odd and removing both paths. Report absolute response, changes to errors and conditional alignment. Compare NLL, point CRPS and coverage and near paired difference CRPS on the selected/native panel. No calibration, no model updating. Only observational evidence about direction in real data.",
+  "publication": "Store locks, logs, checkpoint and station-wise information under artifacts/ground_field_v2/motion_attention/real. Publish lightweight summaries, source and hashes only."
+}

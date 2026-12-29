@@ -1,0 +1,35 @@
+{
+  "sources": {
+    "protocol.json": "df9408ef784e7683e003132f529827bdfc29725b59c4accb3f579e801e2d9d3d",
+    "architecture.json": "63a4a53a740d224deaabcb146dc7f9cd49bd20ea03aa5bee4175434d9f73648b",
+    "world.py": "7ed9807f0168a010fff3297bdf49548e72bfbabbcba00d34c84e183f5a375581",
+    "motion.py": "32d860c389c841bfcabd521df237d64253875a121556f8b2f95e3ae7e80d220f",
+    "geometry.py": "52f067c47b9ca6d65c1a3dec9aad395887744ad008584d671ce299431f5e6dd3",
+    "mechanism.py": "c31ae7c34be14e14a8cb74293b14adeb56b0a112a9d9bb14f937363faffd61a4"
+  },
+  "gate_recovery": {
+    "17": 0.49389579984757714,
+    "42": 0.4949134686171873
+  },
+  "may_transfer_by_gate": true,
+  "raw": {
+    "templates": "95ad799ba57ea0599cf8b443dac228362e59d2cfbf7936ef8e559100aa60a8cd",
+    "evidence": "23c7f48d554ea1d1553ccab1b591423701fb113b201d925368472d0343b1baeb",
+    "plug": "24703c591a6e74c371b2219ed85cecc67a217ee2900764c4e037fd1d72ea1c8a",
+    "restricted": "2f387f95a90c1e59fc14cd8d6211b7a1a7dbcadba6cf7a2fa8b6dc4c286d4cc6",
+    "blind": "acf7b974bd9107ada67f8a9e49fad4e6dd4304f8c3f8350f565e5cea401e7d1b",
+    "limit": "441bbe712fcddd4492df24844744e526b8563618c6f9844c43fd49c1481a5a7f"
+  },
+  "published": {
+    "templates": "bfe26a948f43c92e57d3ba5f4020dcae0300874fc7569e10af9d892bfd20eae2",
+    "evidence": "ba603d483292b381ce8ec06cfc949473ed73e4446e3f5a91044d59fe8a2c9095",
+    "plug": "a6d6210cb1936a60296e12fc70ab72a1fc0c604c6434f10d5ff8eb3bfbd738c9",
+    "restricted": "d36d112ffe74171c0a45ceae77c46b167ceb4b5acacd8c484d8cfec3b73e84a8",
+    "blind": "18178101f7987523f7e6045289dd8150d9956352a02919a754e7932076b33bbe",
+    "limit": "cd74c428baa9e94af313ba8181df1a6020b94db6d931696b0b50e0170b9151e1"
+  },
+  "gate": "ea490adccf044b41842c555b903545c86797b4063364b232b80ffe7be8d42cd7",
+  "n_trajectories_per_layout": 3072,
+  "n_templates": 24,
+  "limit_draws_per_template": 4096
+}
