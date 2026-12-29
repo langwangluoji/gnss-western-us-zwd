@@ -174,10 +174,41 @@ def verify_analytic():
     assert s.groupby(["world", "h", "output"]).log.std().max() < 1e-10
 
 
+def verify_capacity():
+    verify_files("capacity")
+    verify_files("orientation")
+    x = csv("capacity/risks.csv")
+    assert len(x) == 56
+    assert x.query("axis=='across'").gain_mm2.abs().max() < 1e-9
+    m = x.query("axis=='along'").pivot(index="read", columns="mask", values="gain_mm2")
+    np.testing.assert_allclose(m.complete, 2 * m.coincident, atol=1e-10)
+    np.testing.assert_allclose(m.complete, 4 * m.independent, atol=1e-10)
+    np.testing.assert_allclose(m.alternating, 0, atol=1e-10)
+    np.testing.assert_allclose(m.loc["two_channel"], m.loc["posterior"], atol=1e-10)
+    np.testing.assert_allclose(
+        2 * m.loc["scalar_ratio_monotone_bound"],
+        m.loc["magnitude"] + m.loc["posterior"],
+        atol=1e-10,
+    )
+    q = csv("orientation/units.csv")
+    assert (
+        len(q) == 192 and q.groupby(["backbone", "seed", "output"]).size().eq(24).all()
+    )
+    np.testing.assert_allclose(q.label_average, 0.5 * (q.unsigned + q.U_swapped))
+    np.testing.assert_allclose(q.label_average, q.U0 + q.U_term)
+    np.testing.assert_allclose(q.adjusted, q.signed - q.U0)
+    summary = csv("orientation/summary.csv")
+    keys = ["backbone", "seed", "output"]
+    original = q.groupby(keys).mean(numeric_only=True)
+    expected = summary.set_index(keys).sort_index()
+    np.testing.assert_allclose(original[expected.columns], expected)
+
+
 if __name__ == "__main__":
     if not __debug__:
         raise RuntimeError("run without -O")
     verify_analytic()
+    verify_capacity()
     print("Analytic, ambiguity, probability and reference checks passed")
     print("Synthetic contrasts passing:", verify_synthetic(), "of 8")
     if (ROOT / "matched/manifest.json").exists():

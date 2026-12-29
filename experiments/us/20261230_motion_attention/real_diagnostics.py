@@ -5,6 +5,7 @@ import numpy as np
 import pandas as pd
 
 from motion import Joint
+from axis_labels import comparison
 from transfer import DESIGN, bind, make_arm
 from world import HERE, PRIOR, OUT, sha, write_json
 from verify_real import inputs, close
@@ -209,6 +210,7 @@ def generate(r, names, group):
             "coefficients",
             "actions",
             "changes",
+            "orientation",
         )
     }
     pending = {}
@@ -240,6 +242,9 @@ def generate(r, names, group):
                         pending[key] = term
                         continue
                     info = dict(model=model, seed=seed, layout=layout, h=h)
+                    tables["orientation"].append(
+                        {**info, **comparison(*pending[key][:2], *term[:2])}
+                    )
                     tables["actions"].extend(
                         {**info, **row} for row in intervene(*term, group[i])
                     )
@@ -262,6 +267,7 @@ def generate(r, names, group):
         8,
         384,
         96,
+        24,
     ]
     return tables
 
@@ -271,6 +277,8 @@ def main():
     names, group, raw = validate(r)
     files = [
         "diagnostic_plan.json",
+        "attention_capacity_plan.json",
+        "axis_labels.py",
         "reference/manifest.json",
         "real_results/scores.json",
         "real_diagnostics.py",

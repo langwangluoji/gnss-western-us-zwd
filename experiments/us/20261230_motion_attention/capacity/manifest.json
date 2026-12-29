@@ -1,0 +1,14 @@
+{
+  "sources": {
+    "attention_capacity_plan.json": "e08cd95963ff0abe1e0b33e431346f9790db2ba3b6867be3baab1ee8606f6aff",
+    "capacity.py": "c5d4e5daa95460b33d50c0d1c8b03a96429ce079eed00b122d9ebfce451a4f71",
+    "ambiguity.py": "4504694445674f9709e7b1cf37e508601880da8a3738b03dbaf624f88be83976",
+    "ambiguity/cue.csv": "93c260d241dbc6d9b993be942c51f17847dd5aa113dceb1e41b8e59d9d680af8",
+    "world.py": "7ed9807f0168a010fff3297bdf49548e72bfbabbcba00d34c84e183f5a375581"
+  },
+  "tables": {
+    "risks.csv": "43501da7a3cc329040c2a446c5dda0c79e3ebe0ae09a416065d1c532ddeb2a77",
+    "quadrature.csv": "ee4fd178550424336faab32e62e8547dfbe59ffc11d25faa0f32491e8acdc84d"
+  },
+  "unit": "Current off-axis average costs in synthetic mm² above a sign-known estimator. The scalar ratio row is only a lower bound; it permits monotone decoding. Projection rows use arbitrary decoders."
+}

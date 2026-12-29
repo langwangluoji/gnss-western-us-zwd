@@ -1,0 +1,15 @@
+{
+  "sources": {
+    "attention_capacity_plan.json": "e08cd95963ff0abe1e0b33e431346f9790db2ba3b6867be3baab1ee8606f6aff",
+    "axis_labels.py": "3c27577b73f6c6770b93b43b9d1041cbd95f44c3c9bf0246ea569deefae55f40",
+    "synthetic/units.csv": "92abd8d79421f08985cbcf6a446a05deb611f656cc4497ee044f83be3751d8e0",
+    "motion.py": "32d860c389c841bfcabd521df237d64253875a121556f8b2f95e3ae7e80d220f",
+    "predict_motion.py": "94515d8f1d2ac46ccde22891a0e8303d995fef7a224cdfae8b24dc33414b3d48",
+    "panel_motion.py": "42d3925f07a1e5bea44b7f1b6197826d58a5bc403d898891db676d5dd0cff201"
+  },
+  "tables": {
+    "summary.csv": "6915e88e8136af49504b3a99dc5159354e5db3e6df2c516e37f391d2eea7b3af",
+    "units.csv": "395176394ad4e787142bca2fefadf528dabbc4cf60d0bf10babe85f0ddbc638e"
+  },
+  "units": "Synthetic square mm relative to the correct posterior on the original 24 templates. Label_average averages squared losses. U0 averages predictions. S0 zeroes the directional term on the signed fit."
+}
