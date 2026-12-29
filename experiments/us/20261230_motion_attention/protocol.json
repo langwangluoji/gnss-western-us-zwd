@@ -1,0 +1,75 @@
+{
+  "id": "20261230_motion_attention",
+  "version": 1,
+  "status": "Prospective. Freeze before computing outcomes. Calendar is Asia/Shanghai.",
+  "base_commit": "b8d1e54c33c291f5532842f7cd1d510d9382648f",
+  "question": "Does the availability of signed cross-site, cross-time information explain when content-dependent attention improves spatial field reconstruction? Separate observable evidence, target sensitivity, and the ability to use both.",
+  "reason": "The preceding synthetic experiment had essentially perfect direction identification with history. C/D did not consistently improve the two real backbones. Preserve graph 111 and all previous locks.",
+  "contrasts": [
+    "When stations lie on a line perpendicular to a known motion axis, sign information vanishes even with history. Revealing the sign can still help an off-line target.",
+    "At small axial aperture, any observable improvement over the best fixed linear predictor is second order. A centered cubic correction should capture its leading term.",
+    "End-to-end, a signed lag interaction should beat an otherwise identical sign-erased control. Both are compared with native models. Sign classification alone is not the endpoint.",
+    "A single positive normalized value read is restricted. Compare sign-known optimal nonnegative and unrestricted reads to isolate the restriction without inferring a bound on entire networks."
+  ],
+  "simulation": {
+    "law": "Equal hidden signs, v=(18,0) km/h. Mean 80 mm. Matérn 3/2 correlation (1+sqrt(3)r)exp(-sqrt(3)r), r=norm(dx-s*v*dt)/85 km, times exp(-abs(dt)/12h). SD 20 mm, independent measurement SD 3 mm. Generate observed histories and noiseless targets jointly. No fixed-rank basis. Known-law estimators see the generating parameters, networks get no sign, likelihood, posterior or residual label.",
+    "geometry": "16 stations in four by four jittered strata of [-180,180]^2 km. Scale their horizontal coordinate about zero by aperture a. Separate clustered control moves points towards quadrant centers by 65%. Four query pairs at axial centers 0,45,90,-135 km with separations 20,20,50,90 km. First pair on vertical axis. Same queries in all cases.",
+    "time": "13 hourly frames -12 through 0, 7 leads 0 through 6. Latest ages 0,1,2 repeated 8,4,4 times, random by template. At ages 3..10 omit four consecutive slots on an eight-slot cycle or every other slot using the same balanced phases. Per-site count and latest age and per-time station count match exactly. Missingness independent of field. Snapshot uses only actual current reports.",
+    "layouts": [
+      "line",
+      "narrow",
+      "open",
+      "cluster"
+    ],
+    "apertures": [
+      0,
+      0.1,
+      1,
+      1
+    ],
+    "masks": [
+      "block",
+      "spread"
+    ],
+    "seeds": [
+      17,
+      42
+    ],
+    "training_templates": "0..63",
+    "monitor_templates": "100..101",
+    "evaluation_templates": "200..223",
+    "episodes_per_evaluation_template": 128,
+    "pairing": "Balanced signs in evaluation. Reuse complete trajectories and noise between masks. Across geometries couple Gaussian innovations, not identical fields. One independent evaluation unit per template including signs, targets, conditions and both seeds. All layout, gap and template weights equal.",
+    "analytic": "Condition in double precision, compare log odds, mean, point and pair variances with independent calculations. Compute optimal fixed linear read from covariance mixture, sign-known conditional read, mixture posterior, equal mixture, hard MAP (ties favor +), reverse, zero drift, plug-in posterior mean velocity on a cost-limited fixed subset (templates 200..203, first 16 balanced draws per condition). Evaluate sensitivity, revealed-sign value and observable gain separately. Check asymptote on apertures 0.01, 0.005, 0.0025, 0.00125 via predicted vs exact whitened risk; also evaluate direction-blind snapshot, single station and near vs off line. Compare sign-known unrestricted, nonnegative optimal and normalized nonnegative optimal current linear estimators, with KKT checks, templates 200..207. No extrapolation to nonlinear networks.",
+    "shift": "Separate stress tests on templates 300..307, 64 balanced episodes, open and cluster, both gaps, velocity axes rotated 45 degrees, shorter lifetime 4 h, static field and speed 27 km/h separately. Generating-law references adapt to each shift. Networks remain frozen. No selection."
+  },
+  "fitting": {
+    "arms": [
+      "native",
+      "unsigned",
+      "signed"
+    ],
+    "backbones": [
+      "attention",
+      "111"
+    ],
+    "seeds": [
+      17,
+      42
+    ],
+    "steps": 8000,
+    "batch": 4,
+    "monitor_every": 500,
+    "train": "From scratch, prior planar optimizer, gradient clipping, paired initial backbones and paired samples. 32000 independent episodes per seed balanced by joint design up to rounding. Normalized MSE of all 56 latent outputs plus 0.35 times original reference penalty. AdamW 3e-4, 250 warmup, cosine to 5%. Final iterate. Checkpoint and finite checks. No training on held templates.",
+    "branch": "Paired joint decoder defined in architecture.json. Gate-only diagnostic separately trains on current field loss with fixed exact sign-specific experts, no sign teacher. Same 32000 draws per seed. Frozen gate replacements are interventions only.",
+    "primary": "At lead zero average per-episode squared discrepancy from exact posterior for point and paired differences. Compare signed minus unsigned and signed minus native within both backbones, eight paired contrasts. Average scores across seeds, not outputs. 4096 template bootstraps with maximum standardized deviation, simultaneous 95%, seed 317991. Report per-seed signs. No neural training-seed population inference.",
+    "rule": "A cross-backbone claim about sign requires negative point estimates per seed in both, both simultaneous upper bounds <0 vs unsigned and at least 1% smaller mean excess vs unsigned in both. Claims of overall improvement additionally need corresponding point comparisons vs native. Pair endpoints assessed separately. Stratified and intervention results are diagnostic.",
+    "diagnostics": "Posterior gate, true sign, reversed gate, zero gate and removed path on frozen signed fits, same episodes. Gate Brier score and correct-expert field regret. Stratify by aperture, mask, pair, lead, nearest distance. Report latent RMSE, increments and temporal sensitivity. Compare exact conditional-mean gap against realized error. Check accidental sign metadata, reversal, counts, gradients, zero path and permutations."
+  },
+  "real": {
+    "trigger": "Do the paired real transfer if signed beats unsigned on lead-zero point excess for both seeds of at least one backbone, with simultaneous upper bound below zero, or the exact-expert trained gate recovers at least 10% of the posterior improvement over equal sign weights on both seeds. Report trigger explicitly. Otherwise stop transfer at reference-only evidence analysis. No adoption from synthetic findings.",
+    "scope": "Activate only the matched signed and unsigned transfer and native replays per real_design.json frozen before any new real scores. Fixed original 2016-2018 training, 2019 exposed development, original reference-only information and plans, 26000 updates, seeds 17 and 42. Test both backbones once. No oracle sign used on real data. Primary metric current station-macro RMSE; preserve 0.10 mm threshold, both signs, simultaneous upper bound <0 and mean forecast degradation at most 0.05 mm vs original graph 111.",
+    "isolation": "Western US 25-50N,125-110W original domain. No targets' measured histories, external weather, GPT3, PWV/IWV/TCWV, soundings, 2020, 148 previously used sites, confirmation candidates or long forecast protocols. No data transfer or paid resources."
+  },
+  "resources": "Local CUDA serial, monitor and pause at 85 C at checkpoints, interrupted runs resume, invalid hashes, masks or non-finite results halt. No adaptive extensions. No more than one justified technical correction to a failed design. Private local data and weights in artifacts/ground_field_v2/motion_attention. Publish code, protocols and lightweight aggregates only."
+}
