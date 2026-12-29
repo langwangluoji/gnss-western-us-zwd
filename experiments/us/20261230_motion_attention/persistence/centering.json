@@ -1,0 +1,14 @@
+{
+  "example": {
+    "analytic": 0.0005484482110239125,
+    "wick": 0.0005484482110239134,
+    "common": 0.0
+  },
+  "sources": {
+    "persistence.py": "7bf71d95e981a01f94e3d4e8ddbc9a8085c5db1412312da84061ecf29f20e59b",
+    "pair_center.py": "67bab645f8c32097d30912dedd3d646a58b8b8e01f0f9525fbc4c97e14eb98ab",
+    "centering_design.json": "b0269ca23f1f041741ec1d4c76227258b409224029dbcd7798c7f75904c7c2bc",
+    "persistence/manifest.json": "7f85f954bff53beebbf2964a46b254ec7bbeb8298b228865b74fa4a7b8350548"
+  },
+  "table": "7f6b15b73c74eff3fd18f1aa946874ad10dc0fbdba7c893a65a3c17b973eb3c9"
+}
