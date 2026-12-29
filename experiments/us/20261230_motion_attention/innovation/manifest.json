@@ -1,0 +1,32 @@
+{
+  "sources": {
+    "innovation_design.json": "063cd9f4e8df5c3d520ee7571f6385b769e6936beadb9741cb4874fefa38145c",
+    "innovation_score.py": "8d851c194711a8f8a08638f99bc4247b5b6d5b6ab91547ce37c342780f9cbd36",
+    "conditional_replay.py": "9644f69432c8ed83caf99eabe42fe0b37d9a22d11fa381175499020e0928ee64",
+    "world.py": "7ed9807f0168a010fff3297bdf49548e72bfbabbcba00d34c84e183f5a375581",
+    "predict_motion.py": "94515d8f1d2ac46ccde22891a0e8303d995fef7a224cdfae8b24dc33414b3d48",
+    "synthetic/manifest.json": "5b2e183fcd6d46585f7e838da7c981de266f5f3374c5742baed6233e17d2fcd3",
+    "sampling/risk.csv": "90a3f7db4243dd962f67c071752c681ad8b73584f59646233c4c017998806dfb"
+  },
+  "tables": {
+    "units.csv": "86dfe9395bc761ef722da01489f12cff1eee74ee8169aac0d49dc984502c11a0",
+    "summary.csv": "7bc1c8c6d0a918fdfd156c7d3614c0e3f5d6af6aba86faf2b3cc9a2ba5a70c63",
+    "identity.csv": "14eefdea9796c562d0f008f82e842abc07846606ce4d5dde97e71a12390ef185"
+  },
+  "metadata": {
+    "attention_native_17": "a1bc91b1bf028b6a498497e79010132d4ab20f948a4212b0882b6a5fcd7f830e",
+    "attention_unsigned_17": "99ddc2f0b12ec6d055033b6aeec586b54916f64c2dfaf785193ee738fbf1112e",
+    "attention_signed_17": "7b131f20a1f4c28237236d0727fe840863b278eacda30ba932fcd7db393c69ee",
+    "attention_native_42": "a1349143ed448bb33c31841bfc08a5807b66e4e52d27d924c925d0686a731cd2",
+    "attention_unsigned_42": "5303257c7525617aa4f1f9df334269bfe01761243a4ca52034f87dec8a0ec522",
+    "attention_signed_42": "248e3a9ddf42af4167d307f317dc6db25507f09b572e165deec90e438108b4b3",
+    "111_native_17": "959ed31a8f431fe4fe0dc2b774978a180ff9b443237b439cbabcabb7cf8d0ce9",
+    "111_unsigned_17": "8829b0c25879855ea711b73eddea12ecfd2e754217feff7560a6fdaade59c78c",
+    "111_signed_17": "6148786b9f0283dc5810bfdf82fd72debb47fd30eec9cb297e9e3acf9b5ee10b",
+    "111_native_42": "4c396f28e2b1855ee4f358886870655eab0e903602b25807d3f4a808e99d2a9b",
+    "111_unsigned_42": "5274120f02a2921c379e0903962cf722a1c9b24b8851a249b349b52e25dae1f2",
+    "111_signed_42": "ee946458909b1f12b5c87891843f3358c8acf4e4e85f045221436cd251f9862f"
+  },
+  "replicate": "f83cc6d7282fe0c059e9edb24c72b876f1cbb780a8fa3b5408fb813c0150d7fc",
+  "scope": "Synthetic conditional resampling. In each mask 100 shared and 32 unique reports. Fixed neural fits. Pointwise intervals over 24 templates. Fractions use ratios of means."
+}
