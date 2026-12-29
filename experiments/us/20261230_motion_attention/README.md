@@ -22,6 +22,7 @@
 |实测结果|[站均误差](real_results/means.csv) · [同时区间](real_results/ci.csv) · [近站差值](real_results/contrast_intervals.csv) · [时间分解](temporal_results/)|
 |实测方向信号的替代解释|[相邻时窗](persistence/) · [共同可见时次](reference/) · [四端点数量](support/)|
 |新增报告的价值|[条件副本](innovation/) · [矩估计](moments/) · [幅度与方向](response/) · [投影上限](filter/) · [冻结交叉](crossed/)|
+|总误差与新增报告能否反向变化|[配对分解](PAIRED_GAIN.md) · [八点均值](paired_spatial_mean.csv) · [200 项同时区间](paired_gain.csv)|
 |已知方向概率后还需要哪些历史|[条件仿射投影与方向概率的限制](HISTORY.md) · [完整历史](affine/means.csv) · [所有方向概率函数的上界](scalar/means.csv)|
 |下一阶段研究|[显式观测更新与偏差可核算的评价](NEXT_STUDY.md)，独立设计，尚未启动|
 
@@ -58,6 +59,7 @@ python -B "$m/conditional_filter.py" --verify
 python -B "$m/affine_ceiling.py" --verify
 python -B "$m/scalar_bound.py" --verify
 python -B "$m/crossed_read.py" --tables
+python -B "$m/paired_gain.py"
 ~~~
 
 公开核验包括配对区间、数据来源哈希、解析计算和逐模板结果。四项 CUDA 捕获测试在没有 CUDA 时跳过。核验环境为 Python 3.11.13、PyTorch 2.8.0+cu129、NumPy 2.3.5、SciPy 1.16.3、pandas 2.3.3、pytest 9.0.3 和 Matplotlib 3.10.9。训练和原权重重放另需本机档案，训练使用 RTX 4060 Laptop。图 6 底图和位置数据在本地绘图包内，其余图由公开脚本与表格生成。
@@ -74,5 +76,6 @@ python -B "$m/crossed_read.py" --tables
 |错时观测|asynchronous.py，pair_gate.py，达到门槛后 pair_train.py 和 pair_evaluate.py|
 |实测|transfer.py replay，transfer.py check，transfer.py fit --seed 17 --steps 1000，检查监测值，再运行 transfer.py fit 与 score_real.py|
 |保留本机的权重核验|fit_inventory.py --private，continuity.py --replay|
+|条件副本的空间分解|paired_gain.py --private，读取已存的模拟预测，核对 19,200 项配对量|
 
 实测依赖站组划分、历史抽样、2016–2019 归档和模型文件。公开表格支持指标复核。工程中的原始站点、逐样本输出、权重和未投稿文稿只保存在本机。参见[历史数据复现说明](../20261225_field_learning/REPLICATION_2019.md)。
