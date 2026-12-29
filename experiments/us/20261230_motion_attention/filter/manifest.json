@@ -1,0 +1,19 @@
+{
+  "sources": {
+    "conditional_filter_design.json": "cfb74139690179c3d182c0da09a344c71a8fc0bbf5899bcbacbfbb280a7eea1d",
+    "conditional_filter.py": "3db70cf6bdf49768869ecba9179eb1db9cc6d933fd2d3a85fc1b338d5fd832dc",
+    "response/linear_units.csv": "99c5e457569fb4341463ebabcff2d378b8498cb06769df4b92239fbcd019b8f3",
+    "integral/innovation_units.csv": "5d1ba14c044813b352fd09121b9f682a6756f220d1e02a159c8e9356d6848621",
+    "response_geometry.py": "7d25c9c6bcf3fe2c1cfc0a0fecdc59cd85cbdd853bbed5166e1fe898ef5ec626",
+    "training_moments.py": "45437f0f85326f872e209695af7c3cb4c353f0f425f694c8ada3ca1beb48ef85",
+    "world.py": "7ed9807f0168a010fff3297bdf49548e72bfbabbcba00d34c84e183f5a375581",
+    "posterior_integral.py": "a9cff4abc0488450605ab4eaeb26ffbd2107e2b6fe452ff2b8cae26747f6c020",
+    "cubic.py": "d88040e98b73bd3ed4594f72c0a7f90bf5f8c281ac0bb5669c71fc1f8e6649f6"
+  },
+  "tables": {
+    "units.csv": "4ccecdb2036d2cd18e21dffbf8088f10090b429e67ed64cf9e4939d61f187470",
+    "means.csv": "b444f26bb418cc786e2bd1b0a45ca079b20d809161a25cf6e82138c9fdbbc4ea",
+    "layouts.csv": "739f60800f66cc4da77a79502ff2ba33446019931a8330a6c0ac7f435cce3b0b"
+  },
+  "scope": "Exact known-law response projections for the two original report masks. The gate sees common measurements only. Free matrices per geometry and mask. Nonnegative point response weights are unnormalized, no such restriction on differences."
+}
