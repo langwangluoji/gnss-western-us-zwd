@@ -1,0 +1,49 @@
+{
+  "sources": {
+    "pair_read_design.json": "20f57ea555396d37c01804490a9850e6ced4d7585900524a763f53b8ddd2fe03",
+    "asynchronous_design.json": "481c6a17374c3d3568b641808e3fce58a1862aa53b213e5509280b82544f956a",
+    "asynchronous.py": "5fc9f5359df464d8deeb95117c69926f9afe42920d263b6e8d694b3a994d6e0f",
+    "pair_read.py": "da7b9583110c1a3d1c87c4860378620362873ec6bbe14d841464882b63554347",
+    "motion.py": "32d860c389c841bfcabd521df237d64253875a121556f8b2f95e3ae7e80d220f",
+    "world.py": "7ed9807f0168a010fff3297bdf49548e72bfbabbcba00d34c84e183f5a375581",
+    "architecture.json": "63a4a53a740d224deaabcb146dc7f9cd49bd20ea03aa5bee4175434d9f73648b",
+    "protocol.json": "df9408ef784e7683e003132f529827bdfc29725b59c4accb3f579e801e2d9d3d",
+    "pair_train.py": "d23b26b28728bda7fef0137f224800fef4e86e7b5f4a1adef2dc07192583309a",
+    "pair_gate.py": "f28b4c274bd587254ebbeae108d207cde1220907c9d5abf485bcd6facf114010",
+    "pair_read_results/gate/manifest.json": "2d1db64eb38ea69a6262f7bccd08b681a2ae773d1ccd3ef01a98f7bd913cc557",
+    "fit_motion.py": "d6113a30ab015188f24b173b821ca9f87cca6a64f7d6596d16ee6426c16666da",
+    "pair_evaluate.py": "4be2e21d045477fab68c16a1614f165872cdbf61c2b91c36c064bb75bb21dd39",
+    "predict_motion.py": "94515d8f1d2ac46ccde22891a0e8303d995fef7a224cdfae8b24dc33414b3d48",
+    "pair_score.py": "a84e86b4daae17d07108ca191ace27004daec303fc55f4a391098aad9b208a5e"
+  },
+  "tables": {
+    "means.csv": "073ef5e7632d0b488422323fae7068242ea4154f57394b874497f81b5c17b43a",
+    "layouts.csv": "597953fce020dd251b491eef21dd110bf8a9ce55c0959e452c63c5a1b6028ffc",
+    "units.csv": "e356d15e7a26b5efbe85dc6ba1a0a65a41420aad360514ec8b8afb2f1b37e674",
+    "primary.csv": "519d3d5763d4b06598024d1cd3d85a5ad27ddbbd7c19c2eee1b8c01c35a3fcb8"
+  },
+  "runs": "059e7a46263db084442cf24f39e9e9319fbf7c416d0e7dd1e06e568fb8283541",
+  "predict_hashes": {
+    "attention_native_17": "9427b0c8649b14550e6a3d0619fb4efd1790c47d432ac7c6a939b26caffef2a4",
+    "attention_native_42": "fd098cb8ecba5c1f7d55321c888be60ab3b90745020a4f8bd2c479ed6f80da44",
+    "attention_rectangle_17": "a72b246ed6c13f37a1fb544ec0949e61ec680eef749ba873c2a521c535dbc508",
+    "attention_rectangle_42": "21647d9675c6088f2927aa311fb4418c7550aee219358eb5831ddc706d5a753a",
+    "attention_pair_U_17": "fce42bd35fd352d4d6636f1d2913963cbfce7286a1919173a5b3c5649aad82da",
+    "attention_pair_U_42": "f942042646fb264078048448a59286448a5608c177814d6781800eb57449c54b",
+    "attention_pair_S_17": "7a90e5967b46e6308af5bfa68e4a7db05458bb67df487815a484d9e32935d6f3",
+    "attention_pair_S_42": "2956189c61001551ad68e8e64419e7b1d78f3628b159665bb114a32445bf52bb",
+    "111_native_17": "2b42fc2d7f0e2a7d288863ddc384b9c5196d520ca7598c4f2f5302dcba63b5e7",
+    "111_native_42": "2db2cc5ba2eefa44b484caa0ab0d959415eda84fe1471c49c7b486911a2e0c92",
+    "111_rectangle_17": "5a16528943bc287c7bd6ab85aaf2e6f4e6d89e3020f7fa645ccef43b7c8ac7fb",
+    "111_rectangle_42": "a086aced66f5af69558584208fbcbf1a6f7f426342bb6a2d7daf32e4f535a7ad",
+    "111_pair_U_17": "cd740f368912f8332df1768e00654a4956f6f67404b11f218edda19b542cef56",
+    "111_pair_U_42": "94d4822eb92ea1dc5f08818c79aac4d8ca6597c84d8b8182310f360f547c5a65",
+    "111_pair_S_17": "4f66b661f52e293202b437a3b099a97c70ae74fffad6f70b59c799d39f7ec4b8",
+    "111_pair_S_42": "e6fc563a51013fc4cc49c65d38a08579dd98b89a329a140800339e3186444191"
+  },
+  "mechanism": true,
+  "native": true,
+  "overall": true,
+  "scope": "Independent synthetic correction only. Three-report staggered, zero-lead point excess, six simultaneous contrasts. 2 seeds, 2 geometries, 24 templates. Diagnostics descriptive. No GNSS observations.",
+  "private": "231be80077ac57771d49908d9b25d36b3ea79e095fa7262d555a22ce306e4e15"
+}

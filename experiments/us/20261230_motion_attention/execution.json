@@ -1,0 +1,106 @@
+{
+  "sources": {
+    "synthetic/runs.json": "8da5f998d9478a06dd66ec6ed37ea5f96808ac06de9b1ee1a1d92962167d869c",
+    "matched/runs.json": "a07571d3b7971895feb9a1a0dc23c8979bd8c7e151c3d02d74ed311945130d10",
+    "pair_read_results/runs.json": "059e7a46263db084442cf24f39e9e9319fbf7c416d0e7dd1e06e568fb8283541",
+    "real_results/scores.json": "2cfbd4a9cc5d37d990b98e2556884480424eb51d24ccb11614dd62b5d1da57fb",
+    "fit_inventory.py": "6773893fe95274d1487af73a6c9a498555923eef87d53f236fee83c34d46ab74"
+  },
+  "stages": {
+    "gnss": {
+      "fits": 8,
+      "updates": 208000,
+      "seconds": 4709.546,
+      "peak_bytes": 1020093440
+    },
+    "M": {
+      "fits": 12,
+      "updates": 96000,
+      "seconds": 1128.366,
+      "peak_bytes": 420790784,
+      "max_checkpoint_C": 65
+    },
+    "G": {
+      "fits": 12,
+      "updates": 96000,
+      "seconds": 1119.472,
+      "peak_bytes": 420790784,
+      "max_checkpoint_C": 65
+    },
+    "asynchronous": {
+      "fits": 16,
+      "updates": 128000,
+      "seconds": 1497.436,
+      "peak_bytes": 488948224,
+      "max_checkpoint_C": 65
+    }
+  },
+  "gnss": [
+    {
+      "name": "111_U_17",
+      "seconds": 638.765,
+      "peak": 853138432,
+      "receipt": "44b7906fa755959a80b38fbd24653a3f18c584b16daa2fbc8c5ae7ad5b4eb2af",
+      "pilot": "aa8291a2f923076dd2174bcf4153cfa69d0858c3cf5efd805707e6edaffb5b69",
+      "weights": "163a6adfc828e1d3b867a64df7365267fc9efe310d1c73f13b4e341ca71ccff0"
+    },
+    {
+      "name": "111_U_42",
+      "seconds": 614.64,
+      "peak": 870308864,
+      "receipt": "42c3116d6a2455cce41fd8087d0801680072c2c3270970083409b5b0b88521eb",
+      "pilot": null,
+      "weights": "22d6dcf84f91e1e4a8d08a21666b2438b68afe05923cd4482b58b6d820dac4da"
+    },
+    {
+      "name": "111_S_17",
+      "seconds": 652.562,
+      "peak": 891244544,
+      "receipt": "8c14fe87bf181a5fb5b52a59971baf8b361f17264d4a93218ae0632811b2147b",
+      "pilot": "92a4b772bb9cb08072f1785465ae04c8af88cb703cde40e13e9b8321e9733e1e",
+      "weights": "0b003abb87caf316e984fdec0bdcb5eb1689ea6d1e1235e85d8054db74c753e8"
+    },
+    {
+      "name": "111_S_42",
+      "seconds": 613.391,
+      "peak": 904387584,
+      "receipt": "3de1859478ee18f4ece7647868c13de951924cc2a8f48318e80be32922a8debc",
+      "pilot": null,
+      "weights": "b0a21c5380c3201d41c4d807ee246223fcf127a0bb5d43d4bad938223771de22"
+    },
+    {
+      "name": "attention_U_17",
+      "seconds": 551.0,
+      "peak": 997413376,
+      "receipt": "d68b37fdfaaeebbfbddeff85a42f90e8757e23097a27972ff6635e4b7b6116af",
+      "pilot": "c0c918b0864e2d9bbc3eac0c5fde3732c46cd5ea684024cfeb26aae6b18d5bc6",
+      "weights": "698a7f9b7885a0bcac95fa67d4a78f14c0995615f58269b8da73c93e7705fb86"
+    },
+    {
+      "name": "attention_U_42",
+      "seconds": 542.766,
+      "peak": 986014720,
+      "receipt": "01af063a9f44f3314964f6b6615d8495289852b0a8488c4b77c89653d077e243",
+      "pilot": null,
+      "weights": "36415ca39a2cdc7e42aa487239073ca5b9a07115bfd6dd70153b6a5d127bc7f5"
+    },
+    {
+      "name": "attention_S_17",
+      "seconds": 555.031,
+      "peak": 1006946304,
+      "receipt": "7a25a9f3f48db50f5c2503a5e12f323184d866a87e3f7a6fed02968df4748d24",
+      "pilot": "65452fdb549bf8894faf10941e55268a21c8c0c0628b7f21272fb2ea765437d2",
+      "weights": "219611103332afb12e6de17c81ad821b52fdf57404a3a7e3d28181c9f078787a"
+    },
+    {
+      "name": "attention_S_42",
+      "seconds": 541.391,
+      "peak": 1020093440,
+      "receipt": "fd2dadc785a912b488a7024d06be6d18327d457bdafe6904e29c6dc904a3ca73",
+      "pilot": null,
+      "weights": "eef528400a93966bde492abfb49aacd8d4a1d0ce35fe3342d992560ff89db2e3"
+    }
+  ],
+  "seconds": 8454.82,
+  "scope": "Full fits only. Four archived GNSS native replays and six three-coefficient gate fits are separate. Trainer times include GNSS pilot prefixes once. Data generation, separate evaluations and reporting are outside these times."
+}
