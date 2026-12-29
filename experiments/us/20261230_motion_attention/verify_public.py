@@ -72,7 +72,10 @@ def verify_runs(directory):
                 check("../20261229_attention_field/real_models.py", h)
             elif p != "export":
                 check(p, h)
-    assert len(records) == (12 if directory == "synthetic" else 24)
+    assert (
+        len(records)
+        == {"synthetic": 12, "matched": 24, "pair_read_results": 16}[directory]
+    )
 
 
 def verify_synthetic():
@@ -204,13 +207,204 @@ def verify_capacity():
     np.testing.assert_allclose(original[expected.columns], expected)
 
 
+def verify_sampling():
+    verify_files("sampling")
+    support = csv("sampling/support.csv")
+    assert len(support) == 192
+    assert (support.total == 132).all() and (support.across == 7484).all()
+    assert (support.groupby(["template", "layout"])["mask"].nunique() == 2).all()
+    data = csv("sampling/units.csv")
+    out = csv("sampling/risk.csv").query("h==0 and output=='point'")
+    keys = ["backbone", "arm", "contrast"]
+    assert len(data) == 288
+    for x in (data, csv("sampling/means.csv")):
+        np.testing.assert_allclose(x.posterior, x.known + x.ambiguity, atol=1e-10)
+        np.testing.assert_allclose(x.risk, x.excess + x.posterior, atol=1e-10)
+    metrics = ["known", "ambiguity", "posterior", "excess", "risk", "realized"]
+    idx = np.random.default_rng(831094).integers(24, size=(4096, 24))
+    for key, x in data.groupby(keys):
+        w = x.set_index("template").sort_index()
+        assert list(w.index) == list(range(200, 224))
+        samples = w[metrics].to_numpy()
+        sim = samples[idx].mean(1)
+        expected = np.vstack(
+            [samples.mean(0), np.quantile(sim, [0.025, 0.975], axis=0)]
+        )
+        obs = out.set_index(keys).sort_index().loc[key].set_index("metric")
+        np.testing.assert_allclose(
+            expected.T, obs.loc[metrics, ["effect", "lo", "hi"]], atol=1e-10
+        )
+
+
+def verify_innovation():
+    verify_files("innovation")
+    data = csv("innovation/units.csv")
+    keys = ["backbone", "arm", "output", "h"]
+    result = (
+        csv("innovation/summary.csv").set_index(keys + ["mask", "metric"]).sort_index()
+    )
+    assert len(data) == 2304 and len(result) == 648
+    for a, b in (
+        (data.useful, 2 * data.alignment - data.response),
+        (data.information - data.useful, data.missed),
+        (data.common + data.missed, data.excess),
+    ):
+        np.testing.assert_allclose(a, b, atol=1e-10)
+    assert (data.alignment**2 <= data.response * data.information + 1e-10).all()
+    assert (
+        data.groupby(["template", "mask", "output", "h"]).information.std().max()
+        < 1e-10
+    )
+    cols = [
+        "information",
+        "response",
+        "alignment",
+        "missed",
+        "common",
+        "useful",
+        "excess",
+        "one_draw",
+    ]
+    idx = np.random.default_rng(811091).integers(24, size=(4096, 24))
+    weights = np.array([np.bincount(x, minlength=24) for x in idx]) / 24
+    for key, group in data.groupby(keys):
+        values = {}
+        for mask, rows in group.groupby("mask"):
+            assert (
+                len(rows) == 48 and (rows.groupby("template").seed.nunique() == 2).all()
+            )
+            array = rows.groupby("template")[cols].mean().to_numpy()
+            t = np.vstack([array.mean(0), weights @ array])
+            values[mask] = np.column_stack([t, t[:, 5] / t[:, 0]])
+            assert (values[mask][:, -1] <= 1 + 1e-10).all()
+        values["block_minus_spread"] = values["block"] - values["spread"]
+        for mask, y in values.items():
+            expected = np.vstack([y[0], np.quantile(y[1:], [0.025, 0.975], axis=0)])
+            rows = result.loc[(*key, mask)].loc[
+                cols + ["fraction"], ["estimate", "lo", "hi"]
+            ]
+            np.testing.assert_allclose(expected.T, rows, atol=1e-10)
+    audit = csv("innovation/identity.csv").set_index(keys)
+    np.testing.assert_allclose(
+        audit.residual, audit.estimate + audit.effect, atol=1e-10
+    )
+    measured = result.xs(
+        ("block_minus_spread", "information"), level=["mask", "metric"]
+    )
+    np.testing.assert_allclose(audit.estimate, measured.loc[audit.index, "estimate"])
+    ref = (
+        csv("sampling/risk.csv")
+        .query("contrast=='mask' and metric=='posterior'")
+        .set_index(keys)
+    )
+    np.testing.assert_allclose(audit.effect, ref.loc[audit.index, "effect"])
+
+
+def verify_asynchronous():
+    verify_files("asynchronous")
+    units = csv("asynchronous/units.csv")
+    ranks = csv("asynchronous/ranks.csv")
+    assert len(units) == 288 and len(ranks) == 12
+    supported = ranks.query("layout!='line'")
+    for k in ("cross_8_full", "cross_12_full", "joint_8_full", "joint_12_full"):
+        assert (supported[k] == 384).all()
+    assert (
+        supported.remaining_curvature_min.min() > 0
+        and supported.remaining_prediction_min.min() > 0
+    )
+    assert (ranks.query("layout=='line'").cross_12_full == 0).all()
+    assert (units.query("pattern=='staggered'").all_rectangles == 0).all()
+    assert units.query("pattern=='staggered' or reports==2").evidence_rms.max() < 1e-11
+    assert np.allclose(units.query("layout=='line'").raw_accuracy, 0.5)
+    assert np.allclose(units.query("layout=='line'").raw_gain, 0)
+    draws = np.random.default_rng(773691).integers(24, size=(4096, 24))
+    table = csv("asynchronous/summary.csv").set_index(
+        ["layout", "reports", "pattern", "metric"]
+    )
+    assert len(table) == 144
+    for (geo, n), frame in units.groupby(["layout", "reports"]):
+        for col in table.index.unique("metric"):
+            x = frame.pivot(index="template", columns="pattern", values=col)
+            w = x.assign(staggered_minus_grouped=x.staggered - x.grouped)
+            assert list(w.index) == list(range(700, 724))
+            for pattern, values in w.items():
+                arr = values.to_numpy()
+                lo, hi = np.quantile(arr[draws].mean(1), [0.025, 0.975])
+                np.testing.assert_allclose(
+                    table.loc[(geo, n, pattern, col)], [arr.mean(), lo, hi], atol=1e-10
+                )
+    receipt = verify_files("pair_read_results/gate")
+    g = csv("pair_read_results/gate/units.csv")
+    keys = ["read", "mask", "seed"]
+    assert len(g) == 1152 and (g.groupby(keys).size() == 48).all()
+    u = g.groupby(keys).mean(numeric_only=True).drop(columns="template")
+    u["recovery"] = 1 - u.regret / u.equal
+    reported = csv("pair_read_results/gate/summary.csv").set_index(keys).sort_index()
+    np.testing.assert_allclose(u[reported.columns], reported, atol=1e-10)
+    np.testing.assert_allclose(
+        u.loc[("rectangle", "staggered3"), "recovery"], 0, atol=1e-10
+    )
+    assert receipt["trigger"] == bool(
+        (u.loc[("pair", "staggered3"), "recovery"] >= 0.1).all()
+    )
+
+
+def verify_pairs():
+    name = "pair_read_results"
+    info = verify_files(name)
+    verify_runs(name)
+    df = csv(name + "/units.csv")
+    table = csv(name + "/primary.csv")
+    assert len(table) == 6 and len(df) == 384 and len(info["predict_hashes"]) == 16
+    np.testing.assert_allclose(
+        df.gate_reverse, 2 * (df.gate_zero + df.energy), atol=1e-9
+    )
+    assert df.query("arm=='rectangle'").energy.max() < 1e-10
+    means = csv(name + "/means.csv").query(
+        "mask=='staggered3' and law=='M' and output=='point' and h==0"
+    )
+    keys = ["arm", "backbone", "seed"]
+    check = means.set_index(keys).sort_index()
+    raw = df.groupby(keys).mean(numeric_only=True).drop(columns="template")
+    np.testing.assert_allclose(check[raw.columns], raw, atol=1e-10, equal_nan=True)
+    arrays = []
+    for row in table.itertuples():
+        block = df[df.backbone == row.backbone].pivot(
+            index=["template", "seed"], columns="arm", values="excess"
+        )
+        d = (block.pair_S - block[row.control]).unstack("seed")
+        assert list(d.index) == list(range(900, 924))
+        np.testing.assert_allclose([row.delta17, row.delta42], d.mean(0), atol=1.0e-10)
+        arrays.append(d.mean(1).to_numpy())
+        rel = -100 * d.mean().mean() / block[row.control].mean()
+        np.testing.assert_allclose(row.percent, rel, atol=1.0e-10)
+        assert row.passes == bool(
+            row.hi < 0 and d.mean().max() < 0 and (row.control == "native" or rel >= 1)
+        )
+    np.testing.assert_allclose(
+        bands(np.stack(arrays, 1), 117314), table[["effect", "lo", "hi"]], atol=1.0e-10
+    )
+    assert info["mechanism"] == bool(table[table.control != "native"].passes.all())
+    assert info["native"] == bool(table[table.control == "native"].passes.all())
+    assert info["overall"] == bool(table.passes.all())
+
+
 if __name__ == "__main__":
     if not __debug__:
         raise RuntimeError("run without -O")
     verify_analytic()
     verify_capacity()
+    verify_sampling()
+    verify_asynchronous()
+    print("Matched masks, asynchronous schedules and fixed-expert gate verified")
     print("Analytic, ambiguity, probability and reference checks passed")
     print("Synthetic contrasts passing:", verify_synthetic(), "of 8")
     if (ROOT / "matched/manifest.json").exists():
         verify_matched()
         print("Matched-law estimates and six intervals verified")
+    if (ROOT / "innovation/manifest.json").exists():
+        verify_innovation()
+        print("Conditional replay identities and 648 paired intervals verified")
+    if (ROOT / "pair_read_results/manifest.json").exists():
+        verify_pairs()
+        print("Two-endpoint network test and simultaneous contrasts verified")
