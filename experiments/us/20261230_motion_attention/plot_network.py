@@ -23,7 +23,14 @@ from plot_style import (
 from plot_control import forest
 
 
-def network(ax):
+def geometry():
+    # A local figure bundle can carry only the map and projected plot coordinates.
+    portable = HERE / "figure_geometry.json"
+    if portable.exists():
+        geo = json.loads(portable.read_bytes())
+        fit, dev = (pd.DataFrame(geo[k], columns=["x", "y"]) for k in ("fit", "dev"))
+        assert len(fit) == 908 and len(dev) == 223
+        return geo["atlas"], fit, dev
     root = HERE.parents[2] / "artifacts/ground_field_v2"
     atlas = json.loads((root / "field_learning/manuscript/atlas.json").read_bytes())
     split = pd.read_csv(root / "data_v1/split.csv")
@@ -35,6 +42,11 @@ def network(ax):
     assert len(fit) == 908 and len(dev) == 223
     assert fit.physical_group.nunique() == 891 and dev.physical_group.nunique() == 217
     assert not set(fit.physical_group) & set(dev.physical_group)
+    return atlas, fit, dev
+
+
+def network(ax):
+    atlas, fit, dev = geometry()
     ax.set(xlim=(-780, 795), ylim=(-1060, 1410), aspect="equal", facecolor="#DEEDF6")
     for ring in atlas["land"]:
         ax.add_patch(Polygon(ring, fc="#FBFAF7", ec="none"))

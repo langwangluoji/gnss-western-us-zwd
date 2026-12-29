@@ -1,0 +1,14 @@
+{
+  "sources": {
+    "real_results/scores.json": "2cfbd4a9cc5d37d990b98e2556884480424eb51d24ccb11614dd62b5d1da57fb",
+    "verify_real.py": "2444e1ff93d2365a23502820ea0122fc7a02be7f0811dc865c680c36fcc2fc2b",
+    "temporal_audit.py": "3ba3c58e746901dfc7c4dcd21fe521c7ff17a56b092a97dee05e2ccf4135abda",
+    "../20261229_attention_field/temporal_decomposition.py": "abfdcf40811dedc130047b0f493cc57386377da0a4ef50ee425427b0507facf6",
+    "../20261229_attention_field/temporal_results/decomposition.csv": "a7a3fab17d085a7283cfa1919f2fdcdae642f91393b9945fb2685f4741653840"
+  },
+  "tables": {
+    "decomposition.csv": "4f30c82c60d46e7166b8dc325ad21e995c2eb6a7793e1db05f76c038ad64e80a",
+    "layouts.csv": "ac699beb71667c901b9a56985b619eac6be4e954f410d4246c6798bb3f2ae14e"
+  },
+  "scope": "2019 development only, error = prediction - observation. Station-mean squared bias, between-month and within-month error variance differences divided by the sum of RMSEs per member, layout and station, then averaged. Demeaning uses observed errors retrospectively. No recalibration."
+}
