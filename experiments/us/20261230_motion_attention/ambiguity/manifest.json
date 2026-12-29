@@ -1,0 +1,14 @@
+{
+  "sources": {
+    "ambiguity_design.json": "4488b985b042a05902655754c20d3876ace2ffdc14e5bbd73e134ef2058ce4c9",
+    "ambiguity.py": "4504694445674f9709e7b1cf37e508601880da8a3738b03dbaf624f88be83976",
+    "panel_motion.py": "42d3925f07a1e5bea44b7f1b6197826d58a5bc403d898891db676d5dd0cff201",
+    "world.py": "7ed9807f0168a010fff3297bdf49548e72bfbabbcba00d34c84e183f5a375581",
+    "mechanism/gate.json": "ea490adccf044b41842c555b903545c86797b4063364b232b80ffe7be8d42cd7"
+  },
+  "raw": "cf484dfe995071d5e36d7d84ca155f70324a1952a3be5a80ef1e834cd5e4ca0f",
+  "tables": {
+    "width.csv": "e17571b72f7b29452a6528ff875754f7070363bb269cc83d2ed4596caf9ca914",
+    "cue.csv": "93c260d241dbc6d9b993be942c51f17847dd5aa113dceb1e41b8e59d9d680af8"
+  }
+}
