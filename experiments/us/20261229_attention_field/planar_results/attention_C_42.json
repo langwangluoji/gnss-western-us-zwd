@@ -1,0 +1,23 @@
+{
+  "backbone": "attention",
+  "variant": "C",
+  "seed": 42,
+  "updates": 5000,
+  "lock": "13705de2e1ffc94e3d8048647105be6d560f546982104403782815e3b270a170",
+  "checkpoint": "25b5944c0b1eabae27fbaf8226d0bc94446294bd8bb7d447e86f1bf7081fdabe",
+  "train": "47768b38f917fb10717f816f44d8cdb1a01bcf20ffa5d124ed8c38b0d63985f5",
+  "dev": "ac193b152bcedd0bdb2c102ccd1bb8332e4e33244e00bfc2e4eb36778185cadf",
+  "peak_allocated": 223763968,
+  "measured_chunks_s": 56.90499999999997,
+  "last_session_s": 61.17100000000005,
+  "gate_norm": 0.28794845938682556,
+  "dev_rmse": [
+    11.308509826660156,
+    11.709817886352539,
+    12.590824127197266,
+    13.255528450012207,
+    13.41286563873291,
+    13.565156936645508,
+    14.089536666870117
+  ]
+}

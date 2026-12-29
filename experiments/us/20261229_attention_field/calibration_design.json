@@ -1,0 +1,15 @@
+{
+  "id": "attention_field_2019_frozen_gaussian_marginals",
+  "status": "Exploratory development diagnostic of the twelve terminal fits. Preserve all fitted network parameters. No recalibration, threshold search, model selection or new labels.",
+  "models": ["111", "attention", "111_C", "111_D", "attention_C", "attention_D"],
+  "seeds": [17, 42],
+  "steps": 26000,
+  "panel": "Same three 182-code layouts and 180 development origins in 2019 as read_intervention.py. Reuse the original batches of six origins and the original order of all 223 development codes. Every replay must reproduce all archived mean errors exactly, including the missing record mask.",
+  "valid_per_lead": [33214, 33215, 33230, 33197, 33175, 33159, 33176],
+  "distribution": "Use the final network return (mu, level, (s, r, f)). The conditional marginal for each station and lead is Gaussian with mean 45*mu + 80 mm and standard deviation s in mm. Use s after the graph joint update. The reference innovation scale belongs to a separate training objective. The dependence parameters r and f enter cross-record correlations.",
+  "evidence": "The Gaussian marginal loss in ../20261216_v39_history/dynamics.py risk uses log(s)+0.5*(45*(pred-target)/s)^2. See ../20261216_v40_evolution/evolution.py and ../20261217_v48_joint/joint.py for graph scaling, ../20261225_field_learning/attention_model.py for attention scaling and ../20261216_v310_transport/transport.py for composite scoring.",
+  "aggregation": "Score each prediction separately. Pool all valid station-origin-lead records across three layouts, for each seed and then both seeds together. Cases count distinct station-origin-lead records before replication. Records include each layout and seed. The same observations recur under different layouts, seeds and models. now is lead zero, h1 through h6 are separate leads and future pools leads 1 through 6. This record-weighted RMSE differs from the primary station-macro endpoint.",
+  "metrics": "Signed error e equals prediction minus observation in mm. z=e/s. Report mean and root mean square of s, bias, root mean square error, mean, population standard deviation and root mean square of z, central Gaussian 50%, 90% and 95% empirical coverage as fractions, mean Gaussian CRPS in mm and mean negative log density in nats for observations in mm. The RMS of s is comparable to pooled RMSE under calibration.",
+  "sigma_edges_mm": [0, 5, 8, 10, 12, 15, 20],
+  "reliability": "Fixed lower-inclusive sigma bins, open to infinity above the last edge. Report raw prediction counts and the same scores by model for both seeds together at now and future. Empty bins have blank scores. Bin membership can differ across predictions for one observation. The summaries assess marginal distributions only."
+}

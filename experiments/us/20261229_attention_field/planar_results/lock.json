@@ -1,0 +1,27 @@
+{
+  "source": {
+    "planar_field.py": "662d57f1cf47de655fbedb3ee59357e8f7f1b4563ec094d1dfa29549347d0245",
+    "planar.py": "bce2c33e5de55be039f9261ea279cb45fc8a37fe699c4bc9ff8f2fea9ff20d52",
+    "real_models.py": "da3ce4abe269aad2320ca79be4c360299db952b780ccac4ae9dfee362410a440",
+    "planar_design.json": "8939a54d1e75d0012380788d069a1291566813eb2da89475aafff6d930b1fc68",
+    "exported_core": "2d5eb0161cb9ae068efa751f2dfe7e1b07691a70bd68512379ea0312efbfddaa"
+  },
+  "scores": "9f8a1e60a9b8b2b92003be761f9cc41267b54ac25414746488bf600726b75bac",
+  "weights": {
+    "attention_C_17": "757d0e99c32943a5154748602957a13a5a17a852da77ca034780fcadfbd4b120",
+    "attention_C_42": "25b5944c0b1eabae27fbaf8226d0bc94446294bd8bb7d447e86f1bf7081fdabe",
+    "attention_D_17": "25ab676b6b9526874f840adf233dcae60c8826728638383d86c0b83d124c6cb6",
+    "attention_D_42": "de978be2d85497e216239dcaecffe673050d75dbd1c7eb35ae219c4174e380df",
+    "111_C_17": "0c056e7eb36072014492d809eabe3f62fc77f2b3fb65461e475bd983f5eba449",
+    "111_C_42": "3d7c7c4e1fe112acc0fe1d4d8ac3db72584e73d17896d93f741f05f8916d7a8d",
+    "111_D_17": "baf889c50bf8fb8c5aff53964f51f29b29c6b4eec872c36704d3aef95a5b4552",
+    "111_D_42": "26f83a63abdd57c6ad14a074aed8c5a96922136b84349261737acf1bdb4c1757"
+  },
+  "templates": [
+    80,
+    81
+  ],
+  "reps": 256,
+  "seed": 98608,
+  "bootstrap_seed": 99375
+}
