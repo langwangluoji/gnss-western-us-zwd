@@ -1,0 +1,20 @@
+{
+  "sources": {
+    "affine_design.json": "a06bc09c8d489c24e88cb4e4f99af1d7f54ca614760669f2353ef05ec14e9e08",
+    "affine_ceiling.py": "e96d3267cb02cba64a7e0602723ec3b74ec0558cbc7816e4de879233aa0173e0",
+    "filter/units.csv": "4ccecdb2036d2cd18e21dffbf8088f10090b429e67ed64cf9e4939d61f187470",
+    "conditional_filter.py": "3db70cf6bdf49768869ecba9179eb1db9cc6d933fd2d3a85fc1b338d5fd832dc",
+    "posterior_integral.py": "a9cff4abc0488450605ab4eaeb26ffbd2107e2b6fe452ff2b8cae26747f6c020",
+    "response_geometry.py": "7d25c9c6bcf3fe2c1cfc0a0fecdc59cd85cbdd853bbed5166e1fe898ef5ec626",
+    "training_moments.py": "45437f0f85326f872e209695af7c3cb4c353f0f425f694c8ada3ca1beb48ef85",
+    "cubic.py": "d88040e98b73bd3ed4594f72c0a7f90bf5f8c281ac0bb5669c71fc1f8e6649f6",
+    "world.py": "7ed9807f0168a010fff3297bdf49548e72bfbabbcba00d34c84e183f5a375581",
+    "protocol.json": "df9408ef784e7683e003132f529827bdfc29725b59c4accb3f579e801e2d9d3d"
+  },
+  "tables": {
+    "units.csv": "11f7e15ed961385a1c07cbf0716d031e2a9e01921dffc449d65a1df7dca9d852",
+    "means.csv": "a8a21d35ce3937c698f561447126b15b3b9c2c84e164c81a854288d3b95598f8",
+    "layouts.csv": "87d4475ead3747c6e2e646bb10206229828e5937d0db17e57daa162485bc7d9a"
+  },
+  "scope": "Known-law projections on fixed synthetic designs. Monte Carlo SE for outer integration only. No fitting or GNSS inference."
+}

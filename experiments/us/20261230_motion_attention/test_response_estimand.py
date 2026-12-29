@@ -48,3 +48,21 @@ def test_conditional_response_and_quadratic_bias():
             <= bias
             <= ip(m, m) + 1e-12
         )
+
+    # The paired score is invariant to arbitrary context-only intercepts
+    # and to subtracting any context-only prediction of the added reports.
+    def useful(y):
+        return risk(mean(y)) - risk(y)
+
+    v = np.array([[[0.4, 0.1]], [[-0.1, 0.35]]])
+    k = np.array([[[1.1, -0.8]], [[0.7, 1.3]]])
+    other = u + k * (f - mean(f) - v)
+    np.testing.assert_allclose(useful(other), useful(k * f), atol=1e-13)
+    np.testing.assert_allclose(useful(f + u), h, atol=1e-13)
+    assert abs(risk(other) - risk(k * f)) > 1e-3
+    d, t = f - other, 2 * x - f - other
+    delta = h - useful(other)
+    for a, b in ((0 * u, v), (u, 0 * v), (u, v), (u, -v)):
+        proxy = ip(d - mean(d) - a, t - mean(t) - b)
+        np.testing.assert_allclose(proxy - delta, ip(a, b), atol=1e-13)
+        assert abs(proxy - delta) <= np.sqrt(ip(a, a) * ip(b, b)) + 1e-12
