@@ -1,0 +1,19 @@
+{
+  "sources": {
+    "scalar_bound_design.json": "735348c6920fc7ec1b33515c059107f82a91ad5181f3c1ad8a5abc10eea047df",
+    "scalar_bound.py": "de0363d4d948f2d883f76ed47e46938963defc998a18e5e509988cb3a9117a53",
+    "affine_ceiling.py": "e96d3267cb02cba64a7e0602723ec3b74ec0558cbc7816e4de879233aa0173e0",
+    "affine/units.csv": "11f7e15ed961385a1c07cbf0716d031e2a9e01921dffc449d65a1df7dca9d852",
+    "affine/manifest.json": "30ab65b5e7a7fdb7cdeca7f1a8e37daadedf6134c151ff2470a9c372cc01ef6c",
+    "conditional_filter.py": "3db70cf6bdf49768869ecba9179eb1db9cc6d933fd2d3a85fc1b338d5fd832dc",
+    "training_moments.py": "45437f0f85326f872e209695af7c3cb4c353f0f425f694c8ada3ca1beb48ef85",
+    "world.py": "7ed9807f0168a010fff3297bdf49548e72bfbabbcba00d34c84e183f5a375581",
+    "protocol.json": "df9408ef784e7683e003132f529827bdfc29725b59c4accb3f579e801e2d9d3d"
+  },
+  "tables": {
+    "units.csv": "d307b5bf06ec3c25692be49f2639bc6b5bc45153a39ac2c83cf86ffe94ddaa77",
+    "means.csv": "722c923e210db458e4bd31466d3924b52a07c3869a101d7c954419bd5491a7e2",
+    "layouts.csv": "5d0ebe10d2b3e818d1e1399992d26c27aa5ae99db5a216950ae093d31da5ed92"
+  },
+  "scope": "Fixed-design numerical upper bound on slopes measurable with respect to E[S|C]. No fitted model. Integration SE only."
+}

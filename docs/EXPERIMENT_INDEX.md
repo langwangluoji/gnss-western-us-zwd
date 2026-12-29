@@ -1,5 +1,7 @@
 # 实验索引
 
+- 2026-12-30　[连续场中的运动辨识与注意力](../experiments/us/20261230_motion_attention/) · [理论](../experiments/us/20261230_motion_attention/THEORY.md) · [同协方差对照](../experiments/us/20261230_motion_attention/matched/) · [新增报告](../experiments/us/20261230_motion_attention/READOUT.md) · [错时对照](../experiments/us/20261230_motion_attention/ASYNC.md) · [GNSS 同时区间](../experiments/us/20261230_motion_attention/real_results/ci.csv) · [48 次拟合](../experiments/us/20261230_motion_attention/execution.json) · [下一项设计](../experiments/us/20261230_motion_attention/NEXT_STUDY.md)。
+
 - 2026-12-30　注意力研究补充 · [站均偏差和月内波动](../experiments/us/20261229_attention_field/temporal_results/) · [时空差值的概率评分](../experiments/us/20261229_attention_field/joint_results/) · [新位置元数据](../experiments/us/20261229_attention_field/site_metadata.json)。
 
 - 2026-12-29　[共享与目标条件时间注意力](../experiments/us/20261229_attention_field/) · [数学推导](../experiments/us/20261229_attention_field/THEORY.md) · [受限容量](../experiments/us/20261229_attention_field/line_results/capacity.csv) · [二维平移](../experiments/us/20261229_attention_field/planar_results/primary.csv) · [真实 GNSS 开发](../experiments/us/20261229_attention_field/real_results/means.csv) · [冻结干预](../experiments/us/20261229_attention_field/read_results/) · [边际校准](../experiments/us/20261229_attention_field/calibration_results/) · [计算开销](../experiments/us/20261229_attention_field/resources/cost.json)。

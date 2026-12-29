@@ -1,3 +1,9 @@
+## 2026 年 12 月 30 日 · 方向辨识与新增报告的价值
+
+[研究记录与结果](../experiments/us/20261230_motion_attention/)共 48 次完整训练，40 次受控模拟，8 次真实 GNSS。2016–2018 年拟合，已暴露的 2019 年开发面板按 182 个计划参考站评价。原生图网络 111 当前站均 RMSE 为 9.357 mm。带方向分支的图网络为 9.344 mm，差值 −0.013 mm，同时 95% 区间 [−0.061, +0.036] mm。未达到 0.10 mm 的采用门槛，保留原生 111。没有启用新确认样本。
+
+[相同协方差的两类场](../experiments/us/20261230_motion_attention/SPECIFICITY.md)分开检验可辨识性与预测收益。[错时报送试验](../experiments/us/20261230_motion_attention/ASYNC.md)证明四端点规则可能完全失去方向信号。两端点修正在移动模拟中降低两种骨干的当前超额误差，零平移时有代价，仅作模拟结论。[新增观测分解](../experiments/us/20261230_motion_attention/READOUT.md)显示，预测是否按合适的幅度与空间方式响应新增报告可单独检验。[下一项设计](../experiments/us/20261230_motion_attention/NEXT_STUDY.md)保留两套骨干及同信息几何对照，尚未启动。
+
 ## 2026 年 12 月 29 日 · 目标条件化的时间注意力
 
 12 月 30 日补充核验。[原图的差值概率预测](../experiments/us/20261229_attention_field/joint_results/differences.csv)在相同单站分布下，保留关联比假定独立给出更低的近站差值 CRPS，分别为 3.913 与 4.068 mm。近站差值的 90% 区间覆盖率为 95.94%，仍偏宽。[目录核查](../experiments/us/20261229_attention_field/site_metadata.json)在原边界内找到了 22 个符合间距条件的边缘候选位置，未读取这些位置的观测，尚无新独立评价。
