@@ -24,6 +24,7 @@
 |新增报告的价值|[条件副本](innovation/) · [矩估计](moments/) · [幅度与方向](response/) · [投影上限](filter/) · [冻结交叉](crossed/)|
 |总误差与新增报告能否反向变化|[配对分解](PAIRED_GAIN.md) · [八点均值](paired_spatial_mean.csv) · [200 项同时区间](paired_gain.csv)|
 |已知方向概率后还需要哪些历史|[条件仿射投影与方向概率的限制](HISTORY.md) · [完整历史](affine/means.csv) · [所有方向概率函数的上界](scalar/means.csv)|
+|所有观测一起放大是否足够|[只调强度与相对权重](AMPLITUDE.md) · [配对上界](amplitude/means.csv)。当前点值下，两向量读取高出只调强度上界约 8.94 和 9.29 个百分点，六小时尚不能排序。|
 |下一阶段研究|[显式观测更新与偏差可核算的评价](NEXT_STUDY.md)，独立设计，尚未启动|
 
 ## 数据与计分
@@ -58,6 +59,7 @@ python -B "$m/response_geometry.py" --verify
 python -B "$m/conditional_filter.py" --verify
 python -B "$m/affine_ceiling.py" --verify
 python -B "$m/scalar_bound.py" --verify
+python -B "$m/amplitude_bound.py" --verify
 python -B "$m/crossed_read.py" --tables
 python -B "$m/paired_gain.py"
 ~~~

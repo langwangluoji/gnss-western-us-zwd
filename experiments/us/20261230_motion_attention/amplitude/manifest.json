@@ -1,0 +1,20 @@
+{
+  "sources": {
+    "amplitude_design.json": "c58d7809322a849bd540a5f6c5126192d63d5f3cf94f73560dfbdffe06585b8c",
+    "amplitude_bound.py": "a1d446e3ab77559cff0043ad428ad8bb126444caadb4708c5aa73d4449676f18",
+    "affine_ceiling.py": "e96d3267cb02cba64a7e0602723ec3b74ec0558cbc7816e4de879233aa0173e0",
+    "affine/units.csv": "11f7e15ed961385a1c07cbf0716d031e2a9e01921dffc449d65a1df7dca9d852",
+    "affine/manifest.json": "30ab65b5e7a7fdb7cdeca7f1a8e37daadedf6134c151ff2470a9c372cc01ef6c",
+    "filter/units.csv": "4ccecdb2036d2cd18e21dffbf8088f10090b429e67ed64cf9e4939d61f187470",
+    "conditional_filter.py": "3db70cf6bdf49768869ecba9179eb1db9cc6d933fd2d3a85fc1b338d5fd832dc",
+    "training_moments.py": "45437f0f85326f872e209695af7c3cb4c353f0f425f694c8ada3ca1beb48ef85",
+    "world.py": "7ed9807f0168a010fff3297bdf49548e72bfbabbcba00d34c84e183f5a375581",
+    "protocol.json": "df9408ef784e7683e003132f529827bdfc29725b59c4accb3f579e801e2d9d3d"
+  },
+  "tables": {
+    "means.csv": "68213da2f43ca3e1307a0ac5647da656a2400adebdd9d796645fab8c4f5cdea2",
+    "units.csv": "4b241625de743343e6cb3d18054c6dad80655bc4e73ecdd419a7adefb2b1144a",
+    "layouts.csv": "422f22e798beccc9f1c24d3ea11ba5c109164d62b40ee7cc6bbf3734785121ec"
+  },
+  "scope": "Known-law, arbitrary real amplitude on one fixed row per target. A positive margin lower bounds the gain of w0+g w1. No neural fits or real data."
+}
