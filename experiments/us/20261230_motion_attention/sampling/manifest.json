@@ -1,0 +1,20 @@
+{
+  "sources": {
+    "sampling_audit.json": "1122a98f901e66e338a49c4f83abe64f8dabf37718643188452ffcd455fc065d",
+    "sampling_audit.py": "36d25be37c2d53265914b10fe1fd2857e51f2cc2c1d7921e156cd17a7e4b33e6",
+    "synthetic/manifest.json": "5b2e183fcd6d46585f7e838da7c981de266f5f3374c5742baed6233e17d2fcd3",
+    "mechanism/manifest.json": "7b0c1e9914d1286a9d91c6b2f616d4bed1d0dd90c69da0cdcb85fb8a65521d12",
+    "synthetic/units.csv": "92abd8d79421f08985cbcf6a446a05deb611f656cc4497ee044f83be3751d8e0",
+    "panel_motion.py": "42d3925f07a1e5bea44b7f1b6197826d58a5bc403d898891db676d5dd0cff201",
+    "predict_motion.py": "94515d8f1d2ac46ccde22891a0e8303d995fef7a224cdfae8b24dc33414b3d48"
+  },
+  "tables": {
+    "support.csv": "d5f8d4c1a0d3f04d0aa633923229db737561166bc406d2a0ae1bc18581419cf7",
+    "evidence.csv": "f38ed71f4fb2e767d06e5456cdb0e24f564826950f9d665c697eae545d34a786",
+    "risk.csv": "90a3f7db4243dd962f67c071752c681ad8b73584f59646233c4c017998806dfb",
+    "means.csv": "acc4d1ebd9c23963fe74b239231bab0a4ca96b02ac1253c29d339318331741cf",
+    "units.csv": "ca13e732b8f476a2220e926354d91cb6f37992a1706c7df3d4bd63fc8274e6e2"
+  },
+  "private": "7c63db7b711669e405715fc0ad5f8fa5002925314e1888461d68cdee7797e138",
+  "scope": "Post hoc paired decomposition. Mask denotes block minus spread across all four layouts. Cluster denotes cluster minus open. Risk is known variance + ambiguity + neural excess. Realized uses the sampled target. MSE in simulated mm². Pointwise percentile intervals."
+}
