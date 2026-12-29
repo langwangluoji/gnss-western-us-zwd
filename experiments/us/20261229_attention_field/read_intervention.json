@@ -1,0 +1,14 @@
+{
+  "id": "2019_frozen_read_intervention",
+  "status": "Exploratory diagnosis of terminal C and D networks. No fitting, selection, or additional labels.",
+  "panel": "Three archived 182-reference layouts. All 180 exposed development origins, 223 station codes, 211 scorable per lead. Preserve original 6-origin batches, station order, inputs and masks. Require exact agreement with archived normal errors before publishing.",
+  "seeds": [17, 42],
+  "steps": 26000,
+  "capture_first_origins_per_layout": 6,
+  "interventions": {
+    "zero_gate": "C and D. Zero only the 96 coefficients of the additional history projection.",
+    "remove_condition": "D only. Set history_read.variant to C, dropping the relative geometry and lead code from the temporal selector. Retain D weights and the full parent network including its spatial and lead inputs."
+  },
+  "changes": "Station macro RMSE is a root over available origins per station, then the arithmetic mean over stations, layouts and the indicated leads. Report intervention minus normal. Prediction RMS is pooled over valid matched records. Projection norm is the original gate Frobenius norm. Both-seed rows average RMSE and norms and pool RMS, without averaging the predictions.",
+  "temporal": "Only the fixed first six origins of each layout. Compare D with remove_condition. Verify the same ordered neighbours, spatial weights and lag support. Average total variation and RMS of scalar differences over valid target-lead-neighbour edges with nonzero spatial mass and at least one valid lag. Compare pooled prediction RMS on scorable target-leads with the cached shared distribution and with explicit per-query evaluation of that same shared distribution. Report the RMS discrepancy between these two numerical paths. No per-observation data are exported."
+}
