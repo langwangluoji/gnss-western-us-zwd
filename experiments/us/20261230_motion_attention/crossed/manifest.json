@@ -1,0 +1,26 @@
+{
+  "sources": {
+    "crossed_design.json": "7c71d780d62f282b4c206e402e5a7a7787a07dbe21318ce6b6c5949116bb3c7d",
+    "crossed_read.py": "3c59a4760d1ef660053d03aaab68d9ecc7b66adaa98faa7a9ce0115df731b748",
+    "training_moments.py": "45437f0f85326f872e209695af7c3cb4c353f0f425f694c8ada3ca1beb48ef85",
+    "world.py": "7ed9807f0168a010fff3297bdf49548e72bfbabbcba00d34c84e183f5a375581",
+    "motion.py": "32d860c389c841bfcabd521df237d64253875a121556f8b2f95e3ae7e80d220f",
+    "conditional_replay.py": "9644f69432c8ed83caf99eabe42fe0b37d9a22d11fa381175499020e0928ee64",
+    "predict_motion.py": "94515d8f1d2ac46ccde22891a0e8303d995fef7a224cdfae8b24dc33414b3d48",
+    "matched_field.py": "5fc42192eecca956ea68617355454bf0a77231edcbe78cd40a4c70289ebdbfc9",
+    "mechanism.py": "c31ae7c34be14e14a8cb74293b14adeb56b0a112a9d9bb14f937363faffd61a4",
+    "innovation/manifest.json": "3b821093af9cc88bd06f0db48ad797d9eb513b93fb810c30cfe50c49a1e76d25",
+    "innovation/units.csv": "86dfe9395bc761ef722da01489f12cff1eee74ee8169aac0d49dc984502c11a0",
+    "matched/manifest.json": "eadebf969de93d7473e17822bfa860836846271a2115321dd520f2ec55d964ee",
+    "moments/estimates.csv": "623100555e239ff5f2acbac0d1f20f1c78155f5d4c9bf159ded93acaef054e4a",
+    "mechanism/gate.json": "ea490adccf044b41842c555b903545c86797b4063364b232b80ffe7be8d42cd7",
+    "synthetic/manifest.json": "5b2e183fcd6d46585f7e838da7c981de266f5f3374c5742baed6233e17d2fcd3"
+  },
+  "tables": {
+    "units.csv": "37e7fedb61410f50158b78f81f5285434db1ab0085dfeaa74f882516b7ea2d74",
+    "means.csv": "8adfd6ea36db0368b47136c50132dd4b0195cd3566597a6f073222b292e784b0",
+    "law_units.csv": "c51655d5c8c0311bd5edc5314ab9839e159f995704cc0fd7a3cbec5d134a9fa5",
+    "law_means.csv": "f561a5f83b83c26b1cf888d5b0164634b21e5c83088672b2091841eab62685b5"
+  },
+  "scope": "Post hoc frozen diagnostic. Structural covariance assumptions for the statistical read and gate. The trained read includes its native path. No neural inference, training or real observations."
+}
