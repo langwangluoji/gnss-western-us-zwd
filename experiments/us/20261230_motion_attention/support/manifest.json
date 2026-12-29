@@ -1,0 +1,17 @@
+{
+  "sources": {
+    "support_design.json": "925e5e11619b1bf45571122809f102f175ce20ca5d3462eb38734ef4e228a5b0",
+    "split_reference.py": "9a07b0d8d4575997762b13c4e0b2e87c7932813946e44c929c7253bfe662ac7c",
+    "reference_support.py": "a1d7b9b4a4f5c1188b680f5ab9b351f0ff439ee3e8c017447996542ce34397c5",
+    "motion.py": "32d860c389c841bfcabd521df237d64253875a121556f8b2f95e3ae7e80d220f"
+  },
+  "tables": {
+    "counts.csv": "2339ac130e4ffb87439b4a3ff99d026541615f35767e49138c28587a07d36a50"
+  },
+  "masks": {
+    "20261210_0.2": "3f104c1b3dc0c86dba56396b9c5f8eab8acf7b6994e51dc9ce925777045532e2",
+    "20261211_0.2": "9f38977b6de70da05eb98aba3ca43a3cb9c677a221dc6ca434cd7361c42d5775",
+    "20261212_0.2": "83f1b8e62c7928bb595ef2fd2fb59cab0677116123f10783efafc67793c398cb"
+  },
+  "scope": "Overlapping 16-code neighbourhoods, three layouts, all 223 static coordinates, 180 origins. No target values. Pooled fraction is a ratio of totals."
+}

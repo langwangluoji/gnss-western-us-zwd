@@ -1,0 +1,377 @@
+{
+  "sources": {
+    "panel": "2cfbd4a9cc5d37d990b98e2556884480424eb51d24ccb11614dd62b5d1da57fb",
+    "script": "25d13ef7ff03ee3a15f988d500ff544f8c216b9f0f19b69d1b7373e627bdd0f0",
+    "plan": "ee9676d24bf407e984c22952d7a6faf04f1c81c187dc48156773e0702af38473",
+    "prior": "29a12103c5e51b44d3238b831c91df9909c8efd934be284b710bdfd647d26981"
+  },
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "torch": "2.8.0+cu129",
+  "timings": "9d20da9c821507f9707ada476f7d42ebda7c44cea61d303172d4895835cfcb1e",
+  "layout": "20261210_0.2",
+  "origins": 48,
+  "warmup": 8,
+  "rows": [
+    {
+      "seed": 17,
+      "model": "111",
+      "queries": 1,
+      "parameters": 471883,
+      "peak_MiB": 24.765625,
+      "counted_flops": 404567648,
+      "median_ms": 38.78215000077034,
+      "p90_ms": 40.28364999903715
+    },
+    {
+      "seed": 17,
+      "model": "111_U",
+      "queries": 1,
+      "parameters": 471900,
+      "peak_MiB": 24.7685546875,
+      "counted_flops": 404597344,
+      "median_ms": 42.073200000231736,
+      "p90_ms": 43.60214999796881
+    },
+    {
+      "seed": 17,
+      "model": "111_S",
+      "queries": 1,
+      "parameters": 471900,
+      "peak_MiB": 24.7685546875,
+      "counted_flops": 404597344,
+      "median_ms": 42.1142500017595,
+      "p90_ms": 43.60961000093084
+    },
+    {
+      "seed": 17,
+      "model": "111",
+      "queries": 64,
+      "parameters": 471883,
+      "peak_MiB": 25.47900390625,
+      "counted_flops": 884093408,
+      "median_ms": 40.22724999958882,
+      "p90_ms": 44.240239999999176
+    },
+    {
+      "seed": 17,
+      "model": "111_U",
+      "queries": 64,
+      "parameters": 471900,
+      "peak_MiB": 25.48193359375,
+      "counted_flops": 885993952,
+      "median_ms": 43.55885000040871,
+      "p90_ms": 48.29154000071867
+    },
+    {
+      "seed": 17,
+      "model": "111_S",
+      "queries": 64,
+      "parameters": 471900,
+      "peak_MiB": 25.48193359375,
+      "counted_flops": 885993952,
+      "median_ms": 43.54500000044936,
+      "p90_ms": 47.107730000061565
+    },
+    {
+      "seed": 17,
+      "model": "111",
+      "queries": 223,
+      "parameters": 471883,
+      "peak_MiB": 64.91845703125,
+      "counted_flops": 2094325088,
+      "median_ms": 39.448499999707565,
+      "p90_ms": 42.532379999101984
+    },
+    {
+      "seed": 17,
+      "model": "111_U",
+      "queries": 223,
+      "parameters": 471900,
+      "peak_MiB": 64.92138671875,
+      "counted_flops": 2100947296,
+      "median_ms": 42.73895000187622,
+      "p90_ms": 46.94967999930669
+    },
+    {
+      "seed": 17,
+      "model": "111_S",
+      "queries": 223,
+      "parameters": 471900,
+      "peak_MiB": 64.92138671875,
+      "counted_flops": 2100947296,
+      "median_ms": 43.00255000089237,
+      "p90_ms": 45.54778000128863
+    },
+    {
+      "seed": 17,
+      "model": "attention",
+      "queries": 1,
+      "parameters": 472317,
+      "peak_MiB": 16.84130859375,
+      "counted_flops": 1595778560,
+      "median_ms": 17.14594999793917,
+      "p90_ms": 17.81167999797617
+    },
+    {
+      "seed": 17,
+      "model": "attention_U",
+      "queries": 1,
+      "parameters": 472334,
+      "peak_MiB": 16.84423828125,
+      "counted_flops": 1595808256,
+      "median_ms": 20.444449999558856,
+      "p90_ms": 21.009469997807173
+    },
+    {
+      "seed": 17,
+      "model": "attention_S",
+      "queries": 1,
+      "parameters": 472334,
+      "peak_MiB": 16.84423828125,
+      "counted_flops": 1595808256,
+      "median_ms": 20.34509999975853,
+      "p90_ms": 21.210720000817673
+    },
+    {
+      "seed": 17,
+      "model": "attention",
+      "queries": 64,
+      "parameters": 472317,
+      "peak_MiB": 16.84130859375,
+      "counted_flops": 1766187008,
+      "median_ms": 17.755700000634533,
+      "p90_ms": 19.41072000117856
+    },
+    {
+      "seed": 17,
+      "model": "attention_U",
+      "queries": 64,
+      "parameters": 472334,
+      "peak_MiB": 16.84423828125,
+      "counted_flops": 1768087552,
+      "median_ms": 20.81660000294505,
+      "p90_ms": 22.48197999979311
+    },
+    {
+      "seed": 17,
+      "model": "attention_S",
+      "queries": 64,
+      "parameters": 472334,
+      "peak_MiB": 16.84423828125,
+      "counted_flops": 1768087552,
+      "median_ms": 20.824999999604188,
+      "p90_ms": 22.719080000388203
+    },
+    {
+      "seed": 17,
+      "model": "attention",
+      "queries": 223,
+      "parameters": 472317,
+      "peak_MiB": 24.6669921875,
+      "counted_flops": 2196265472,
+      "median_ms": 17.136499998741783,
+      "p90_ms": 18.550020000475342
+    },
+    {
+      "seed": 17,
+      "model": "attention_U",
+      "queries": 223,
+      "parameters": 472334,
+      "peak_MiB": 24.669921875,
+      "counted_flops": 2202887680,
+      "median_ms": 20.80240000032063,
+      "p90_ms": 22.087650000321446
+    },
+    {
+      "seed": 17,
+      "model": "attention_S",
+      "queries": 223,
+      "parameters": 472334,
+      "peak_MiB": 24.669921875,
+      "counted_flops": 2202887680,
+      "median_ms": 20.534650000627153,
+      "p90_ms": 21.9980099976965
+    },
+    {
+      "seed": 42,
+      "model": "111",
+      "queries": 1,
+      "parameters": 471883,
+      "peak_MiB": 24.765625,
+      "counted_flops": 404567648,
+      "median_ms": 38.77490000013495,
+      "p90_ms": 41.01948000206903
+    },
+    {
+      "seed": 42,
+      "model": "111_U",
+      "queries": 1,
+      "parameters": 471900,
+      "peak_MiB": 24.7685546875,
+      "counted_flops": 404597344,
+      "median_ms": 42.20769999847107,
+      "p90_ms": 44.3319000009069
+    },
+    {
+      "seed": 42,
+      "model": "111_S",
+      "queries": 1,
+      "parameters": 471900,
+      "peak_MiB": 24.7685546875,
+      "counted_flops": 404597344,
+      "median_ms": 42.08634999849892,
+      "p90_ms": 44.1851499992481
+    },
+    {
+      "seed": 42,
+      "model": "111",
+      "queries": 64,
+      "parameters": 471883,
+      "peak_MiB": 25.47900390625,
+      "counted_flops": 884093408,
+      "median_ms": 39.13414999988163,
+      "p90_ms": 41.17822000007436
+    },
+    {
+      "seed": 42,
+      "model": "111_U",
+      "queries": 64,
+      "parameters": 471900,
+      "peak_MiB": 25.48193359375,
+      "counted_flops": 885993952,
+      "median_ms": 42.43239999959769,
+      "p90_ms": 44.1988799990213
+    },
+    {
+      "seed": 42,
+      "model": "111_S",
+      "queries": 64,
+      "parameters": 471900,
+      "peak_MiB": 25.48193359375,
+      "counted_flops": 885993952,
+      "median_ms": 42.32695000064268,
+      "p90_ms": 44.461030000820756
+    },
+    {
+      "seed": 42,
+      "model": "111",
+      "queries": 223,
+      "parameters": 471883,
+      "peak_MiB": 64.91845703125,
+      "counted_flops": 2094325088,
+      "median_ms": 38.98950000075274,
+      "p90_ms": 40.135580001879134
+    },
+    {
+      "seed": 42,
+      "model": "111_U",
+      "queries": 223,
+      "parameters": 471900,
+      "peak_MiB": 64.92138671875,
+      "counted_flops": 2100947296,
+      "median_ms": 42.46274999968591,
+      "p90_ms": 43.492470000637695
+    },
+    {
+      "seed": 42,
+      "model": "111_S",
+      "queries": 223,
+      "parameters": 471900,
+      "peak_MiB": 64.92138671875,
+      "counted_flops": 2100947296,
+      "median_ms": 42.2507500024949,
+      "p90_ms": 43.26691000096616
+    },
+    {
+      "seed": 42,
+      "model": "attention",
+      "queries": 1,
+      "parameters": 472317,
+      "peak_MiB": 16.84130859375,
+      "counted_flops": 1595778560,
+      "median_ms": 17.245099999854574,
+      "p90_ms": 18.01274999852467
+    },
+    {
+      "seed": 42,
+      "model": "attention_U",
+      "queries": 1,
+      "parameters": 472334,
+      "peak_MiB": 16.84423828125,
+      "counted_flops": 1595808256,
+      "median_ms": 20.373299999846495,
+      "p90_ms": 21.12636000092607
+    },
+    {
+      "seed": 42,
+      "model": "attention_S",
+      "queries": 1,
+      "parameters": 472334,
+      "peak_MiB": 16.84423828125,
+      "counted_flops": 1595808256,
+      "median_ms": 20.442349999939324,
+      "p90_ms": 21.262800001204596
+    },
+    {
+      "seed": 42,
+      "model": "attention",
+      "queries": 64,
+      "parameters": 472317,
+      "peak_MiB": 16.84130859375,
+      "counted_flops": 1766187008,
+      "median_ms": 17.062649998479174,
+      "p90_ms": 17.736739999600104
+    },
+    {
+      "seed": 42,
+      "model": "attention_U",
+      "queries": 64,
+      "parameters": 472334,
+      "peak_MiB": 16.84423828125,
+      "counted_flops": 1768087552,
+      "median_ms": 20.37545000166574,
+      "p90_ms": 21.11070000064501
+    },
+    {
+      "seed": 42,
+      "model": "attention_S",
+      "queries": 64,
+      "parameters": 472334,
+      "peak_MiB": 16.84423828125,
+      "counted_flops": 1768087552,
+      "median_ms": 20.371650000015507,
+      "p90_ms": 20.965930000966182
+    },
+    {
+      "seed": 42,
+      "model": "attention",
+      "queries": 223,
+      "parameters": 472317,
+      "peak_MiB": 24.6669921875,
+      "counted_flops": 2196265472,
+      "median_ms": 17.98024999879999,
+      "p90_ms": 18.9571100014291
+    },
+    {
+      "seed": 42,
+      "model": "attention_U",
+      "queries": 223,
+      "parameters": 472334,
+      "peak_MiB": 24.669921875,
+      "counted_flops": 2202887680,
+      "median_ms": 21.385550000559306,
+      "p90_ms": 22.366479999618605
+    },
+    {
+      "seed": 42,
+      "model": "attention_S",
+      "queries": 223,
+      "parameters": 472334,
+      "peak_MiB": 24.669921875,
+      "counted_flops": 2202887680,
+      "median_ms": 21.24884999830101,
+      "p90_ms": 22.264229999200325
+    }
+  ],
+  "scope": "Batch size one, synchronized FP32 / TF32 available. CUDA allocation above inputs, operator count covers supported operations only."
+}

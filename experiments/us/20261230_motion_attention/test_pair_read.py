@@ -67,3 +67,13 @@ def test_init_and_gradients(backbone):
         v = v.clone()
         v[:, 16:] = 99999
         torch.testing.assert_close(net(v, stat, query, active, issue)[0], out)
+
+
+@pytest.mark.skipif(not torch.cuda.is_available(), reason="CUDA required")
+@pytest.mark.parametrize("backbone", motion.BACKBONES)
+def test_cuda_replay_on_staggered_inputs(backbone, monkeypatch):
+    import test_graph_capture as capture
+
+    monkeypatch.setattr(capture, "make", lambda b, _: make(b, "pair_S"))
+    monkeypatch.setattr(capture, "layout", lambda k, g, _: design(k, g, "staggered3"))
+    capture.test_graph_matches_eager(backbone)
