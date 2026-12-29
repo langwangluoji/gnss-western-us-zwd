@@ -1,0 +1,18 @@
+{
+  "id": "attention_field_2019_readout",
+  "inherits": ["protocol.json", "score_design.json", "../20261225_field_learning/design.json", "../20261225_field_learning/attention_plan.json"],
+  "domain": "Original 2016-18 fit groups, 2019 exposed development origins only. Use the archived reference-only 337-hour union, static query metadata and known clocks. No future inputs, query histories, external weather or background. Never activate held-out labels.",
+  "backbones": ["attention", "111"],
+  "variants": ["C", "D"],
+  "input_lags_hours": [0, 1, 2, 3, 6, 12, 24],
+  "read": "Add one scalar observation summary per source to the value stream of the current learned 64-neighbour target read. No intervention on the prior issue, candidate set, spatial weights, baseline interpolation, or auxiliary objectives. Preserve all original paths. Empty additional history contributes zero.",
+  "C": "The lag key maps normalized ZWD, deviation from its observed mean over seven lags, lag/24 and log1p(lag)/log(25) through a 4-16-5 SiLU MLP. A 14-16-5 SiLU MLP reads source geometry, issue clock, lag mean and availability fraction. Dot product divided by sqrt(5), softmax over valid lags only, applied to normalized ZWD. Cache per source for all targets and leads.",
+  "D": "Same parameters, values, timesteps and masking as C. Add to the learned five-vector before scoring the fixed source-minus-target code (dx/(r+10),dy/(r+10),log1p(r/25)/4,dz/3,h/6) with distance and height in km, lead in hours. Blocks of 64 queries.",
+  "injection": "After per-head spatial averaging, multiply the scalar summary by a zero-initialized linear map to the head channels, equivalent to linear value projection before spatial aggregation. 96 projection coefficients, 586 added parameters in both variants and both backbones. Attribution is incremental given the rest of the architecture.",
+  "controls": "Verify input and weight hashes, group and time boundaries, reference sampling, and bit-exact prediction errors for both original models at seeds 17 and 42 before reuse. Validate zero projection, gradients, omission of query measurements and inactive inputs. Check per-seed equality of every shared initial parameter and C/D branch tensor.",
+  "updates": 26000,
+  "seeds": [17, 42],
+  "train": "Use original sampled sequences (52000 paired draws per seed), mask and hole schedule, optimizer, loss, LR schedule, terminal iterate. Single GPU. Seed 17 first 1000 updates compare the matching original model at the same step. Resume from the same weights, optimizer and draw index. Retain existing 1000-step checkpointing, and pause while GPU reads 85 C or higher at the checkpoint.",
+  "diagnostics": "Nonfinite losses/gradients, input mismatch and invalid masks stop training. A >1 mm increase at 0 or 6 hours on the original 48-origin monitor against that backbone at step 1000 triggers inspection only. No model is selected from monitoring. All planned pairs are retained whether favorable or not.",
+  "outputs": "artifacts/ground_field_v2/attention_field/real. Preserve local checkpoints, error arrays and diagnostic records. Publish lightweight evidence only."
+}

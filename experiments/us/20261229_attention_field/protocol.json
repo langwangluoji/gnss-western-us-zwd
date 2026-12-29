@@ -1,0 +1,33 @@
+{
+  "id": "20261229_attention_field",
+  "baseline_commit": "f3e85af6e00f04facca78a007016da5aace20156",
+  "status": "Prospective protocol before implementation outcomes, activated 2026-12-29, Asia/Shanghai",
+  "authority": "User approved the two-backbone plan. Local GPU serial by default. No paid resources or transfer of raw data. Retain prior locks. No future or confirmation labels.",
+  "goal": "Test if target-conditioned reduction of lagged observations helps when demands across queries exceed shared temporal capacity, under uneven sampling and missing reports.",
+  "pipeline": [
+    "restricted 1D Gaussian linear bound, construction and counterexamples",
+    "1D calibrated synthetic comparisons A/B/C/D at K=1/4 with 2 seeds, 5000 steps",
+    "2D Gaussian advection with uncertain velocity, hold out layouts and speed, C/D x 2 backbones x 2 seeds, 5000 steps",
+    "Replay original attention and 111 then from scratch C/D in each, two seeds and 26000 updates. Both regardless of sign."
+  ],
+  "arms": {
+    "A": "time weights independent of target and measured content",
+    "B": "time weights conditioned on target geometry",
+    "C": "time weights conditioned on content, shared by all targets per site",
+    "D": "time weights conditioned on content and target; real and planar use geometry and lead"
+  },
+  "real": {
+    "seeds": [
+      17,
+      42
+    ],
+    "input": "Past 337 hourly reference slots including t, availability/age, static features and clock. No observed target histories, external weather, GPT3, PWV/IWV/TCWV or sounding. No labels in prediction.",
+    "domain": "Existing western US 25-50 N 125-110 W including boundary sites. 2016-18 training, original 908 codes (891 groups); 2019 exposed development 223 codes and 180 origins, 91/182/363 planned references x 3 layouts. Baseline protocol ../20261225_field_learning/design.json, attention_plan.json. Original masks, schedules, optimizer and losses, terminal checkpoint only. No access to 2020, additional verification labels, other held data or long forecasts.",
+    "steps": 26000,
+    "diagnostic": "Seed 17 at step 1000 vs own reference checks stability only. Validate masking, inactive inputs, target invariance, gradients, zero gate and replay. Hashed paired starts and schedules; checkpoint and resume. No extension or seed selection.",
+    "estimand": "Primary 0 h station-macro RMSE at 182, average members and layouts. Native comparison D-C in both, D-native in both, interaction, attention_D-111. Simultaneous max-t uncertainty with 4096 paired 14 d x 200 km bootstrap draws. Cross-network support requires both D-C upper bounds below 0 and both seeds concordant in each. Adoption separately requires >=0.10 mm gain vs 111 with simultaneous support, both seeds concordant and mean of +1..+6 degradation <=0.05 mm. Prefer lower current error if both qualify.",
+    "secondary": "Within-month difference <=25 km (2% reference only), increments, bias, MAE, distance, temporal and terrain stratification, frequency and uncertainty checks. Development evidence only."
+  },
+  "controls": "Exact copies at fixed support vs mass-conserving split vs independent noisy observations. Compare age-matched missingness and coverage, gradients and intervention vs re-fitting. No tuning from evaluated metrics. Document a necessary correction once and preserve negatives.",
+  "outputs": "Within project artifacts/ground_field_v2/attention_field for models, paired samples and caches. Version only source, anonymized lightweight evidence and summaries."
+}

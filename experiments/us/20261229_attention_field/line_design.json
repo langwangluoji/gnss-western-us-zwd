@@ -1,0 +1,28 @@
+{
+  "id": "1d_gaussian_translation",
+  "seed": [
+    17,
+    42
+  ],
+  "K": [
+    1,
+    4
+  ],
+  "arms": [
+    "A",
+    "B",
+    "C",
+    "D"
+  ],
+  "steps": 5000,
+  "diagnostic": 500,
+  "batch": 256,
+  "eval_tracks": 512,
+  "resamples": 4096,
+  "measurement_sd": 0.2,
+  "field": "Continuous linear extension of independent N(0,1) spatial knots at integers, translated one unit per time step. Receiver at x=0 reads lags 1..4. One-sided known eastward setting: queries x=1..4. Shared-lag control is repeated x=1 with effective multiplicity one. Loss is 1/2 on this control plus 1/2 uniform on four lags, so shared low rank has an unambiguous preferred lag. Evaluate those two objectives separately on the same held trajectories. All models see the query at the decoder. No lag target labels feed the model.",
+  "hidden": "Additional two-receiver task x=0,5 with balanced hidden +1/-1 velocity. Aligned pairs at lags 0,5 inform direction but not interior amplitudes. The cue enters only a two-source spatial gate. Consecutive/scattered omissions of two intermediate lags matched at latest age, all cue reports masked control and same/opposite-direction exchange of spatial gates on equal support. Masks independent of field, no target data. Same models on mixed tasks.",
+  "primary": "Known-east complete observations. G = shared excess MSE - pre-query excess MSE vs exact conditional mean. Estimate (G1-G4)multi - (G1-G4)single separately for A-B and C-D. 4096 trajectory-paired bootstrap, simultaneous 95% max-absolute standardized deviations over the two interactions. Both seeds concordant and lower bound >0. Conditional on fitted networks. No claim on all nonlinear attention.",
+  "secondary": "Masked and hidden task point and consecutive pair differences, against posterior mean and latent field; calibrated posterior vs known velocity. Frozen attention interventions include sign-preserving control and multiplicity respecting copy. Never select seed or checkpoint from scores.",
+  "optimization": "AdamW lr=.01, wd=.0001, cosine to .001, clip 2. Shared train stream (per seed) with independent validation and final tracks. One masked report bank per station, per-target linear decoder, station score from lag-zero/lag-five observed differences. Training, validation and evaluation RNG streams are disjoint."
+}

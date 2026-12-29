@@ -1,0 +1,73 @@
+{
+  "id": "attention_field_2019_score",
+  "population": "Previously examined US development set. 180 origins, 223 registered station codes (211 scorable per lead). Use the original timeline, fixed mask and nine layouts from 20261225_field_learning. No evaluation of 2020 or additional receivers.",
+  "comparability": "Model training uses only 2016-2018. The evaluator reads archived dev errors and dev labels only for scoring. Station histories used here are reference-only availability and a diagnostic measure of observed changes. Predictions must be issued before scoring.",
+  "models": [
+    "111",
+    "attention",
+    "111_C",
+    "111_D",
+    "attention_C",
+    "attention_D"
+  ],
+  "seeds": [
+    17,
+    42
+  ],
+  "steps": 26000,
+  "layout_counts": [
+    91,
+    182,
+    363
+  ],
+  "primary_count": 182,
+  "unit": "mm. Signed errors equal prediction minus observation.",
+  "primary": "Station RMSE at lead 0 h. Root mean squared error over available times for each station code, then equal weights across eligible codes, three layouts and two seeds. No averaging of predictions. Primary comparisons are restricted to 182 scheduled references.",
+  "contrasts": {
+    "attention_D-attention_C": {
+      "attention_D": 1,
+      "attention_C": -1
+    },
+    "111_D-111_C": {
+      "111_D": 1,
+      "111_C": -1
+    },
+    "attention_D-attention": {
+      "attention_D": 1,
+      "attention": -1
+    },
+    "111_D-111": {
+      "111": -1,
+      "111_D": 1
+    },
+    "interaction": {
+      "attention_D": 1,
+      "attention_C": -1,
+      "111_D": -1,
+      "111_C": 1
+    },
+    "attention_D-111": {
+      "111": -1,
+      "attention_D": 1
+    }
+  },
+  "interaction": "(attention_D - attention_C) - (111_D - 111_C). Negative denotes a larger improvement in the Transformer. Test heterogeneity using this contrast, not the difference between significance labels.",
+  "bootstrap": {
+    "draws": 4096,
+    "days": 14,
+    "km": 200,
+    "seed": 25122026,
+    "method": "Matched, crossed time and projected station blocks, identical draws across all rows. Recompute station RMSE on resampled records, fixing observed eligibility, skipping codes with zero draws. Use the 95th percentile of the maximum absolute standardized deviation across six primary contrasts. Report pointwise time-only sensitivity. Apply a separate family for near-pair secondary results using midpoint blocks."
+  },
+  "replication": "Require the D minus C current contrast to be negative in both seeds and its simultaneous upper bound below zero in each backbone. This measures the added path in full networks. The separate capacity experiment tests the proposed mechanism.",
+  "adoption": {
+    "parent": "111",
+    "now_gain_min_mm": 0.1,
+    "future_cost_max_mm": 0.05,
+    "both_seeds_negative": true,
+    "simultaneous_upper_below_zero": true,
+    "selection": "Consider D variants only. Evaluate both against 111. Among eligible variants take the smaller main endpoint. If neither qualifies keep 111."
+  },
+  "secondary": "At 182 references and lead 0 use 177 unique physical groups with >=120 complete trajectories. For distances (0,25] km retain paired months with >=6 common reports. Centre truth and prediction separately over these matched dates. Pool squared losses over dates, pairs, seeds and layouts before the root. A 2% relative reduction versus the corresponding original backbone is a practical reference, not an adoption criterion.",
+  "diagnostics": "Report all seven leads and the mean over +1 through +6 h. For changes relative to issue time and own persistence, match the time masks at 0 and h. Report original terrain, coverage and calendar strata and separate fixed bins for the nearest physical group's height difference, current age, missing fraction and longest gap over the prior 24 h, number of current reports among eight nearest physical groups, and median absolute six-hour reference change as a variability proxy. Keep monthly and raw pair scores in (0,25],(25,75],(75,150] km and original 100 km Laplacian spectra. Diagnostics do not trigger selection."
+}
