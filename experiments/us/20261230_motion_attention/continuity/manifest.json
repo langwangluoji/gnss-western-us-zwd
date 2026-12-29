@@ -1,0 +1,27 @@
+{
+  "sources": {
+    "continuity_design.json": "ffef036cd3ac675c583a60d1ce0b440dcad60118ff3db76516f3f7041a3daf7b",
+    "continuity.py": "869d4fe703b139198c0ee49d7007271a76743da8b36b42913f5cb1521c8fe7cc",
+    "motion.py": "32d860c389c841bfcabd521df237d64253875a121556f8b2f95e3ae7e80d220f",
+    "world.py": "7ed9807f0168a010fff3297bdf49548e72bfbabbcba00d34c84e183f5a375581",
+    "../20261229_attention_field/real_models.py": "da3ce4abe269aad2320ca79be4c360299db952b780ccac4ae9dfee362410a440",
+    "real_results/scores.json": "2cfbd4a9cc5d37d990b98e2556884480424eb51d24ccb11614dd62b5d1da57fb",
+    "core": "2d5eb0161cb9ae068efa751f2dfe7e1b07691a70bd68512379ea0312efbfddaa"
+  },
+  "weights": {
+    "111_17": "1a0e3573c88e550753a3819e7b726ceb3ad6a4fa14bc07cfc165fd96d78be1c8",
+    "111_42": "3cdfa724e095d47a8596839415a13019fe997806d5b9d5500ad07fb21362c8ac",
+    "attention_17": "0fe4894e783ce743fcded0b0a9749707527ff50538189b2ecd69b8aec207ca1f",
+    "attention_42": "686dc539d510475be93a6f2a360d0dbf36fc9584ea516c7c9fe730a94fc38c3c",
+    "111_S_17": "0b003abb87caf316e984fdec0bdcb5eb1689ea6d1e1235e85d8054db74c753e8",
+    "111_S_42": "b0a21c5380c3201d41c4d807ee246223fcf127a0bb5d43d4bad938223771de22",
+    "attention_S_17": "219611103332afb12e6de17c81ad821b52fdf57404a3a7e3d28181c9f078787a",
+    "attention_S_42": "eef528400a93966bde492abfb49aacd8d4a1d0ce35fe3342d992560ff89db2e3"
+  },
+  "tables": {
+    "units.csv": "74ad5ca46aa37fa1f1f25f8a8a2a57600b8c22eceb6358fa6646497605a2dd49",
+    "summary.csv": "be071b6c1c5f8bc5af3b8f28e2b411cbadcff15a79eb9e5a0ba327032fb6b2d3"
+  },
+  "torch": "2.8.0+cu129",
+  "scope": "Analytic smooth artificial fixtures and frozen model functions only. Not a frequency or accuracy estimate on GNSS."
+}
