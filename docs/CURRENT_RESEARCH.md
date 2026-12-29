@@ -1,5 +1,7 @@
 ## 2026 年 12 月 29 日 · 目标条件化的时间注意力
 
+12 月 30 日补充核验。[原图的差值概率预测](../experiments/us/20261229_attention_field/joint_results/differences.csv)在相同单站分布下，保留关联比假定独立给出更低的近站差值 CRPS，分别为 3.913 与 4.068 mm。近站差值的 90% 区间覆盖率为 95.94%，仍偏宽。[目录核查](../experiments/us/20261229_attention_field/site_metadata.json)在原边界内找到了 22 个符合间距条件的边缘候选位置，未读取这些位置的观测，尚无新独立评价。
+
 [理论与双架构研究](../experiments/us/20261229_attention_field/)已完成 16 组一维、8 组二维和 8 组真实站网训练，合计 328,000 步。真实数据只用 2016–2018 年拟合与 2019 年开发回看。在 182 个计划参考站条件下，提前按目标选择历史时次相对共享摘要的站均 RMSE 变化为 Transformer −0.0229 mm、图网络 −0.0063 mm，两个同时区间均含零。相对原图，目标读取版图网络变化 −0.00057 mm，保留原 26,000 步图模型 111。
 
 一维受限估计揭示共享读数的容量代价。完整网络还保留多条信息路径。Transformer 冻结后关闭新增历史分支，当前站均 RMSE 增加 0.597 mm；只移除其中的目标和时效编码，增加 0.0045 mm。详见[冻结对照](../experiments/us/20261229_attention_field/read_results/changes.csv)和[同时区间](../experiments/us/20261229_attention_field/real_results/ci.csv)。本轮未把新增结构用于其他保留样本。

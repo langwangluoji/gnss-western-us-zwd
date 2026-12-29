@@ -1,0 +1,19 @@
+{
+  "scope": "Frozen 2025 catalogue screen only. No hourly series or candidate labels.",
+  "prior_outside_5km": 158,
+  "previously_selected": 150,
+  "excluded_near_previous_selection": 8,
+  "distance_range_km": [
+    0.36447,
+    4.95076
+  ],
+  "domain_25_50_screened": 1878,
+  "domain_25_50_remaining_codes": 23,
+  "south_of_32": 3,
+  "north_of_49": 20,
+  "mutually_spaced": 22,
+  "spaced_south_of_32": 3,
+  "spaced_north_of_49": 19,
+  "spaced_code_digest": "e4db06580322161b82148a864233dec954f8a48e376c3111d80a05efb599d5a0",
+  "status": "Geometry only. Exposure to other work, permissions, product compatibility and hourly coverage require separate checks."
+}
