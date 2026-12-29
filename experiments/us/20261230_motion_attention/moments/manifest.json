@@ -1,0 +1,21 @@
+{
+  "sources": {
+    "moment_design.json": "108a67b4d169372c33e564c4acdc0335d3caa8b0ca700b013f657267b3c54310",
+    "training_moments.py": "45437f0f85326f872e209695af7c3cb4c353f0f425f694c8ada3ca1beb48ef85",
+    "world.py": "7ed9807f0168a010fff3297bdf49548e72bfbabbcba00d34c84e183f5a375581",
+    "fit_motion.py": "d6113a30ab015188f24b173b821ca9f87cca6a64f7d6596d16ee6426c16666da",
+    "matched_field.py": "5fc42192eecca956ea68617355454bf0a77231edcbe78cd40a4c70289ebdbfc9",
+    "matched_design.json": "82b98f4b649e08bb23c456011e49c53fb2d1b2f152c27378115db4bd3714a5f2",
+    "matched/runs.json": "a07571d3b7971895feb9a1a0dc23c8979bd8c7e151c3d02d74ed311945130d10",
+    "matched/means.csv": "5bb832cd5854e95f41eaaed55f15213eb7f8bfc49fdf38b0ccf93409a0af6d1d",
+    "protocol.json": "df9408ef784e7683e003132f529827bdfc29725b59c4accb3f579e801e2d9d3d",
+    "posterior_integral.py": "a9cff4abc0488450605ab4eaeb26ffbd2107e2b6fe452ff2b8cae26747f6c020",
+    "cubic.py": "d88040e98b73bd3ed4594f72c0a7f90bf5f8c281ac0bb5669c71fc1f8e6649f6"
+  },
+  "tables": {
+    "estimates.csv": "623100555e239ff5f2acbac0d1f20f1c78155f5d4c9bf159ded93acaef054e4a",
+    "units.csv": "f8d53d9743ba68bef9ebb8e9c2c76ba5ee617d6233a110acfc06e3c054aa8f1d",
+    "means.csv": "bb236ae591681bc7f8d69df178ac4ba079fee72f95984c9c8fe1aa9216c14a8f"
+  },
+  "scope": "Same synthetic training arrays. Strong known covariance family, velocity candidates and noise-free query labels. No tested GNSS estimator."
+}

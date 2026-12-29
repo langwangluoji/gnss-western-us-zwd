@@ -1,0 +1,22 @@
+{
+  "sources": {
+    "response_design.json": "6159e8eca5ec12f1ab52766cd496bfdd76c9c025d825a3d839828d9a5b5a2f69",
+    "response_geometry.py": "7d25c9c6bcf3fe2c1cfc0a0fecdc59cd85cbdd853bbed5166e1fe898ef5ec626",
+    "innovation/units.csv": "86dfe9395bc761ef722da01489f12cff1eee74ee8169aac0d49dc984502c11a0",
+    "innovation/summary.csv": "7bc1c8c6d0a918fdfd156c7d3614c0e3f5d6af6aba86faf2b3cc9a2ba5a70c63",
+    "innovation_design.json": "063cd9f4e8df5c3d520ee7571f6385b769e6936beadb9741cb4874fefa38145c",
+    "moments/estimates.csv": "623100555e239ff5f2acbac0d1f20f1c78155f5d4c9bf159ded93acaef054e4a",
+    "moment_design.json": "108a67b4d169372c33e564c4acdc0335d3caa8b0ca700b013f657267b3c54310",
+    "training_moments.py": "45437f0f85326f872e209695af7c3cb4c353f0f425f694c8ada3ca1beb48ef85",
+    "world.py": "7ed9807f0168a010fff3297bdf49548e72bfbabbcba00d34c84e183f5a375581",
+    "integral/innovation_units.csv": "5d1ba14c044813b352fd09121b9f682a6756f220d1e02a159c8e9356d6848621",
+    "posterior_integral.py": "a9cff4abc0488450605ab4eaeb26ffbd2107e2b6fe452ff2b8cae26747f6c020",
+    "cubic.py": "d88040e98b73bd3ed4594f72c0a7f90bf5f8c281ac0bb5669c71fc1f8e6649f6"
+  },
+  "tables": {
+    "neural.csv": "9acde229e7c6deb5689fb68144df114d62a23ede3e98310ab37f6692ef33405e",
+    "linear_units.csv": "99c5e457569fb4341463ebabcff2d378b8498cb06769df4b92239fbcd019b8f3",
+    "linear.csv": "bed914ff1e5af5787d392aeaffd6fa0208f5a821928c8a3409d7733c37b11a22"
+  },
+  "scope": "Conditional responses under M. Paired neural draws and integrated linear moments. Projection uses an unrestricted retrospective scalar per population. No predictor changed."
+}
