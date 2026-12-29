@@ -1,0 +1,14 @@
+{
+  "sources": {
+    "asynchronous_design.json": "481c6a17374c3d3568b641808e3fce58a1862aa53b213e5509280b82544f956a",
+    "asynchronous.py": "5fc9f5359df464d8deeb95117c69926f9afe42920d263b6e8d694b3a994d6e0f",
+    "motion.py": "32d860c389c841bfcabd521df237d64253875a121556f8b2f95e3ae7e80d220f",
+    "world.py": "7ed9807f0168a010fff3297bdf49548e72bfbabbcba00d34c84e183f5a375581"
+  },
+  "tables": {
+    "units.csv": "0ba73fd627f9e37780b1d6bc46220d77a88e3fa518206efe8611830d781188cb",
+    "summary.csv": "e3abe13994eca62fe2df9a44c8652500443a2401efe8c7478c16fa258bbe7a55",
+    "ranks.csv": "a7781508559416252a7903139bb73ff6730e321f7483c89afc6ecffd525f010f"
+  },
+  "detail": "Known-law simulation only, 24 held templates, 256 histories per geometry. Gain is relative to the best linear rule on the same inputs. The demeaned cost uses the full posterior as reference. Empirical ranks use blockwise relative thresholds."
+}
