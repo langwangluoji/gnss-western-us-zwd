@@ -1,0 +1,92 @@
+{
+  "panel": "2019 exposed reference history; query geometry only",
+  "layouts": [
+    "20261210_0.2",
+    "20261211_0.2",
+    "20261212_0.2"
+  ],
+  "blocks": {
+    "days": 14,
+    "km": 200,
+    "draws": 4096,
+    "seed": 25122026,
+    "time_groups": 27,
+    "space_groups": 28,
+    "stations_per_square": [
+      17,
+      11,
+      2,
+      14,
+      33,
+      10,
+      1,
+      26,
+      9,
+      6,
+      3,
+      5,
+      2,
+      43,
+      4,
+      1,
+      2,
+      1,
+      7,
+      4,
+      1,
+      1,
+      2,
+      2,
+      2,
+      5,
+      2,
+      7
+    ],
+    "issues_per_time_block": [
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      6,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      6,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      6,
+      1
+    ]
+  },
+  "source": {
+    "reference_design.json": "4650ca86a70e9fcb5d6cc1adc8ba9791055488aca7aba8b45d765e1b66a23909",
+    "split_reference.py": "9a07b0d8d4575997762b13c4e0b2e87c7932813946e44c929c7253bfe662ac7c",
+    "motion.py": "32d860c389c841bfcabd521df237d64253875a121556f8b2f95e3ae7e80d220f"
+  },
+  "inputs": {
+    "contract.json": "9ab79862ce51ebf9049e3a81bf46720b2ad58a8b7c656caa8aeeb9080d028577",
+    "train.npy": "209da70c05e25887f1432f94c9fa6938d9a74b52b881f4e6cf354c30a1b49784",
+    "geometry.npz": "5772639c1492ac35d8cbae0ae17f4421f4ce630b82195155a146498a949e1f9d",
+    "hours.npy": "dd7d76661e734848ed961e8256f5c126d576f591aa6945f7a1ae8f40326a6d29",
+    "errors.npz": "ad86b375dcbcc17e757546d2c80c390993c9699d4f59dbebadb7f3306ac84d09"
+  },
+  "agreement": "54d60d24439ed3df9e088e6e058e9cf6392220ade7736edafd78e86c831f29e4",
+  "tables": {
+    "consistency.csv": "c90c1c572c32b88cb824edf9249bc5327922e5d151fc8ad8f37f6b8587311420",
+    "intervals.csv": "1bf790ad980eda7a115db9782ec3e912bc181399ecdef6d38509b46a18b148e2"
+  }
+}
