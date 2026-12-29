@@ -1,0 +1,14 @@
+{
+  "sources": {
+    "persistence_design.json": "e4f2ae75ed00d8472ee8a09bdae191c538a9f8c22e3bdf06a60de9ba71f20d00",
+    "split_reference.py": "9a07b0d8d4575997762b13c4e0b2e87c7932813946e44c929c7253bfe662ac7c",
+    "motion.py": "32d860c389c841bfcabd521df237d64253875a121556f8b2f95e3ae7e80d220f",
+    "world.py": "7ed9807f0168a010fff3297bdf49548e72bfbabbcba00d34c84e183f5a375581",
+    "persistence.py": "7bf71d95e981a01f94e3d4e8ddbc9a8085c5db1412312da84061ecf29f20e59b",
+    "reference/manifest.json": "fc350a5dad37d65e2eebf14b267a2cb039ef09f75ced2dbbe1b548bd374df27a"
+  },
+  "tables": {
+    "observed.csv": "690386be1363d9d97baec69900b0fe6d24ab5910bb839f925def57802952e4d6",
+    "control.csv": "ad385e291e9dc5721c8cd35e51f65861c51bad19c7b6da2126430b9a039fc9fb"
+  }
+}

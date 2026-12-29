@@ -7,11 +7,11 @@ import numpy as np
 import torch as t
 
 from fit_motion import BACKBONES, ARMS, SEEDS, folder, guard, verify
-from motion import expand, make
+from motion import Joint, expand, make
 from panel_motion import CACHE
 from world import HERE, OUT, sha, write_json
 
-PRED = OUT / "predictions"
+PRED = OUT / "predictions" / "inference_v2"
 
 
 def members():
@@ -53,7 +53,7 @@ def infer(net, obs, xy, query, issue, device="cuda"):
         )
         pred = net(*inp)[0]
         rows["pred"].append(45 * pred)
-        if hasattr(net, "motion"):
+        if isinstance(net, Joint):
             part = net.motion
             rows["gate"].append(part.gate.squeeze(-1))
             rows["unit"].append(45 * part.unit.squeeze(-2))

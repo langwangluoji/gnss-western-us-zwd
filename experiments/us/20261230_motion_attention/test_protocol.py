@@ -37,6 +37,11 @@ def test_infer_intervene():
     net.motion.projection.data.fill_(0.31)
     net.motion.capture = True
     inp = [sample.obs, grid.xy, grid.q, sample.issue]
+    # The archived graph has a motion() method, not a new decoder module.
+    for kind in ("attention", "111"):
+        native = make(kind, "native").eval()
+        result = infer(native, *inp, "cpu")
+        assert set(result) == {"pred"} and result["pred"].shape == (8, 8, 7)
     values = infer(net, *inp, "cpu")
     pred = values["pred"].astype(float)
     r = dict(
