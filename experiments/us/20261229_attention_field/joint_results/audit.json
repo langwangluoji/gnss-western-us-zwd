@@ -1,0 +1,22 @@
+{
+  "sources": {
+    "20261229_attention_field/joint_diagnostic.py": "e477ca28d3e119deba7ede215a8cb702629ffae5f39fd69d441e02fef5d00cca",
+    "20261229_attention_field/calibration.py": "ae997f160ec2a037bc344ee812d8d63f37f962a398d9e77801571a3eda7a4f6e",
+    "20261229_attention_field/calibration_results/marginals.csv": "68e5843f0ff1b40c719b6b9f7babee1d6bd7353feee73d9698432f086acc013e",
+    "20261229_attention_field/real_results/contrast_pairs.csv": "c249e052b7613223d87069a8751a71548a414ef9c5238f99191ec8fe82e7da6a",
+    "20261227_architecture_refinement/results_E/uncertainty.csv": "a15fcc8f5cb39c574212ef1ff149b059a8d0892d572cb257e70668a21e7ccb4d",
+    "20261216_v39_history/dynamics.py": "12d10405ac44d2eaf7dff92f6d663951e6b1fcee9cac3523dcf1b70f5e7ee41d",
+    "20261225_field_learning/innovations.py": "57e84282666dade5f1a271bcc36cdd4ca3616f466f2342ecc296daf39865d0dc",
+    "20261229_attention_field/calibration_results/audit.json": "d5bf3f6878ef2da1697539d959dcb8038ab0f9bed0c2d8f77630f04db30c2dbe",
+    "20261229_attention_field/real_results/scores.json": "261223c88352db58808356248305768bbf93880964ba5c9e95dab003edc22b93"
+  },
+  "files": {
+    "differences.csv": "23243f7f7c4ac61db8bfdec0d7fbb1f74ebbb6601dbaa4616714dd1135e5e825"
+  },
+  "exact_replays": 12,
+  "scope": "Post hoc 2019 development. Three 182-code layouts and two frozen seeds. Pool losses over observed cases, layouts and seeds. Records repeat each case six times.",
+  "panel": "177 physical representatives with at least 120 complete 0 to 6 h trajectories. 225 unordered pairs in (0,25] km. All differences are raw, without centering.",
+  "contrasts": "near0 uses >=6 shared issues per pair-month. near0_all and near6_all use all shared issues. same06 is lead 0 minus 6 at one site. cross06 uses both orders of every nearby pair at leads 0 and 6, with all shared issues.",
+  "method": "Unchanged Gaussian marginals. Native correlation is the inner product of shared factors. At one site add the two local loadings sqrt(1-||f||^2) multiplied together and by rho[1] through rho[6]. rho[0] is unused. Independent fixes correlation to zero. Difference variance equals sa^2+sb^2-2*sa*sb*correlation. Coverage is a fraction.",
+  "checks": "Exact mean-error arrays and pooled current marginal scores for all six models. Raw near0 RMSE against contrast_pairs.csv. Graph 111 all-pair CRPS, coverage90 and NLL against the prior frozen uncertainty study at h0, h6 and across leads."
+}
