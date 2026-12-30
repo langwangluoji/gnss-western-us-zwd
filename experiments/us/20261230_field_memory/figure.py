@@ -105,6 +105,35 @@ def structure():
     save(fig, "structure")
 
 
+def missing():
+    df = pd.read_csv(HERE/"pilot/missing_intervals.csv")
+    fig, ax = plt.subplots(figsize=(9, 3.55))
+    fig.subplots_adjust(left=.22, top=.74, bottom=.24, right=.95)
+    ax.set_title("同为 20% 上报率，缺测机制改变了校正效果", fontsize=15,
+                 fontweight="bold", pad=39, loc="left", color=NAVY)
+    ax.axvline(0, c="#7D8EA3", lw=1)
+    ax.set_xlim(-4, 7)
+    ax.set_ylim(-.6, 1.6)
+    ax.set_xlabel("历史校正减直接估计的选站损失（模拟 mm²）", labelpad=10)
+    ax.set_yticks([1, 0], ["随机上报", "只在强信号时上报"])
+    ax.set_axisbelow(True)
+    ax.grid(axis="x", color="#E3E9EF")
+    for i, (law, marker, color, label) in enumerate([("M", "o", CYAN, "平移混合场"),
+                                                  ("G", "s", AMBER, "同协方差高斯场")]):
+        for j, mode in enumerate(("random", "tail")):
+            row = df[(df.law == law) & (df.contrast == mode+"_centered")].iloc[0]
+            y = 1-j+.168-i*.336
+            ax.errorbar(row.point, y, xerr=[[row.point-row.low], [row.high-row.point]],
+                        marker=marker, color=color, lw=2, capsize=3, markersize=7,
+                        label=label if not j else None)
+            ax.annotate(f"{row.point:+.2f}", (row.point, y), xytext=(0, 9 if not i else -17),
+                        textcoords="offset points", ha="center", color=color, fontsize=11)
+    ax.legend(loc="lower left", bbox_to_anchor=(-.015, 1.02), ncol=2, frameon=False,
+              fontsize=11, borderpad=0)
+    save(fig, "missing")
+
+
 if __name__ == "__main__":
     results()
     structure()
+    missing()

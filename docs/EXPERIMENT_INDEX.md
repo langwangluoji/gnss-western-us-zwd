@@ -1,5 +1,7 @@
 # 实验索引
 
+- 2026-12-30　[连续场信息保存与动态更新](../experiments/us/20261230_field_memory/) · [理论](../experiments/us/20261230_field_memory/THEORY.md) · [双骨干与多站试验](../experiments/us/20261230_field_memory/PILOT.md) · [方差与偏差](../experiments/us/20261230_field_memory/VARIANCE.md) · [动态缺测](../experiments/us/20261230_field_memory/MISSING.md) · [同轮字节预算](../experiments/us/20261230_field_memory/STREAM.md) · [GNSS](../experiments/us/20261230_field_memory/GNSS.md) · [气温和臭氧](../experiments/us/20261230_field_memory/AIR_DEV.md) · [水位](../experiments/us/20261230_field_memory/COAST_DEV.md)。
+
 - 2026-12-30　[连续场中的运动辨识与注意力](../experiments/us/20261230_motion_attention/) · [理论](../experiments/us/20261230_motion_attention/THEORY.md) · [同协方差对照](../experiments/us/20261230_motion_attention/matched/) · [新增报告](../experiments/us/20261230_motion_attention/READOUT.md) · [错时对照](../experiments/us/20261230_motion_attention/ASYNC.md) · [GNSS 同时区间](../experiments/us/20261230_motion_attention/real_results/ci.csv) · [48 次拟合](../experiments/us/20261230_motion_attention/execution.json) · [下一项设计](../experiments/us/20261230_motion_attention/NEXT_STUDY.md)。
 
 - 2026-12-30　注意力研究补充 · [站均偏差和月内波动](../experiments/us/20261229_attention_field/temporal_results/) · [时空差值的概率评分](../experiments/us/20261229_attention_field/joint_results/) · [新位置元数据](../experiments/us/20261229_attention_field/site_metadata.json)。
