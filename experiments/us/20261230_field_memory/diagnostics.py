@@ -14,7 +14,7 @@ B = 4096
 
 
 def read(name):
-    return pd.read_csv(PILOT/(name+".csv"), keep_default_na=False)
+    return pd.read_csv(PILOT/(name+".csv"), keep_default_na=False, na_values=["NA"])
 
 
 def check_table(data, name, tol=2e-6):
@@ -172,4 +172,4 @@ if __name__ == "__main__":
         if args.write:
             data.to_csv(PILOT/(name+".csv"), index=False, float_format="%.12g", na_rep="NA")
         else:
-            check_table(data.fillna("NA"), name)
+            check_table(data, name)
