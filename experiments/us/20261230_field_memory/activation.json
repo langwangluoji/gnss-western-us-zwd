@@ -1,0 +1,47 @@
+{
+  "study": "20261230_field_memory",
+  "revision": 1,
+  "approved": "2026-12-30",
+  "baseline": "ab11f0180b96d5d80a4be01cb0f5f25c0fc9964f",
+  "protocol": [
+    "design/01.md",
+    "design/02.md",
+    "design/03.md",
+    "design/04.md"
+  ],
+  "scope": "Approved full staged programme. Pilot results are not confirmation. Freeze model/splits before main scores; pass implementation and identifiability checks before expansion.",
+  "artifacts": "artifacts/field_memory",
+  "execution": "local first; existing authorised no-cost server if available and compatible",
+  "primary": {
+    "budget": 0.25,
+    "other": [
+      0.125,
+      0.5
+    ],
+    "lead": 0,
+    "units": "independent spatial templates or station and time blocks, not seeds",
+    "seeds": [
+      17,
+      42,
+      73
+    ],
+    "fits_ceiling": 324,
+    "updates_ceiling": 5184000,
+    "interval": "4096 paired max-t family",
+    "holdout": "new 96 templates per simulated law incl 48 open/cluster; external test labels after common freeze only"
+  },
+  "real": {
+    "GNSS": "CAS_AIR ZWD physical groups 2016-18 training, 2019 exposed dev, Western US. No PWV, GPT3, external weather or query observations. Reference-only masks, station geometry, topography and clock. 2020 and additional evaluation sets sealed.",
+    "external": "US EPA 44201, CO-OPS verified hourly water levels, USCRN T_HR_AVG. Audit public 2016-18 only before 2019 holdout. No external evaluation labels."
+  },
+  "pilot": {
+    "law": "M = Gaussian conditional on one trajectory-level sign. G = Gaussian with same full joint covariance. Previous moving-field kernel, ±18 km/h, sd 20, noise 3, tau 12 h. Other laws evaluated for feasibility only.",
+    "unit": "One current target. Controlled pilot at L=20 km from exploratory two-station example. Two early candidates at +/-d and late station at +/-b along an axis, target origin. d in [14,22], b in [31,41]. Direction of side is station geometry, never actual future availability. Simultaneous east/west mirror. No shared observations in isolated probe. Full 16 x 13 western-like templates assessed separately.",
+    "paired": "First compare R10−R11−R00+R01 for known laws. Test any improvement of B-present predictions jointly with no-B noninferiority. No selection by early J on held-out templates.",
+    "legacy_grid": "Unmodified L85, 16x13, current off-line q[2..7], all visible t-1 as A, current B, earlier C. Paired gaps. Controls static, diffusion and local sources. No inclusion in prior results.",
+    "splits": "Explicit pilot IDs only; train 21000..21063, calibration 21100..21115, pilot check 21200..21247; official templates 30000..30095 unopened.",
+    "budget": "Two compact neural readers (Transformer and message-passing graph) x M/G. 1k-step calibration per readout, 1k supervised policy updates per paired comparator, pilot seed 271. Equal count and bytes, same frozen decoder. Separate from 324 full fits. No tuning on pilot check.",
+    "outputs": "Public script and data digests, unit scores, diagnostics; raw public products and pilot weights ignored.",
+    "gate": "No large-scale jobs until leakage, order, byte, missingness and statistical power audits. Prioritise identifying a nondegenerate target on unselected multistation dev geometries. If target has negative J do not claim positive complementarity there."
+  }
+}
