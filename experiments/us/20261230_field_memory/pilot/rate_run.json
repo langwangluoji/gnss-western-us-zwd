@@ -1,0 +1,50 @@
+{
+  "seed": 271,
+  "source": {
+    "rate_probe.py": "2786706f30c6e02fc3fe6da255cc1ad2be50717b700de6faff9668b4f64dfd9d",
+    "slot_probe.py": "90cb541b6a1fc477363d0e395df72b4a068a805908dc060d006d03bd72df7780",
+    "memory_fields.py": "3ad899e1b2fd68122c359d7ae9f33132b6dc9ddeabc54cf1e4770d2f92aa424d",
+    "theory_check.py": "dd847baf533dd64216d68633f29e9a92837e8c776979f5ebd516919c6152f666",
+    "rate_design.json": "f0b5c40a94c060cadbe472ec2a0eb330d1cee6c2c9f91fecb771427ddd995ffa",
+    "world.py": "7ed9807f0168a010fff3297bdf49548e72bfbabbcba00d34c84e183f5a375581"
+  },
+  "torch": "2.8.0+cu129",
+  "logs": [
+    {
+      "law": "M",
+      "arch": "transformer",
+      "reader_steps": 2000,
+      "updates_per_scorer": 1000,
+      "reader_seconds": 22.463653099999647,
+      "scorer_seconds_with_labels": 13.742405699995288,
+      "weights": "585222453abd46b2a33c8e0385a4dd9ce37ca03b1645a2d4b8c6bdc66a21cfb3"
+    },
+    {
+      "law": "M",
+      "arch": "graph",
+      "reader_steps": 2000,
+      "updates_per_scorer": 1000,
+      "reader_seconds": 29.276689099999203,
+      "scorer_seconds_with_labels": 18.188204300000507,
+      "weights": "c20334f0ae6aa9a05c082ef82343249db1f2e6a40c846964bc77569b142d9cd6"
+    },
+    {
+      "law": "G",
+      "arch": "transformer",
+      "reader_steps": 2000,
+      "updates_per_scorer": 1000,
+      "reader_seconds": 22.494558299993514,
+      "scorer_seconds_with_labels": 13.706190600001719,
+      "weights": "c329b0b3952fd1ac00737f85a0dcc7435fe08833080ca7b111c8405e413e0d6f"
+    },
+    {
+      "law": "G",
+      "arch": "graph",
+      "reader_steps": 2000,
+      "updates_per_scorer": 1000,
+      "reader_seconds": 15.162879299998167,
+      "scorer_seconds_with_labels": 6.71498380000412,
+      "weights": "748e869f0ab4f7eb9db071c3232eb87f91b405d1f39605b483c58188d6623999"
+    }
+  ]
+}
