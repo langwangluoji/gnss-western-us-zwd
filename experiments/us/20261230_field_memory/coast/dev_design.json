@@ -1,0 +1,21 @@
+{
+  "stage": "descriptive feasibility after the coverage audit, before the first coastal baseline scores",
+  "source": "NOAA CO-OPS verified hourly heights, UTC NAVD88 m, 12 stations supported by GSHHG",
+  "split_rule": "Unsplit 0.5 degree cells [floor(2*longitude),floor(2*latitude)]. Three singleton dev cells in northern, western river and southern areas. Reserve one two-site mid-bay cell, use all remaining stations as references.",
+  "reference": ["8571892","8573364","8575512","8635750","8636580","8637689","8638610"],
+  "development": ["8574680","8635027","8632200"],
+  "reserved": ["8571421","8577330"],
+  "clock_origin": "2016-01-01T00:00Z",
+  "fit_years": [2016,2017],
+  "dev_year": 2018,
+  "issue_lags": 336,
+  "leads": [0,1,2,3,4,5,6],
+  "tide_cycles_degrees_per_hour": {"M2":28.9841042,"S2":30,"N2":28.4397295,"K2":30.0821373,"K1":15.0410686,"O1":13.9430356,"P1":14.9589314,"Q1":13.3986609,"M4":57.9682084,"Sa":0.0410686,"Ssa":0.0821373},
+  "distance": "GSHHG primary 250 m grid, erode channel by 0.71 grid steps, largest 4-neighbor connected water component. 8-neighbor shortest path plus two endpoint offsets. 500 m geometry sensitivity. Chord comparator projected EPSG:32618. Inverse square with 1 km floor.",
+  "models": ["tide","chord","water","water_plus_tide_change"],
+  "tide": "OLS per train reference, constant and fixed-frequency sine/cosine pairs. Interpolate predicted levels using water distances.",
+  "chord": "Present reference levels with projected chord weights. Persist through forecast.",
+  "water": "Present reference levels with water distance weights. Persist through forecast.",
+  "water_plus_tide_change": "Water-IDW of current reference levels plus same-reference harmonic forecast deltas. Equals water at lead zero.",
+  "scores": "2018 only, first 336 hours and final 6 issues excluded. Require an available reference at issue and a valid target at lead, every model on identical pairs. Current station macro RMSE in metres; secondary leads 1-6, average after RMSE. Minimum 120 valid issues and all quarters per station. Leave-one-station-out macro summaries. Three spatial blocks, no inference or model selection."
+}

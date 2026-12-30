@@ -1,0 +1,7 @@
+year,role,network,sites,hours,valid,complete_hours,min_active,median_active,sites_ge90
+2016,train,datum,14,8784,121230,7301,10,14.0,14
+2016,train,connected,12,8784,104097,7602,9,12.0,12
+2017,train,datum,14,8760,121598,7766,8,14.0,14
+2017,train,connected,12,8760,104446,8111,7,12.0,12
+2018,development,datum,14,8760,122060,8264,9,14.0,14
+2018,development,connected,12,8760,104661,8340,7,12.0,12

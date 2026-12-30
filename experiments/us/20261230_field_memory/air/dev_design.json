@@ -1,0 +1,25 @@
+{
+  "version": "air-idw-dev-v1",
+  "stage": "Retrospective 2018 development diagnostic. Recorded after seeing coverage and before computing any losses. No candidate selection, neural training or formal external inference.",
+  "domains": {"temperature": "degC", "ozone": "ppb = 1000 * ppm"},
+  "data": "Train-role references only in 2016-17 for fitting. Fixed reference roster and 2018 development targets with fixed_eligible=True in draft-v1. No reserve inputs or scores. No years beyond 2018.",
+  "shape": "UTC hour t, within-year 337-hour history and six-hour time-axis margin. Score only t. Use same event for all four cells, requiring observed y(t), both A candidates at t-1, B at t, and any shared history.",
+  "controls": "16 references fixed by geometry excluding query group. C includes all valid readings and their masks t-336 through t-2. At t-1 reveal only one A, either nearest (1) or second nearest (2). At t show B=third nearest in both B-present cells. Mask all other t-1 and t reports. Pair availability used only for evaluation, never to choose an A. No target history.",
+  "predictor": "Each reference's climatology is the mean by UTC month and hour, falling back to station UTC hour and then station overall. At t add the latest known departure from its own climatology times exp(-age/6), or zero if absent. A and B replace the corresponding references' previous departures. Fixed normalized inverse squared great-circle distance weights, minimum distance 1 km. No weight renormalization on adding a report.",
+  "scores": "Per-target mean squared error then equal target mean. Also report mean of within-target RMSEs. An extra C-only control. G1=L10-L11, G2=L20-L21, D=G1-G2. Check samplewise D=-2*(F10-F20)*(F11-F10) against direct loss contrasts. D cancels additive target noise and can arise without adaptive memory. No attribution to sensor noise magnitude.",
+  "uncertainty": "Exploratory paired percentile intervals on D and G1,G2, near-minus-second MSE with/without B. Resample physical spatial blocks and UTC calendar blocks separately with replacement 4096 times at each of 14,7,28 days. Same calendar draws across domains, one spatial draw shared by all cells of a domain, equal-target aggregation after resampling. Reject draws with a selected target lacking observations, report counts. Leave-one-space-block-out D range. No multiplicity-adjusted claims.",
+  "bootstrap_seed": 391271,
+  "bootstrap_draws": 4096,
+  "sha256": {
+    "splits.csv":"0bd7bd9cec345deef35c61592803645f008fb5991256bf6933adcce12dea8fef",
+    "splits_support.csv":"10172ed1b428157a28fddb6d8512472b508bd70d21a19c20fa47d828315e8602",
+    "splits_blocks.csv":"af1dbf926d322e5a5c40f96fa1958786b7de2638437d09098bc44159b2f20b01",
+    "splits_summary.csv":"370d924ded140e72ee96b82c7259d3e433292dd084e4c1d749d52c3783955bc2",
+    "ozone_2016.npz":"4a7f185fdf2ac58b6e0b2b8260d008da2bff3de5387096fa397d9cf213237ff2",
+    "ozone_2017.npz":"2005c8d5ae6e439b79c2592c8818157d6406d3d0b527a7dd1ac2ee5b742c8aba",
+    "ozone_2018.npz":"1bb0bfd101ad1157e090d8b67d0c33de61d5b2e09e6926081c158594da34cbfa",
+    "temperature_2016.npz":"32599591a59d751e4f4ab7d34aeaddd1db573db63a296d96ab0022a02c9d0bcd",
+    "temperature_2017.npz":"b8f026055b8d66bc45f7900a505c9532b313a2176fd151134592d22829406294",
+    "temperature_2018.npz":"ed3642b0253110915b45568a38f1c9ab12aff3b7db79f4814fb8cac2138866c9"
+  }
+}
