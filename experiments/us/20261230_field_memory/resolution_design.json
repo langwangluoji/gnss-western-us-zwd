@@ -1,0 +1,14 @@
+{
+  "status": "Supplemental development checks, specified after seeing the single d=18,b=36 example and the earlier pilot, before drawing these panels. Not formal evidence or a replacement endpoint.",
+  "resolution": {
+    "units": "96 fresh independent template IDs 22000..22095, NumPy default_rng([61752,id]), d uniform[14,22] km, b uniform[31,41] km. Early +/-d, later b at t, query 0. Mirror by reflection. Sensor identities counted equally at every rate.",
+    "laws": "M and G, identical covariance, L20, equal probability marginal quantization of early A, later unquantized. 1,2,3,4 bits and full. No observation-dependent station choice.",
+    "checks": "Risk under known law. Report near-vs-far, regret of unquantized optimal selection applied to quantized records, opposite ranking at 1/2, 1/full, no-B symmetry and quadrature discrepancies across entire panel. No pointwise selection for paper."
+  },
+  "network": {
+    "units": "Independent 22096..22143 in cycling open,cluster,line,narrow order; paired block and spread geometry in world.layout. L85. Current targets q[2:8]. C all visible through -2, A visible -1. Uniformly weighted 12 potential B sets of eight sites from twelve A sites by a random circular permutation [12372,template], fixed before observing B. One B set or none with probability 1/2 each, no actual future mask in writer. Different B mechanism from legacy panel.",
+    "policies": "Retain 3 of 12 A sites, all 220 subsets. Minimize expected squared error with a linear decoder under pooled covariance given C+A for E, with prospective B for R, 50:50 for P. Map based on geometry only. Compare equal-cost choices with the same known-law linear reader. Also measure all-A and no-A. No bit/byte equivalence to a full recurrent model.",
+    "estimands": "For G exact. For M the same risks for linear decoders, by matched covariance. Additionally use M exact posterior mean, average sign ambiguity by 512 paired simulations conditional on the scheduled mask for fixed E,R,P. Report D, B effect and no-B effect by layout, retaining negative and null comparisons. Do not call the P blend a new objective or a learned policy."
+  },
+  "statistics": "Paired 4096 template bootstrap on initial reader experiment. Sensitivity and fold sums exploratory only. Identical policies uninformative for power; never assign SE=0 to formal runs."
+}

@@ -1,0 +1,67 @@
+{
+  "source": {
+    "slot_probe.py": "90cb541b6a1fc477363d0e395df72b4a068a805908dc060d006d03bd72df7780",
+    "activation.json": "1898c2f5f3a911e8253a638fdcfe1a0f1511f8395c023c78d4230ebe9c64879c",
+    "memory_fields.py": "3ad899e1b2fd68122c359d7ae9f33132b6dc9ddeabc54cf1e4770d2f92aa424d",
+    "world.py": "7ed9807f0168a010fff3297bdf49548e72bfbabbcba00d34c84e183f5a375581"
+  },
+  "seed": 271,
+  "framework": "2.8.0+cu129",
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "episode_counts": {
+    "train": 65536,
+    "calibration": 4096,
+    "pilot": 49152
+  },
+  "roles": "isolated two-candidate geometry-only pilot; no formal fitting",
+  "fits": [
+    {
+      "law": "M",
+      "readout": "transformer",
+      "model_parameters": 11937,
+      "actor_parameters": 171,
+      "steps_each": 1000,
+      "reader_seconds": 11.625345899999957,
+      "actor_seconds": 1.9114690999995219,
+      "cal_start_mse": 384.3784809112549,
+      "cal_final_mse": 284.2069149017334,
+      "weights": "a617181e83af5ef7d2ffda5103a21c3344aa2aa4d1e1587f5601843acb6de26c"
+    },
+    {
+      "law": "M",
+      "readout": "graph",
+      "model_parameters": 9729,
+      "actor_parameters": 171,
+      "steps_each": 1000,
+      "reader_seconds": 7.048366099996201,
+      "actor_seconds": 2.731113499998173,
+      "cal_start_mse": 405.2490234375,
+      "cal_final_mse": 284.6059322357178,
+      "weights": "5ccf5b03309cdb62e5b08607a015c18079bdb11b4ada5faecc612bc165754ff8"
+    },
+    {
+      "law": "G",
+      "readout": "transformer",
+      "model_parameters": 11937,
+      "actor_parameters": 171,
+      "steps_each": 1000,
+      "reader_seconds": 11.811586399999214,
+      "actor_seconds": 1.8393939999950817,
+      "cal_start_mse": 383.2371234893799,
+      "cal_final_mse": 285.21389961242676,
+      "weights": "5c0577743c499755fdf16b8ed5ddd19db4033a4e6c7bd65bd4c2a7a2393656b8"
+    },
+    {
+      "law": "G",
+      "readout": "graph",
+      "model_parameters": 9729,
+      "actor_parameters": 171,
+      "steps_each": 1000,
+      "reader_seconds": 6.726038400003745,
+      "actor_seconds": 2.125962799997069,
+      "cal_start_mse": 404.13832664489746,
+      "cal_final_mse": 285.23948192596436,
+      "weights": "eeb21de40e335ca0dddc5414f36424e6d44e6c1979a2d8d51c84a79239add5e5"
+    }
+  ]
+}
